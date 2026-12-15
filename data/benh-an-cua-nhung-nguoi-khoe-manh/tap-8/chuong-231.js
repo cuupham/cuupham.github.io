@@ -26,3 +26,18 @@ export const CHUONG = {
     "Bà cất vé cũ vào giỏ. Số tiền dành cho vé mới bà bọc riêng, dưới đáy cái lon mà hai bà cháu vẫn đựng những đầu nan còn đủ dài."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch231.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đàn bà áp điện thoại bên tai, giữ đồng xu ngay trên tờ vé đặt cạnh nong tre.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch231-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

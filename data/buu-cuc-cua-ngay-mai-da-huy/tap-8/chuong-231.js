@@ -28,3 +28,18 @@ export const CHUONG = {
     "Mặt bàn trống dần hiện ra giữa những người ngồi đầy gian. Vân khép sổ, để trống ấy mang nghĩa thật của nó: một vật còn đó, một chỗ dùng đã bớt đi. Cô ngồi lại cạnh cha, không hẹn lúc tạnh sẽ có lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch231.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người phụ trách giữ chồng giấy trên đùi, giọt nước rơi xuống mép bàn bên cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch231-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

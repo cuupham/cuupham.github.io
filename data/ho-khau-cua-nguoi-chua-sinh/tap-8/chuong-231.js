@@ -25,3 +25,18 @@ export const CHUONG = {
     "Cuối buổi, đầu mối gửi lịch đối sáng sau và tên vị trí chịu trách nhiệm trả kết quả. Miên ghi mốc ấy trước hạn rà, bàn giao đường báo nếu chưa có. Tờ nhắc vẫn nằm trên mặt sổ; ít nhất bây giờ khoảng trống của nó đã có người phải trả lời."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch231.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên đặt tờ nhắc hạn bên trái bìa xanh đang mở.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch231-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

@@ -29,3 +29,18 @@ export const CHUONG = {
     "Chiều ấy mặt bàn khô được dùng hết cho công xưởng. Bìa của Dư nằm gọn trên ghế khi anh quét dưới chân, nhẹ hơn lúc sáng vì đã bỏ ra những giấy không cần mang. Anh chưa tìm được người làm hình; ít nhất, câu hỏi của anh không kéo thêm người giữ giấy vào một buổi chờ chưa ai nhận."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch231.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư nhấc tấm lót khỏi bàn; Tấn đứng bên kia cạnh những món đồ nghề.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch231-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

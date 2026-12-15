@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ngoài cửa, ánh chiều đã rời mặt bàn. Cô đứng dậy lấy phần cơm đã để riêng, nghe tiếng thìa chạm bát rõ hơn tiếng giấy vừa xếp. Chưa có cuộc chờ chung nào bắt đầu, còn công đầu tiên đã có đúng người nhận trả."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch231.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi khép bìa hồ sơ trên bàn; An Kha đứng cạnh, sắp rời đi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch231-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};
