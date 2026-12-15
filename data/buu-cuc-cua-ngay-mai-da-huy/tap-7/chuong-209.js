@@ -25,3 +25,18 @@ export const CHUONG = {
     "Tấm bìa ngấm nằm trong tầm nhìn, kìm mẻ đã cất. Chuyến đi vừa xong không cho họ một kho dụng cụ, nhưng đã chỉ đúng chỗ phải có vật thật trước khi nhận việc tiếp. Tần giữ tờ bạt của mình, không xé đi vì đã có một việc khác thành công."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch209.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tần nhìn sơ đồ khi Vân đối lại đường đi, còn cháu bà An vẫn ngồi kể ở cạnh bà.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch209-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

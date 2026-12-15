@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ngoài ngõ, Hạnh nói buổi đối cuối của đợt này đã xong. Dư không hỏi liệu có nên gọi một vòng báo mọi người ký lại không. Những đoạn đã tới đúng đích không cần đi thêm một vòng chỉ để người thu bìa cảm thấy mình đã khép được cả con đường."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch209.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh trả lời Kính về phần mình trực tiếp chứng kiến, còn Dư ngồi cạnh với phần ghi chép riêng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch209-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

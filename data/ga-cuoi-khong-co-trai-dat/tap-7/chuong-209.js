@@ -26,3 +26,18 @@ export const CHUONG = {
     "Lụa đứng lên trước, báo bà đi nghỉ theo lịch đã nhận, không mang nỗi sợ ấy đi giải hộ. An tiễn bà tới cửa rồi trở lại, xin ba mai tới cùng lúc nhận phòng, còn tối nay để cô tự xếp đồ sẽ mang. Kha nhận cuộc hẹn, đem bản liên hệ của mình về chỗ ngủ; lần này một tờ giấy riêng trong túi không làm hai người cách xa hơn, nó cho biết phải tìm nhau ở đâu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch209.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sau buổi thử, An nói mình sợ ba không biết lúc cô cần, còn Kha lắng nghe và trả lời.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch209-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};
