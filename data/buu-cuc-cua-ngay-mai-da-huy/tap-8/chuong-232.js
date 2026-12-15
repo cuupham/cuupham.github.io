@@ -27,3 +27,18 @@ export const CHUONG = {
     "Phía bên kia cửa, tiếng giấy động rất khẽ rồi im. Vân không lấy âm thanh đó làm dấu ông đã tìm được chỗ cất. Cô nhìn khoảng lối vừa trả lại, để người trong phòng được giữ cả tập lẫn phần chuyện chưa muốn kể."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch232.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đàn ông giữ tập giấy sát áo, ngón cái dừng ở mép bìa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch232-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

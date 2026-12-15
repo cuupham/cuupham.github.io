@@ -27,3 +27,18 @@ export const CHUONG = {
     "Anh trả lời về cánh cửa phải mở đủ rộng. Câu chuyện không có tai nạn hay một người được anh cứu, nhưng anh kể được vì sao họ đã mất buổi sáng để giữ cho người sau khỏi phải chọn giữa tháo hàng và sửa tàu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch232.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người kho đi giữa khung gỗ rỗng và cửa kiểm đang mở; Kha đứng phía sau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch232-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};
