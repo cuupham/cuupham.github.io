@@ -27,3 +27,18 @@ export const CHUONG = {
     "Kha đọc hai lần, gửi lời xác nhận cho người đang giữ bản cuối, cảm ơn ca kho đã làm phần việc trong lúc mình vắng. Cảng có bốn món để dùng đúng việc, An có buổi tối không phải lên tàu, còn anh có một chỗ trong câu chuyện con vừa kể. Trên đường về chín toa, lần đầu anh thấy giữ được lời hẹn không nhất thiết phải là người tự tay mang mọi thứ tới cửa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch240.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha lật quai túi vải trong tay; An nhìn đường chỉ trên quai.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch240-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

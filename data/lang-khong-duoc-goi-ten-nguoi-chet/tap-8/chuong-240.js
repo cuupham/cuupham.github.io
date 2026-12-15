@@ -27,3 +27,18 @@ export const CHUONG = {
     "Căn bàn có chỗ cho bữa sau khi giấy rời đi. Thêu hỏi dì muốn ăn phần còn từ trưa hay nấu thêm, nghe bà chọn rồi mới nhóm bếp. Hai người còn những điều gây đau chưa nói, nhưng tối ấy cô đã hỏi người đang ngồi, và nhận đúng câu trả lời của dì."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch240.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bến đẩy tờ tính về phía Thêu, bên cạnh là bát nước.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch240-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

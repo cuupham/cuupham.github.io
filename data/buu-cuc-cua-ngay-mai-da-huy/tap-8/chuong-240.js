@@ -25,3 +25,18 @@ export const CHUONG = {
     "Ở cửa sổ, khe gỗ vẫn nhận gió. Phụ trách giữ giấy trên đùi, Tần giữ lời chưa nhận thêm, cha giữ quyền hỏi lại. Kho đồ đã được tính bằng những phần ấy, đủ thật để ngày còn tiếp mà không ai cần gọi nó là đã sửa xong."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch240.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân ngồi sát bên Tần, hai người nhìn nhau qua mép bàn đã dọn trống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch240-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

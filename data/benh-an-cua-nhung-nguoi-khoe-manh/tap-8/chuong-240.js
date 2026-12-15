@@ -24,3 +24,18 @@ export const CHUONG = {
     "Đứa cháu đưa đầu dây mới cho bà xem. Bà tự giật thử một lần, lật sang mặt mở hàng. Trước lúc có khách, bà cất tiền xe trong lon và để giỏ trên chiếc ghế bên cột. Hễ tiện đường bà sẽ đi hỏi chuyến về. Buổi gặp đã có người nhận, và lần này bà biết sẽ gọi thẳng đến đâu nếu phải đổi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch240.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà bán rổ giữ điện thoại bên tai, nhìn cháu kéo thử sợi dây trên tấm bìa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch240-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
