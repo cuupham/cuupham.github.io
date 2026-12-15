@@ -28,3 +28,18 @@ export const CHUONG = {
     "Trước khi về, Thu nghe ông chỉ đường cho một người đến sau. Người ấy đã giơ tay về phía mái, nghe hết câu thì đặt tay xuống, quay lại chỗ có biển chỉ quầy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch232.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đẩy giữ ghế trống cạnh miệng rãnh; người giữ sân đứng bên cổng hé.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch232-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

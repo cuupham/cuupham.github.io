@@ -29,3 +29,18 @@ export const CHUONG = {
     "Ngoài cửa, ánh nắng trượt khỏi mặt bàn. Dư dọn chỗ trống vừa để lại, không chờ một tin đồng ý để mới chịu coi phần công đã làm là có thật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch232.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư chỉ vào phần chữ trên bản phác; Tấn nắm lưng ghế và cúi nhìn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch232-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};
