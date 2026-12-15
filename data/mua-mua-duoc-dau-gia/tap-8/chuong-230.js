@@ -20,3 +20,18 @@ export const CHUONG = {
     "Khi dọn bàn ăn tối, cô xếp cả hai lên chỗ khô. Bữa ăn có phần đã chuẩn bị, không cần chờ một tin mới để bắt đầu. Ngoài kia hành lang vẫn là đề xuất, còn hôm nay đã có đủ chỗ cho một kết quả được gọi đúng tên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch230.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi đặt hai bìa hồ sơ lên mặt tủ; bát và đũa đã để sẵn trên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch230-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};
