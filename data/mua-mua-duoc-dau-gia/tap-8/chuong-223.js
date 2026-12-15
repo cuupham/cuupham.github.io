@@ -26,3 +26,18 @@ export const CHUONG = {
     "Khi gấp bản thử, Nghi để ngang cây bút trên ô trống đầu tiên. Cô sẽ sửa câu hỏi, rồi mới bỏ ô ấy. Không có câu trả lời nào bị chuyển khỏi chỗ nó vốn chưa từng được đặt vào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch223.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi gạch câu hỏi quá rộng sau khi Tuân chỉ ra phần tuyến chưa thể nhận xét.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch223-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

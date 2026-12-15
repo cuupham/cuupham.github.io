@@ -28,3 +28,18 @@ export const CHUONG = {
     "Kho giữ nguyên quyền bán và tình trạng hàng trong sổ. Kha đã tiêu một khoản để ngày mai biết liệu có thứ đáng đặt mua hay không. Anh nói điều đó với người hỏi kết quả, thấy câu trả lời nhỏ hơn lời hứa mình từng quen đưa ra, nhưng đủ cho người ấy biết tiền vừa đi đâu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch223.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tín nhắc rằng trả tiền kiểm hàng chưa có nghĩa đã mua được hoặc chở được.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch223-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

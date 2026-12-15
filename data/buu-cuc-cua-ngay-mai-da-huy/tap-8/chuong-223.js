@@ -27,3 +27,18 @@ export const CHUONG = {
     "Trên bàn, chỗ chữ loang vẫn để trống trong lời đọc. Phụ trách không có lại một tờ nguyên, người đàn ông chưa có gói dưới nhà, nhưng một dòng đã không bị viết đè cho dễ nhìn. Gian giữ được cả phần còn lại lẫn dấu của phần mất."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch223.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người phụ trách giữ tay trên đầu gối, để nguyên chỗ chữ đã loang trên tờ ẩm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch223-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};
