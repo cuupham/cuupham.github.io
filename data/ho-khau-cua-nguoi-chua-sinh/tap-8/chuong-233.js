@@ -25,3 +25,18 @@ export const CHUONG = {
     "Miên rời bàn nguồn, đi theo lối quen thay vì cắt qua hành lang đang sửa. Một gia đình không phải trở lại quầy vì người lớn đọc nhầm chữ ký; một người làm bảng đã tự sửa câu mình muốn tin. Cô đem được hai điều ấy về, còn câu trả lời về lượt giữ kế tiếp vẫn phải đợi đúng người ký."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch233.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên ghi lại điểm nhầm bên mép sổ, một phần trang vẫn được tấm bìa che.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch233-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

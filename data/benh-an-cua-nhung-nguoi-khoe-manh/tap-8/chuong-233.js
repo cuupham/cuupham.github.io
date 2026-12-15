@@ -27,3 +27,18 @@ export const CHUONG = {
     "Đứa cháu cầm cưa lên. Bà giữ một đầu tre cho đường cắt khỏi lệch. Trên giỏ, tờ vé chỉ lộ ra một góc. Bà ấn góc ấy xuống, chừa miếng bìa ghi số quầy ở chỗ lấy được bằng một tay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch233.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đàn bà chỉ miếng bìa cho cháu xem; cưa và nan tre nằm trên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch233-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

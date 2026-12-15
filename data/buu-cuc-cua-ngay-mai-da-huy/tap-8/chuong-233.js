@@ -25,3 +25,18 @@ export const CHUONG = {
     "Vòng dây đã hết việc. Hai người còn phải làm nốt cách thôi dùng nó. Vân đứng với giấy trong tay, nghe điều ấy rõ hơn mọi lời hứa sửa xong: một lần dừng có người nhận lực cũng tốn người thật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch233.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân đỡ chồng giấy bằng hai tay; người phụ trách vẫn giữ mép chồng giấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch233-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

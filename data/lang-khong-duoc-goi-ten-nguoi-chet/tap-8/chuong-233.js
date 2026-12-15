@@ -30,3 +30,18 @@ export const CHUONG = {
     "Thêu bước qua khoảng nắng trước cửa dì, báo chưa có công. Bữa hôm nay nằm trong phần đã góp; cô không cần kể cuộc đứng dưới mái hiên như một việc làm có thể lĩnh tiền. Cô lấy nước uống rồi cất bút vào chỗ khô."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch233.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lành trải mép tấm phủ xuống phản; Thêu đứng cạnh cột dõi theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch233-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

@@ -27,3 +27,18 @@ export const CHUONG = {
     "Khi cất bút, cô còn thấy trong đầu đường mây từng phác. Nó không xuất hiện trên trang mới. Chỗ ấy trống đúng bằng điều cô chưa được biết hôm nay, và lần này cô để nó trống khi giao sản phẩm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch233.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An Kha kéo tờ mẫu về phía mình; Hà Nghi nhìn sang khi anh sửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch233-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
