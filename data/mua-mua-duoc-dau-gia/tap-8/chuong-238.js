@@ -25,3 +25,18 @@ export const CHUONG = {
     "Chiều nay cô không thêm được khách. Cô đã xác định rõ hơn thứ có thể đem hỏi người kế tiếp, và ăn tối trong phần tiền đang có, trước khi một công việc chưa được nhận có cơ hội chiếm cả ngày mai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch238.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi đặt bút cạnh bìa hồ sơ khép kín, mắt nhìn xuống bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch238-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

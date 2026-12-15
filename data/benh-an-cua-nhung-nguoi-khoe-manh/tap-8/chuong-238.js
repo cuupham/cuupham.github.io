@@ -25,3 +25,18 @@ export const CHUONG = {
     "Ngoài mái, người giữ sân thử chốt bằng một lần kéo. Người vừa hỏi quầy đi vòng về phía đường lớn, lúc ngang qua giơ tờ giấy đã nộp xong cho ông xem. Ông giơ chìa đáp lại rồi quay vào dời chiếc thùng khỏi lối xe đồ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch238.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người giữ sân giơ tay giữ lối; phía sau, người đẩy đứng chờ bên chiếc ghế.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch238-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
