@@ -28,3 +28,18 @@ export const CHUONG = {
     "Ngoài ngõ, nắng vướng trên những sợi chỉ chị vừa giũ khỏi thềm. Vân khóa cửa sau khi dặn cha, áo xanh xắn đều hai bên. Chị đi trước tới chỗ nhận hàng, còn Miên rẽ về quầy; lần này họ không cần đi cùng nhau để cùng tin rằng buổi hẹn ấy thuộc về đúng người."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch216.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân xắn đều hai bên tay áo xanh rồi đi nhận hàng, còn Miên rẽ về quầy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch216-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};

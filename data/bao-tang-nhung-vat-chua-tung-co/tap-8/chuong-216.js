@@ -26,3 +26,18 @@ export const CHUONG = {
     "Về xưởng, anh cất hai trang trong bìa riêng. Chỗ trống thứ hai đã có một người nhận việc hỏi tìm, là chính Kính. Dư không cần khoanh tên một người tạo hình để kết buổi. Anh chỉ cần giữ cho bốn mép nhìn thấy hôm nay không mọc thêm một phần đáy chưa từng ở đó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch216.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư dừng ở quán nước, sửa lại chữ ghi vội sau buổi đối hình với Kính.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch216-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

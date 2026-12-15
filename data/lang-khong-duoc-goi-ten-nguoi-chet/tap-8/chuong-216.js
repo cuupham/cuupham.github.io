@@ -25,3 +25,18 @@ export const CHUONG = {
     "Cô dời nồi ngay. Trong căn nhà đã có lại một chỗ ngồi dùng được, cùng một lối đi phải giữ trống; việc sửa kết thúc ở phần ghế được nhận, còn việc chăm nhau bắt đầu bằng khoảng sàn vừa được dọn ra."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch216.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bến hạ người xuống ghế vừa sửa, Thêu đứng bên chờ dì thử, còn người thợ quan sát chiếc ghế.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch216-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

@@ -25,3 +25,18 @@ export const CHUONG = {
     "Anh đem bảng ra khu chung. Lần này trên đó có nơi đến, hạn được nhận và giá đã trả; khoảng trống còn lại dành cho lựa chọn của người đi, không dành cho một lời hứa anh sẽ sửa tất cả khi tàu đã rời."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch216.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tín đưa Kha phần thông báo dành cho hành khách, còn anh giữ lại các bản thuộc quyền vận hành.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch216-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};
