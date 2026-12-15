@@ -29,3 +29,18 @@ export const CHUONG = {
     "Thêu thu bút khỏi góc bàn đã phải trả. Không có lá thư nào đi về cùng cô để chứng mình đã giúp trọn một việc; người nghe đã chọn được phần muốn nhận trong thời gian còn đủ, và câu chưa đáp vẫn chưa phải lời cô có quyền viết thay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch226.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu mở lá thư có nếp gấp; người khách ngồi sát bên, mắt hướng về tờ thư.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch226-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

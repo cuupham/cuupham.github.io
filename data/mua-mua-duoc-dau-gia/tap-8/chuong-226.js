@@ -20,3 +20,18 @@ export const CHUONG = {
     "Tờ lịch có một hạn giao và một cuộc gặp, cả hai đều do người liên quan nhận. Nghi để chúng đứng riêng. Lần đầu trong tuần, cô không thấy cần lấp chỗ giữa bằng một việc để người khác nhận ra mình vẫn đang chờ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch226.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nghi chống tay bên cằm, mắt nhìn hai bản nháp đặt cạnh nhau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch226-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

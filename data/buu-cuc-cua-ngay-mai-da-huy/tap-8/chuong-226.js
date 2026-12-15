@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tới lúc ông mở mắt hỏi hộp ở đâu, cô chỉ phía trong ghế, nói ở đây bố ạ. Không có câu bố vừa hỏi, không có yêu cầu ông nhắc lại. Ông nhìn nắp, gật, rồi để hai chân yên như lựa chọn vừa được trả về cho ông lần nữa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch226.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân chỉ chiếc hộp dưới sàn; ông Lâm chống tay lên trán và nhìn xuống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch226-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

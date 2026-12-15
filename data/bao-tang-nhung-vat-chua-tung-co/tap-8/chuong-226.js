@@ -25,3 +25,18 @@ export const CHUONG = {
     "Tối, Dư cất bìa sau một lần đọc. Lời bổ sung đã có lối tới, còn tờ cũ sẽ ở lại. Anh thôi tưởng sửa được nghĩa là xóa được lần dùng trước; từ hôm nay, việc anh có thể xin là cho người đọc thấy cả hai thời điểm, với người chịu từng tiếng nói."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch226.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư cúi chuẩn bị tờ giấy rời, bản in hai đoạn vẫn nằm nguyên bên cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch226-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
