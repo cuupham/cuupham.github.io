@@ -28,3 +28,18 @@ export const CHUONG = {
     "Chiều ấy, túi đường nằm rỗng. Thêu thấy tiếc buổi sáng không có công, còn dì tiếc mớ rau phải bỏ nhiều lá; hai người nói về nồi đủ tới tối. Sáng hai mươi mốt vẫn là việc chưa giải, nhưng bữa hôm nay đã được tính bằng tiền thực và phần rau đang ở trước mặt."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch228.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu cầm chiếc áo bên túi đang mở; Bến ngồi gần bếp, nhìn sang cô.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch228-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

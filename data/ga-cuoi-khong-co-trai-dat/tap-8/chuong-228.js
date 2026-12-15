@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tới tối, kho bến xác nhận hai kiện vẫn trong quyền giữ của họ, chưa xuất cho ai. Kha viết điều ấy lên bản báo cho cảng rồi ngừng. Bốn món đã được mua và đóng lại; anh không cần cho chúng bước qua một cánh cửa trong lời kể trước khi người thật có quyền mở cửa ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch228.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha cầm tờ ghi chép; nhân viên chỉ vào hai kiện còn đặt trên bàn cân.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch228-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
