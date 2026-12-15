@@ -27,3 +27,18 @@ export const CHUONG = {
     "Miên rời hiên khi Dì Sương dọn bàn cho bữa chiều. Bách nhắn báo cáo đã tới nơi giữ sổ trước lượt khóa, việc đọc lại sau khóa vẫn có người nhận. Cô cất máy, đi theo đường quen. Khoản vay đã ra khỏi căn phòng kín dưới một cái tên có căn cứ; ngày sổ ngừng vay nó vẫn còn ở phía trước."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch209.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc kẹp bản công bố mới cạnh tờ chỉ đường trên hiên dì Sương, còn Miên đứng gần đó.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch209-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};
