@@ -28,3 +28,18 @@ export const CHUONG = {
     "Trong phòng, chiếc chậu vẫn kê trên đồ lót tạm đã được phép dùng. An lau giọt nước bên cạnh, đặt giấy hạn mới vào ngăn khô. Cô chưa có món đồ mình thích, nhưng buổi chiều còn lớp để đi, buổi tối có giờ ăn đã sửa, và một câu muốn được giữ nguyên mà không ai bắt cô rút lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch224.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An bưng khay tới bàn; bà Lụa ngồi đỡ bát bằng một tay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch224-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};
