@@ -29,3 +29,18 @@ export const CHUONG = {
     "“Chưa có chỗ được nhận,” Kha nói, rồi giúp chị trả bàn về việc kiểm thường ngày. Đơn hàng đã thành thật bằng tiền của người mua; hành trình của nó vẫn chưa bắt đầu. Hai điều ấy cùng tồn tại trên mặt bàn, không cần một câu hứa của anh nối tắt khoảng giữa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch227.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tín đẩy tờ giấy sang; Kha nghiêng người đọc ở đầu bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch227-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

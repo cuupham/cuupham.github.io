@@ -27,3 +27,18 @@ export const CHUONG = {
     "Đào gom chỉ thừa của khách vào phần đã trả trước khi cất kim. Thêu để chị tự khép giấy công. Trên phản còn khoảng đặt chiếc giỏ lúc thử; Tín đưa bát khô tới, mẹ đón thấy con ngay trước mặt rồi cùng cậu dọn bữa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch227.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào giữ thước dây trên nếp vải, người khách cúi nhìn; chiếc giỏ để riêng bên cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch227-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

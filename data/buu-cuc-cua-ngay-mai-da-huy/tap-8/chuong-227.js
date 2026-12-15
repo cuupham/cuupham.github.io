@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cô khép sổ, tựa lưng. Cánh cửa, kìm mẻ và đoạn dây thừa cùng ở trước mắt, với những mức biết khác nhau. Buổi sáng chưa tới thôi được dùng như một chỗ cô đặt sẵn người và đồ; việc còn thiếu trở lại nặng đúng trong gian họ đang ngồi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch227.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân ghé nói nhỏ, tay cầm bút trên sổ; Tần ngồi cạnh và cúi nhìn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch227-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
