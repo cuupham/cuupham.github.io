@@ -22,3 +22,18 @@ export const CHUONG = {
     "Bà lật tấm bìa sang phía mở hàng. Trước khi treo lên, bà kê chiếc ghế cạnh cột cho người mua thử rổ có thể ngồi. Phần nắng còn lại vừa đủ để bà nhìn rõ chỗ cần luồn một sợi nẹp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch230.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đàn bà đặt chiếc rổ tre lên yên xe đạp, người khách đứng bên giữ ghi đông.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch230-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

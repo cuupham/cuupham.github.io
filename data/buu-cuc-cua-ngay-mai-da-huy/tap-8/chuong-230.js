@@ -25,3 +25,18 @@ export const CHUONG = {
     "Nước nhỏ ở bậu, đi vào vệt nền đã chừa để nhìn. Gian có một cánh cửa giữ hé và một mặt bàn giữ được ít giấy hơn người ta từng tưởng. Vân ngồi hết khoảng nghỉ bên cha, để phần kho còn lại chịu đúng tên, đúng chủ và đúng sức trong một ngày chưa được phép làm lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch230.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân chỉ về chiếc hộp cạnh ghế; cha cô ngồi nhìn theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch230-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

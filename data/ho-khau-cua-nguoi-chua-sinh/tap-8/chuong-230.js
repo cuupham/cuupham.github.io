@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cậu kéo ghế cho cô, để tay mình lên trang sách khỏi gió. Miên ngồi xuống chậm, nhận nửa chiếc bánh còn để riêng. Một kỳ mới đã có tiền thật và một bản lựa chọn có người đứng tên; tối nay hai chị em có thể đọc tiếp mà không cần gọi những việc chưa xong là đã xong."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch230.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên nhìn tấm biển mũi tên cạnh cửa; bàn hỗ trợ ở phía trong.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch230-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

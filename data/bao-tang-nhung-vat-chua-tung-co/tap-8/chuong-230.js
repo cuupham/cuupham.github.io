@@ -27,3 +27,18 @@ export const CHUONG = {
     "Đến lúc đóng phần bàn cuối, Dư chỉ còn phải đem ghế trả đúng chỗ. Ở nơi giữ tư liệu, người đọc sau có thể mở một phía thấy hình cũ, phía kia thấy lời bổ sung mang ngày hôm nay. Anh đã thôi cần tờ mới xóa sạch tờ trước để công mình làm có chỗ đứng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch230.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đứng ngoài phòng lưu trữ, nhìn điện thoại với bìa hồ sơ kẹp dưới tay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch230-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};
