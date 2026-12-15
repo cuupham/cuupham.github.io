@@ -27,3 +27,18 @@ export const CHUONG = {
     "Trước khi đẩy ghế về, người đẩy đi bộ thêm một lần từ ngoài đường. Từ chỗ xe sẽ dừng, anh nhìn thấy chiếc thùng đầu tiên. Bên dưới nó, nước còn đọng một vòng nhỏ. Lối bánh vừa đi đã se mặt."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch234.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đẩy đưa ghế trống qua vạch phấn; người giữ sân đứng cạnh thùng ở bên trái.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch234-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

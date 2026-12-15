@@ -26,3 +26,18 @@ export const CHUONG = {
     "Chiều ấy cậu chưa nhận được trả lời tin từ chối. Miên cũng không gọi nhắc, để phần im lặng thuộc về người đang chọn cách đáp. Lúc cô về, hộp cơm đã rửa úp; cậu giữ đúng chỗ bên cửa sổ cho hai người đọc, dù buổi hỏi trường tiếp theo còn chưa được xác nhận."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch234.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc đặt ngón tay lên tờ trả lời cạnh hai bát cơm; Miên ngẩng lên nhìn cậu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch234-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
