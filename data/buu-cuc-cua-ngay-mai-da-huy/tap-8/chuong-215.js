@@ -29,3 +29,18 @@ export const CHUONG = {
     "Phụ trách đặt tua vít sang phần bàn không lẫn đồ sẽ dùng, cuộn dây chưa thử ở phía kia. Trong chiếc tủ mở không có một buổi sáng đầy đủ chờ họ. Có hai vật vừa được nhận diện đúng hơn, và một người được ngồi xuống vì người khác đã chịu lực thay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch215.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người phụ trách ngồi xuống xem lại cán tua vít đã nứt, sau khi Tần nhận giữ cánh cửa sổ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch215-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

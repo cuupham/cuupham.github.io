@@ -26,3 +26,18 @@ export const CHUONG = {
     "Nghi đặt trang của Tuân phía trước tờ phác chưa hoàn tất. Cô còn một lượt sửa, không có quyền kéo anh về buổi khác miễn phí. Cô bắt đầu bằng việc bỏ dấu đã phối hợp khỏi chỗ chưa có người nhận."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch215.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tuân xoay trang giấy về phía mình để ghi những chỗ cần hỏi theo tuyến, Hà Nghi dừng bút lắng nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch215-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
