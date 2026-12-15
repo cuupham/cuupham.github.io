@@ -1,4 +1,6 @@
 import './check-an-kiem.mjs';
+import { attributes, decodeEntities, findTag, htmlTag, stripNonContent } from './site-html.mjs';
+import { checkSiteTheme, readThemePaper } from './site-theme.mjs';
 import { syncGameCategoryPages } from './build-game-category-pages.mjs';
 import { toArticleListing } from '../data/article-listing.js';
 import { syncGameSharedStyles } from './build-game-shared-styles.mjs';
@@ -49,54 +51,9 @@ async function checkRegistry() {
   return { infos };
 }
 
-const namedEntities = new Map(Object.entries({
-  amp: '&', apos: "'", quot: '"', lt: '<', gt: '>', nbsp: '\u00a0',
-  ensp: '\u2002', emsp: '\u2003', thinsp: '\u2009', Tab: '\t', NewLine: '\n',
-}));
-
-function decodeEntities(text) {
-  return text.replace(/&(#x[\da-f]+|#\d+|[a-z][\da-z]*);/gi, (entity, value) => {
-    if (!value.startsWith('#')) return namedEntities.get(value) ?? entity;
-    const codePoint = Number(value[1].toLowerCase() === 'x'
-      ? `0x${value.slice(2)}` : value.slice(1));
-    return codePoint <= 0x10ffff ? String.fromCodePoint(codePoint) : '\ufffd';
-  });
-}
-
-function stripNonContent(html) {
-  return html.replace(/<!--[\s\S]*?-->|<(script|style|noscript|template)(?=[\s>])[^>]*>[\s\S]*?<\/\1\s*>/gi, '');
-}
-
-const htmlTag = /<(\/?)([a-z][\w:-]*)(?=[\s/>])((?:[^'"<>]|"[^"]*"|'[^']*')*)>/gi;
-
 function htmlText(html) {
   // Preserve the whitespace between text nodes when removing inline markup.
   return decodeEntities(stripNonContent(html).replace(htmlTag, ''));
-}
-
-function attributes(source) {
-  return new Map([...source.matchAll(/([^\s=/>]+)(?:\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+)))?/g)]
-    .map(([, name, doubleQuoted, singleQuoted, unquoted]) =>
-      [name.toLowerCase(), decodeEntities(doubleQuoted ?? singleQuoted ?? unquoted ?? '')]));
-}
-
-// Only the tags used by the totals selectors need to be located in the source.
-function findTag(html, matches, label) {
-  const tags = [...html.matchAll(htmlTag)];
-  const openings = tags.filter(([, closing, name, source]) =>
-    !closing && matches(attributes(source), name.toLowerCase()));
-  assert.equal(openings.length, 1, `${label}: expected one matching element, found ${openings.length}`);
-  const opening = openings[0];
-  const name = opening[2].toLowerCase();
-  if (name === 'meta') return { attrs: attributes(opening[3]) };
-
-  let depth = 1;
-  for (const tag of tags.slice(tags.indexOf(opening) + 1)) {
-    if (tag[2].toLowerCase() !== name) continue;
-    depth += tag[1] ? -1 : 1;
-    if (depth === 0) return { body: html.slice(opening.index + opening[0].length, tag.index) };
-  }
-  assert.fail(`${label}: missing closing ${name} tag`);
 }
 
 function hasClass(attrs, name) {
@@ -185,18 +142,6 @@ async function checkTotals() {
     `${ogDescriptionLabel}: expected ${storyCount} truyện followed by ${chapterTotal} chương`);
 }
 
-// L3-P2-08: the 6-line critical inline <style> block (theme flash guard) is
-// duplicated verbatim across the HTML files. It stays duplicated by design,
-// but every copy must match this one canonical copy byte-for-byte, so a
-// background/theme change in one place cannot silently drift from the rest.
-const CRITICAL_STYLE = `
-    html { background: #f4f3ef; color-scheme: light; }
-    html[data-theme="dark"] { background: #141414; color-scheme: dark; }
-    @media (prefers-color-scheme: dark) {
-      html:not([data-theme="light"]) { background: #141414; }
-    }
-  `;
-
 const skippedDirectories = ['node_modules', '.git', 'tests'];
 
 function* siteFiles(dir, extensions, skipped = skippedDirectories) {
@@ -208,45 +153,6 @@ function* siteFiles(dir, extensions, skipped = skippedDirectories) {
       yield join(dir, entry.name);
     }
   }
-}
-
-async function checkCriticalStyle() {
-  let checked = 0;
-  for (const path of siteFiles(root, ['.html'])) {
-    const html = readFileSync(path, 'utf8');
-    for (const [, block] of html.matchAll(/<style>([\s\S]*?)<\/style>/g)) {
-      if (!block.includes('html { background: #f4f3ef')) continue;
-      checked += 1;
-      assert.equal(block, CRITICAL_STYLE,
-        `${path}: critical <style> block differs from the canonical copy`);
-    }
-  }
-  assert.ok(checked > 0, 'Critical <style> block not found in any HTML file');
-  return checked;
-}
-
-// L3-P2-22: the theme-color metas are duplicated across the HTML files
-// alongside the critical <style> block, but only the style block was
-// guarded — a token change that updates base.css + the style block but
-// misses a meta would leave a stale browser-chrome colour with no check
-// failing. Every page carrying the critical style block must carry both
-// metas with the Graphite-gold paper values.
-async function checkThemeColor() {
-  let checked = 0;
-  for (const path of siteFiles(root, ['.html'])) {
-    const html = readFileSync(path, 'utf8');
-    if (!html.includes('html { background: #f4f3ef')) continue;
-    checked += 1;
-    for (const [media, expected] of [
-      ['(prefers-color-scheme: light)', '#f4f3ef'],
-      ['(prefers-color-scheme: dark)', '#141414'],
-    ]) {
-      assert.ok(html.includes(`<meta name="theme-color" media="${media}" content="${expected}">`),
-        `${path}: theme-color meta for ${media} must be ${expected}`);
-    }
-  }
-  assert.ok(checked > 0, 'Theme-color metas not found in any HTML file');
-  return checked;
 }
 
 async function checkRelations(infos) {
@@ -403,7 +309,7 @@ async function checkLegacyRedirects() {
       }
     }
   }
-  return stubPaths.size;
+  return stubPaths;
 }
 
 async function main() {
@@ -415,17 +321,15 @@ async function main() {
   });
   await check('Story share images match the registry', checkStoryShareImages);
   await check('404 is not indexable', checkErrorPageIndexing);
-  await check('Legacy redirect stubs', async () => {
-    const checked = await checkLegacyRedirects();
-    console.log(`Legacy redirects: ${checked} stubs checked and no legacy URLs referenced`);
-  });
-  await check('Critical inline style block', async () => {
-    const checked = await checkCriticalStyle();
-    console.log(`Critical <style> block: ${checked} copies match the canonical copy`);
-  });
-  await check('Theme-color metas', async () => {
-    const checked = await checkThemeColor();
-    console.log(`Theme-color metas: ${checked} pages carry the light/dark pair`);
+  const stubs = await check('Legacy redirect stubs', checkLegacyRedirects);
+  console.log(`Legacy redirects: ${stubs.size} stubs checked and no legacy URLs referenced`);
+  await check('Site theme', () => {
+    const paper = readThemePaper(readFileSync(join(root, 'assets/styles/base.css'), 'utf8'));
+    const pages = Array.from(siteFiles(root, ['.html']), path =>
+      [`/${relative(root, path).split(sep).join('/')}`, readFileSync(path, 'utf8')]);
+    const { inline, pages: count, custom } = checkSiteTheme(pages, stubs, paper);
+    console.log(`Critical <style> block: ${inline} copies match shared theme defaults; ${custom} custom bootstrap checked`);
+    console.log(`Theme-color metas: ${count} pages carry the light/dark pair`);
   });
   await check('Relation members and labels', () => checkRelations(infos));
 
