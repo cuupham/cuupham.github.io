@@ -25,3 +25,18 @@ export const CHUONG = {
     "Miên giao đủ trang, nhận bản trích theo phiếu. Bên ngoài cửa, tiếng xe giao hàng vẫn đi ngang như mọi chiều. Cô mang về một lựa chọn đã có dấu bút và hệ quả, đủ để yêu cầu người điều hành giải trình, chưa đủ để kể thay họ một sự cần thiết không có giới hạn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch219.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người phụ trách ký nhận câu hỏi; Miên đề nghị viết rõ quyết định giữ được phần dịch vụ nào.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch219-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

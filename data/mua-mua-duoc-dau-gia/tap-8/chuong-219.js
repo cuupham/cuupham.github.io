@@ -25,3 +25,18 @@ export const CHUONG = {
     "Nghi kể phần ấy. Cuộc nói chuyện không đưa nguồn Đông trở lại hay trả lại lần đọc chung đã mất. Nhưng khi gấp hồ sơ, cô không còn một bản ghi mơ hồ để dựa vào mỗi lần muốn tự bảo mình đã vội vì việc tốt."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch219.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi kể với Duyên rằng cô đã gửi sớm bản đáng lẽ phải đợi, còn Duyên chỉ lắng nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch219-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};

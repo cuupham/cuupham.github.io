@@ -25,3 +25,18 @@ export const CHUONG = {
     "Khi đặt bát xuống, anh vẫn nghe như thiếu một câu hỏi của con. Anh nhìn bản tin đã được nhận lưu rồi đi kiểm giờ nhận ca sáng. Nỗi nhớ đi cùng anh tới bến mới; nó không còn được cầm quyền bắt con tàu quay đầu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch219.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha nhìn bản tin đã được nhận lưu, rồi đi kiểm giờ nhận ca sáng ở bến mới.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch219-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};
