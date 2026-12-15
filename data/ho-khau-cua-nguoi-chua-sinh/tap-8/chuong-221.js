@@ -28,3 +28,18 @@ export const CHUONG = {
     "Ngoài sân, người bán nước đang trả tiền lẻ vào từng ngăn hộp. Miên đứng chờ lấy cốc, nghe cuộc họp được báo bắt đầu mà chưa biết nó sẽ tìm được nguồn nào. Cô mang vào phòng một chỗ thiếu có tên, cùng một khoản đã được trả về đúng chỗ của nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch221.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bách gạch khoản dự tính khỏi bảng nguồn kỳ mới sau khi Miên chỉ điều kiện hoàn về khoản cũ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch221-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

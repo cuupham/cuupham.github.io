@@ -26,3 +26,18 @@ export const CHUONG = {
     "Bà đánh dấu ngày đang giữ để hỏi xe trên mặt bìa, chừa một đầu trống đến lúc biết giờ về. Đứa cháu về thấy một bó vẫn chưa được lật, đưa tay định lật hết. Bà nhờ nó giữ nong, còn bà tự đổi mặt từng nan."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch221.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người bán rổ buộc lại quai chiếc rổ nhỏ cho vừa tay người mua.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch221-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};
