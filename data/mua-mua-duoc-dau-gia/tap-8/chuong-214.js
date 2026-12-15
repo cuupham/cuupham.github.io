@@ -25,3 +25,18 @@ export const CHUONG = {
     "Nghi ghi câu hỏi ấy cho bản sửa, rồi đóng công việc trong phần giờ đã bán. Hai tình huống không tạo thêm nước, cũng không cho cô thêm một quyền. Chúng đã làm một câu thuận tai không còn đủ sức đưa người khác sang bước tiếp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch214.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi nhặt mảnh giấy đánh dấu người nhận chưa xác nhận trước khi dọn bàn làm việc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch214-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

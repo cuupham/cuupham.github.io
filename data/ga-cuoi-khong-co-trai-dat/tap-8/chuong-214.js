@@ -24,3 +24,18 @@ export const CHUONG = {
     "An gửi tin cô vừa tự tìm được chỗ phơi không nhỏ nước lên bàn. Kha cười, nhìn vệt sửa trong bảng quỹ. Cả hai đều đang học để một việc nhỏ không lấn sang phần người khác phải gánh. Anh báo ngày lưu đã trả và chưa có giờ rời; lần này anh không thêm chữ chắc vào một điều vẫn đang chờ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch214.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lụa chỉ phần đóng góp của mình để Kha và người giữ quỹ không cộng khoản ấy thêm lần nữa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch214-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

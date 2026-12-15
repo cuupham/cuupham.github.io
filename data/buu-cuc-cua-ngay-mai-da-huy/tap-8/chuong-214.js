@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cánh cửa thôi đập khi có bàn tay giữ. Cái yên mới rất đắt: phụ trách phải đứng ở đó, Tần đứng bên hai món đồ chưa biết dùng được bao nhiêu. Vân nhìn chỗ bàn ông bỏ lại, thấy việc mới đã lấy một người khỏi công việc cũ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch214.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tần giữ cánh cửa sổ theo chỗ người phụ trách chỉ, trong khi chiếc ghế trống được dời khỏi vùng cánh quét.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch214-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

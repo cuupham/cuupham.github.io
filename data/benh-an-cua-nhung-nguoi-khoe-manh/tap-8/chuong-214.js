@@ -24,3 +24,18 @@ export const CHUONG = {
     "Bà ngồi lại với tờ giấy. Lúc nãy, đến đúng đoạn gấp, bà đã biết mình muốn giữ quyền kể lấy. Bây giờ bà vuốt nếp thêm một lần, đặt tờ vào giỏ có quai, dưới cuộn dây dùng buộc hàng đi xa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch214.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người bán rổ và cháu chỉ hai mốc giờ trên nong để xem có kịp chuyến xe và lượt giao tre không.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch214-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};
