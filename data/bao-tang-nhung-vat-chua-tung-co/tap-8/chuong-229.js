@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ngoài bàn khách có tiếng người hỏi đường. Dư dịch ghế cho lối đi đủ rộng, giữ bìa mình trên đùi. Một lời bổ sung đã mất nhiều ngày mới tới đây; anh không muốn nó bắt đầu đời trong phần lưu bằng cách che mất một góc hình hay một lối người khác cần dùng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch229.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người giữ tư liệu đặt tờ giấy sang trái; Dư chống cằm nhìn phần vừa lộ trên bìa hồ sơ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch229-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

@@ -23,3 +23,18 @@ export const CHUONG = {
     "Tối đến, cô cất bản dùng vào bìa mới, bản sai vào bìa đối chiếu cũ. Cả hai đều còn cần. Nhưng trên mặt bàn đã không còn hai tờ phải dựa sát vào nhau để một câu chưa nhận giữ được nguyên nghĩa; chữ chưa vẫn đứng ngay dưới tiêu đề."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch229.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi đặt hai tờ giấy cách nhau trên bàn, mắt nhìn về tờ bên trái.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch229-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};
