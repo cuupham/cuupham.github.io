@@ -27,3 +27,18 @@ export const CHUONG = {
     "Đến giữa buổi, họ mới có kích thước giá và các đường đang dùng, chưa có phương án được nhận. Khoản tiền đã vào không phải tiền mua câu đồng ý. Dư ghi giờ cùng điều kiện hiện tại, rồi trả bút cho thầy chỉ tiếp phần cần kiểm; ngoài phòng, chiếc giá trống vẫn chưa được nhấc lên khỏi chỗ ban đầu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch242.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đứng ngoài lối nhìn chiếc ghế vừa được kéo ra; Tấn đứng bên anh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch242-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

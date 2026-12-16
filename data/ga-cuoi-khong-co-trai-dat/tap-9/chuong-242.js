@@ -30,3 +30,18 @@ export const CHUONG = {
     "Một giọt rơi xuống đáy khay, vang rất nhỏ giữa tiếng nguồn. An chờ hết nước dư rồi làm theo lần thử, lau mép và đặt lại. Trong thư kế cô viết: dễ lau hơn thật. Cô không hỏi ba bao giờ mang một căn nhà tới, và cũng không cần thôi muốn một nơi lâu dài mới được mừng vì chiếc khay hôm nay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch242.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An giữ miếng giấy sát chân chậu trên khăn gấp, Lụa cúi nhìn từ bên cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch242-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

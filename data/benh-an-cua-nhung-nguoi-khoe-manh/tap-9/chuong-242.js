@@ -25,3 +25,18 @@ export const CHUONG = {
     "Anh hỏi Hảo dùng khổ to hơn được không. Bà lấy một tờ trắng, gấp đôi để vừa bìa. Hai ngày có thể đứng cùng mặt. Tâm đặt tờ có số nhận lời hỏi phía sau, chừa một đầu giấy cho người xem kéo ra khi cần."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch242.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người xem đặt hai tờ cạnh nhau, Tâm dõi theo đầu bút chì.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch242-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
