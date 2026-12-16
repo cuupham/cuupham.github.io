@@ -25,3 +25,18 @@ export const CHUONG = {
     "Trước khi đi, chị hỏi có cần giải thích tại sao người sửa cổng không muốn tham gia. Miên nói không phải đoán thay anh ấy để nhận yêu cầu này. Cô giao tờ có ngày trả lời về lịch, chưa gọi ai tới. Chỗ trống nhân chứng vẫn còn, nhưng lần này nó sẽ được trả bằng một cuộc kiểm thật, không bằng lời cũ của người đã nói không."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch247.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Oanh giữ tờ sơ đồ trước mặt; Miên ngồi bên kia bàn và ghi nhận lời chị.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch247-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
