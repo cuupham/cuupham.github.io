@@ -25,3 +25,18 @@ export const CHUONG = {
     "Bến lấy tờ góp. Giấy của bà chưa thành giấy của cô, và phần đã bán không quay lại vì bữa cơm sắp được nấu. Thêu đặt tiền trên bàn, thấy mình về kịp để làm việc đã hẹn, đồng thời phải bắt đầu sống với một túi nghề nhẹ hơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch258.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu mở gói giấy cho người bán nhìn các mép, để lộ góc nhàu ở tờ trên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch258-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

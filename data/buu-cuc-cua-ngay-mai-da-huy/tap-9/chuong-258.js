@@ -21,3 +21,18 @@ export const CHUONG = {
     "Một nếp chăn đã được nới bằng tay của người cháu, có bà nói lúc nào phải dừng. Chỗ nhìn của Vân đủ dùng đến khi họ nắm được nó. Từ ghế cô không còn nhìn thấy nếp ấy nữa, và cô có thể thôi dõi theo mà không bắt việc vừa xong phải bắt đầu lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch258.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cháu bà An nới mép chăn dưới khuỷu tay, bà vẫn giữ tờ giấy gấp trên đùi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch258-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

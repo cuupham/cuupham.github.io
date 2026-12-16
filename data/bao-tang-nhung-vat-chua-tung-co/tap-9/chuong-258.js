@@ -27,3 +27,18 @@ export const CHUONG = {
     "Dư đứng dậy cất bìa kết quả trước khi mang nước tới. Tấn chừa hai dòng tên riêng ở cuối, để ai cần hỏi có thể biết đang nghe phần của người nào. Anh ký phần mình trên bản xưởng giữ, thấy chữ nhỏ nhưng không còn núp dưới một chức danh mà thầy đã gánh hộ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch258.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư và Tấn đặt bản khảo sát cạnh trang đang viết, cùng đối lại phần mỗi người đã làm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch258-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

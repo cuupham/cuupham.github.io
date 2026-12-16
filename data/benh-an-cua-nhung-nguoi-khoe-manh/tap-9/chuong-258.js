@@ -25,3 +25,18 @@ export const CHUONG = {
     "Người phụ quầy đem bản đọc qua máy về chỗ cũ, dưới góc có kẹp. Chị đặt ở trên một mẩu ghi giờ đọc bản, tách ra để khi cầm máy một tay vẫn lấy được tờ mình cần. Mẩu ghi giờ không che phần phạm vi, để người cầm máy không lại đọc câu kết trước khi biết ai đã tra và tra tới đâu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch258.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hảo mở bản của phòng ở một phía, người xem đặt bản nhận xét riêng phía đối diện.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch258-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};
