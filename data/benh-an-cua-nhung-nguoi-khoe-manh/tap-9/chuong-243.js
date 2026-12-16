@@ -24,3 +24,18 @@ export const CHUONG = {
     "Người đến hỏi đứng dậy, nhét vé giữ xe vào cùng mẩu giấy. Chị ở quầy đọc lại giờ nghe và chỉ số bàn. Anh nhìn ra đường, tính vừa đủ để đến chỗ người đứng thay trước khi họ phải rời. Tờ mới ghi giờ nằm ở ngoài cùng khi anh gập mẩu giấy lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch243.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tâm ngồi cùng người tới hỏi, chỉ vào mẩu giấy được đặt trên bàn quầy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch243-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

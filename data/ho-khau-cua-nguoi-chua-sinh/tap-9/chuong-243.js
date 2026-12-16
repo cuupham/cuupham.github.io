@@ -26,3 +26,18 @@ export const CHUONG = {
     "Túc soạn lời nhận trách nhiệm và đề nghị trả phần mình có, chưa gửi số tài khoản của ai vào nhóm. Cậu hỏi người mất chuyến có muốn nhận riêng cuộc nói chuyện không. Lời đáp tới khi bát đã nguội: ngày mai, mười phút, không họp cả nhóm. Cậu đặt báo giờ, lần này để ô xác nhận trống tới lúc chính người ấy nhận."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch243.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc cầm điện thoại bên cửa cuốn đã đóng, nép sang một bên lối đi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch243-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
