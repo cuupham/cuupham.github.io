@@ -29,3 +29,18 @@ export const CHUONG = {
     "Trước lúc rời bàn, cậu sửa dòng chi chung thành khoản đang đối giữa hai người. Chữ mới ngắn hơn, trách nhiệm của cậu rõ hơn. Phần chưa rõ vẫn nằm đó, không còn được phép biến thành món nợ của cả những người đã thôi đến."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch251.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người ứng tiền mở điện thoại cho Túc đọc, tờ vé cũ vẫn nằm cạnh cuốn sổ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch251-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
