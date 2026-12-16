@@ -24,3 +24,18 @@ export const CHUONG = {
     "Bà An giữ giấy khép trong tay. Khoảng trống giữa hai bà cháu trở lại, đủ cho cô cháu thôi cúi. Vân nhìn cha đặt hai bàn tay trên đầu gối. Cả gian vừa có một việc được làm bằng một giọng đủ nhỏ, và người muốn nghe đã tự bảo lúc nào là đủ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch253.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cháu bà An cúi gần để đọc nhỏ, bà giữ mép giấy trong tay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch253-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

@@ -29,3 +29,18 @@ export const CHUONG = {
     "Trên bàn, ô đồng ý có chữ ký cho một việc nhỏ hơn dự tính. Kha gửi tình trạng đúng phạm vi tới đầu nhận tổ nước: đã mua đối hồ sơ, chưa cắt mẫu, chưa hẹn giao. Anh vẫn mong câu trả lời mở được đường chế tạo; lần này, mong muốn ấy không được phép tiêu hết quyền dừng của người khác trước khi thư tới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch253.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha giải thích phần mẫu sẽ bị tiêu hao; người giữ quỹ dừng bút trước khi ký.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch253-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
