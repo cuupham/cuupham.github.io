@@ -24,3 +24,18 @@ export const CHUONG = {
     "Họ ngồi đến lúc nghe tiếng gọi ở đầu dây. Lần này anh đặt mẩu giấy vào túi trước khi đứng. Đến chỗ chiếc xe vừa vào, anh đợi người giữ sổ đọc ra phần ai nhận mới đưa tay lấy dây."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch266.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đứng sân dán lại mép mẩu giấy bằng một đoạn băng dính.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch266-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};

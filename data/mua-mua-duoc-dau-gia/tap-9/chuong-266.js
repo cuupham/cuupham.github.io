@@ -26,3 +26,18 @@ export const CHUONG = {
     "Chiều ấy chiếc rổ sạch được cất về chỗ cũ. Phần hỏng đã tách không trở lại hàng, phần chưa tới được vẫn còn là việc chưa làm. Lâm khép cửa khi tới quãng nghỉ, để cái mất giữ tên của nó bên cạnh một mầm còn sống trong lần nhìn cuối, không lấy thứ nào xóa thứ kia."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch266.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm nhặt quả hỏng sát lối, chiếc rổ sạch để riêng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch266-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

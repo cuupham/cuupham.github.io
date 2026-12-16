@@ -32,3 +32,18 @@ export const CHUONG = {
     "Chiều rơi lên những cuốn sách xếp thấp, không có tấm ảnh chụp gửi nhóm. Túc lấy một cuốn ra mà chồng còn lại không đổ. Miên nhìn phần lối đi vừa trống, nhận ra hôm nay căn nhà đã rộng thêm mà không cần nhận thêm bất cứ ai vào lịch."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch266.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc thử hai miếng gỗ cạnh giường, Miên nhặt rau phía sau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch266-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

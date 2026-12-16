@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ngoài cổng không còn người đợi. Giấy của họ đã về cùng họ, bàn nhà không giữ một bản chờ bà đổi ý. Một lượt thuê thực sự vừa qua cửa rồi đi; lần này dì không đứng phía sau chữ của cô, và cả hai còn phải sống qua buổi chiều thiếu khoản tiền ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch266.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người khách cầm giấy ra cổng, Thêu đứng nhìn theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch266-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};
