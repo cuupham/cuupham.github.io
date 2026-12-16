@@ -24,3 +24,18 @@ export const CHUONG = {
     "Thu nói tới lúc đó chị đi được. Hai người ngồi thêm một đoạn, nghe người trong quầy trả một lời hẹn bằng giọng đủ rõ. Chiếc ghế vừa được mang vào nằm sát vách; nó để lại khoảng khô giữa lối, đủ cho họ đi cạnh nhau khi đứng lên. Thu giữ túi ở phía tay phải, không đổi tay khi hai người sắp bước qua đoạn sân còn gió."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch290.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hảo trở lại bàn xét nghiệm, để mẩu giấy hẹn nguyên ở chỗ Tâm có thể nhìn thấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch290-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};

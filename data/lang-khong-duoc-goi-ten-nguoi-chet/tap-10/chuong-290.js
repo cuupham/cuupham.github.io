@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cất xong, cô đưa nước cho dì theo lời bà vừa nhờ. Bến uống, bảo nguội rồi vẫn dùng được. Thêu không vẽ thêm cảnh ấy, cũng không viết rằng tuổi nhỏ đã bớt trống. Tối mồng mười hai khép một lượt đối nguồn; phần người đang khát được đáp bằng nước thật, không phải bằng một trang ghi trọn hơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch290.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu đọc lại một đoạn cho dì Bến; bà ngồi bên bàn chăm chú nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch290-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};

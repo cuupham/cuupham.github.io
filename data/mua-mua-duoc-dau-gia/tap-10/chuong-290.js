@@ -20,3 +20,18 @@ export const CHUONG = {
     "Cô về trước giờ bữa mình định làm. Trong tập giấy, quyền phản đối không còn là câu đứng cuối một bản đề xuất: nó đã chặn đúng việc hai người có quyền muốn làm. Những phần lớn hơn vẫn chưa thuộc tay họ, và hôm nay cô để chúng ở ngoài trang kết quả."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch290.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi đi ngang chỗ niêm yết; trên tường chỉ còn bảng trống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch290-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

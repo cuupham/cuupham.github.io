@@ -29,3 +29,18 @@ export const CHUONG = {
     "Dư phơi khăn, trở vào ăn phần bữa tối còn ấm. Chỗ ngồi của thầy vẫn ở bên phải bàn sạch, khoảng trống cho khuỷu tay đã có, giấy hẹn ở ngăn quen. Một chiếc khăn đang khô ngoài cửa, và ngày này đã có vật được dùng bằng đôi tay còn cần học tiếp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch290.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn vuốt phẳng khăn vừa gấp; Dư tiếp tục việc ở bếp phía sau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch290-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};
