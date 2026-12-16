@@ -29,3 +29,18 @@ export const CHUONG = {
     "Họ về khi đậu vẫn ấm qua lớp giấy gói. Một câu sợ hãi đã có đường xử lý hẹp hơn, chưa thành lời hứa cả cuộc đời. Miên mở cửa, giữ tay tê ngoài hơi nóng; cậu tự đặt chìa khóa cạnh sách, như một người hôm nay đã đi hỏi chuyện nhà rồi vẫn còn bữa tối để về."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch275.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên viết riêng hai mục còn chờ trên một tờ khác, bên cạnh bản trả lời của quầy hướng dẫn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch275-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

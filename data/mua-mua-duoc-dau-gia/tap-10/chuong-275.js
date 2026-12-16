@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cuối ngày, cô đặt tờ bị trả lại bên bản giả định. Cô đã ra ngoài mong tìm một tiếng nói giúp đề xuất đứng vững; trở về, cô chỉ được mang lỗi của mình. Tờ giấy không có chữ ký nào, nhưng lần đầu việc không nhận của một người đã khiến nó dừng thật ở tay người viết."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch275.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đàn bà đẩy tờ giấy về phía Hà Nghi; Nghi nhìn bà, hai tay vẫn để trước mặt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch275-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

@@ -22,3 +22,18 @@ export const CHUONG = {
     "Chị ở quầy lấy giẻ lau vệt ấy. Anh đã đi được tới bậc, chợt quay đầu nói trưa mai vẫn là khoảng đó. Chị đọc đúng giờ vừa ghi. Lần này anh bỏ cả hai chiếc găng vào cùng một túi, kéo khóa chậm hơn lúc tới, như sợ một thứ nữa bị bỏ lại sau lưng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch275.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người ở quầy mở lịch cho người thợ xem; một chiếc găng ẩm nằm trên đùi anh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch275-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

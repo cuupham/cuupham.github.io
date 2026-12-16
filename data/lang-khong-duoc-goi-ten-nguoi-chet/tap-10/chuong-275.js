@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cô nói chưa mua ngay, giữ phần còn riêng để tính khi có việc thật. Bà nhận tiền đã chốt, không trích ngược trả cô để bữa sáng biến thành một món bà được hoàn. Thêu cất đồ nghề, rửa tay rồi ngồi xuống. Tờ sạch đã thành bản của người thuê, còn chỗ ăn ở được nối bằng khoản thật; cô không giữ được cả hai thứ nguyên vẹn, nhưng trưa nay đã biết mình trả bằng gì."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch275.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu nghiêng tờ giấy về phía người thuê để họ xem nét đầu trước khi cô viết tiếp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch275-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};
