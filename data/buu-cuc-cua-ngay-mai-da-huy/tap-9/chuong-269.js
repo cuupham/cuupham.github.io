@@ -20,3 +20,18 @@ export const CHUONG = {
     "Câu chuyện hết ngay ở đó. Cha không yêu cầu cô kể thêm đầu đuôi từ lúc mang túi về. Vân cũng không lấy sự im lặng của ông làm dấu ông đã quên lời vừa nói. Cô ngồi với hai bàn tay rảnh, để một lúc mình chọn có thể hết tự nhiên. Hộp còn ở tay cha. Khi nhìn về phía ông, cô chỉ nhìn mặt ông."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch269.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân tựa lưng vào ghế, hai tay thả lỏng trên đùi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch269-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

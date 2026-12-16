@@ -31,3 +31,18 @@ export const CHUONG = {
     "Miên cất giấy vào đúng bìa. Ở đầu kia thành phố, Liễu mở chiếc ô rêu, thử nan vừa sửa rồi đặt gần cửa cho buổi chợ ngày mai. Không ai nhận được một người chứng mới từ câu trả lời hôm nay; một người đang sống chỉ nhận lại quyền dùng buổi chiều của mình mà không phải chứng minh lòng biết ơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch269.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên cầm tờ xác minh và đọc qua điện thoại ở quầy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch269-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

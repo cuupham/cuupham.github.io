@@ -25,3 +25,18 @@ export const CHUONG = {
     "Lượt tay không kết khi cả hai nghe và nói trọn lời nhận. Không có bát được nâng, không có quyền mới với bộ thật. Anh cất mặt đỡ trước bữa, thấy sự kết thúc hôm nay không đóng hết các câu hỏi; nó đóng đúng việc đã làm, để những phần còn lại không phải sống nhờ một lời hứa đã hết giờ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch269.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư ghim hai tờ giấy lại, Kính nhìn phần mép vừa kẹp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch269-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
