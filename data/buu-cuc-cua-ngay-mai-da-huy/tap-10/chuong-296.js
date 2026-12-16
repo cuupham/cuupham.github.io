@@ -19,3 +19,18 @@ export const CHUONG = {
     "Vân cảm ơn cả hai. Cô vẫn để sổ trong túi, hai tay dưới hộp. Một lượt qua đến cánh cửa có bước đi, lần dừng và người trả tay. Dấu lồng trong sổ đáng để giữ bằng chừng ấy. Tần nhìn về đốm sáng thêm một lần. Anh nói chỗ đứng của mình lúc ấy đã hết việc từ khi chị nhận cánh, rồi kéo bàn tay về chỗ đặt ít mỏi vai hơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch296.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tần quay sang nói; Vân ngẩng lên nghe, chiếc hộp gỗ vẫn nằm trên đùi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch296-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

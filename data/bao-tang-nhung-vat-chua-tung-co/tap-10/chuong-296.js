@@ -30,3 +30,18 @@ export const CHUONG = {
     "Anh đi khi các việc đã kết, về thấy ông đang ngồi nghỉ như đã nói. Bữa chiều bắt đầu bằng câu hỏi ông muốn nước ở đâu. Câu trả lời vẫn ở bên phải, và lần này Dư không nghe nó như một bài tập cần vượt qua để tiến tới vật khó hơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch296.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn rút tay khỏi cốc; Dư rót nước vào chỗ ông vừa chọn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch296-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

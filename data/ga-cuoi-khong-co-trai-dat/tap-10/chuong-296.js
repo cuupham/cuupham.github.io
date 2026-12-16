@@ -26,3 +26,18 @@ export const CHUONG = {
     "Khi đọc xong, An không mở bảng giờ thêm lần nữa. Cô cất bài cạnh bản giá cần hỏi cho kỳ tới, tắt đèn phần mình theo giờ đã chọn. Cảm giác tiếc tiền vẫn còn, nhỏ và cụ thể; ở bên kia phòng, Lụa đã ngủ, và cô không cần gọi lại cha để nhờ ông làm cho lựa chọn vừa qua hết mọi giá."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch296.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lụa chỉ trang truyện muốn nghe sau bữa; An ngồi cạnh bàn lắng nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch296-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

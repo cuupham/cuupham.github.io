@@ -27,3 +27,18 @@ export const CHUONG = {
     "Chiếc ghế bên cạnh trống đi. Trên bản sạch, hai cái tên vẫn ở cùng một phía của việc đã làm. Cô không còn dùng được chúng như một lời bảo đảm cho điều chưa bắt đầu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch296.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi sửa một dòng trên tờ kết quả; An Kha ngồi bên theo dõi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch296-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};
