@@ -26,3 +26,18 @@ export const CHUONG = {
     "Anh cười, hỏi cô có muốn nghe cách buộc dây không. An bảo đã có chỗ hỏi tại phòng, chỉ đang kể. Kha nhận câu ấy, không biến lời kể thành việc phải tới giải quyết. Khi cuộc gọi khép, anh gấp danh mục theo đường cũ; dòng khoang ở vẫn còn, nhưng trang đầu ngày mai sẽ là bảng nói rõ một lần đo có thể chứng minh tới đâu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch281.webp",
+  "width": 1281,
+  "height": 720,
+  "alt": "Tín xoay tờ chỉ dẫn về phía Kha, ngay gần chỗ ngón tay Kha đang chỉ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch281-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
