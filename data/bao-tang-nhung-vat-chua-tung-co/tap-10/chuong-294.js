@@ -30,3 +30,18 @@ export const CHUONG = {
     "Anh đọc phần còn lại, cất tờ giấy khi ông trao. Họ chưa tìm được nguồn học nghề bằng xúc giác và không dùng người có máy in thay cho nguồn ấy. Nhưng lời đề nghị vẫn có thể nằm yên mà không biến thành một món nợ mới; bánh chiều còn trong gói, còn chữ hôm nay đã tới được người cần đọc bằng hai cách ông tự chọn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch294.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sau khi Nam về, Dư đưa tờ ghi câu hỏi cho Tấn đọc ở chỗ ông chọn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch294-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

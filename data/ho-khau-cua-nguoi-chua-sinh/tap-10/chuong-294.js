@@ -29,3 +29,18 @@ export const CHUONG = {
     "Ở đó họ ngồi cạnh nhau, mỗi người một bìa. Lời sai của Miên cuối cùng đã tới nơi có trách nhiệm xem xét dưới tên chính cô; những điều Túc tự nói cũng đã vào hồ sơ mà không đi qua miệng chị trước."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch294.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên và Túc ngồi cạnh nhau sau buổi nộp, mỗi người giữ một bìa giấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch294-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 23
+};

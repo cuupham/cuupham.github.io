@@ -20,3 +20,18 @@ export const CHUONG = {
     "Cha nhìn xuống hộp. Ông hỏi nắp có bị dồn vào cạnh áo Vân không. Cô nhìn chỗ ông chỉ rồi nói nắp nằm vừa. Hai người thôi xem nó. Từ bên phòng người có giấy hỏi thêm một câu về tiếng nước quanh cửa. Người phụ trách đáp phần ông nhìn được. Cuộc nói chuyện bắt đầu bằng một vật phải giữ kỹ, kết thúc ở một câu người ta có thể hỏi với hai tay nghỉ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch294.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cha Vân nhìn xuống chiếc hộp trên đùi cô và hỏi chỗ nắp chạm áo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch294-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

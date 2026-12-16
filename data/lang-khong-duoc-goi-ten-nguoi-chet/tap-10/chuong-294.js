@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tối mười lăm, cô không biết thêm một bữa nhỏ nào mình từng được dì đút. Cô biết bữa sáng nay bà chọn phần mềm và nếm trước khi chan. Điều đó chưa làm chỗ trống hết đau. Nó chỉ khiến lần bưng bát kế tiếp của cô có một người đang sống để hỏi, thay vì một hình người phải khớp với điều cô mong nhớ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch294.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu chan một ít vào bát của Bến rồi chờ bà nếm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch294-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

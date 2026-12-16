@@ -24,3 +24,18 @@ export const CHUONG = {
     "Lụa bảo nhân vật có thể xin tới thăm, không thể coi nhớ đồ là được lấy lại. An cười, gấp trang khi hết khoảng đọc đã chọn. Cô đặt túi cạnh ghế, chiếc khóa trượt nhẹ qua góc vừa khâu; sáng mai còn lớp, Lụa còn giờ nghỉ, hai người đã trả được chỗ cho những việc ấy tới một hạn cụ thể."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch294.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An đọc tiếp truyện cho Lụa; bà ngồi bên cạnh nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch294-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};
