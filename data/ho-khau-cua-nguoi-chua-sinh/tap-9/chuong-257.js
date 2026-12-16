@@ -28,3 +28,18 @@ export const CHUONG = {
     "Khi đèn lối được khôi phục và kiểm lại, Liễu mở ô cho khách. Một đầu chỉ khâu còn mắc trên ngón tay chị; chị gỡ ra, cất chiếc ô đã hẹn trả riêng khỏi đồ đang chờ. Cuộc kiểm trả được một đoạn lối dùng trong điều kiện đã thử. Phần chưa biết có người giữ, không còn phải đặt lên lưng người đã nói không."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch257.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đo cúi xem lá mắc ở mép rãnh; Miên và Liễu đứng trên hiên nhìn xuống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch257-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

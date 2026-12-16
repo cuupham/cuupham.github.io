@@ -28,3 +28,18 @@ export const CHUONG = {
     "Ông nhìn chiếc rổ trống, thấy nó không sạch hết nỗi tiếc. Hai quả loại còn cần ông xử lý riêng; dãy ngoài vẫn chưa có người nhận chăm. Lâm cất chiếc rổ sau khi dọn xong, để số tiền mới đứng cạnh một giới hạn ông vừa giữ được, không phải trên chỗ của nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch257.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm lựa quả vào rổ, để riêng những quả mềm trên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch257-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};
