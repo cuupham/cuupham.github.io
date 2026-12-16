@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cô đặt tay gần mép túi, chờ ông chọn chỗ hộp. Phần việc chưa xong còn hiện rõ dưới nền, nhưng không ai phải làm nó xong bằng cách lấy mất quyền nghĩ thêm của người đang giữ vật ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch246.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân rút tay khỏi hộp; cha nhìn xuống vệt nước còn cách đáy hộp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch246-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
