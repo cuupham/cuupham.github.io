@@ -25,3 +25,18 @@ export const CHUONG = {
     "Khi cất giấy, cô để tờ phản đối trong phần được phép giữ, tách khỏi những trang gia đình. Bản chung đã mất một mục mà cô từng muốn có. Chiều nay cô không đi tìm câu nào để lấp chỗ ấy; cô đứng dậy làm bữa, để việc bị từ chối có một hậu quả tồn tại qua cả lúc người viết rời bàn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch280.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi cất tờ ghi phản đối vào ngăn riêng, để xấp giấy gia đình ở ngoài.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch280-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

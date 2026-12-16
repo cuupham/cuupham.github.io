@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cô nói tối muốn đọc tiếp cùng Lụa, không hỏi cha có sang đón không. Kha chúc hai người đọc vui rồi ăn bữa của mình đúng lượt. Ngoài vách, chín toa đứng yên trên nguồn cảng đã trả; ở một phòng khác, con anh có buổi tối tự chọn. Anh cất bản gốc cùng phần giới hạn, để tiếng nói cũ ở đúng chỗ của nó: một điều Uyên đã làm, còn người sống phải tự nhận việc ngày mai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch280.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha ngồi lặng trước máy nghe, Tín nhìn sang từ bên bàn trong toa tàu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch280-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
