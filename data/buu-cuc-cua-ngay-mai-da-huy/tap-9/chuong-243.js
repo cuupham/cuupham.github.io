@@ -30,3 +30,18 @@ export const CHUONG = {
     "Phụ trách quay mắt về giấy, Tần quay về đầu gối mình. Gian thôi nhìn hai cha con. Vân ngồi cạnh một người vừa đổi được tư thế, không phải một người đã được trả lại đôi chân của nhiều năm trước."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch243.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cha Vân chống tay vào ghế, Vân ngồi sát bên và chờ ông lên tiếng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch243-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

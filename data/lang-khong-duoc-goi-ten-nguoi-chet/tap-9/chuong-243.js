@@ -28,3 +28,18 @@ export const CHUONG = {
     "Bến ngồi thêm tới khi Thêu hỏi có dọn bàn không. Bà bảo dọn, nhưng để bát nước trong tầm. Chỗ phía sau người đọc vừa được mời rồi bị từ chối; chỗ ngồi trước bữa tối còn phải tự bà chọn cách ở trong đó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch243.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bến đặt bát xuống bàn; Sản ngồi phía đối diện nghe bà trả lời.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch243-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

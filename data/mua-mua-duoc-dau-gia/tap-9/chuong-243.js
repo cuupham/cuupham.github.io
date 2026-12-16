@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ngoài cửa, dãy cây không được chọn chưa đổi khác chỉ vì ông đã nhận giá. Ông cất tờ giấy dưới chiếc bát úp khô, không dùng chữ đủ cho lượng nước mình vừa quyết mua."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch243.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm giữ điện thoại bên tai, ghi giá lên một mẩu giấy cạnh hàng cây.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch243-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
