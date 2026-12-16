@@ -27,3 +27,18 @@ export const CHUONG = {
     "Lâm khép cửa sau khi xem kệ. Mấy hạt còn trong phần giấy riêng, chỗ mới đã có đường nước thoát và lối đi không vướng. Bàn ăn trống chờ bữa ngày mai, không bị đem cầm cho một điều còn chưa mọc."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch253.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm nhấc chiếc bát gieo thử lên, cạnh ghế nghỉ chắn ngay lối ông vừa cúi xuống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch253-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

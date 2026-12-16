@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cuối ca, nơi phụ trách trả dấu nhận yêu cầu, chưa trả lịch. Miên gửi đúng trạng thái cho Liễu và đặt ngày hỏi tiếp trong phần việc của quầy. Dòng người giúp đã đồng ý được giữ như một sai sót đã chặn, không còn là chiếc cầu để gọi người không muốn quay về."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch253.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên giữ bản sao bằng một tay, tay kia đặt tờ ghi chú riêng ngoài khay hồ sơ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch253-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

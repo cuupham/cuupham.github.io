@@ -26,3 +26,18 @@ export const CHUONG = {
     "Khi quầy báo xe, ông đứng dậy với bìa thun đỏ khép kín. Ông để Tâm trở vào phòng trước. Việc ông đã đến hỏi hôm nay nằm hết trong những lời ông vừa nghe lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch253.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ông Lý cúi nhìn hai hàng trên bản trích, Tâm để ông tự giữ bìa hồ sơ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch253-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
