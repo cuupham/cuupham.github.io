@@ -20,3 +20,18 @@ export const CHUONG = {
     "Trong lúc mọi người ngồi, mẹ đứa bé từ từ hạ vai. Vệt nước vẫn còn qua lối quay. Tiếng đề nghị dùng chỗ ấy không trở lại, và người đầu tiên được hưởng cái khoảng không có tiếng gọi là đứa trẻ chưa biết người lớn đang bỏ việc gì."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch273.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người mẹ thả lỏng vai khi em bé nằm yên trong khăn; vệt nước vẫn cắt ngang lối đi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch273-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

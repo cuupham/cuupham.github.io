@@ -27,3 +27,18 @@ export const CHUONG = {
     "Trên bàn còn một bản ngắn hơn, với hai chỗ chưa có nguồn chi và một quyền không được đưa ra đổi phiếu. Cô đã trả tiền để bị chỉ ra một lỗi thật. Khoản tiền không mua được người thợ cho trạm tương lai, nhưng khiến bản đề nghị hôm nay thôi đòi giữ tay chị."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch273.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Duyên đặt đầu bút vào một dòng trên bản đề xuất, Hà Nghi nghiêng người đọc theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch273-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
