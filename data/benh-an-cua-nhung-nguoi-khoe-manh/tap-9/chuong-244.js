@@ -25,3 +25,18 @@ export const CHUONG = {
     "Trước lúc đưa dây cho xe rời sân, anh lấy ngón tay chạm vào dòng công đã đi qua. Tên trên đó thuộc người đã nhận lượt. Anh đọc số xe mới cho người giữ sổ, đợi người ấy mở sang dòng còn trắng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch244.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người tới hỏi áp điện thoại vào tai, gạch một dòng trên mẩu giấy cạnh bức tường.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch244-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

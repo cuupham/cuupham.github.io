@@ -27,3 +27,18 @@ export const CHUONG = {
     "Bản hiện trạng mới được kẹp trước ảnh cũ, chỗ chưa biết vẫn để nguyên tên. Kha rửa tay sạch bụi bọc trước cầm bát nước của mình. Vệt nâu đã được tìm đúng lớp; món nợ chưa có lời giải, nhưng anh không còn cần giả vờ rằng cả hai phải được giải quyết trong cùng một buổi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch244.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha nhấc mép lớp bọc của một phôi; người giữ kho quan sát từ phía đối diện.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch244-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

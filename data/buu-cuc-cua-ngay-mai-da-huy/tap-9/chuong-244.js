@@ -31,3 +31,18 @@ export const CHUONG = {
     "Ngoài cửa, đường đi vẫn chưa có thêm người nhận. Trong ghế, một điều đã thay: lời cha muốn ngồi chưa bị đóng dấu vĩnh viễn, và quyền đổi ý không đòi ông phải đứng dậy chứng minh bằng đầu gối đang mỏi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch244.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cha Vân đưa tay khi nói; cô ngồi đối diện, túi vải đặt cạnh chân ghế.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch244-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};
