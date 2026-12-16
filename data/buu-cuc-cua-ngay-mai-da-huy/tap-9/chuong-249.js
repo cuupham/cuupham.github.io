@@ -29,3 +29,18 @@ export const CHUONG = {
     "Nước còn ở nền, ghế chưa dời, người chưa khỏe lên. Nhưng câu hỏi vừa rồi đã đi đúng tới người có thể trả lời phần mình. Vân ngồi bên cha, lần này chậm hơn nửa nhịp, và để sự chậm ấy có ích."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch249.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cha quay sang Vân; cô giữ hộp trên đùi và nhìn về vệt nước trên nền.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch249-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

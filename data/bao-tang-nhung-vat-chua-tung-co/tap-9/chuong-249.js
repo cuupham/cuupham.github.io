@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ra đến cửa, anh quay lại thấy người ấy vẫn ngồi. Sự có mặt đó không phải một hình minh họa trong sơ đồ: họ có giờ hết, có việc khác và có quyền chỉ nhận đúng phần đã nói. Dư bước hẳn ra ngoài, để khoảng ghế không cần nhường cho khách thêm một lần cuối."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch249.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư quay sang nghe Tấn nói ở cửa xưởng, chiếc bút nằm trên bậu gỗ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch249-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
