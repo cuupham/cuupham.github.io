@@ -29,3 +29,18 @@ export const CHUONG = {
     "Xe được gọi sau lúc nghỉ. Trên đường về, Dư không kể buổi khám thành một bước lùi, cũng không tìm phần vui cho đủ một bản báo. Tấn giữ túi trên đùi, mắt phải nhìn quãng đường khi thấy dễ chịu rồi thôi. Câu hỏi về học nghề vẫn còn, còn buổi kiểm hôm nay đã trả lời được họ phải giữ giới hạn nào lúc bước vào xưởng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch292.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn ngồi nghỉ ngoài phòng khám, Dư vừa đặt túi giấy lại trên đùi ông.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch292-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};

@@ -20,3 +20,18 @@ export const CHUONG = {
     "Chiếc dép vẫn ở bên bàn chân bà. Trước khi quay lại với đứa nhỏ, chị mẹ hỏi bà ngồi thế đã vừa chưa. Bà bảo vừa, rồi hỏi nhỏ chị có thấy đầu bọc còn chìa ra gần con không. Chị nhìn ngay chỗ được hỏi và nói đã lùi vào. Bà thả hẳn một đầu gối."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch292.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà may quay sang nghe chị mẹ, người đang đỡ đầu em bé sát khuỷu tay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch292-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

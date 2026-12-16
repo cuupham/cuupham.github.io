@@ -29,3 +29,18 @@ export const CHUONG = {
     "Bến gật. Tờ hình ở trong đồ riêng như trước; quyền không cho xem không biến nó thành một bí mật có phép giữ lại ký ức. Chiều mười ba kết bằng hai việc đã được nhận rõ: khoản ăn ở tới mười bảy và buổi ghé có thể ngắn. Thêu không cần kéo dài một lời mời để căn nhà trông bớt trống."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch292.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu chuyển lời mời của dì Bến khi bà Nhiêu vừa cất việc riêng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch292-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};
