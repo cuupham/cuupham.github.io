@@ -27,3 +27,18 @@ export const CHUONG = {
     "Dư giữ túi khỏi trượt khi xe rẽ. Anh chưa biết thầy sẽ nhìn được đến đâu sau điều trị, chưa biết tiền nào bù nổi những ngày nghỉ. Nhưng giấy hẹn đã ở túi, người bị thương đang về nhà cùng anh, và buổi chờ đã kết bằng một công việc có người nhận theo dõi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch273.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư ôm túi giấy của thầy trên đùi và ngẩng lên khi cửa phòng khám mở.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch273-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

@@ -30,3 +30,18 @@ export const CHUONG = {
     "Tờ sơ đồ vẫn nằm ngoài bìa trích. Trước khi ngủ, cô thêm dưới hai ô một câu hỏi về nơi thực dùng, để ngày mai không đem một đường dẫn vừa tìm được đổi thành lời hứa ngôi nhà đã an toàn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch273.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc đọc phần trích có tên mình, còn Miên ngồi đối diện nghe cậu hỏi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch273-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

@@ -26,3 +26,18 @@ export const CHUONG = {
     "Câu ấy làm Kha hụt một chút khi tự nói. Rồi anh nhìn bản có hai loại dấu và thấy sự hụt ấy có ích: nó ngăn anh gọi một trang mục là cuộc gặp. Trước khi đi ăn, anh đặt hai nhãn đúng chỗ; một điều nhỏ đã rõ, đủ để câu hỏi tiếp theo thôi chạy về phía tên người bị che."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch273.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha và Tín đối hai bản trên bàn, giữ nguyên bản gói cũ để chỉ đọc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch273-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
