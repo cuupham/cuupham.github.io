@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tiền công nằm trong túi, chưa đi vào món nợ nào. Chiều ở nhà cũng không thành bằng chứng ông tự xoay sở được từ nay. Nhưng một buổi khăn đã xong, công được trả và người đi làm về đúng giờ; họ có một khoảng thực vừa giữ được cho cả hai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch297.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư kiểm chỗ nước và giàn phơi trước khi bắt đầu lượt giặt khăn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch297-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};
