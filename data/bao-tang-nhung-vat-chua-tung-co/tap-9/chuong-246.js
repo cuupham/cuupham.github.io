@@ -30,3 +30,18 @@ export const CHUONG = {
     "Kính tự đi hết lối một lần, dừng ở chỗ chân ghế đã trở lại. Dư không bước theo để chỉ cho ông thấy cái họ vừa thấy; chủ cần tự cảm phần khoảng ngoài mình đang muốn lấy lại. Giá trống vẫn ở phòng ngoài, và lần này cái khoảng chưa đặt nó vào đã có đủ người để không bị gọi nhầm là đất thừa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch246.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn đặt bản phác cũ cạnh trang mới, Dư nhìn xuống chỗ chiếc ghế bị bỏ sót.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch246-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

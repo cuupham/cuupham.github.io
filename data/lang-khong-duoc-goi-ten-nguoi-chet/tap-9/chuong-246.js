@@ -28,3 +28,18 @@ export const CHUONG = {
     "Bến bảo bà chưa hỏi chuyện ấy, rồi nhờ đưa đĩa rau. Thêu đưa, nghe mặt mình nóng lên. Giữ được một lời không mang đi vẫn chưa cho cô quyền dựng người ở nhà thành người đang đợi được khen."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch246.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tín chìa mảnh vải trong lòng bàn tay; Đào ngẩng lên khỏi chiếc áo trải trên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch246-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

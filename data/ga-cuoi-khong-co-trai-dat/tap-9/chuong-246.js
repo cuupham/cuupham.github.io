@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ưu tiên khảo phần tổ nước, dụng cụ khác giữ nguyên nghĩa vụ, Lụa không nhận ca kho. Bà đọc, nhận bản, rồi gấp nó cạnh lịch nghỉ. Chưa lấy lại được một món đồ nào, bà vẫn thấy phần của mình bớt bị trôi sang tay người khác; buổi tối còn đủ để ăn chậm, trước khi một trang mới lại đòi bà nhớ chuyện ngày rời ga."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch246.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lụa giữ tờ kê dưới mép bát, nghe cuộc gọi từ chỗ ngồi cạnh bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch246-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

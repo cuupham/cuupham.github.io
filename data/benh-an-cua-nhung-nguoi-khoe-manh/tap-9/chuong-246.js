@@ -25,3 +25,18 @@ export const CHUONG = {
     "Người giữ nguồn ký cho phần giấy đã mở. Tâm nhìn chị rút dải giấy trắng khỏi bản, lúc ấy cả hai hàng lại hiện ra cùng lúc. Anh cất dải giấy bên bản làm việc để lần sau có người hỏi, chính họ có thể đặt nó ngang trang."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch246.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người xem che các hàng bằng dải giấy; Tâm nhìn phần còn lộ trên bản trích.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch246-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
