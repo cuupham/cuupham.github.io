@@ -25,3 +25,18 @@ export const CHUONG = {
     "Cha vẫn nhắm mắt khi cô nói nhẹ rằng hộp đang yên. Cô không biết ông đã buồn ngủ chưa. Ông thôi đưa tay ra dò khoảng trống bên ghế. Còn bàn tay cô, lần đầu từ lúc nhận hộp, có thể duỗi một ngón mà chẳng đánh thức ai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch251.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cha chỉ về vệt ẩm dưới nền, Vân vẫn đặt tay lên nắp hộp gỗ trên đùi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch251-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

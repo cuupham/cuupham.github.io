@@ -25,3 +25,18 @@ export const CHUONG = {
     "Thêu bước ra khi nắng còn thấp. Cô mang số tiền nhỏ còn lại, không mang giấy nguồn hay một lời hứa việc. Sau lưng, dì đã có thể đổ gạo cho đúng bữa; trước mặt, chợ chưa nợ cô một chỗ ngồi nào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch251.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu đặt rá xuống cạnh bát gạo để dì Bến chuẩn bị bữa sáng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch251-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
