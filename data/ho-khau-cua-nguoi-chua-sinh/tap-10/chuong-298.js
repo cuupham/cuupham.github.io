@@ -30,3 +30,18 @@ export const CHUONG = {
     "Cậu cất giấy, đem bát ra. Dòng sai đã rời bản nguồn hiện dùng; lời đúng còn phải đi qua bước kiểm ở trường. Miên đặt hai đôi đũa xuống, biết chính khoảng đường chưa hoàn tất ấy cần được nói đúng, dù một câu mọi việc xong rồi dễ khiến bữa cơm nhẹ hơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch298.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc chép mốc nguồn trên tờ của mình; Miên ngồi bên chờ cậu tự đối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch298-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};
