@@ -27,3 +27,18 @@ export const CHUONG = {
     "Anh đem giẻ đi giặt, không xin một lượt cuối để gỡ cảm giác hụt. Buổi sáng có một việc xong và một giới hạn rõ hơn. Khi trở lại, Dư kéo ghế ra, thấy khoảng dành cho người vẫn đủ dù rổ lau đã có chỗ riêng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch253.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư nhấc giẻ khỏi mặt bàn trống sau một đường lau, Tấn nhìn mép vải bên cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch253-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

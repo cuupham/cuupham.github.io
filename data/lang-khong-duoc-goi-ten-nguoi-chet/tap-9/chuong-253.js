@@ -25,3 +25,18 @@ export const CHUONG = {
     "Trước khi thu bàn, Thêu nhắc sáng hai mươi chín là mốc mới, phần tiền còn sau góp vẫn riêng. Bến xác nhận, không đem câu đã nuôi cháu trở lại trong việc tính gạo. Tờ nhận lỗi ở chỗ cũ, không thêm một dòng, còn câu hỏi chiều nay nằm giữa hai người không có giấy nào che hộ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch253.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dì Bến giữ bát nước, còn Thêu mở hai tay khi nói chuyện với dì.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch253-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};
