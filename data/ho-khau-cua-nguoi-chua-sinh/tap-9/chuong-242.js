@@ -27,3 +27,18 @@ export const CHUONG = {
     "Chiều, cậu mang tờ cũ có ô tên về cho chủ bản giữ, xin phép lưu ảnh phần chữ sai để đối bản sửa, không chụp tên ai. Những nơi từng nhận được báo dừng; một nơi chưa đáp vẫn nằm trong mục chờ. Bảng mới khô dưới mái, ít giờ hơn, nhưng người đàn bà vừa đi không để lại đồng tiền hay tên mình để mua một đường hỏi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch242.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc đứng bên tấm bảng dưới mái hiên; người giữ điểm đặt ghế khô cạnh bảng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch242-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
