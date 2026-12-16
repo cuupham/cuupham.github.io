@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ông xoa đầu gối qua lớp quần. Cô không nhìn sang để đợi ông xoa xong rồi thử thêm một lần. Phần việc vừa rồi đã đủ để bàn chân cô nằm yên trên nền, cách chân ông một khoảng. Cha ngẩng lên trước. Hai người có thể nhìn nhau mà không ai phải sẵn sàng chồm khỏi ghế."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch252.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân giữ hộp trên đùi, nhìn theo cha xuống đôi giày còn nằm ngoài chân ghế.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch252-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

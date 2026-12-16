@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tối ấy, người tay run được chỉ sang bàn khác ngay từ đầu bữa. Chiếc bàn cũ còn ngừng dùng, yêu cầu sửa có người nhận. Chưa lấy được chân mới, người cùng ca vẫn ngồi xuống cạnh Kha. Bát canh lần này ở giữa mặt bàn vững, đủ cho họ nói một chuyện không cần dùng tới sáu phôi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch252.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha nhấc bát canh lên khi người cùng ca đặt miếng kê dưới chân bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch252-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
