@@ -19,3 +19,18 @@ export const CHUONG = {
     "Cha hỏi vệt ấy có từ lúc mang cơm không. Vân bảo hôm nay cô mới nhìn kỹ, không biết có từ lúc nào. Ông xem thêm một lát rồi nói vệt ở phía ông nhìn được, vậy là mỗi người đang thấy một bên. Cô nghiêng mặt, vẫn không xoay hộp. Ở bên bà An, giọng cháu đã dừng. Bà vuốt nếp tờ giấy một lần, rồi để lòng bàn tay nghỉ trên đùi. Điều bà vừa muốn nghe đã tới bằng giọng của người có mặt. Tờ giấy vẫn còn đó cho lúc bà chọn dùng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch299.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cháu bà An hỏi bà muốn nghe đọc lại đoạn nào; bà vẫn giữ tờ giấy của mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch299-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};

@@ -28,3 +28,18 @@ export const CHUONG = {
     "Họ chọn để sáng ngày kia cùng xem, còn ngày mai giữ lịch sinh hoạt đã có. Dư nhận giờ ấy, đem phần ăn lên. Một khoản ứng đã được đặt đúng ngăn mà chưa được trả; một cuốn sổ khác có buổi mở riêng, không nằm đè lên bữa tối trước mặt."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch299.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đọc từng khoản đã trả; Tấn ngồi bên phải bàn, lắng nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch299-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

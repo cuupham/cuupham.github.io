@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cậu cất bản trường vào bìa, để sách trên hộp khô. Tên đã có chỗ trong bản đúng nguồn hơn, cái máy vẫn không nhận, chiếc kệ vẫn chưa có. Tối nay cậu đem cả ba sự thật ấy về nhà, rồi ngồi xuống hỏi chị thích trứng mềm hay rán già để mai tự làm phần cơm mình muốn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch299.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc đứng dưới mái ở sân trường, gọi Miên sau buổi đối kết quả.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch299-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};
