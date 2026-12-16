@@ -26,3 +26,18 @@ export const CHUONG = {
     "Đêm, anh gọi An trong khoảng cô dành cho mình, chỉ nói phần đường hồ sơ đã nối. Cô hỏi ba thấy nhẹ hơn chưa. Kha đáp chưa hẳn, rồi cảm ơn vì cô đã hỏi mà không phải hứa giúp anh nhẹ. Trên bàn, mũi tên liền kết thúc ở mục lưu tư liệu; ngoài cửa, ca tàu vẫn sang giờ như mọi đêm đứng bến."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch295.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đặt hai bản giấy cách nhau trên bàn; Tín ngồi bên theo dõi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch295-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

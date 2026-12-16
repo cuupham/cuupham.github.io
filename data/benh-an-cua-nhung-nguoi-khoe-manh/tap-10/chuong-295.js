@@ -25,3 +25,18 @@ export const CHUONG = {
     "Tới bến, người đàn ông lấy tiền đã để sẵn từ nhà mua vé. Anh vuốt tờ vé trên đầu gối, gấp bên có chặng vào trong rồi cất cách tờ bác sĩ trả một lớp vải. Khi xe chạy, anh đã biết phần nào phải giữ phẳng tới buổi sau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch295.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đàn ông ngồi ở bến, vuốt phẳng tờ vé trên đầu gối trước khi gấp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch295-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};
