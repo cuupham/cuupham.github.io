@@ -28,3 +28,18 @@ export const CHUONG = {
     "Bến nhìn chỗ tiền đã cất, rồi lấy miếng vải lưng chỉnh lại. Bà đã nhận phần góp mới của cháu, chưa nhận lời hứa cháu sẽ tha. Căn nhà có một mốc ăn ở vừa nối tiếp, còn tình thân phải sống qua những việc không ghi giá bên cạnh."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch245.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu đếm tiền trên bàn; Bến giữ tờ tính ở cạnh tay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch245-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

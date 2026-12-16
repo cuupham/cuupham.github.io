@@ -28,3 +28,18 @@ export const CHUONG = {
     "Nó kèm quy cách đề nghị, tên người nhận thay đã kiểm và dòng chưa đặt mua. Kha ký phần mình biết, để chỗ người kiểm hàng trống cho đúng người. Tổ nước vẫn chưa có đệm mới; nhưng từ hôm nay, một câu không đạt sẽ tới được người có thể cùng họ chọn cách khác, thay vì mất giữa những con dấu đều đúng mà chẳng ai có quyền nhận."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch245.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha cúi bên bàn, dùng bút gạch một dòng trong bản hỏi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch245-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

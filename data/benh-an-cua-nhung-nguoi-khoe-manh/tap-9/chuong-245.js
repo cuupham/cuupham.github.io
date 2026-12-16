@@ -25,3 +25,18 @@ export const CHUONG = {
     "Cuối buổi, có khách đứng ở quầy đọc số từ một tấm bìa. Chị nhận ra số trên lời mời, hỏi người ấy muốn dùng đường nghe nào. Khách bảo muốn hỏi riêng một giờ đến nói chuyện. Chị chỉ ghế đợi, kéo sổ dành cho lượt ấy ra trên mặt bàn vừa thu xấp thông báo."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch245.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà bán nước và chị ở quầy nhìn hai tờ giấy đặt cạnh nhau trên mặt ghế.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch245-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

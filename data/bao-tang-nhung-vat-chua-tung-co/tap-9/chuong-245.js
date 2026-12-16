@@ -28,3 +28,18 @@ export const CHUONG = {
     "Trước khi ngủ, Dư nhìn trang có chiếc giá còn chưa vào lối. Nếu mai cuối cùng phải để nó ngoài, tiền và giờ đã mất vẫn không quay lại. Điều họ có thể làm là đừng dùng mong muốn cứu công đã bỏ để ép một món đồ vào nơi người ta còn cần đứng lên khỏi ghế."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch245.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn vừa hạ điện thoại, Dư dừng tay dọn bàn và nhìn sang.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch245-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

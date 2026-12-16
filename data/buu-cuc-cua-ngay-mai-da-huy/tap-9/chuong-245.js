@@ -30,3 +30,18 @@ export const CHUONG = {
     "Ngoài gian không có tin mới tới. Vân để sự thiếu ấy và câu hỏi thiếu cùng tồn tại, không nhập chúng thành một điềm về ngày lặp. Hôm nay cha đã mất một câu thật; hôm nay con vẫn ngồi nghe câu sau, với phần không lấy lại được ở giữa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch245.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân ngồi nhìn cha, ông cúi mắt và giữ một tay trên mép ghế.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch245-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

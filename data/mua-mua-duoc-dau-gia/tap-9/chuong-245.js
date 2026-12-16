@@ -26,3 +26,18 @@ export const CHUONG = {
     "Sau bữa, ông nhìn lại kệ từ cửa. Tấm che còn đứng, gói hạt còn nguyên, lối qua góc quả đã hẹp hơn trước. Chỗ được giữ có cái bóng mới; chỗ phải nhường cũng hiện rõ, không nằm khuất trong một lời kể rằng mọi thứ đã ổn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch245.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm ngồi nhìn vệt nắng chạm mép kệ, gói hạt vẫn còn nguyên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch245-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
