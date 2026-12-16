@@ -25,3 +25,18 @@ export const CHUONG = {
     "Hai tờ hạn nằm ở hai ngăn khô khác nhau. Không tờ nào bảo đảm một đời sống mãi mãi, nhưng mỗi tờ có nguồn thực, người chịu trách nhiệm và ngày quay lại hỏi. Đêm ấy, Kha không phải đánh thức con để giải thích một lời hứa quá tay; An tắt đèn sau một đoạn truyện, giữ phần còn lại cho ngày mai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch259.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An cất biên nhận vào ngăn khô sau khi đối lại, Lụa đứng bên nhìn cô làm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch259-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
