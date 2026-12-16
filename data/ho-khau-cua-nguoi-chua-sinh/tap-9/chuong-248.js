@@ -25,3 +25,18 @@ export const CHUONG = {
     "Trước lúc đi, Miên nhìn dấu phấn ngắn trên nền. Nó không phải đường bảo vệ kỳ lạ, cũng không làm máy cổng nhận tên Oanh. Nó chỉ khiến ba người không thể giả vờ chưa từng nghe chỗ phải dừng, và ngày mai người có thước sẽ phải làm việc trong chính khoảng đó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch248.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên kẻ nét phấn ngắn trên nền; Oanh ngồi sát chân cầu thang nhìn theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch248-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

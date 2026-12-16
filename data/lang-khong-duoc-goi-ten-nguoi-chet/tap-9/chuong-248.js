@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cả buổi sáng, dì đã dạy cô một việc đang làm, không nhận quyền làm thay và không cho cô một ngày xưa mới. Vết nối còn đó dưới tay áo; cô ngồi ăn với nó, bớt phải dùng một chỗ không tì vết để chứng rằng mình vẫn được dì thương."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch248.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu giữ mép áo khô, Bến ngồi cạnh nhìn đường kim.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch248-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

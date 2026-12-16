@@ -29,3 +29,18 @@ export const CHUONG = {
     "Khi đặt chén xuống, anh thấy vệt nước ở đáy. Dư lấy khăn lau chỗ giấy sắp được trải, rồi trả khăn. Việc nhỏ không làm lại được buổi sáng đã mất ở xưởng; nó chỉ giữ cho trang cuối của buổi hôm nay khỏi bị ướt trước khi những người phải đọc được nhìn đủ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch248.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn đặt điện thoại xuống bàn; Dư đứng bên dõi theo bàn tay thầy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch248-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
