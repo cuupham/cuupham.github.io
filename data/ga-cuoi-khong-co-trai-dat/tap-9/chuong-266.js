@@ -25,3 +25,18 @@ export const CHUONG = {
     "Người ấy thử nhắc lại, bỏ chữ xong. Kha thấy mình muốn chêm rằng sắp rồi, nhưng tiếng máy đã dạy anh một việc rất đơn giản: thép có thể rời khối trong một ngày, còn câu nhận trách nhiệm phải tới đúng người. Anh về tàu sau ca chứng kiến, mang bản giao đã sửa, không mang một ngày hẹn mới để bù sự chậm buổi sáng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch266.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha nhìn tờ giấy người phụ trách chỉ bên rào chắn xưởng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch266-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};

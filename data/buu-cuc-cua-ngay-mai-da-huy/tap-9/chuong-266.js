@@ -19,3 +19,18 @@ export const CHUONG = {
     "Không ai biết nước vào từ đâu. Vệt sáng nằm trước mắt đủ để thôi dùng một phần nền, và lời báo đủ để những người vừa nghe biết ông Lâm chưa đồng ý dời. Cô tựa vào ghế. Cô sẽ còn nhìn khi có thay đổi cần nhìn, còn cha không phải thức giữ chân thay cho cả gian."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch266.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân chỉ vệt nước trên nền, cha nhìn theo từ ghế.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch266-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

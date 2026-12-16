@@ -24,3 +24,18 @@ export const CHUONG = {
     "Dư đặt giờ đi để không phải tới sớm rồi đứng chắn người mở chỗ cất. Một việc mới đã được nhận bằng phần tay, giờ và câu hỏi anh có thật. Anh vẫn ngượng vì phải xin công, nhưng không cần giả mình nâng được một vật chưa từng được phép nâng để bước vào buổi sáng mai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch266.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư mở sổ lịch, Tấn đứng bên nhìn vào trang giấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch266-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};
