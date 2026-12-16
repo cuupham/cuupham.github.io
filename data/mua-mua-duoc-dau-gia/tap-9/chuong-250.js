@@ -19,3 +19,18 @@ export const CHUONG = {
     "Cô khép bìa rồi ăn. Ngoài cửa sổ, bầu trời sáng ở một quãng, không nói được đất nào sẽ nhận nước. Ăn xong, Nghi rửa bát, đưa chiếc túi về chỗ khô. Cuộc rà kết thúc với gói hạt còn được giữ, phần quả đã mất và người làm đã về— đủ thay đổi thật để kể tiếp, chưa đủ để gọi là đã cứu xong."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch250.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi kẻ một nét dọc chia trang ghi chú, hai bìa hồ sơ vẫn để riêng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch250-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

@@ -27,3 +27,18 @@ export const CHUONG = {
     "Người ca sau ngồi xuống, đọc câu không xuất phôi rồi nhắc lại việc mình nhận. Ngoài vách, nguồn cảng vẫn chạy trong kỳ đã trả. Sáu phôi còn đủ, món nợ còn nguyên; lần tới, trước khi một phần thép rời chỗ giữ, anh sẽ phải mời cả những người muốn giữ nó bước vào câu chuyện."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch250.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đưa bìa hồ sơ về phía người ngồi đối diện, Tín ngồi cạnh với hai tay đan vào nhau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch250-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

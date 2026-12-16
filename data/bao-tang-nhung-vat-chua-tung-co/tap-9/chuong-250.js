@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cuối chiều, Dư đem ghế về chỗ sau khi quét. Bìa ảnh vẫn khép, mẫu chưa nung còn ở ngăn cũ, ba vật chưa thành cả bộ đã bàn giao. Anh mở cửa cho Tấn mang phần đồ thường vào, đợi ông đi hết rồi mới kéo ghế ngồi. Lối để trống không phải phần còn thừa sau công việc; hôm nay, nó là thứ hai người đã trả giá để thôi đo thiếu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch250.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn cất bìa hồ sơ vào túi khi ra khỏi kho; Dư đi bên cạnh với xấp giấy riêng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch250-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

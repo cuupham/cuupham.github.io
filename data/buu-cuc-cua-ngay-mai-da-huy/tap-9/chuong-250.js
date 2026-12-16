@@ -30,3 +30,18 @@ export const CHUONG = {
     "Cô ngồi với hộp trên đùi, để cha nghỉ mắt mà không phải canh nó. Việc ông đã làm có kết trong cùng ngày này, còn quyền chọn tiếp chưa được dùng hết. Bên khe cửa chưa kín, hai cha con giữ được một cách ở cạnh nhau, vừa với sức hiện có, chưa cần một lời hẹn sáng mai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch250.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cha quay sang nhìn Vân; cô nhìn lại ông, hai tay giữ hộp gỗ đóng nắp trên đùi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch250-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

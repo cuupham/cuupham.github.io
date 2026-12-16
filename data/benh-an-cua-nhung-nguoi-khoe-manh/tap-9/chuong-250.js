@@ -24,3 +24,18 @@ export const CHUONG = {
     "Người vừa đến đọc rời cửa, mang tờ số quay ra ngoài túi áo. Tờ lớn ở lại dưới kẹp. Khi gió hất một góc lên, chị nhận ca bước ra, hạ cái kẹp xuống vừa đủ để người tới sau đọc trọn câu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch250.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tâm đặt dải giấy ngang bản làm việc; người đến xem cúi tìm hàng có dấu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch250-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};
