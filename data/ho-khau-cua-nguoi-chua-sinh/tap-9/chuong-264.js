@@ -32,3 +32,18 @@ export const CHUONG = {
     "Sau bữa, Túc đánh dấu cuộc đối đã làm, không đánh dấu khoản tranh luận đã trả. Dòng còn mở nằm gọn trong sổ riêng. Nó không cần chui vào lịch giúp người khác, cũng không làm căn bếp mất quyền có một bữa ăn muộn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch264.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên đưa bát canh về phía Túc, cạnh tờ lịch cậu đang xem.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch264-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

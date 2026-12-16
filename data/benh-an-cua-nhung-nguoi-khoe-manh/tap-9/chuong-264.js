@@ -25,3 +25,18 @@ export const CHUONG = {
     "Chị đọc khoảng mình ở bàn. Anh chép ngay cạnh giờ gọi, tự kẻ một nét giữa hai hàng cho khỏi tưởng chúng cùng một nơi. Lúc đem sổ trả, anh cầm mẩu giấy ở tay kia, để không ai phải giữ hộ mình việc nào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch264.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đứng sân áp điện thoại vào tai, tay kia lấy mẩu giấy trong túi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch264-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

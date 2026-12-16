@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tối, An sửa một đoạn chỉ ở đáy túi, dừng khi tới giờ thu đồ. Đường khâu vẫn lệch, cô đặt túi cạnh cuốn truyện chứ không tháo hết để làm lại. Lụa cất bản dụng cụ vào ngăn khô, chưa giải được câu hỏi nó mở. Họ có một bữa nóng, một buổi học và một tiếng không bán thêm; phần chưa xong được để sang ngày mai mà không ai phải nhận nó bằng cả buổi tối của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch264.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An và Lụa đọc thêm vài trang, cuốn truyện mở trên bàn giữa hai người.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch264-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

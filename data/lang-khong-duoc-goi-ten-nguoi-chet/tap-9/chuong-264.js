@@ -28,3 +28,18 @@ export const CHUONG = {
     "Dì bảo vậy cũng là chuyện để kể. Cô ngồi xuống, giữ câu chuyện ở kích thước ấy: một sáng người mẹ đã quay lại nhìn con, còn đường khâu phải làm tiếp sau lúc cô rời cửa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch264.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào vuốt chỗ gập trên mảnh vải của Tín rồi đưa lại cho con.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch264-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

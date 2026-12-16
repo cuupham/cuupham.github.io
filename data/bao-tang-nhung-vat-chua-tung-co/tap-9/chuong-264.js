@@ -26,3 +26,18 @@ export const CHUONG = {
     "Trước khi đóng cửa, Dư kiểm máy có lời nhắn mới không. Không có. Anh để nó vào túi, ra ngoài cùng thầy theo giờ của mình. Phần giữ dài hạn vẫn chưa được thuê, và quyết định ấy đã có hình rõ: không tiền ứng, không giờ treo, không người khách tương lai phải nhường một buổi mà họ chưa từng nghe tới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch264.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư nhìn tờ lịch còn nhiều ô trống, Tấn cầm điện thoại hỏi rõ giờ cần giữ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch264-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
