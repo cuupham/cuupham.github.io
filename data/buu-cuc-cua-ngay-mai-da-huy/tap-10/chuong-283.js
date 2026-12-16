@@ -20,3 +20,18 @@ export const CHUONG = {
     "Người vợ gập rồi mở tay, đến lần thứ hai nhẹ hơn lần thứ nhất. Chị không còn nghĩ phải dùng trọn phần nghỉ để nói cho xong mọi thứ. Chị hướng bàn tay về cánh lồng, báo chồng nhìn giúp và bảo Tần chờ đến khi chị thử chịu lực. Trên đùi anh chồng, bàn tay đang tê vẫn nằm mở. Chị nhìn nó một nhịp rồi mới đặt tay mình vào đúng nơi vừa được giữ hộ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch283.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân giữ chiếc hộp trên đùi và nhìn sang người vợ đang nghe cô nói.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch283-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};
