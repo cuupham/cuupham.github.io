@@ -26,3 +26,18 @@ export const CHUONG = {
     "Chiều mồng bảy chưa có một khoản mới. Bến bảo nước đủ rồi, cô dừng gánh thêm, ngồi nghỉ ở mép cửa. Một ngày đã được trả thật không dài bằng lời hứa ở mãi, nhưng đủ cho bà nhóm bếp và cho cô về đúng bữa mà không phải kể cuộc tìm việc thành một thắng lợi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch281.webp",
+  "width": 1281,
+  "height": 720,
+  "alt": "Người khách che mặt còn lại của lá thư, để Thêu nhìn đúng phần được mở.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch281-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};
