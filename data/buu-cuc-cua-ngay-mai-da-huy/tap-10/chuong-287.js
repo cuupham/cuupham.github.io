@@ -20,3 +20,18 @@ export const CHUONG = {
     "Gió lay giấy ở tay người phụ trách. Vân giữ trang của mình bằng cạnh bàn tay, đợi cơn lay qua. Hộp dưới sổ hơi cấn vào cẳng tay, song nắp vẫn nguyên vị trí. Cha không nhắc cô phải xong ngay. Cô để chỗ trống qua một nhịp, định viết phần có thể đọc lại cho đúng người đã trả lời."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch287.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân chặn trang sổ trên nắp hộp đặt ngang đùi; cha cô ngồi bên quan sát.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch287-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

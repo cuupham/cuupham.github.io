@@ -29,3 +29,18 @@ export const CHUONG = {
     "Tối, cô xếp bản nháp mới sau bản cũ có chữ gạch, giữ chúng ngoài phần sẽ giao khi chưa chốt. Sự thật không làm tay cô hết run. Nó chỉ khiến cô biết lần tới phải mang câu nào đến đúng người, và câu nào không còn được giấu sau hai tiếng lỗi máy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch287.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc nhìn đoạn nháp Miên vừa đưa, còn Miên đợi cậu tự đọc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch287-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};
