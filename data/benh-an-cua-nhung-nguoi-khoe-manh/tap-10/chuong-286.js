@@ -25,3 +25,18 @@ export const CHUONG = {
     "Ở quầy, chị nghe tiếng báo hết cuộc gọi, đặt mẩu bố trí bên cạnh tờ buổi ghế đã đóng. Người xếp ca tới, nhận được đúng một khoảng chỉ đường có người; phần còn thiếu bắt đầu ngay sau giờ ông giữ sân phải quay vào kho."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch286.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người giữ sân gom bùn dưới tấm biển chỉ đường ở đoạn nền cao.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch286-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};

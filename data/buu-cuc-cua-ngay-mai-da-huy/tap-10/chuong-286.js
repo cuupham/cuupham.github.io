@@ -16,3 +16,18 @@ export const CHUONG = {
     "Mẹ đứa bé gật rất nhẹ. Chị ngồi nhìn lông mi con, chờ xem cái nhíu mắt có qua hết không. Cả gian vẫn có tiếng giấy chạm áo, tiếng người hắng giọng, tiếng một con gà đổi chân. Chị không cần dẹp tất cả. Khi muốn biết điều gì gần mình, chị đã gọi được một người nghe đến hết. Góc khăn nằm trên đùi, và tay chị ở lại nơi nó mới rời suýt một lần, trên lưng con."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch286.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người mẹ kéo góc khăn lên đùi trong khi vẫn đỡ đứa bé trong khuỷu tay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch286-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

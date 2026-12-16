@@ -26,3 +26,18 @@ export const CHUONG = {
     "Khi rời bàn, cô không ghi câu thắng lý lên nháp. Trên tờ giá ở chợ, nét cũ còn nằm dưới nét sửa; việc cô làm được là không nói thay lịch sử của nó. Khoản ăn ở mới đã được giao thật, còn phần chưa biết không theo tiền ấy trở thành điều đã rõ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch286.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu chỉ vào khoảng giấy cạnh hai nét giá chồng lên nhau, trong khi chủ hàng nhìn theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch286-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};
