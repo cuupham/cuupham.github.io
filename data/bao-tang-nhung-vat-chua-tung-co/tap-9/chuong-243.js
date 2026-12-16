@@ -29,3 +29,18 @@ export const CHUONG = {
     "Dư thấy thầy nhìn giấy rất lâu. Ông vẫn đọc rõ những nét nhỏ, tay không run; sai sót không có một căn bệnh nào đứng sau để nhận thay. Nó bắt đầu từ việc ông muốn lấy được một đáp án trong buổi có giờ hết, và đã bỏ khỏi phép đo người đang lịch sự nhường chỗ cho mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch243.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người trông lối chống tay đứng dậy khỏi ghế; Dư và Tấn nhìn khoảng còn lại bên lối đi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch243-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

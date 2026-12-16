@@ -28,3 +28,18 @@ export const CHUONG = {
     "Sàn trống làm anh muốn dùng ngay khoảng ấy cho một lời hứa khác. Anh để nó trống, kéo cửa bảo dưỡng kiểm phần của mình rồi giao ca. Phía tổ nước đang chờ một câu trả lời đúng nơi; phía này còn bảy trăm chín mươi tám người vừa được giữ bữa tới một hạn thật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch243.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tín cầm bản trả lời để đọc, Kha đặt tờ kê mua sang bên trái mặt bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch243-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
