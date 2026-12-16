@@ -20,3 +20,18 @@ export const CHUONG = {
     "Cơn đau chưa thôi. Ông nhìn xuống gối và chậm rãi nhả sức ở vai, từng ít một. Vân để chiếc giày ngoài chân, hai tay giữ cái đã thật sự đến chỗ mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch275.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân kê hai tay dưới đáy hộp khi cha cô chuyển chiếc hộp từ đùi ông sang phía cô.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch275-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

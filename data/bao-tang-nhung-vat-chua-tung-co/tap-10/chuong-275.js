@@ -28,3 +28,18 @@ export const CHUONG = {
     "Chiều ấy cửa mở để gió vào, nhưng bàn nghề để trống. Dư lau một vệt nước trên nền rồi cất giẻ. Tấn nghe tiếng anh làm, hỏi khăn có còn rơi không. Anh đáp đã chia hai lượt, và câu trả lời nhỏ ấy là việc duy nhất trong ngày họ thực sự làm cho tốt hơn hôm qua."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch275.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người khách hé khăn cho thấy chiếc đĩa sứ mẻ, còn Dư đứng ở cửa, không đưa tay nhận.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch275-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cô không gọi ngay, và anh không xin cô gọi. Kha cất tai nghe trước khi sang bàn ăn, mang theo tờ ghi ngắn cho Tín đọc sau ca. Lời đầu mới nghe không gọi đoàn tàu tới cứu Uyên; nó đặt một việc trước mặt người đến sau: nhìn lại nơi mình định đưa người vào. Anh có thể bắt đầu bằng cách ngày mai hỏi đúng phần hồ sơ cần để hiểu yêu cầu ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch275.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha nhấc một bên tai nghe khỏi tai khi vừa nghe giọng Uyên trong bản ghi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch275-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};
