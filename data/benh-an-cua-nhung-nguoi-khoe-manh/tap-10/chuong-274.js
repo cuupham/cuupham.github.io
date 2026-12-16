@@ -22,3 +22,18 @@ export const CHUONG = {
     "Chị xếp ca lấy tờ chép từ dưới tập ra, để trước mặt chị ấy. Ngoài lối đi có người vừa kéo một chiếc ghế nghe cộc một tiếng. Cả hai đợi người ấy ngồi, nghe tiếng ghế thôi cọ nền rồi mới bắt đầu nói; phần việc của người ở quầy lần này được đặt lên bàn trước khi ai xin chị nhận thêm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch274.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người giữ khoản hạ chiếc thước trên tờ tính để xem dòng cuối vẫn bỏ trống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch274-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

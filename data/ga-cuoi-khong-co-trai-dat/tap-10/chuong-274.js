@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cô trả lời đã hiểu: tìm được người tạo, không tìm được một cuộc gọi mới. Kha đọc lại cách con giữ hai điều riêng nhau, thấy đau mà cũng thấy dễ thở hơn. Anh gấp tờ nháp theo khoảng cách giữa hai dòng giờ; ngày mai có thể nghe giọng Uyên, nhưng ngày hôm nay anh đã thôi xin một ngày nhận hàng chứng minh rằng cô từng chờ mình ở đó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch274.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tín nhìn tờ nháp hai mốc thời gian và nhắc Kha giữ cả dòng chú thích.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch274-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

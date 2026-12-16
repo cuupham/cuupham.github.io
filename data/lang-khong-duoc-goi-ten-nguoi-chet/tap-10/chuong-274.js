@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cô đứng nép khỏi lối người đi ra, bàn tay thôi bóp mép túi. Trước mắt là một cuộc hỏi chưa ngã giá; ở nhà là người đã biết cô sẽ về. Hai điều nhỏ ấy giữ buổi sáng khỏi trôi thành một ngày được nuôi mà không ai từng nhận với ai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch274.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu đưa đồ rồi lùi lại, chừa chỗ để dì Bến tự đặt nồi lên bếp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch274-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};
