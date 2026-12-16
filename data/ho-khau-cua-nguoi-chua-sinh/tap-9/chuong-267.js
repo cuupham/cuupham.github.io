@@ -30,3 +30,18 @@ export const CHUONG = {
     "Cậu mang mẫu của mình ra cửa, để chủ chỗ tự dọn ghế. Một chỗ giúp đã kết thúc thật; con đường còn dùng được hiện rõ hơn khi tấm bảng không phải chứa thêm lời hẹn thay cho người đã đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch267.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc chỉ tờ lịch còn hiệu lực cho người đang hỏi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch267-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

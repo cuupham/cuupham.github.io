@@ -24,3 +24,18 @@ export const CHUONG = {
     "Khi anh đi, chị quay gờ bìa vào trong để phần mép khỏi đè lên số. Sau tấm bìa, bà Hảo đã khóa ngăn giữ nguồn. Người qua cửa vẫn có thể dừng ở tờ lớn và đọc đến hết. Chị nhìn khoảng trống ấy thêm một lúc, như cân xem lời hẹn nào thực sự có người giữ. Khoảng trống trên tờ giờ vẫn để nguyên, còn tờ lớn ngoài cửa đủ rõ để người qua đọc hết câu sửa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch267.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hảo cất hai tập giấy sau khi hết lượt ở bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch267-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};
