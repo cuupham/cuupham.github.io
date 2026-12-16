@@ -26,3 +26,18 @@ export const CHUONG = {
     "Bản mới nằm phẳng giữa hai bàn tay. Chưa có ai nhận nó là dùng được. Nhưng từ giờ, mất một mảnh giấy không được đồng nghĩa với mất luôn lý do phải dừng; điều ấy đã đổi cách cô viết phần còn lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch292.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người khách chỉ vào tờ mẫu đang đọc; Hà Nghi ngồi đối diện chờ ông đọc hết.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch292-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

@@ -27,3 +27,18 @@ export const CHUONG = {
     "Từ cửa, người cùng ca đã quay lưng về phía chiếc ghế. Cô đang nhìn ra biển để nghe người giữ sân báo lượt kế."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch292.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thu ngồi ở cuối phòng lắng nghe; người cùng ca giữ nguyên chỗ cạnh máy điện thoại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch292-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
