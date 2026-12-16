@@ -26,3 +26,18 @@ export const CHUONG = {
     "Chị nhận quầy mang ghế về vạch trước lúc giao cửa. Trong sổ, chỗ nhận giờ mới còn trắng. Chị để lời hỏi về khoảng đứng đợi ở cạnh tờ giờ thật, rồi đọc cả hai cho người vào thay. Khoảng trắng ấy không bị lấp bằng giờ chị vừa tới cửa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch260.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chị trực quầy đưa tờ lịch cho người vừa tới; tập nguồn phía sau đã đóng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch260-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

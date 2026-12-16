@@ -24,3 +24,18 @@ export const CHUONG = {
     "Chiều, anh ăn cùng người đã bỏ phiếu giữ. Người ấy đọc số mới, nhắc phải đưa biên cho ca sau trước đổi lịch. Kha nhận việc, không hỏi bây giờ anh đã tin chưa. Ngoài cửa kho, năm lớp bọc nằm nguyên; ở nơi kiểm, một phần khối thứ sáu đang chờ câu trả lời. Hôm nay đoàn đã trả giá cho một câu hỏi, và vẫn còn đủ quyền nhận câu trả lời không như ý."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch260.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha để tay yên trên mép bàn chứng kiến, nhìn qua vách chắn trong phòng kiểm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch260-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};
