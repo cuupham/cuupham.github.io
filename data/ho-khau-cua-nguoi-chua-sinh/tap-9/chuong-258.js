@@ -31,3 +31,18 @@ export const CHUONG = {
     "Ở cửa, chiếc ô rêu mở lên, vẫn hơi lệch một nan nhưng che đủ vai người cầm. Miên đi dưới mái thêm mấy bước trước khi ra mưa. Phần công việc được khép tới đúng chỗ nó tới; chiếc ô dành cho người vá cuối cùng đã không phải chờ mọi khách khác xong mới được mở."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch258.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Liễu kéo chiếc ô màu rêu ra khỏi gầm bàn, Miên đứng cạnh nhìn nan bị cong.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch258-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

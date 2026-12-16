@@ -27,3 +27,18 @@ export const CHUONG = {
     "Trên bàn, trang mẫu và ghi chú riêng nằm trong hai bìa khác nhau. Khoảng cách ấy không dài hơn một bàn tay; hôm nay nó đã khiến một cuộc mua dừng thật. Nghi ăn bên cạnh điều đã mất cơ hội, để chuyện cha còn được kể cho con mà không phải đi xa hơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch258.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi đặt điện thoại xuống rồi mở trang mẫu giả định trước mặt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch258-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
