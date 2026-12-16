@@ -29,3 +29,18 @@ export const CHUONG = {
     "Dọn xong, cô ngồi cạnh bàn không có bút. Bến uống, nhăn mặt vì nước đã nguội; cô hỏi có muốn đổi, bà bảo cứ thế cũng được. Cảnh ấy không được vẽ thêm. Thêu vẫn thấy tiếc khi ánh ngoài cửa tắt dần, nhưng bàn đã trở lại đủ chỗ cho hai người, không phải đợi một vòng mực được nối kín mới hết chiều."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch279.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu giữ góc tờ hình đã nhàu, còn dì Bến chỉ vào nét miệng bát chưa khép.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch279-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

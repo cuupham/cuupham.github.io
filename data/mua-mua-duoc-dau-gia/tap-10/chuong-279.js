@@ -27,3 +27,18 @@ export const CHUONG = {
     "Khi giờ bàn kết, không ai đứng đợi để bắt thêm một lượt. Một phản đối có phạm vi đã đủ làm hai người mất phần họ từng xem là nền của quản trị chung. Nghi thu những tờ trắng chưa dùng; chúng không chứng minh người vắng mặt muốn gì, cũng không còn chờ sẵn tên của họ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch279.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi đặt ngón tay lên bản hỏi khi nói với người đàn ông ngồi đối diện.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch279-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};

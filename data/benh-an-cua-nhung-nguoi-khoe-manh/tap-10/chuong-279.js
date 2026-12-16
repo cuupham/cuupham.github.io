@@ -22,3 +22,18 @@ export const CHUONG = {
     "Hảo trở lại sau khi người giữ thùng đã thử nhấc xấp giấy trên cùng. Bà hạ ghế giữa, lau một vệt tay ở mặt ngồi cho người tới sau. Qua cửa, từ ghế mới cạnh quầy có thể nhìn thấy người đến mà tiếng nói nhỏ trong phòng vẫn ở phía trong, không phải mượn chiếc ghế đọc để đổi lấy một chỗ nghe riêng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch279.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hảo chỉ chỗ cuối trang trong khi người đọc dời mẩu bìa đánh dấu; Tâm theo dõi từ bên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch279-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};
