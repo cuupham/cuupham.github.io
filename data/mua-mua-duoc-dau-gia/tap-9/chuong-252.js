@@ -28,3 +28,18 @@ export const CHUONG = {
     "Đường cắt không thể liền lại. Lâm đã biết thêm bên trong gói có gì trước mắt, chưa biết điều ông mong nhất. Ông để chiếc kéo về chỗ cũ, giữ phần chưa dùng bằng công vừa làm, thay vì mở hết nó ra để thấy mình đã bắt đầu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch252.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm đặt bát khô cạnh gói hạt, đưa kéo đến một góc nhỏ của miệng gói.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch252-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

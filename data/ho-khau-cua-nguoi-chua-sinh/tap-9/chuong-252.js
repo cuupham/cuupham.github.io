@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tối ấy bảng có ít giờ hơn bản nháp. Túc mở sách trong khoảng còn lại, thấy lòng cứ muốn kiểm điện thoại. Cậu đặt máy xa tay, để sự trống trải ấy ở yên một lúc; nó là phần thật của lịch mới, không phải tiếng chuông gọi ai trở lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch252.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc dán tờ lịch mới; gió hất mép giấy lên khỏi vệt băng keo vàng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch252-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

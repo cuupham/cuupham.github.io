@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cuối chiều, lịch ngày sau vẫn có chỗ chưa biết. Chỗ ấy nằm ở phần chủ phải thu xếp, không thành một dấu chờ trên cửa xưởng. Dư tắt loa, trở về tiếng đồ thường trên bàn, nghe rõ hai nơi từ nay không được nối với nhau chỉ bằng câu cứ có người là được."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch252.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư bật loa điện thoại cạnh bản kết quả, Tấn kéo ghế ngồi xuống nghe cùng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch252-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
