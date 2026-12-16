@@ -26,3 +26,18 @@ export const CHUONG = {
     "Trở về, Nghi sửa đúng câu cuối, không mở thêm mục mới. Cô đọc một lần từ chỗ người cầm, để bút nằm xa tay. Khi chọn xong và đặt giấy xuống, bài tập dừng thật. Cô có thể mất một buổi giảng, nhưng người mua vừa có lại phần nghỉ của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch293.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi đọc lại tờ đã sửa, để cây bút nằm ngoài tầm tay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch293-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

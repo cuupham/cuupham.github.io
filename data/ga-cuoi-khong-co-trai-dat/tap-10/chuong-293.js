@@ -25,3 +25,18 @@ export const CHUONG = {
     "Tối đó Kha không mở nó. Anh viết hai câu kết luận vừa được Tín đọc lại, để cạnh bản nhận còn chờ, rồi gửi An một lời báo ngắn rằng đã rõ việc giao phát. Cô trả lời góc túi khâu xong. Anh nhìn tấm hình nhỏ lâu hơn trang cấu hình, hỏi cô khóa có còn kéo nhẹ không và nhận một câu có, rất bình thường."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch293.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tín chờ Kha đọc kết luận mới từ trang giấy đặt trên bàn toa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch293-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};
