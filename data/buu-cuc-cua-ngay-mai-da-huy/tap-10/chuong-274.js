@@ -22,3 +22,18 @@ export const CHUONG = {
     "Đứa bé ở phía ngoài thở qua lớp khăn, một tiếng ngắn rồi đều. Bà An đặt tờ gấp trở lại đúng khoảng trên đùi. Cháu nới ngón tay khỏi quai túi. Một lúc trước Vân còn mong nghe bà gọi tên một vật cần gửi; bây giờ cô nghe bà hỏi cháu có muốn tựa thêm một chút không. Cháu gật và thử tự tìm chỗ tựa ở ghế mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch274.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà An phủ tay lên nếp gấp của tờ giấy trong khi cô cháu mở lòng bàn tay chờ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch274-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};

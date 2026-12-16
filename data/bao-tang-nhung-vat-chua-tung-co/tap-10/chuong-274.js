@@ -27,3 +27,18 @@ export const CHUONG = {
     "Trước khi về phần nghỉ, anh báo chỗ nước, điện thoại và giấy hẹn, chờ Tấn nhắc lại điều cần nhớ. Ông bảo anh thôi đứng ở cửa nghe ngóng. Dư đi sau khi đã nghe câu ấy trọn vẹn; căn xưởng vẫn mở lối cho một người đang cần nghỉ, không đòi ông chứng minh mình làm được gì nữa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch274.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư rút tay khỏi bát, đợi thầy Tấn lấy thìa ở phía tay phải.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch274-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};
