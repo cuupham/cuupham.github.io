@@ -23,3 +23,18 @@ export const CHUONG = {
     "Rồi cô thu chiếc gần lại thấp hơn, đề phòng trượt khỏi tay. Trên nền chỉ còn một chiếc ở ngoài tầm với. Cô chưa từng nghĩ việc ngồi yên sẽ để lại một chiếc giày ở phía bên kia của một quyết định."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch272.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân giữ một chiếc giày thấp cạnh ghế và nhìn chiếc còn lại bên kia vệt nước.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch272-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

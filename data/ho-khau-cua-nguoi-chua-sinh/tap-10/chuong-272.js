@@ -29,3 +29,18 @@ export const CHUONG = {
     "Buổi trưa, cô gửi Túc đường xin giờ, không gửi một lịch đã đặt hộ. Cậu đáp sẽ tự đọc tối nay. Miên khóa màn hình, để câu trả lời ngắn nằm yên: cô đã có người nhận câu hỏi của mình, chưa có quyền nhận cả câu trả lời của em."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch272.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bách đẩy cuốn phân ca sang bên và nhìn Miên, chưa cầm tờ giấy cô mang đến.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch272-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
