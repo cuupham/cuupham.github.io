@@ -25,3 +25,18 @@ export const CHUONG = {
     "Ngoài sân, người đẩy hàng ban nãy đi qua chỗ có bóng. Chị người xem nhận ra chiếc xe nhờ nút dây phía trước, thứ từ bậc thấp chị chưa nhìn được. Chị chào người đẩy xe và quay vào lấy túi. Chị không ghi nút dây ấy vào tờ quan sát; nó chỉ giúp chị nhận ra người vừa nhường lối, không nói thêm điều gì về dấu xe hay giờ mở cổng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch256.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tâm đứng thấp hơn một bậc trên lối, người xem giấy nhìn từ bậc bên trên; Hảo giữ bìa hồ sơ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch256-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

@@ -31,3 +31,18 @@ export const CHUONG = {
     "Cô gật, chào anh rồi rẽ về phía công việc của mình. Kha trở lại tàu với chuyện một nhân vật chưa biết từ chối, không mang thêm chữ ký hay lời hứa giúp của con. Anh kể chuyện ấy ở bữa tối, bỏ phần riêng của An. Người cùng ca cười, bảo mai cứ kể tiếp nếu cô còn thích. Có một chỗ trống trong cuộc nói chuyện đã không bị lấp bằng việc đoàn tàu, và anh muốn giữ nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch256.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An nhấc chiếc túi may lệch đáy khỏi ghế, Kha đứng bên cạnh nhìn sang.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch256-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

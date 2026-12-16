@@ -30,3 +30,18 @@ export const CHUONG = {
     "Khi rời chỗ đọc, cô thấy ấm vẫn nằm ngoài ngăn. Cô hỏi có cần cất giúp, Định nói để nguội thêm rồi anh tự làm. Miên khép cửa đúng lời anh nhận. Ngày mai có một cuộc kiểm đã hẹn thật; chiều nay một việc nhỏ chưa xong vẫn được ở lại với người chủ của nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch256.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên giữ chén khi người cùng ca rót nước; Định dừng tay bên cuốn mục lục đang mở.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch256-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
