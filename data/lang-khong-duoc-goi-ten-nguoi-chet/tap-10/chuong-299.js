@@ -29,3 +29,18 @@ export const CHUONG = {
     "Chiều mười bảy kết khi nháp đã cất mà cô vẫn hỏi được dì muốn đặt bát ở đâu. Bà chỉ một chỗ, rồi đổi sang chỗ khác vì với không tiện. Thêu chuyển theo câu mới; điều vừa nghe có quyền thay đổi, và tờ đã viết hôm qua không giữ hộ cô khỏi việc phải lắng nghe hôm nay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch299.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu nói điều còn tiếc; Bến đã cất việc riêng và quay sang nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch299-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};

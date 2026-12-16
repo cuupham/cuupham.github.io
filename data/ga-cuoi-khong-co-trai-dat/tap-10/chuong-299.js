@@ -25,3 +25,18 @@ export const CHUONG = {
     "Kha giữ bản có các lượt sửa, trả phần nguồn về chỗ ngoài vận hành. Hộp tai nghe chưa mở lần nào, vậy mà người cuối rời bàn đã có điều đủ rõ để kể tiếp. Anh đi ăn sau họ, thấy mình buồn vì một lời hẹn không từng có, và vẫn có thể đứng dậy làm việc tiếp mà không phải tạo lời hẹn khác ngay tối ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch299.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đọc kết luận trước mọi người, chiếc hộp tai nghe vẫn đóng trên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch299-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
