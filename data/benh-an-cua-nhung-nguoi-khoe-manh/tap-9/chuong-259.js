@@ -26,3 +26,18 @@ export const CHUONG = {
     "Người mang hộp qua cửa, dừng để nhường người sau. Tờ giờ được gấp ngoài nắp, lần này tay chị giữ được cả hai. Thu nhìn người nhận ca mở lối rồi trở về đúng chỗ đặt máy. Chị không phải quay lại giữ hộp hay ghế; phần việc ấy đã có người nhận rõ ràng trong buổi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch259.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đang chờ giữ hộp sát người và tự bấm số trên điện thoại đặt ở phần bàn thấp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch259-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
