@@ -17,3 +17,18 @@ export const CHUONG = {
     "Tần nhìn cái ghế đã chừa cho anh đi rồi về. Lượt vừa rồi đáng giá vì có một chỗ dừng trước khi quay lại, và một người đã đưa được tay ra khỏi nan. Anh xếp tờ giấy sao cho mép không cấn, thả cánh tay vừa mỏi dọc thân mình. Có một lúc anh ngồi mà chẳng ai phải đợi anh làm nốt việc khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch284.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tần tựa xuống ghế, đặt tờ giấy ngay ngắn trên đùi và buông lỏng cánh tay vừa mỏi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch284-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};

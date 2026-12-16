@@ -29,3 +29,18 @@ export const CHUONG = {
     "Chiều ấy họ không tập một động tác mới. Dư phơi khăn ở chỗ cũ, Tấn tự lấy cốc rồi báo muốn đứng dậy trước khi ghế chuyển. Công của Hạnh đã có người khác làm, còn hai người ở xưởng vừa tìm được một cách giữ lời nhau mà chưa phải kéo thêm một vật lên bàn để thử."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch284.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đưa ghế từ lối vào sát bàn; Tấn quay nhìn khi chân ghế vừa dừng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch284-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};

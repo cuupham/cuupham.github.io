@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cô đưa đúng phần, chưa kể chuyện Định như ví dụ để cậu nhận thêm ai vào mạng. Bên cửa sổ, trang sách được chèn bằng một chiếc cốc rỗng. Tối nay một buổi đọc đã kết thúc đúng giờ, còn người cần giúp vẫn cần giúp; Miên thấy điều ấy khó chịu ít hơn việc giả vờ họ đã làm được tất cả."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch284.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Định đỡ chiếc ấm khi Miên rót thêm nước vào chén.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch284-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

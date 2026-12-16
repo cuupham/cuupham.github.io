@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ngày hôm ấy không có giờ nào thuận cho tất cả. Điều thay đổi là Nghi thôi dùng chữ công khai để lấp phần không thuận ấy, và Tuân kết thúc một việc đọc mà không phải nhận thêm một tuyến đường."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch284.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tuân giữ mép giấy khi Hà Nghi định nới khoảng cách giữa hai giờ dự kiến.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch284-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

@@ -27,3 +27,18 @@ export const CHUONG = {
     "Kha cất tai nghe ở đầu giường rồi soạn đồ cho ca bảo dưỡng theo lịch đã có. Đèn bàn tắt trong khi thư chưa trả, một việc trước đây anh thường tránh. Sáng mai vẫn có thể hỏi điều còn thiếu; tối nay anh đã chọn không bán một lời hứa đang sống để mua thêm một đoạn giọng nói cũ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch284.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha ngồi ăn cùng người thợ, lắng nghe anh kể về chiếc tay áo vừa vá.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch284-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};
