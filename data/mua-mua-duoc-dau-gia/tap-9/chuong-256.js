@@ -27,3 +27,18 @@ export const CHUONG = {
     "Lâm đặt máy xuống. Buổi chiều không có người tới cứu một đơn hàng ông chưa nhận, không có ca đứng thay. Ông tự xếp những chiếc ca đã nhẹ vào chỗ cất, thấy một việc kết thúc nhờ bớt đi, rồi vào nhà trước lúc mình phải bỏ bữa nữa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch256.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm dùng hai tay đặt bình tưới xuống nền sân; chiếc ghế nghỉ còn ở phía xa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch256-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

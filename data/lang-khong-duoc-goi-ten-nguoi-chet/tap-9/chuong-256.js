@@ -24,3 +24,18 @@ export const CHUONG = {
     "Cơm xong, Thêu nói sáng mai mình sẽ hỏi lại bữa được cho trước khi ăn. Bến đáp bà nhớ. Gói giấy nằm trong túi, chưa có giá; bên cạnh nó, phần để tiếp tục cầm bút còn mỏng hơn, một lựa chọn nhỏ đã bắt đầu có hình mà chưa cho phép cô gọi là vượt được ngày mai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch256.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu chia giấy trắng thành hai xấp, giữ một phần nhỏ cạnh bút; dì Bến nhìn sang.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch256-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
