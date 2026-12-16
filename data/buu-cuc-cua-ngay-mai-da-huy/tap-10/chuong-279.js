@@ -18,3 +18,18 @@ export const CHUONG = {
     "Vân đặt thấp cổ tay dưới hộp. Phía bên kia, người phụ trách xếp ngay lại góc giấy để nhìn mặt người ở ngưỡng. Ông nói sẽ hỏi về gói dưới nhà, còn tập đã mang vào phòng là chuyện khác. Người đàn ông đáp phải. Cả hai đứng và ngồi nguyên như lúc nói thử câu thứ nhất, để nghe điều sau đó cho trọn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch279.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đàn ông khựng lại ở ngưỡng cửa; bà may kéo bọc áo sát vào bụng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch279-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

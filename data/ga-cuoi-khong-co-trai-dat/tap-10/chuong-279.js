@@ -27,3 +27,18 @@ export const CHUONG = {
     "Mục nối đoạn phát lặp đã đủ điều kiện cấp trong lượt sao trả rồi, không thu thêm phí; ngày mai có thể đối cùng bản gốc giữ nguyên. Kha ghi giờ nhận ở tờ riêng, không gọi nhóm dậy để cùng chờ. Một khoản tiền đã dùng, một người đã nói không, và không ai phải mang món nợ mới để anh được nghe tiếp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch279.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha nhìn xuống tờ mẫu cũ có cột thừa; một người cùng ca đứng bên bàn chỉ vào dòng cần bỏ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch279-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
