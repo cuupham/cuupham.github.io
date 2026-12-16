@@ -31,3 +31,18 @@ export const CHUONG = {
     "Đến khi cơm được dọn, phần mặt dưới của bát vẫn chưa thành kiến thức mới của Tấn. Trên bàn ăn là bát dùng thường khác, được đặt từng chiếc sau lời báo. Dư không kiểm tra thầy đã nhớ bài chưa; anh chỉ chờ ông nói đã thấy chén nước ở bên phải rồi mới rút tay khỏi khay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch295.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn chạm nhẹ một đoạn vành bát; Dư ngồi cạnh, không đưa tay đỡ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch295-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

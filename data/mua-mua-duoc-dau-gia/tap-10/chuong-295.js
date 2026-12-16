@@ -26,3 +26,18 @@ export const CHUONG = {
     "Nồi cơm chín trước khi cô tìm được câu hay hơn cho khoảng trống ấy. Nghi đậy tập giấy lại, lấy bát. Cô không bán thêm được gì hôm nay, nhưng cũng không lấy tên những người chưa nói để làm thành một đơn đã thành công."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch295.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi đẩy tờ ghi giá về giữa bàn để người khách nhìn lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch295-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
