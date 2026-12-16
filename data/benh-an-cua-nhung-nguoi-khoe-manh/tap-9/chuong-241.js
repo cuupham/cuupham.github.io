@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tâm hỏi chị còn muốn đi từ câu nào. Chị dùng đầu bút chì bên kia khoanh ngày thi hành, để ngày đến vẫn nhìn thấy sát cạnh. Trước khi rời bàn, chị đặt tờ đã được ký ở bên mình. Tâm đưa tay lấy bìa công trình và dừng lại, chờ chị hỏi đường tới nguồn tiếp theo."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch241.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người xem đặt bút trên tờ ghi, Tâm đứng cạnh bàn nhìn xuống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch241-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

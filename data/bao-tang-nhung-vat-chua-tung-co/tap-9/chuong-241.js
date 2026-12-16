@@ -30,3 +30,18 @@ export const CHUONG = {
     "Ông gật, không nhờ anh tập tay trong một buổi đã có công. Dư treo áo đi đường cạnh cửa, để tay mình rảnh dọn việc thường. Một chuyến xem mới đang thành hình từ người, giờ và khoản phải trả; nó chưa cho ai quyền đem chiếc giá trống tới sát ba vật đang giữ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch241.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn giữ điện thoại cạnh tai; Dư ngồi bên, chờ ông nói hết.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch241-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

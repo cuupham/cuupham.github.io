@@ -31,3 +31,18 @@ export const CHUONG = {
     "Vân thu sổ sâu hơn trong túi. Lời cha vừa nói không cần thành mũi tên mới. Cô đã hỏi được ông muốn giúp ai, đã nghe bà chưa nhờ, và đã để một con đường cũ còn nguyên là phần đời ông nhớ, dù cửa gian này không mở vào nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch241.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân ngồi xoay về phía cha, ông quay sang cô và giữ tay bên mép ghế.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch241-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};
