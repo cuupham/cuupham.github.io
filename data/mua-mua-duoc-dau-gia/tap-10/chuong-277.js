@@ -29,3 +29,18 @@ export const CHUONG = {
     "Sự trống trải chưa hết. Cô nhận ra mình vừa mất một lối dễ: có một khuôn mặt thân thuộc để đưa tới bàn và nói người có vườn đã hiện diện. Cha không điền vào ô ấy. Nhờ thế, khi đặt trang xuống, cô vẫn còn một người cha ngoài bản đề xuất, không phải một lá phiếu sẵn trong tay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch277.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi nhìn ô còn bỏ trống trong lúc nghe cha nói qua điện thoại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch277-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

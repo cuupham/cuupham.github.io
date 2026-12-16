@@ -29,3 +29,18 @@ export const CHUONG = {
     "Chiều, cậu nhắn đã vào lớp bằng đường kiểm giấy như cũ. Không có ảnh máy hiện tên, không có câu mọi việc đã yên. Miên lưu mốc liên quan lời khai của mình, bỏ ý định gửi một tin cảm ơn kể toàn bộ chuyện nhà cho người vừa nhận hỏi; câu trả lời hữu hạn đã đủ làm sáng mai bớt một khoảng không biết, và vẫn để quyền kể ở phía em."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch277.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người phụ trách chỉ mốc xem lại trên tờ kiểm để Túc tự đọc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch277-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

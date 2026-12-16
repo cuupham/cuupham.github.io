@@ -27,3 +27,18 @@ export const CHUONG = {
     "Uyên không biết anh sẽ ngồi đây, già hơn người trong bản ghi và dễ bị một tiếng thở làm lạc hướng hơn tiếng máy. Điều cô để lại chưa thể trả lời cô đã đi đâu. Nhưng nó đã đổi việc anh làm ngày mai: thay vì xin mọi người tin giọng mình nhận ra, anh sẽ để họ đọc cả câu có thể khiến họ từ chối đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch277.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha cúi gạch dưới một câu trên giấy; Tín ở cạnh nhìn theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch277-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

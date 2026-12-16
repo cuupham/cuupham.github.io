@@ -28,3 +28,18 @@ export const CHUONG = {
     "Thêu rửa tay, ngồi vào chỗ ăn. Đường gập ở lại nhà mẹ con chị, tờ hình bát còn trong đồ riêng của cô; sáng ấy, một bàn tay đã chịu buông đúng lúc."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch277.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào dừng tay khâu và chỉ lại chỗ cần giữ; Thêu đổi tay để mép vải không trượt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch277-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

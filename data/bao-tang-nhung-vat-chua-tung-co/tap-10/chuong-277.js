@@ -29,3 +29,18 @@ export const CHUONG = {
     "Sáng hôm sau, Tấn nói đêm không có thay đổi khiến cần bỏ lượt đã nhận. Dư hỏi thêm một lần về nước và điện thoại rồi đi. Cửa khép nhẹ sau lưng anh, bên trong có một người đã tự nhận nửa buổi của mình, bên ngoài có một công việc không thể làm bằng sự có mặt tưởng tượng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch277.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn nhìn sang hỏi Dư có muốn nhận buổi làm; chiếc điện thoại đã được đặt xuống giữa hai người.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch277-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
