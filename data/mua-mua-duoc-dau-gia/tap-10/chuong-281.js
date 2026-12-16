@@ -28,3 +28,18 @@ export const CHUONG = {
     "Trước khi về, cô trở lại cửa gian ngoài, trả chiếc ghế đã thử về vị trí người giữ yêu cầu. Chỗ ngồi biến mất khỏi lối đi; câu xin chia giờ ở lại trên tờ giấy, chưa thể ngồi thay cho một người."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch281.webp",
+  "width": 1281,
+  "height": 720,
+  "alt": "Hà Nghi đẩy bàn sát tường theo hướng người giữ nhà chỉ; cửa trong vẫn đóng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch281-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};

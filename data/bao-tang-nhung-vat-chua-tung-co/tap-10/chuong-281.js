@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tới trưa, ông nhắc lại mình biết cạnh mặt đỡ và một đoạn chuyển ở thân. Anh kể điều mắt mình thấy, hai phần không trùm lên nhau. Bát nằm yên trên giá đồ thường; điều mới trong xưởng không phải một năng lực được gọi tên, mà là một câu hỏi có thể hỏi trước khi đặt tay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch281.webp",
+  "width": 1281,
+  "height": 720,
+  "alt": "Tấn lần đầu ngón tay lên gần vành bát trong khi Dư đứng bên quan sát.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch281-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

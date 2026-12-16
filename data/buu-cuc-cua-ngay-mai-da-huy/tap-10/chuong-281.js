@@ -18,3 +18,18 @@ export const CHUONG = {
     "Chị gật. Tần chưa đưa tay. Anh đặt cho hai bàn chân đứng được trong đúng khoảng mình đã báo, để khi nhận sức từ cánh lồng không phải tìm một bước mới với bàn tay đã bận. Lần này người đang đợi anh ở phía cuối đoạn đi có thật và đang nhìn đúng chỗ anh sắp chạm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch281.webp",
+  "width": 1281,
+  "height": 720,
+  "alt": "Tần đứng vững bên lồng, chưa đưa tay ra; người vợ vẫn giữ mép lồng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch281-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

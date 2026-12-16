@@ -29,3 +29,18 @@ export const CHUONG = {
     "Khách đi, Túc kéo ghế về bàn học, hỏi chị có cần chỗ ngồi nghỉ không. Cô chọn mép giường. Vệt nước ngoài cửa đã khô, còn chiếc kẹp nằm trong đĩa nhỏ cậu mang ra; buổi kiểm đã diễn ra, và một khoảng chưa biết vẫn được để yên trong nhà họ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch281.webp",
+  "width": 1281,
+  "height": 720,
+  "alt": "Túc chỉ vết chân giường cũ cạnh mảng nền vá, Miên và người kiểm nhìn theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch281-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

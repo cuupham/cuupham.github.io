@@ -26,3 +26,18 @@ export const CHUONG = {
     "Lúc có tiếng gọi, anh nhấc ca, bóc mẩu ướt bỏ vào chỗ rác. Đôi găng nằm ngay ngoài cửa. Anh xỏ tay vào, biết ngày kia mình có thể rời từ đầu buổi mà công việc đã có người thật đứng vào, còn chặng về vẫn là phần anh tự lo."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch281.webp",
+  "width": 1281,
+  "height": 720,
+  "alt": "Người thợ đặt hai mẩu ghi giờ sát nhau trên đầu gối trong lúc nghe điện thoại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch281-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};
