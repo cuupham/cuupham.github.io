@@ -28,3 +28,18 @@ export const CHUONG = {
     "Nghi cầm bản công đầy đủ về bàn nhận. Trên trang lịch, cả hai ô đều bị bỏ, không ô nào chuyển thành món nợ người dân phải tới nghe vào một ngày khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch287.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi và An Kha cùng ký bản kết quả sau khi quyết định không mở hai lượt đọc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch287-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};
