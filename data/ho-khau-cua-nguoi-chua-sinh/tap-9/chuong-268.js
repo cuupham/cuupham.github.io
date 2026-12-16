@@ -31,3 +31,18 @@ export const CHUONG = {
     "Cô đặt tay vào túi áo, đi theo đường mình vừa đối trên thẻ chỉ chỗ rẽ. Một tờ phiếu đã ngừng đi sai; ngón tay vẫn tê, và đường về vẫn cần được nhìn kỹ như mọi ngày."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch268.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên đứng cạnh khi hai người đối xấp phiếu với sổ giao.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch268-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};
