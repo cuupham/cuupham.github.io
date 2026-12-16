@@ -26,3 +26,18 @@ export const CHUONG = {
     "Lần đầu trong mấy hôm, Túc rời chợ khi trời còn sáng. Bảng ít chữ hơn nhưng đủ chỗ cho một người không góp tiền tự tìm tới bàn nhận. Những giờ trống vẫn nhìn thấy từ ngoài đường; cậu để chúng ở đó, đem phần thời gian mình chưa hứa về nhà."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch245.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc sửa tờ thông báo, người cùng nhóm giữ bảng khỏi gió.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch245-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
