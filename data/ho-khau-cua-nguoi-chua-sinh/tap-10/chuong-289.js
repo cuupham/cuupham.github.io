@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cậu lấy cuốn sách khỏi thùng, chừa chỗ để cô đặt bát. Miên ngồi xuống, thấy mình buồn vì vẫn còn nhiều thứ chưa được chữa. Cô có thể nói buồn mà không rút lại niềm nhẹ nhõm: hôm nay một câu đúng đã đi qua được một cửa, và em không cần đứng dưới tên chị em ruột để giữ câu ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch289.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc giữ bản của mình, còn Miên chép hai mục cần ghi ra tờ riêng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch289-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};
