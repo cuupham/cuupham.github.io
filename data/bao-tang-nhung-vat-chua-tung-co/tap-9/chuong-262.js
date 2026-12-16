@@ -28,3 +28,18 @@ export const CHUONG = {
     "Anh đi rửa cốc, không chạm chiếc bát đang trên kệ để thử riêng lúc thầy quay lưng. Ngày sáu kết bằng một lượt có vật phải dừng và một lượt tay không đã đổi. Dư giữ cả hai trong sổ, để tiến bộ nhỏ không phải trả bằng việc xóa lần buông sớm vừa xảy ra."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch262.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn giữ chiếc bát trên mặt đỡ thấp; Dư dừng tay bên mép bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch262-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
