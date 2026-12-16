@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cuối chiều, ánh sáng còn đủ để đọc trọn trang. Dư thử đứng ở vị trí người ngồi hỏi việc rồi trả nó về ngăn. Hai tên không lấn lên nhau, nhưng vẫn cùng nằm trong một xưởng. Anh kéo ghế vào, chấp nhận đã trả tiền để lời nói rõ hơn mà chưa nhận lại một lời tin nào từ người chưa đến."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch259.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư xem bản in thử vừa nhận, Nam đứng cạnh máy in nhìn sang.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch259-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

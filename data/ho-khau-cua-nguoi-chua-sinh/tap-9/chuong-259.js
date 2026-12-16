@@ -30,3 +30,18 @@ export const CHUONG = {
     "Người đó chọn giữ mẫu, chưa chọn lần tới. Túc dọn phần mình, trả nguyên chỗ cho chủ rồi về với cuốn sổ nhỏ. Hai khoản tiền đã thực nhận theo phần thống nhất, lượt đầu và thời gian mất vẫn còn đó. Cậu có thể chịu một trang chưa kín mà vẫn đóng cửa đúng giờ, để người đã nhận giúp được về nhà."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch259.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc đẩy đồng tiền về phía người khách; tờ mẫu vẫn nằm trên bàn đọc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch259-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

@@ -25,3 +25,18 @@ export const CHUONG = {
     "Ăn xong, ông không ra đào tìm một dấu sống để bù công sửa. Chỗ gieo nhỏ ở ngoài, gói chính ở trong, chiếc bát nằm giữa công chăm và điều còn chưa biết. Lâm để mỗi thứ ở đúng chỗ, rồi ngồi hết quãng nghỉ của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch259.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm đưa chiếc bát sạch xuống dưới chỗ nước rỉ, không xê dịch vật chứa gieo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch259-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

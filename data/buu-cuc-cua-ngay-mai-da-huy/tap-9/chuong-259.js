@@ -28,3 +28,18 @@ export const CHUONG = {
     "Từ chỗ ông, hẳn cái hộp chỉ cách một quãng với. Vân nhìn quãng ấy và thấy trong đó có sức ông phải dùng vào cái ghế để ngồi yên. Hôm nay hai người vừa giữ được chiếc hộp khỏi rơi bằng cách để quãng với ấy nguyên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch259.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cha Vân thử đưa hai tay ra; Vân vẫn giữ nguyên chiếc hộp trên đùi mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch259-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

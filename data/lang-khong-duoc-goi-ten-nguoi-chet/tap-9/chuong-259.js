@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tới tối, mốc sáng ba mươi nằm ở chỗ việc nhà. Túi nghề có thêm một tờ nháp mặt sau và ít giấy sạch hơn, không phải số giấy mới được ai mua bù. Thêu đặt nó xuống cạnh chỗ ngồi của mình, đủ gần để ngày mai còn phải nhớ đã mất gì trước lúc nhận việc."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch259.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu lật tờ nháp để dùng mặt trắng; Bến ngồi nhìn từ phía bên kia bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch259-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};
