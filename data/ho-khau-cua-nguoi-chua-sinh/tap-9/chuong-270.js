@@ -31,3 +31,18 @@ export const CHUONG = {
     "Túc cất sổ vào chỗ mình lấy được, rồi mở sách. Ngoài cửa không có người chờ ký, trong nhà còn món nợ và lời khai phải đối. Miên gài cửa theo tiếng cậu nhờ giữ yên một lúc: lần tới họ sẽ hỏi bằng phần của mình, không mang cả mạng chứng nhân tới đứng giữa hai chị em."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch270.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc gỡ tờ lịch cũ, Miên đứng nhìn từ cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch270-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

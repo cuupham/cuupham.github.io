@@ -26,3 +26,18 @@ export const CHUONG = {
     "Dư mở cửa cho Tấn đi qua rồi mang túi ra sau. Anh để chiếc ghế ở lại trong xưởng khép, không kéo một công việc tưởng tượng vào đó cho ấm lòng. Ngày đã hết với phần làm được và phần còn phải chịu cùng hiện diện; lần này, không ai cần nhường khỏi bức tranh để khoảng lối trông vừa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch270.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư lau phần bàn mình vừa ngồi, chiếc ghế khách để trống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch270-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

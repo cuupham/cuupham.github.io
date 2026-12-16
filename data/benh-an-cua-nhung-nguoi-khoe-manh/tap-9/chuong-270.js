@@ -24,3 +24,18 @@ export const CHUONG = {
     "Đến cuối buổi có người ngồi xuống và mở tờ của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch270.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tâm hạ ghế xuống, Hảo đứng cạnh bàn đọc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch270-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

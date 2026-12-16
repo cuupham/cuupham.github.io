@@ -25,3 +25,18 @@ export const CHUONG = {
     "Nơi giữ hồ sơ gói tín hiệu cũ đã tìm thấy mục bàn giao liên quan yêu cầu của đoàn, cần đối quyền nhận và phạm vi sao lục. Chưa có nội dung, chưa có giọng nói mới. Kha đặt thông báo vào tập khác, không cạnh dòng nợ vừa khép. Hôm nay bốn chiếc đã sang tay và có người nhận; ngày mai, anh có thể hỏi về thứ Uyên để lại mà không nhờ một món nợ chưa trả mở đường cho mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch270.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người nhận kiểm bốn đệm thép trên bàn, Kha đứng cạnh kiện đã mở.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch270-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
