@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cửa khép sau lưng con trước tối. Trên bàn, hai chỗ ngồi đã sạch; ngoài kia vật chứa vẫn chưa nhận hạt. Lâm không ra gieo bù. Ông ngồi lại một lát ở nơi mình vừa được nghe, không cần có cây mới để giữ lại bữa cơm ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch254.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm lấy bát, Hà Nghi lấy phần thức ăn đã mang ra bày bữa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch254-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

@@ -25,3 +25,18 @@ export const CHUONG = {
     "Lúc rời cửa, chị đặt chiếc ghế về chỗ sát tường để người sau còn có lối qua. Chị nhận quầy nhìn từ bàn ra, nhận thấy người ngồi vẫn thấy được tờ lớn. Chị để chiếc ghế ở đó khi sang giờ nhận tiếp. Chị không kê ghế lại giữa lối chỉ vì khoảng trống trông thuận mắt hơn; người sau còn phải đi qua với giấy trên tay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch254.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chị trực quầy đặt bản sửa cạnh phong bì của người đến hỏi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch254-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
