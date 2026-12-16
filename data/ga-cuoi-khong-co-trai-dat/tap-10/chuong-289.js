@@ -26,3 +26,18 @@ export const CHUONG = {
     "Anh không nhắc chuyện Kha đã chịu dừng đúng giờ như một thành tích cần thưởng. Kha thấy vậy cũng được. Trong buổi tối, anh nghe một người kể lại kết luận dấu nhận bằng đúng phạm vi đã sửa; câu nói đi xa thêm một bàn ăn mà không dài hơn sự thật, và lần này anh không phải chạy theo để kéo nó về."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch289.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tín đặt đồng hồ cạnh tập giấy; Kha đứng bên bàn nghe mốc phải dừng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch289-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

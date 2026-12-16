@@ -17,3 +17,18 @@ export const CHUONG = {
     "Ông hỏi cái hộp có nặng không. Cô đáp lúc để cân thì vừa sức. Cô không nói sẽ giữ mãi. Hai người im một lúc, mỗi người dùng cái chỗ nhỏ vừa tìm được."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch289.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân và cha ngồi yên bên nhau; chiếc hộp gỗ nằm cân trên đùi cô.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch289-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};

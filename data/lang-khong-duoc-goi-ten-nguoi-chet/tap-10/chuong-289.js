@@ -27,3 +27,18 @@ export const CHUONG = {
     "Bữa tối tới khi hai người đã thôi kể. Thêu nhận bát của mình, hỏi dì muốn phần canh riêng trước hay sau. Bến chọn trước. Một câu nói hiện tại đã được nghe đúng, còn đoạn Nhiêu bỏ dở chiều nay ở lại với người có quyền hôm khác hát tiếp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch289.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà Nhiêu gõ nhịp lên đầu gối, còn Thêu ngồi nhìn mẩu giấy trước mặt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch289-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

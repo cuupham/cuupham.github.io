@@ -24,3 +24,18 @@ export const CHUONG = {
     "Thu đứng dậy trước lúc họ thu hộp. Chị cùng ca tự kéo ghế trả lối đi. Khi Thu ra tới cửa, người xếp ca vẫn chờ nghe người giữ khoản đọc ngày đóng phần đề nghị; chị còn nghe rõ ở ngoài một đoạn. Sau đó tiếng cửa mở làm dứt câu, và chị cùng ca đọc nốt cho bàn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch289.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chị ở quầy đặt hai mẩu lời ở hai chỗ riêng, cạnh chiếc hộp người giữ khoản vừa mở.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch289-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
