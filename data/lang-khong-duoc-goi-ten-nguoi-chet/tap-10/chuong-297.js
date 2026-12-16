@@ -27,3 +27,18 @@ export const CHUONG = {
     "Sáng mười bảy đã có một ngày được nhận rõ. Thêu bước ra với tiền nhỏ còn nguyên và một bát vừa ăn, không có tuổi thơ trở về hay món nợ lịch sử vừa giảm. Cô được đi vì một người sống đã mời và đã nghe câu trả lời, không vì căn nhà đã có quyền giữ cô."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch297.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bến và Thêu ngồi ăn phần bữa sáng vừa dọn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch297-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

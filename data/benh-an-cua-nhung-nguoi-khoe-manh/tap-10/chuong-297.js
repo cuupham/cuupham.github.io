@@ -25,3 +25,18 @@ export const CHUONG = {
     "Trước khi đóng bản, người xem quay lại dòng ông khách vừa dừng. Chị cài một mẩu đánh dấu ở mép bản của mình. Buổi sau người tới đọc còn có thể đặt ngón tay vào đúng chỗ ấy, rồi tự lần xem mỗi chữ dựa được tới đâu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch297.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hảo nhấc phiếu giờ từ khay sau khi người khách đã rời bàn đọc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch297-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};
