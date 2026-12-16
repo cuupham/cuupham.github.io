@@ -27,3 +27,18 @@ export const CHUONG = {
     "Bà thử dựng tờ lên bằng cái đĩa, thấy hơi nước làm mép gập đổ xuống. Bà lấy cái kẹp vẫn ghim miệng túi trà, cài bản sửa vào mép tấm gỗ chắn gió. Chỗ dưới đáy cốc lại dành để đặt cốc."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch251.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà bán nước đưa điện thoại cho người khách đang ngồi, tay anh còn đè lên tờ giấy sát hai bó hàng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch251-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

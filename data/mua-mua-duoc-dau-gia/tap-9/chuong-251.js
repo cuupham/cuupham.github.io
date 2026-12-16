@@ -25,3 +25,18 @@ export const CHUONG = {
     "Chiếc ca đã úp bên thùng. Gói giấy còn trên kệ, cách mép xa hơn sáng nay; phần giờ dành cho quả thì ít đi. Ông khép bớt cửa, bước về bàn ăn, để việc vừa sửa có một kết thúc đủ nhỏ cho mình chịu được."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch251.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm gấp mép vải thừa ra ngoài kệ và buộc lại bằng sợi dây cũ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch251-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

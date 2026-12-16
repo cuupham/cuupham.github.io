@@ -29,3 +29,18 @@ export const CHUONG = {
     "Kha kéo bát lại. Phía bên kia vách, người giữ kho đã rời ca đúng giờ, không phải ở lại canh một nghi ngờ do anh gieo. Trên trang gửi, chỗ trắng còn đủ rộng để một câu trả lời thật tới sau. Anh thấy mình đang giữ được một thứ khác ngoài sáu khối thép: quyền của người nhận được biết đoàn chưa biết gì."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch251.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha cúi nhìn mép nhãn bị mất chữ trên khối thép còn nằm trong lớp bọc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch251-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

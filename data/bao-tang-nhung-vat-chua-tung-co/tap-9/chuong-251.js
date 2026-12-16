@@ -27,3 +27,18 @@ export const CHUONG = {
     "Hai thầy trò làm hết phần dọn. Đến trưa, chiếc ghế rút ra được mà không ai phải nâng khay nhường trước. Dư ngồi uống nước, để ô bàn chờ một việc có giờ thật, thay vì bắt nó làm bằng chứng rằng xưởng đã qua được ngày hôm qua."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch251.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đặt chiếc khay lên kệ, để trống lối bên chân ghế.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch251-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
