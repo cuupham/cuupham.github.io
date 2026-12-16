@@ -20,3 +20,18 @@ export const CHUONG = {
     "Màu sẫm lên thêm một hàng chỉ. Vân thôi canh xem còn cứu kịp chiếc giày như cũ hay không. Cô đổi tay cho cái hộp nằm cân hơn trên đùi, rồi bảo cha cứ nói nếu cần giữ thêm chỗ cho gối. Ông nói lúc này chỗ đang có là đủ. Cô đợi ông nói hết mới dời mắt khỏi mũi giày."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch276.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân chỉ phần nền có nước, còn cha cô cúi nhìn chiếc giày gần ghế.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch276-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
