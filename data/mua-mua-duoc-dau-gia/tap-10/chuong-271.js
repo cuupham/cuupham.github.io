@@ -27,3 +27,18 @@ export const CHUONG = {
     "Khi đóng trang, Nghi bỏ tên mình khỏi dòng đại diện còn sót trong bản nháp của riêng cô. Chỗ ấy trống hẳn, không có ai khác được điền hộ. Cô đã nhận một việc mới, nhưng việc mới không trả lại chiếc ghế cũ; lần này cô biết rõ mình đang ngồi ở đâu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch271.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi cúi đọc đề cương, một tay giữ trang giấy khi gạch dưới dòng cần hỏi lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch271-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};
