@@ -24,3 +24,18 @@ export const CHUONG = {
     "Cô đánh dấu bản mới chưa phát, cất tờ gấp lỗi cạnh nó để đối khi sửa. Hôm nay không có thêm người đồng ý, không có nguồn công nào tự mở. Chỉ một nếp gấp đã bị bỏ, và một câu không còn phải nhờ người cầm giấy đoán phần bị che của nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch276.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi mở nếp gấp và chặn mép tờ mẫu để đọc lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch276-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
