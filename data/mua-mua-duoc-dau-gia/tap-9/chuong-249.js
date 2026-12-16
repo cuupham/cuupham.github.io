@@ -27,3 +27,18 @@ export const CHUONG = {
     "Lâm kết cuộc gọi, làm bữa ăn của mình. Rổ đã sạch vẫn trống ở phần quả phải bỏ; chỗ hạt còn được giữ. Ông ngồi ăn giữa hai điều ấy, không bắt điều còn lại phải lớn lên ngay để bù cho điều đã mất."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch249.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm nhặt quả mềm hỏng khỏi rổ, đặt riêng vào vật chứa cạnh bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch249-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

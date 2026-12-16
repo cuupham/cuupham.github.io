@@ -24,3 +24,18 @@ export const CHUONG = {
     "Chị nhận quầy thử gấp tờ nhỏ bỏ vào túi, thấy phần liên hệ bị khuất dưới nếp. Chị gấp lại với số và giờ quay ra ngoài. Tờ lớn được đặt vào tấm bìa, chờ đem ra đúng chỗ sáng hôm sau có người đứng đọc."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch249.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tâm đẩy bản đối chiếu sang phía người xem, chị cầm bút ký trên tờ của mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch249-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};
