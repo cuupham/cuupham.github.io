@@ -27,3 +27,18 @@ export const CHUONG = {
     "Khi người giữ lấy mẩu giấy che khỏi sơ đồ, cửa trong hiện lại nguyên vẹn. Nghi gấp bản giao quyền theo đường khác, để phần hai khoảng giờ nằm ngoài cùng. Đây là phần đầu tiên cô phải thực sự chia, và ngày mai nó có thể không còn thuộc ý muốn của cả hai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch285.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người giữ nhà che phần phòng trong trên sơ đồ; Hà Nghi và An Kha nhìn theo mép giấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch285-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
