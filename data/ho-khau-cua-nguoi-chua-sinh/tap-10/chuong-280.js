@@ -27,3 +27,18 @@ export const CHUONG = {
     "Gió lùa làm cửa khẽ động, Túc đứng dậy gài chốt rồi trở lại với sách. Miên đọc ngày hẹn lần cuối bằng mắt, đặt thẻ đường cạnh túi cho buổi sáng. Họ chưa được một cuốn sổ mới gọi đúng gia đình; trước mắt, họ đã chọn được cách mời người tới hỏi về căn nhà mà không phải nói dối thêm để mở cửa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch280.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc tự lấy bát của mình, còn Miên đặt lại chiếc bát nhỏ cạnh nồi canh rau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch280-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

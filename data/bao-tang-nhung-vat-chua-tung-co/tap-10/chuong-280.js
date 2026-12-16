@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tấn ngồi thêm tới khi tiếng ngoài đường lắng rồi về chỗ nghỉ. Dư để mặt bàn trống, cất cả khăn sạch vào ngăn. Họ đã có một giới hạn mới từ nguồn có thể chịu trách nhiệm, chưa có một thành tích, và chưa cần lấy ngày mai làm điều trị cho sự sốt ruột tối nay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch280.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn đặt tay lên mép bàn, nhìn về chiếc bát đất còn nằm trên mặt đỡ giữa bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch280-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};
