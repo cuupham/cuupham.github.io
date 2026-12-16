@@ -25,3 +25,18 @@ export const CHUONG = {
     "Bên kia, tờ giấy của bà An vẫn gấp. Việc lấy kính vẫn ở nhà cùng cái kính, chưa thành một việc ai đang làm. Cha đã nghe bà tự nói điều ấy, và lần này chính ông quyết định có thể thôi gọi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch254.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cha Vân đưa tay gọi bà An ở ghế bên; bà quay sang, còn Vân giữ hộp trên đùi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch254-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

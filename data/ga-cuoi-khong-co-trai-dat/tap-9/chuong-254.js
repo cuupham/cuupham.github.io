@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ngoài chỗ ăn, bàn từng rung vẫn được để ngừng dùng trong lúc người bảo dưỡng xét. Kha đi ngang, thấy người cùng ca ngồi ở chỗ khác với bát còn nóng. Không có món nợ nào khép hôm nay, nhưng anh đã không lấy bữa hay lịch nghỉ làm mẫu cắt đầu tiên. Ba ngày ở vừa được trả nằm yên trên bảng, đủ thật để mọi người đi ngủ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch254.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An đặt kim xuống cạnh chiếc túi đang vá; Lụa đứng bên, chuẩn bị ra chỗ ngồi chung.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch254-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

@@ -27,3 +27,18 @@ export const CHUONG = {
     "Chiều xuống, chiếc máy nằm cạnh sổ khép. Dư đi hết lối với một chiếc khay rỗng, đặt nó vào kệ rồi mới nhìn màn hình. Không có lời mới. Anh quay về kéo cửa, để ngày của xưởng kết bằng động tác đã làm xong, thay vì chờ một người khác cho phép mình nghỉ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch254.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư giữ lối cạnh cửa, liếc về chiếc điện thoại trên kệ khi Tấn bưng khay đồ qua bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch254-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

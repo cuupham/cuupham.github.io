@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ở cuối trang khoản cũ, Túc viết đã nhận đủ phần tiền thỏa thuận, để dòng mất thời gian nguyên đó. Hai câu cùng tồn tại được mà không phủ nhận nhau. Cậu đọc nốt đoạn sách bỏ dở, còn nồi rau nguội được đậy lại cho bữa sau, chẳng phải bằng chứng cho ai về việc nhà này đã sửa xong."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch254.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc vừa lau tay bên nồi rau, Miên gỡ sợi chỉ vướng ở cổ tay áo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch254-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

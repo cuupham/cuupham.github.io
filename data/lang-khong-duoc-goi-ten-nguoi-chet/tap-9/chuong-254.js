@@ -24,3 +24,18 @@ export const CHUONG = {
     "Về nhà trước bữa trưa, Thêu nói mình đã thấy Đào giao xong áo, nhận tiền phần hiện tại. Cô không mang câu cho hỏi của chị về làm chứng rằng dì phải nghe cô theo cách nào. Bến nhích bát ra cho cháu đặt rau, và cô đặt xuống đúng khoảng bàn vừa được chừa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch254.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khách giơ hai tay thử áo, Đào đứng cạnh chỉ phần vải mỏng ngoài đường may.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch254-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
