@@ -28,3 +28,18 @@ export const CHUONG = {
     "Đêm ấy họ không có người mới cho phòng ngoài và cũng không có lượt xưởng ở kho. Điều vừa xong nhỏ hơn một phương án giữ dài hạn: đúng giờ cuối đã hết, một việc dự định phải thôi. Dư tắt đèn, để cái giá của lựa chọn ấy hiện ra bằng phần không được dùng, không bằng một người ngồi thay vô hạn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch255.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đưa Tấn xem tin nhắn trên điện thoại, hai người vẫn ở xưởng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch255-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
