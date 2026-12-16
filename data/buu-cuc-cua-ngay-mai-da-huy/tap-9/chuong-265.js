@@ -21,3 +21,18 @@ export const CHUONG = {
     "Câu trả lời làm cô bật cười. Cô đã hỏi như thể tới lúc chân chịu được thì hẳn sẽ có một việc để chạy tới, còn ngồi ở đây là việc dở bắt buộc. Cô đưa tay trở về đùi, giữ bàn chân yên. Chiếc gần nằm ngoài chân cô trong phần nền cô thấy; chiếc xa còn nguyên chỗ cũ. Cha tiếp tục giữ hộp. Hai người không phải đứng lên để chứng tỏ lần thử vừa rồi đã có ích."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch265.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân cầm chiếc giày vừa lấy; cha nhìn sang, chiếc hộp vẫn ở trên đùi ông.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch265-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
