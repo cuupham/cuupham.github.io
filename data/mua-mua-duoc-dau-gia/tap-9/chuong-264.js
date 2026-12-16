@@ -27,3 +27,18 @@ export const CHUONG = {
     "Lâm đi trước tới đầu lối, dừng ở chỗ bàn chân mình vẫn dùng buổi sáng. Nét xanh còn đó trong lần cả hai nhìn. Ông chỉ bằng tay từ xa, để nó đứng bằng phần thân nhỏ của nó; hôm nay ông có điều thật để cho con thấy và một bữa không cần đợi điều thật ấy lớn thêm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch264.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm cúi sát nhìn mầm xanh cong vừa nhô lên, tay không chạm đất.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch264-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

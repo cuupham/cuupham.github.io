@@ -22,3 +22,18 @@ export const CHUONG = {
     "Cha thôi nhìn hộp và ngước lên. Ông không hỏi cô có thấy mình giữ vững không. Ông hỏi chân con để như vậy còn đau không. Vân nói vẫn rát, và bây giờ cô có thể tự tính xem có với được giày khi ngồi. Cô chưa cúi. Hai người cùng ở yên thêm một lát, cái hộp trên đùi cha và nền cũ vẫn để trống."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch264.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân đỡ đáy hộp bằng hai tay khi cha bắt đầu khum ngón quanh mép hộp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch264-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};
