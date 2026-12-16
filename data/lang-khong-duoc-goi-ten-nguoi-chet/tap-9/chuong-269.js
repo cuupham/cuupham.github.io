@@ -29,3 +29,18 @@ export const CHUONG = {
     "Tối chưa xuống hẳn. Bàn tay được buông ra còn trống, không cầm giấy của khách hay tay áo cháu để giữ lại. Hai người có thể bắt đầu bữa ăn với một ham muốn đã không được làm theo, và một phần lỗi cô không phải giấu để tiếp tục đau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch269.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bến đặt việc đang làm xuống và quay sang nghe Thêu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch269-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

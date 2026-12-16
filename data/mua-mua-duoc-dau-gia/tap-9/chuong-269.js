@@ -28,3 +28,18 @@ export const CHUONG = {
     "Đến quãng nghỉ, ông nằm xuống. Cửa giữ như phần mình đã xem, gói khô còn trong nhà, việc chiều chưa bắt đầu. Lâm không biết giấc ngủ sẽ làm mình nhẹ được bao nhiêu; ông chỉ để thân người đang mệt có một chỗ nằm, còn hai lá ở ngoài sân tiếp tục phần chưa thể hứa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch269.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm cúi nhìn mầm hai lá, chiếc ca nhỏ đặt cạnh chỗ gieo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch269-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
