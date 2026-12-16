@@ -27,3 +27,18 @@ export const CHUONG = {
     "Khi hết khoảng chủ nhà cho dùng hiên, họ xếp bàn. Chưa có quỹ chung, chưa có mức góp; có một lượt nhỏ được hai người nhận và một phần tiền xe còn chờ đối. Túc mang vé bản chụp có phép, không mang danh sách gia đình. Về tới cửa, cậu lấy cuốn vở mới ra viết việc mình nhận, rồi khép lại trước trang trắng dành cho những chuyện khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch241.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc giữ mấy đồng lẻ ở mép bàn, người cùng nhóm đẩy tờ nháp về phía cậu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch241-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

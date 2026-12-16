@@ -28,3 +28,18 @@ export const CHUONG = {
     "Con ngõ vẫn dẫn ra chợ. Cô chưa biết dì sẽ chọn gì chiều nay, nhưng đã biết mình được hỏi lại khi về. Lần đầu buổi sáng ấy, điều chưa biết không bắt cô phải đứng trong nhà canh một cuộc nói chuyện."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch241.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu giữ hai góc khăn cạnh dây phơi, mắt nhìn xuống nếp vải.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch241-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
