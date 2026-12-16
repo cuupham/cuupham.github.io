@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cất khăn xong, Thêu trở lại bàn đã trống giấy. Cô ngồi thêm bên dì, không đọc những dòng riêng thành một lời chung. Đêm ấy chưa ai được trả điều đã mất; chỉ có một chỗ ở cạnh nhau không buộc phải đổi bằng việc thôi hỏi hay thôi giận."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch250.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu cầm bút và tờ ghi riêng, ngẩng lên đọc cho dì Bến nghe bên ngọn đèn dầu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch250-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};
