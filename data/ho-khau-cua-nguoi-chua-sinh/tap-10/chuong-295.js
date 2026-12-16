@@ -30,3 +30,18 @@ export const CHUONG = {
     "Miên làm theo. Một câu mơ hồ đã được sửa trước khi trở thành lời xin quá rộng; hồ sơ vẫn chưa có kết quả. Tối ấy nhà không bớt thật vì giấy chưa gọi được tên nó, còn mong muốn được ở cùng cũng không cho cô quyền ghi trước lựa chọn của em."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch295.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên vuốt phẳng góc giấy; Túc giữ bìa giúp cô trong lúc đổi tay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch295-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tờ sạch nằm yên qua khoảng nghỉ trưa mười sáu. Thêu thấy muốn mở ra, rồi để tay trên đầu gối. Chưa viết là một lựa chọn còn đổi được; sau nét đầu, cô sẽ phải sống với một tờ đã dùng. Hôm nay cô đã trả tiền để có quyền chọn đó, chưa mua được một câu nói đúng về cả đời mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch295.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu đặt tờ giấy mới lên bàn khô cho dì Bến xem trước khi cất.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch295-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

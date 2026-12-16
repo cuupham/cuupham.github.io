@@ -21,3 +21,18 @@ export const CHUONG = {
     "Lúc cất bút, Vân thấy hộp xê nhẹ. Cha đã nghe tiếng nắp cọ; ông chờ cô đưa tay vào dưới đáy rồi mới hỏi có yên chưa. Cô đáp yên. Phần vừa mất trên giấy không bắt cha đứng, không đem bà may ra khỏi ghế. Phần còn cần hỏi thuộc về một người đang ngồi nghỉ. Cô đặt lại tay lên hộp và gọi anh bằng tên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch295.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân mở sơ đồ trên nắp hộp; cha cúi nhẹ để nhìn chỗ cô đang chỉ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch295-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
