@@ -18,3 +18,18 @@ export const CHUONG = {
     "Cô đặt bàn chân theo thế ít cọ hơn, thở hết một hơi. Phía trong, nước còn ở chỗ cũ đã từng đặt hộp. Phía ngoài, chuyện có người đi vẫn chưa có ai tới nhận. Từ chỗ ngồi này cô nghe được cha tự nhả sức khỏi vai, rất khẽ. Một lúc sau, cô tự làm như vậy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch290.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà An quay sang hỏi Vân; Vân ngồi nghe, hai tay vẫn đỡ hộp gỗ trên đùi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch290-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

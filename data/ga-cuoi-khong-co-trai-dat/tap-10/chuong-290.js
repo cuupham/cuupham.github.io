@@ -25,3 +25,18 @@ export const CHUONG = {
     "Trong đó vẫn có giọng người anh nhớ, ngoài kia vẫn có người cần bữa và giờ nghỉ của ngày hôm nay. Chín toa đứng trên nguồn cảng đã trả tới ngày một trăm năm mươi tư. Kha cất hộp cạnh tập có hai trang kẹp cùng, để mũi tên đứt trên tờ làm việc; anh chưa tìm đủ đường gói đã đi, nhưng đã thôi bắt mọi chỗ trống phải có một người đang gọi tên mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch290.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha ngồi một mình lau nốt mép hộp tai nghe bằng khăn mềm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch290-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};
