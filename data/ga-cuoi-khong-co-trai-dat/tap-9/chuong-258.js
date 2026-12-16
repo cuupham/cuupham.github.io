@@ -27,3 +27,18 @@ export const CHUONG = {
     "Kha gật. Anh đã được phép tiến thêm một bước, nhưng không được phần thưởng tất cả cùng nhẹ lòng. Phía kho, khối thép còn nằm nguyên trong lớp bọc; trước khi nó mất một lát, anh phải làm cho những giới hạn vừa đọc sống được cả khi không có người phản đối đứng cạnh nhắc."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch258.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người cùng ca đẩy bản hình mẫu ra giữa bàn, Kha ngồi đối diện nghe anh hỏi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch258-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
