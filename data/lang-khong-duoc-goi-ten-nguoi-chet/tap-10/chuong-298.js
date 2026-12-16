@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cô rửa tay ngồi ăn, không mở nháp ra thêm tên người vừa từ chối. Một dòng chữ ngoài cơ thể có thể giữ việc của người muốn ghi; nó chưa phải cách chăm sóc dùng được cho mọi người. Buổi sáng này cho cô biết một nơi phải dừng, và cô đã về mà không để lại sau mình một tờ người khác phải giữ hộ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch298.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào tiếp tục việc đang làm; Thêu ngồi cạnh sau khi đặt túi xuống chỗ được chỉ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch298-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};

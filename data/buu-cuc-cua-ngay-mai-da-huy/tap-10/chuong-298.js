@@ -17,3 +17,18 @@ export const CHUONG = {
     "Có thêm một tiếng nước nhỏ. Bà may không vội thu dép. Người phụ trách nhìn phần nền sát chân mình, cha nhìn chân ông. Vân để mắt ở chỗ bàn tay cha đang mở dần. Khi ông nhấc được một ngón khỏi mép ghế, ông nói cho cô biết đã tìm được chỗ dừng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch298.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cha nhìn chiếc hộp trên đùi Vân và hỏi nó còn ngay ngắn không.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch298-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

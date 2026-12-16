@@ -29,3 +29,18 @@ export const CHUONG = {
     "Trưa, Tấn hỏi bát đã ở đâu. Dư đáp giá cũ, sạch và rỗng như trước buổi. Ông nói tốt rồi ăn tiếp. Bài học hôm nay dừng ở chỗ bàn tay mất dấu, được nói ra đúng lúc và không bị biến thành một vật rơi cần người khác cứu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch298.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn đã rút tay về đùi; Dư ngồi bên, để chiếc bát nguyên trên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch298-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};

@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ra khỏi quầy, cô vẫn còn tiền cho phần sống tiếp theo đã tách. Cái còn lại hữu hình đến mức không thể gọi thành hy sinh: một bữa đã ăn, một người đã về đúng giờ và một khoản chưa bị đem hứa cho căn phòng không còn thuộc tay cô."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch298.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi và Duyên ăn hai phần riêng, tạm ngừng câu chuyện về hồ sơ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch298-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};

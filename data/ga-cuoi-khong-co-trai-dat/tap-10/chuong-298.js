@@ -27,3 +27,18 @@ export const CHUONG = {
     "Lụa treo nó lên móc thấp đang dùng, không nhờ anh làm lại quai cho đẹp hơn. Quai giữ món đồ nhẹ vừa thử, không có thêm lời bảo đảm cho mọi tải. Anh rời phòng sau khoảng hẹn, mang bản nháp đã gấp về cùng mình; phía sau cánh cửa, chiếc kìm đã trả và một yêu cầu riêng vẫn chưa được gạch xong."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch298.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lụa treo chiếc túi vừa sửa lên móc thấp, Kha đứng cạnh nhìn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch298-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};
