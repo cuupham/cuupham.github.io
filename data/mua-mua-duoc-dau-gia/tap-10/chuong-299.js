@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cô kiểm phần đồ mang về và chào cha. Bữa ăn đã khép trong đúng khoảng hai người muốn gặp, không có điều kiện phải đạt một việc chung trước mới được ăn. Khi bước ra, Nghi nhận ra mình đã kể được chuyện chưa đủ mà không bắt cha phải làm cho nó đủ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch299.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm đặt bát xuống khi nghe Hà Nghi kể về việc đã khép.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch299-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
