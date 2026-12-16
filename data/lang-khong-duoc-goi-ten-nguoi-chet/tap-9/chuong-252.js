@@ -27,3 +27,18 @@ export const CHUONG = {
     "Chiều còn phải tính tiền ở tiếp. Buổi sáng đã khép bằng một tờ được giao đúng và một phần giờ đã mất; không ai trả thêm cho cô vì cô nhận lỗi. Lần này Thêu có thể kể với dì mình làm được việc, cùng cả chỗ đã phải làm lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch252.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu chép lại tờ sai trên bàn hàng chật, đặt bản cũ sang một bên để đối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch252-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

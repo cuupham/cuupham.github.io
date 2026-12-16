@@ -26,3 +26,18 @@ export const CHUONG = {
     "Người đứng thay đang xếp cuộn dây vào chỗ có bóng. Anh đem tới một cuộn nữa, đặt sát chân kệ, hỏi người kia có giữ được đầu dưới trong lượt mới. Khi xe đến, cả hai cùng ra, mỗi người nhận một đầu dây."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch252.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hai người đứng sân giữ và luồn dây dưới góc thùng khi xe đã lùi sát vạch.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch252-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
