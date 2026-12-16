@@ -30,3 +30,18 @@ export const CHUONG = {
     "Cậu quay lại bài học. Miên đặt bát vào chỗ mát, kiểm chốt cửa rồi ngồi ghi hai việc tiếp theo bằng tay còn tê. Căn nhà chưa có tên gia đình đúng trên sổ, nhưng buổi đọc tới đã được chọn bằng hai tiếng nói riêng; cô có thể bước về phía ngày khai sửa mà không giấu thêm một lời của em trong chữ ký mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch290.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc kể phần bài học chưa hiểu trong bữa tối; Miên quay sang lắng nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch290-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
