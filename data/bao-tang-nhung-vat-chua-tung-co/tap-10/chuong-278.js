@@ -28,3 +28,18 @@ export const CHUONG = {
     "Ấm nước nằm xa chỗ ngồi, bình nhỏ ở trong tầm tay. Chỉ từng ấy khác trước, nhưng lần sau người muốn uống sẽ không cần bắt đầu bằng một cuộc cân sức với vật đang đầy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch278.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư rót nước từ ấm lớn vào bình nhỏ, Tấn ngồi yên bên bàn xưởng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch278-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

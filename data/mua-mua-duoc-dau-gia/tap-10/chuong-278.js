@@ -25,3 +25,18 @@ export const CHUONG = {
     "Nghi nhìn trang giấy nằm giữa những thông báo thường ngày. Nó chưa mang lại quyền quản một trạm, chỉ buộc hai người soạn phải mất một điều họ muốn nếu không đáp được lời phản đối. Buổi đọc có giờ kết đã thành việc được nhận; kết quả của nó còn trống, và lần này không ai được điền sẵn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch278.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi và An Kha cùng cúi đối trang giấy cuối trước chỗ dán thông báo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch278-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

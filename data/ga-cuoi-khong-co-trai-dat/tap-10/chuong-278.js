@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cô hỏi anh có buồn không. Anh đáp có một chút, rồi nói người ấy vẫn hiểu điều cần hiểu. An gửi một câu về buổi lớp phải đọc lại; anh nhớ cuộc nói chuyện hai hôm trước mà không nhắc con đang giống mình. Trong khoang im, lần đầu phần khó nghe nhất của hồ sơ không phải tiếng Uyên, mà là lời người sống có thể nói không trước mặt anh."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch278.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha quay về cuối bàn khi người giữ kho cúi ghi ý kiến vào sổ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch278-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};
