@@ -27,3 +27,18 @@ export const CHUONG = {
     "Sau bữa, cô thử mép một lần nữa, không mặc áo còn ẩm rồi gọi đó là chịu khó. Đường vá vẫn ở chỗ cũ. Chiều nay cô chưa làm được vật mình muốn khô đúng giờ, nhưng đã để dì đi qua cửa không phải ngửa mặt nhìn áo hay hỏi cháu có còn đứng canh không."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch287.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu chuyển áo ướt sang chỗ phơi khác và đặt chậu bên dưới, ngoài lối đi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch287-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

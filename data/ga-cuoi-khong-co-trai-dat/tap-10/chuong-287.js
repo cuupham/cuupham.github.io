@@ -27,3 +27,18 @@ export const CHUONG = {
     "Chỉ có một câu xác nhận, không lời cảm ơn dài và không hỏi hồ sơ Uyên. Kha cất nó vào phần liên hệ dụng cụ riêng. Một người có thể nhờ anh giúp mà không đi cùng anh tới tận câu trả lời anh mong; sáng nay bà đã nói điều ấy đủ rõ, và chiều nay anh đã làm đúng một việc nhỏ theo lời bà."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch287.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lụa đã đặt bản xuống; Kha ngồi đợi bà chỉ đúng dòng cần hỏi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch287-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

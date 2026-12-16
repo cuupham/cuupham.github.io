@@ -24,3 +24,18 @@ export const CHUONG = {
     "Anh mở ngăn, đặt phần việc mình giữ sát bìa, rồi quay ra xem tờ đường dẫn trên bàn còn đủ cho người sau lấy không. Bản trên cùng nằm lệch, lộ dòng đầu nhận và giờ có thể gọi trước. Anh để nguyên độ lệch ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch287.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đọc vuốt mẩu giấy cho phẳng trong khi Hảo nhìn theo từ đầu bên kia bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch287-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
