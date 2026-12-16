@@ -29,7 +29,7 @@ export const CHUONG = {
 
 CHUONG.minhHoa = {
   "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch281.webp",
-  "width": 1281,
+  "width": 1280,
   "height": 720,
   "alt": "Tín xoay tờ chỉ dẫn về phía Kha, ngay gần chỗ ngón tay Kha đang chỉ.",
   "variants": [

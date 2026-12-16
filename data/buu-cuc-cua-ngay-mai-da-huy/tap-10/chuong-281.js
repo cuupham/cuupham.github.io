@@ -21,7 +21,7 @@ export const CHUONG = {
 
 CHUONG.minhHoa = {
   "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch281.webp",
-  "width": 1281,
+  "width": 1280,
   "height": 720,
   "alt": "Tần đứng vững bên lồng, chưa đưa tay ra; người vợ vẫn giữ mép lồng.",
   "variants": [

@@ -29,7 +29,7 @@ export const CHUONG = {
 
 CHUONG.minhHoa = {
   "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch281.webp",
-  "width": 1281,
+  "width": 1280,
   "height": 720,
   "alt": "Người thợ đặt hai mẩu ghi giờ sát nhau trên đầu gối trong lúc nghe điện thoại.",
   "variants": [

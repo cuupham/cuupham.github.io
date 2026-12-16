@@ -29,7 +29,7 @@ export const CHUONG = {
 
 CHUONG.minhHoa = {
   "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch281.webp",
-  "width": 1281,
+  "width": 1280,
   "height": 720,
   "alt": "Người khách che mặt còn lại của lá thư, để Thêu nhìn đúng phần được mở.",
   "variants": [
