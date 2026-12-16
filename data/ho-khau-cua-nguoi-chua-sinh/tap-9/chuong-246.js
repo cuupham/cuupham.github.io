@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tối đó bảng giờ nằm úp dưới cuốn sách. Tiếng thìa chạm bát đã dứt, tin chưa trả lời vẫn còn; nhưng cậu đọc hết một đoạn mà không nhấc điện thoại. Mạng vừa mất sức chứa thật, còn căn nhà không phải trả khoản thiếu bằng cách mở cửa suốt đêm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch246.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc gạch một dòng trên bản nháp, Miên ngồi nghe bên hai hộp cơm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch246-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

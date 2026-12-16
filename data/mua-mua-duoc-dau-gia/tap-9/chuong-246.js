@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tối đó, chiếc rổ để nghiêng cho khô cạnh bàn. Nó đã giao hết phần hàng được nhận, không cần đầy trở lại để chứng minh lần bán có ích. Lâm tắt đèn ở góc quả trước, để việc ngày mai bắt đầu từ một cuộc nhận việc còn có thể bị từ chối."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch246.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm nhấc quả bị trả ra khỏi rổ; người mua nhìn theo bên kia bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch246-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
