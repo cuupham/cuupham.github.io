@@ -29,3 +29,18 @@ export const CHUONG = {
     "Trở vào, anh thấy thầy dùng đầu ngón tay lần quai cốc trước khi nắm. Cử chỉ chậm, chưa phải một phương pháp nghề vừa học xong. Dư cất phần bữa thừa, không đặt tên cho nó; hôm nay, điều họ làm được là để một người khách ngồi ăn cùng mà không bắt chủ xưởng giả như mọi thứ vẫn ở chỗ cũ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch279.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nam đặt cốc xuống bàn ăn; Tấn đưa tay về phía cốc, còn Dư ở phía sau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch279-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};

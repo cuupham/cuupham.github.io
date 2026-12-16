@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tối đó, họ đã gửi một yêu cầu khác với lời khai quan hệ cũ, chưa nhận lại một quyền mới. Túc mở cửa cho gió vào, đứng thử chỗ khách có thể dừng rồi quay về bàn học; cánh cửa sẽ chỉ mở theo lịch thật và phần được chọn, chẳng cần một người chứng mới đứng giữ tên cậu suốt đêm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch279.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc và Miên ngồi cùng bàn, mỗi người viết trên một tờ nháp riêng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch279-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
