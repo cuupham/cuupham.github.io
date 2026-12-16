@@ -25,3 +25,18 @@ export const CHUONG = {
     "Bản ghi nhầm đã được đánh dấu hết dùng, không bị xé cho người viết khỏi ngượng. Kha chép câu hỏi quy cách vào phần chờ trả lời, kéo ghế cho người vừa tới ăn. Ba ngày vừa trả có chỗ trong đời sống thật của họ; anh quyết không tiêu trước chúng trong một chuyến đi chưa ai được quyền hứa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch248.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tín gạch một dòng trong bản lịch, Kha đứng bên nhìn xuống tờ giấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch248-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

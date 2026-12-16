@@ -28,3 +28,18 @@ export const CHUONG = {
     "Ông lại nhìn nắp. Lần này không hỏi. Cô không coi khoảnh khắc ấy thành tiến triển trí nhớ, chỉ ngồi tiếp đúng thỏa thuận. Chiếc hộp vẫn ở nơi lời đáp vừa chỉ, đủ cho một lần nhìn, chưa phải lời bảo đảm cho lần sau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch248.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân giữ hộp khép trên đùi, cha nhìn xuống nắp và không đưa tay lấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch248-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
