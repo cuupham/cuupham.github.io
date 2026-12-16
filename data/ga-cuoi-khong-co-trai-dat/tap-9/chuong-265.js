@@ -26,3 +26,18 @@ export const CHUONG = {
     "Kha gật, nhường chỗ đặt bát. Anh không cần câu nói ấy kết bằng nhưng tôi tin anh. Đoàn đã chọn mất một phần dự phòng, và người không thích vẫn phải được sống cùng quyết định mà không bị đòi yêu nó. Khi họ đứng dậy, bản cấp đã có người giữ, tiền chuẩn bị đã ra khỏi quỹ; ngày mai thép thật mới bắt đầu trả lời bốn vòng giấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch265.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha cúi đọc bản quyết định đặt giữa bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch265-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
