@@ -18,3 +18,18 @@ export const CHUONG = {
     "Vân cúi xuống. Đường nước quanh chiếc giày xa vẫn chạm đế, mũi đã sẫm. Chiếc gần chưa cần nhấc. Cô đã có thể tự nhủ một ngày khác sẽ trả lại cho cô đôi giày còn đi được và một gian trống. Nhưng chính bàn chân cha vừa nhích mới là điều đã xảy ra. Ông thở đỡ nén hơn, bàn tay còn sẵn ở ghế mà khỏi đụng đến cái hộp. Cô ngồi yên lâu hơn một chút để ông dùng được khoảng ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch280.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cha Vân tự nhích một chân ra trước, tay còn tựa ghế; Vân giữ chiếc hộp trên đùi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch280-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

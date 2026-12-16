@@ -24,3 +24,18 @@ export const CHUONG = {
     "Người ở quầy nghe xong, dùng đầu bút dừng ở mốc cuối. Chị muốn câu ấy được đọc ngay lúc báo giờ. Người nào đã rời chỗ làm mới nghe thì còn ít đường để chọn. Chị kẹp tờ ở phần tay với tới trước khi cầm máy gọi đi ngay, để câu về tiền được đọc cùng lúc với giờ, không đến sau khi người nghe đã phải quyết định."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch280.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người giữ khoản đặt tờ vừa ký vào hộp còn rỗng; người duyệt ngồi bên cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch280-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};

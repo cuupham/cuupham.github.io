@@ -29,3 +29,18 @@ export const CHUONG = {
     "Đêm mồng sáu khép lại khi hai người đã thôi đọc. Thêu không có một tuổi thơ vừa trở về để kể dì nghe, nhưng có thể đặt bát gần người đang ngồi, hỏi bà muốn nước nữa không. Hình cô giữ ở chỗ khô không uống thay người, cũng không yêu cầu người phải trở lại đúng như nét vẽ; ngoài tờ giấy, dì nhận bát bằng bàn tay còn tự chọn được điều mình muốn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch280.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu đưa bát nước về phía dì Bến; dì đưa tay nhận trong ánh đèn đêm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch280-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 23
+};
