@@ -24,3 +24,18 @@ export const CHUONG = {
     "Anh nhường khoảng trước tờ lớn để người ấy tự nhìn. Tờ của anh đã gọn trong tay, hai câu nằm cách nhau đủ để anh lật đến câu người kia thực sự hỏi. Anh giữ tờ giấy sát người, như sợ hai câu vừa tách ra lại bị đọc gộp thành một lời."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch269.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hảo dựng bản giấy khỏi mặt bàn ẩm, người xem đặt bản bên kia.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch269-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

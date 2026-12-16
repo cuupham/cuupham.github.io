@@ -26,3 +26,18 @@ export const CHUONG = {
     "Kha nhận câu ấy, ngồi ăn cùng ca trước khi về kiểm thư. An gửi chuyện túi đã đựng cuốn truyện trọn một buổi mà không bục; anh trả lời mình cũng vừa giữ được một thứ bằng cách chưa chuyển nó. Anh không kể con như lời khen mình biết dừng, chỉ hỏi cô có còn thích đường khâu lệch không. Ngoài kho, sáu lớp bọc che ít thép hơn trước, còn bốn đệm chờ một chữ ký đủ quyền để rời tay họ thật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch269.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha nhìn khối thép đã mở bọc trong lúc người kho đối dấu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch269-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
