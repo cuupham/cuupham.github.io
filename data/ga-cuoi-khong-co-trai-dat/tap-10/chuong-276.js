@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ở phòng bên kia cảng, An đọc nốt trang cuối còn Lụa ngồi nghe mà không phải gật với một giọng khác. Hôm nay cả hai nơi đã trả kỳ sống tiếp bằng phần có thật. Buổi tối không mở tiếng Uyên vẫn là một buổi đầy đủ, và Kha để nó trôi qua như vậy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch276.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An đọc trang cuối cho bà Lụa nghe, chiếc máy vẫn được cất đi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch276-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};

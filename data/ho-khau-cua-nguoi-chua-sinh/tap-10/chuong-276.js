@@ -29,3 +29,18 @@ export const CHUONG = {
     "Sau khi cậu đi, Miên cất chảo, chừa phần đậu trưa đúng bát đã chọn. Sổ riêng của cậu không còn trên bàn. Cô ngồi thêm một chút trước khi tới ca, biết hôm nay mình phải mang một câu không tin đi làm mà không bắt em quay lại thu nó về."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch276.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên giữ chiếc bát bằng hai tay và lặng nghe Túc nói bên bếp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch276-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};

@@ -28,3 +28,18 @@ export const CHUONG = {
     "Sau bữa tối mồng năm, Thêu cất tờ đã khô cùng đồ riêng. Bà hỏi ngày mai có vẽ nữa không; cô đáp chưa biết. Mốc góp tới sáng mồng bảy vẫn nguyên, không thêm việc thuê. Hôm nay cô đã giữ được vài đường của một vật trước mắt, và thấy rõ cái vật vẫn tiếp tục được nhấc lên, rửa đi, đặt xuống ở những nơi giấy không theo kịp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch276.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bến nghiêng người nhìn, còn Thêu dời tờ phác chiếc bát về phía dì.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch276-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

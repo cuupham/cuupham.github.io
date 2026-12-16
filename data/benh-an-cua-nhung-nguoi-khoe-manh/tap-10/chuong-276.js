@@ -24,3 +24,18 @@ export const CHUONG = {
     "Cánh cửa mở trước khi anh cài xong nút áo. Anh cất máy vào túi trong, để mẩu giờ khám nằm cạnh. Mẩu giấy chạm ngực lúc anh với tay lấy đôi găng; lần này anh không phải giữ cả giờ khám lẫn phần việc đầu buổi trong một mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch276.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người chia việc nhấc hộp cơm sang một bên khi người thợ mang điện thoại tới hỏi đổi giờ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch276-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
