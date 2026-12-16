@@ -24,3 +24,18 @@ export const CHUONG = {
     "Tấn ghi khoản thu vừa nhận vào ngày sáu. Nó nhỏ, không có số doanh thu cũ để so và không sửa được lượt đã mất. Dư gấp bản ghi công, thấy xưởng có thể nhận một việc vừa giới hạn mà vẫn làm ra thứ khách dùng được: hôm nay là một quyết định chưa bỏ tiền vào cách cất thiếu chỗ mở."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch261.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đưa nắp hộp sang một bên, khách nhìn vào khoảng trống bên mép bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch261-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};
