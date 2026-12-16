@@ -26,3 +26,18 @@ export const CHUONG = {
     "Nghi ghi giờ kết thúc rồi cất bộ ba trang cũ. Hôm nay cô nhận được một việc nhỏ có tiền và có người được quyền không mua tiếp. Nó không trả lại căn phòng đã mất, nhưng buộc đôi tay cô làm một vật vừa với chỗ người khác thực có."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch291.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi gấp thử một tờ giấy trắng, mép gấp vẫn bật lên khỏi mặt bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch291-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

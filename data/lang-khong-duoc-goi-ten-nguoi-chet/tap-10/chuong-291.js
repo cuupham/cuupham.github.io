@@ -27,3 +27,18 @@ export const CHUONG = {
     "Trưa mười ba, không nhãn nào của buổi việc được treo trong nhà để nói cô đã kiếm được bao nhiêu tin cậy. Cô chỉ có khoản tiền đang giữ và bàn tay chép đã dừng. Những chữ ra khỏi tay có thể giúp người mua gọi đúng một gói, còn việc người bán nhận gì vẫn phải do chính họ đứng đó trả lời."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch291.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu đổi sang phía có ánh sáng, cúi chép nốt nhãn cuối trên bàn khô.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch291-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

@@ -29,3 +29,18 @@ export const CHUONG = {
     "Trước tối, anh đọc giờ đã đặt thêm lần nữa theo yêu cầu ông. Tấn nói đúng rồi tự để máy bên phải chỗ ngồi. Họ có một câu hỏi mang đi, một khoản tiền biết giới hạn và một buổi sáng đã dành thực; chiếc bát ở nguyên trên giá."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch291.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn thử cầm quai túi giấy trên ghế trống; Dư đứng bên bàn chờ ông tự lấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch291-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};

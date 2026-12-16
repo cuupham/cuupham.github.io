@@ -22,3 +22,18 @@ export const CHUONG = {
     "Ông đáp bà cứ ngồi theo thế giữ được bọc. Bà thôi ép cùi tay, nới lại một chút ở chỗ vải vừa dồn vào bụng. Vân thấy bàn chân trong dép nằm yên. Dải nền vẫn sáng đúng từng ấy, song bà đã có thể thôi nhìn xuống để tính mình phải rút chân về đâu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch291.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cháu bà An đưa hai ngón tay ra để nhắc lại cách cô trao tờ giấy qua ngưỡng cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch291-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
