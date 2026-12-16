@@ -30,3 +30,18 @@ export const CHUONG = {
     "Thêu kéo bát về gần, nhận ra một buổi trống công không vì được ăn mà trở thành nhẹ tênh. Cô vẫn lo mốc sáng mười một. Nhưng tối mồng chín, cô đã đặt được túi xuống, và bàn tay không giữ quai có thể bẻ miếng ăn của mình mà không phải tranh thêm một việc để chứng minh nó xứng đáng ở đây."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch283.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu đặt túi đồ nghề lên chỗ khô rồi cúi nhặt mảnh củi; Bến đứng chờ bên lối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch283-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

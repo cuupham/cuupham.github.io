@@ -28,3 +28,18 @@ export const CHUONG = {
     "Sau bữa, anh đem ghế ở lối vào vào sát bàn khi đã hỏi. Cửa rộng hơn cho lần sau, nhưng không có lời hứa lần sau sẽ dễ. Tấn nghe tiếng ghế dừng, nói chỗ ấy được rồi, và anh buông tay ngay khi công việc đã tới chỗ cần buông."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch283.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn cầm túi bánh và mở ví; Dư đứng cạnh xem giúp tờ tiền.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch283-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

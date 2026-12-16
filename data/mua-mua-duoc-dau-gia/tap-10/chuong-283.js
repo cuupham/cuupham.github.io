@@ -28,3 +28,18 @@ export const CHUONG = {
     "Trang giấy thiếu một tên quen. Nghi thấy lo hơn khi nhìn nó, nhưng lần này cô để nỗi lo ở phía người đi thuê. Người thợ đã hoàn thành việc của mình và có một buổi chiều thực sự rời khỏi căn nhà cũ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch283.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi gạch một dòng trên tờ việc ngay trước mặt Duyên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch283-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

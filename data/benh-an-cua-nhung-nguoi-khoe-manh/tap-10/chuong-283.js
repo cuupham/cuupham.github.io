@@ -24,3 +24,18 @@ export const CHUONG = {
     "Thu bước ra lối khô. Phía sau, họ còn một lần thử kéo ghế ra xa mép nước; tiếng chân ghế chạm nền nghe rõ dưới mái. Chị chỉnh quai túi thêm một lần rồi đi tiếp, đủ chậm để tay trái khỏi phải ghì theo mỗi bước."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch283.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người ở quầy đứng cạnh ghế để thử lời giao; Thu ngồi bên trong lắng nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch283-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

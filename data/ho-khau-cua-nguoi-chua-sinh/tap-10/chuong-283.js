@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cậu móc chìa khóa trở vào túi, đi mua chút rau bằng phần tiền hai người đã tính. Miên ở lại với bản tổng hợp đúng hơn nhưng lịch làm khó hơn. Tiếng khóa từ phía ngoài vang lên một lần; lần đầu chiều nay cô nghe nó chỉ như tiếng một người có đường về đang ra khỏi nhà."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch283.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc đặt chìa khóa lên bàn cạnh tờ giấy; Miên dừng bút và nhìn sang.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch283-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
