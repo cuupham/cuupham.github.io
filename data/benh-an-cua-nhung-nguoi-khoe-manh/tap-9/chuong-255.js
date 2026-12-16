@@ -26,3 +26,18 @@ export const CHUONG = {
     "Trở ra đường, anh gặp người giữ ghế hộ đang dời nó khỏi lối đẩy hàng. Anh nói mình đã tìm được tên của con số. Anh đặt ghế xuống để ngồi chờ người kia tan việc, với hai tờ gấp nằm ở hai bên đầu gối."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch255.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người mang giấy tự đặt dải trắng che phần không muốn cho xem, Tâm đợi bên kia bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch255-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

@@ -27,3 +27,18 @@ export const CHUONG = {
     "Trên đường về, cô nhận tin Túc hỏi phần cơm có giữ trong nồi không. Cô trả lời có, rồi đọc lại dòng cuối bản giao. Một người không ký thêm, một cuộc kiểm phải dừng, nhưng lần này chỗ chưa biết đã có nơi phải trả lời. Nó không còn mang tên người từng giúp mà chẳng hề nhận việc hôm nay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch255.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Liễu đứng dưới hiên chỉ dấu nước, Miên và người đo nhìn về mép nền.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch255-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

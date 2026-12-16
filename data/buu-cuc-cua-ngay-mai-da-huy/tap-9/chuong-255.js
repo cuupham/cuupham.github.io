@@ -22,3 +22,18 @@ export const CHUONG = {
     "Chiếc hộp vẫn nằm trên đùi. Cha nhìn cô, hỏi tay giữ còn vừa không. Cô trả lời còn vừa lúc này. Người phụ trách cúi xuống mép giấy của ông, và ngoài câu đáp nếu có người hỏi, không ai ra khỏi chỗ ngồi để tiếp tục tính chuyện cái kính."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch255.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cha Vân nhìn từ khe cửa xuống chân; cô vẫn giữ tay trên mép hộp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch255-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
