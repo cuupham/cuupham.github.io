@@ -27,3 +27,18 @@ export const CHUONG = {
     "Nghi cất bản quỹ đã nhận. Hôm nay cô chưa mua được một lời hứa chung, nhưng đã thấy cái giá của nó gồm nhiều việc riêng có người chịu. Trước khi tắt đèn bàn, cô xóa mũi tên trên bản sạch; giữa ô nhận và ô sửa, cô để đủ chỗ ghi cả một câu không đồng ý."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch272.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người tiếp nhận chỉ vào đầu mũi tên trên tờ Hà Nghi vừa rút ra; cô nhìn xuống theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch272-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

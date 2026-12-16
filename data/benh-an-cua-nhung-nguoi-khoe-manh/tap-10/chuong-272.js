@@ -25,3 +25,18 @@ export const CHUONG = {
     "Chị khóa sổ tự viết phần mình nhận vào chỗ còn trống. Trước khi về bàn, chị nhấc cả quyển sổ trên hai tay để thấy mặt dưới. Mép chỉ khâu đã bung một vòng; chị gọi với người cùng ca, đợi chị ấy quay lại rồi mới chỉ cho xem."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch272.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hai người mở lại cuốn sổ; người cùng ca chỉ dòng cuối mà họ chưa thể ghi sớm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch272-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

@@ -29,3 +29,18 @@ export const CHUONG = {
     "Về nhà, Bến hỏi có việc không. Cô đáp chưa, kể mình đã giữ góc giấy cho Nhiêu đọc. Bà hỏi có phải bà ấy nhớ lại rồi. Thêu nói chỉ là đoạn đang học chiều nay, rồi đi cất đồ. Câu trả lời dừng ở điều cô đã thấy, vừa đủ để dì biết cô đã đi đâu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch272.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu đặt đầu ngón tay lên mép trắng để tờ giấy của bà Nhiêu không cuộn lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch272-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

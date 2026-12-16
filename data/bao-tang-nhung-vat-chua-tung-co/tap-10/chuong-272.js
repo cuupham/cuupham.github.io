@@ -29,3 +29,18 @@ export const CHUONG = {
     "Bữa trưa chưa nấu vẫn ở xưởng. Chiếc khay cũng còn đó, không có người nhận làm nốt. Lần đầu từ sáng, Dư thôi nhìn về cửa để chờ thầy bước ra như mọi lần: phía sau cánh cửa ấy có một việc cần người biết chuyên môn, và anh đã đưa ông đến được."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch272.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đưa khuỷu tay cho thầy Tấn vịn khi hai người bước qua cửa xưởng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch272-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};
