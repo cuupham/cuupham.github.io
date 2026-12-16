@@ -26,3 +26,18 @@ export const CHUONG = {
     "Về tới bàn, ông viết đề nghị làm lại không thu công khảo sát lần nữa, ghi rõ thiếu khoảng kéo ghế và đứng lên. Dư đặt chén nước bên cạnh, rồi trả phần ghế để ông ngồi viết. Một lỗi có thể dừng trước khi chạm vật mà vẫn đòi người làm chịu cả thời gian nó đã lấy đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch244.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn mở sổ để đối lại giờ hẹn; Dư đứng bên nhìn xuống trang.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch244-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};
