@@ -25,3 +25,18 @@ export const CHUONG = {
     "Kha ký xác nhận bản tóm tắt phản ánh đúng phần mình đã nhận và gửi mời lượt đọc, có chỗ xem giấy cùng quyền không nghe tiếng. Trong tập riêng anh vẫn giữ đoạn đã bỏ, không xóa nỗi nhớ để bản chung đúng hơn. Hai phần nằm trên cùng bàn nhưng chỉ một phần được mang tới buổi báo ngày mai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch297.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tín đọc lại bản công khai; Kha ngồi bên nghe chỗ cần sửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch297-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

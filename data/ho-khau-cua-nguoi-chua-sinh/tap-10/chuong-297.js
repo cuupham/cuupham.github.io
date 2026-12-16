@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cô buồn, sợ, và vẫn ngồi được cạnh em cho tới chuyến xe về."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch297.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên đưa khăn cho Túc khi hai người trú mưa dưới mái chờ xe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch297-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};

@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ngoài cửa, cô mở túi để đặt xác nhận khỏi gập vào tờ phạm vi. Lần này không còn khoản công nào của buổi thử cần cô thương lượng lại. Điều được chốt nhỏ và rõ: người nhận việc được trả, còn những người chưa thể tới vẫn chưa được tính là đã có chỗ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch297.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngoài cửa, Hà Nghi mở túi để cất tờ xác nhận cho khỏi gập.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch297-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

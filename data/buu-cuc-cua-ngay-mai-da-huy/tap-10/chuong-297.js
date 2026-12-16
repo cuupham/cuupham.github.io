@@ -17,3 +17,18 @@ export const CHUONG = {
     "Có một tiếng gà đạp vào đáy. Người chồng nhìn mặt nút rồi nói với vợ phần anh thấy bằng giọng thấp. Chị giữ sức vừa đủ qua cái rung. Người phụ trách thôi nhìn khoảng nền cạnh lồng, chờ hai người nói xong. Vân cũng thôi tưởng tượng một cái đáy được nâng lên. Từ phía chị vợ, cái lồng vừa đứng nguyên qua một chuyển động bên trong, còn chỗ cạnh nó đã có người nói mình cần để làm gì."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch297.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người vợ giữ cánh cửa lồng, quay sang nói với người phụ trách.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch297-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
