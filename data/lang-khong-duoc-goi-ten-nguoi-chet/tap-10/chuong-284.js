@@ -27,3 +27,18 @@ export const CHUONG = {
     "Bến bảo thế cũng là việc cần nhìn. Cô ngồi ăn, nghĩ tới những hình trọn mà mình muốn giữ: đôi khi phần trống cạnh người sống là chỗ để họ còn nhấc tay, còn bỏ đi lấy nước. Ý nghĩ ấy không sửa một nét nào trên hình nhàu trong đồ riêng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch284.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào giữ nếp áo để người khách thử nâng tay, còn Thêu ngồi nhìn từ một bên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch284-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
