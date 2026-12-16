@@ -27,3 +27,18 @@ export const CHUONG = {
     "Người cùng ca chép câu ấy vào bản giao, mang cả tờ chưa đạt về cho ca tối đọc. Kha không xin bỏ nó vì kết quả cuối đã tốt. Chiếc thứ tư có một lịch sử ngắn cần đi cùng nó; nhờ thế, điều được nhận ngày mai sẽ là vật tư đã qua một lần bị giữ lại, chứ không phải câu chuyện mọi thứ luôn vừa ngay từ đầu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch268.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khay vòng thép thứ tư được đẩy sang riêng trước mặt Kha.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch268-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

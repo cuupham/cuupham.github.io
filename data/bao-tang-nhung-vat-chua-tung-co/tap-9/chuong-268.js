@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tấn mở cửa cho anh đem rổ qua rồi mới kéo ghế vào. Hai người còn sống bằng những việc nhỏ vừa nhận được, trong một xưởng đã mất một lượt thật. Dư đặt rổ xuống, không lấy tiếng đồ chạm kệ che phần im sau câu ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch268.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn chỉ dòng trong sổ, Dư nhìn theo ở bên kia bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch268-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

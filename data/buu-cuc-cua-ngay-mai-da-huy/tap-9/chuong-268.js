@@ -23,3 +23,18 @@ export const CHUONG = {
     "Ở phía bên kia bà An đổi cách kê cánh tay trên chăn. Tờ gấp còn ở chỗ bà giữ. Vân không rướn lên xem bà vừa đọc hay chưa. Cô ngồi đủ gần để nếu cha hỏi nữa thì nghe, và đủ yên để ông có thể thôi hỏi khi ông muốn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch268.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cha nhìn chiếc hộp trên đùi khi Vân nhắc lại lúc trao hộp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch268-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};
