@@ -17,3 +17,18 @@ export const CHUONG = {
     "Chị có thể nghe đứa bé thở, nhiều khi hẫng một nhịp rồi trở lại đều. Chị muốn nói với mẹ nó rằng lồng bây giờ yên. Trong lúc còn phải ép mép như thế này, từ yên nghe rộng quá. Chị nói với chồng, vừa đủ một người nghe, rằng khi cần ngẩng mặt anh cứ báo trước. Anh nói lát nữa nếu mỏi mắt anh sẽ báo. Rồi anh ngồi thấp vai, bàn tay mở trên đùi, giữ được phần nhìn anh vừa chọn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch277.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người chồng hạ cổ tay và nhìn vào nan, trong khi người vợ giữ cửa lồng gà.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch277-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

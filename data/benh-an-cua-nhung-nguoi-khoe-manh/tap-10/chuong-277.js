@@ -24,3 +24,18 @@ export const CHUONG = {
     "Anh nghe tiếng đầu bút chạm mặt bìa, ngẩng lên nhìn xe trống rời sân. Lần này anh biết phần công nào mình vừa làm xong. Anh nhấc cuộn dây sau cùng bỏ vào chỗ người đi chuyến sau có thể tự lấy, rồi mới phủi bụi ở hai lòng bàn tay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch277.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đứng sân cúi cuộn sợi dây đã nằm hết trên nền, dưới mái kho.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch277-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};
