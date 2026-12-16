@@ -27,3 +27,18 @@ export const CHUONG = {
     "Dòng tổ nước vẫn mở, lần này kèm ngày gửi câu hỏi và người đang giữ việc theo dõi. Kha đặt bút xuống, đi ăn với ca sau. Món nợ chưa nhẹ hơn một miếng thép nào, nhưng nó đã thôi nằm lẫn trong một chiến công vừa đủ đẹp để che mất nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch241.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha nhìn hai tờ biên đặt riêng trên bàn trước mặt người giữ quỹ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch241-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

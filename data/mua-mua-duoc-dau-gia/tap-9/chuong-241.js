@@ -27,3 +27,18 @@ export const CHUONG = {
     "Trở vào, Lâm đặt gói hạt trên mặt bàn khô, cách bát ăn. Một việc đã có người nhận cùng làm vào ngày mai. Việc lớn hơn vẫn thiếu nước, và ông phải sống hết buổi sáng này bằng phần chưa thể chia đều."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch241.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm ngừng nghiêng gáo bên thùng nước, chiếc ca nhỏ đặt trong tầm với.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch241-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
