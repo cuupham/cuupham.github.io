@@ -26,3 +26,18 @@ export const CHUONG = {
     "Chiều xuống, trên bàn không còn bộ cuối để cô chỉnh. Nghi rửa tay rồi ăn phần cơm của mình. Một việc đã đi hết tới người mua và kết thúc, không cần mượn một căn trạm để được coi là việc thật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch294.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người mua đối hai tờ và chiếc bìa trước khi nhận bộ bài tập của Hà Nghi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch294-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

@@ -25,3 +25,18 @@ export const CHUONG = {
     "Ông dịch nó sang một bên, để khoảng đường trước tấm vé nằm trọn trên phần đang mở, khỏi bị vùi dưới thứ đã có chữ ký."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch294.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chị ở quầy ghi lại yêu cầu về chặng ra đường cái; người giữ khoản giữ riêng tờ vé về.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch294-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};
