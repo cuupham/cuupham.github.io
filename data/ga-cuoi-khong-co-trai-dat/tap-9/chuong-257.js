@@ -28,3 +28,18 @@ export const CHUONG = {
     "Kha báo tổ nước kết quả ba khối cùng bước đang đề nghị, không hẹn nhận hàng. Khi đóng tập, anh thấy chỗ trắng trên nhãn vẫn ở đúng vị trí cũ trong ảnh. Nó chưa được trả lời, nhưng đã thôi lan sang những khối khác bằng một câu cùng lượt. Một phần đường hỏi đã khép; ngày mai, mất thép hay giữ nguyên thép phải trở thành lựa chọn của những người đang sống cùng kho ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch257.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người giữ kho đặt tay cạnh bảng đối nguồn, Kha cúi đọc từng vị trí.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch257-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
