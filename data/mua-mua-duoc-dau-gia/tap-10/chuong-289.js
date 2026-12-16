@@ -28,3 +28,18 @@ export const CHUONG = {
     "Nghi rửa bát của mình, lấy phần thức ăn đã dành. Công việc bị mất vẫn mất, phòng vẫn chưa có. Nhưng bữa tối không bị đem đặt cọc cho một lần mở cửa mà cô chưa có quyền hứa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch289.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi ngồi xuống bậc nghỉ và mở trang ghi chi riêng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch289-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

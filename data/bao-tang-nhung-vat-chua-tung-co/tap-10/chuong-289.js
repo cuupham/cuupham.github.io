@@ -28,3 +28,18 @@ export const CHUONG = {
     "Bát thường ở trên giá, không món thật nào được chạm và không nghề mới nào được cấp bằng. Dư ăn hết bữa với người thầy vừa nói được cả điều mình giúp và điều mình không giúp nổi; cái chỗ ngồi cạnh mặt đỡ nhờ thế vẫn thuộc về ông, không cần giữ bằng một bàn tay luôn sẵn cứu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch289.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư vừa nhấc bát lên một khoảng thấp; Tấn ngồi bên phải quan sát, không đưa tay đỡ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch289-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};
