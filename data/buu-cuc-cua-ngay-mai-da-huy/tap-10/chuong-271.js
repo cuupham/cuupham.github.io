@@ -23,3 +23,18 @@ export const CHUONG = {
     "Cô nhìn xuống phần thấy được, nói chưa chạm chiếc gần. Hai người cùng nhìn một lát, mỗi người tới một đoạn khác nhau của nền."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch271.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân chỉ dải nước trước mũi giày người phụ trách; cha cô cúi nhìn từ ghế bên cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch271-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
