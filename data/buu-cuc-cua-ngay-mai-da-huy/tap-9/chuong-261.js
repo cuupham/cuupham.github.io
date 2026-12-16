@@ -24,3 +24,18 @@ export const CHUONG = {
     "Vân ngồi dựa lại, chiếc hộp vững trên đùi. Điều cô vừa lấy được là một khoảng chờ không ai tới kéo ghế hay kéo giày hộ. Cha thôi ép bàn tay vào mép ghế để chuẩn bị. Qua hai lần đứa bé động đầu, khoảng trước chỗ chị vẫn không có người chen vào. Cô nhận ra mình cũng cần đúng khoảng yên ấy để biết bước kế thực sự đòi gì."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch261.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân nhìn sang người mẹ đang đỡ đầu em bé trong khăn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch261-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

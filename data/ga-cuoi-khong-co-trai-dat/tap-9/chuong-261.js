@@ -27,3 +27,18 @@ export const CHUONG = {
     "Chiều muộn, đầu xét báo đã nhận đủ tập, chưa có quyết định sản phẩm. Kha gửi nguyên trạng tới tổ nước và nhóm giữ quỹ. Anh thấy hụt vì ngày có một chữ đạt vẫn khép bằng chờ, nhưng lần này cái chờ có việc cụ thể: sáng mai nhận đúng phần thép còn lại. Anh chuẩn bị bản giao, để niềm mừng nhỏ nằm cạnh giới hạn của nó, không phủ lên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch261.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đọc tập kết quả mẫu cạnh tờ biên lấy mẫu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch261-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

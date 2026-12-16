@@ -27,3 +27,18 @@ export const CHUONG = {
     "Thêu lấy tờ nháp việc ra, nhìn câu hỏi giấy do ai chịu. Câu ấy vừa làm mất một lượt tưởng có thể nhận, đồng thời giữ cô khỏi hứa giao thứ không còn trong túi. Cô gập nó lại, ngẩng lên khi chủ hàng bắt đầu mở sổ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch261.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu và dì Bến ngồi ăn sáng bên chiếc bàn gỗ gần bếp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch261-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

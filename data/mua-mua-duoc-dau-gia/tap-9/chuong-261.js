@@ -28,3 +28,18 @@ export const CHUONG = {
     "Đến bữa, ông bổ một quả lành. Miếng đầu giòn hơn phần đã dập buổi sáng. Lâm ăn chậm, để chiếc rổ ở ngoài tầm với; một ít quả đã đi hết đoạn đường từ cây tới bữa của ông, và hôm nay ông không mang chúng trở ra bán nữa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch261.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm cúi xem vết dập trên quả lê vừa nhặt; rổ đặt trên lối khô.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch261-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
