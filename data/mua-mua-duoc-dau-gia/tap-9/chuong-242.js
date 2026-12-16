@@ -28,3 +28,18 @@ export const CHUONG = {
     "Lâm đứng bên kệ khi con bước đi. Chiếc hộp cũ không trở nên dùng được, nhưng gói hạt đã có chỗ đặt khác. Ông nhìn khoảng trống vừa lấy lại, đủ nhỏ để giữ bằng hai bàn tay của ngày hôm nay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch242.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi đưa một món đồ từ kệ cho Hà Lâm; ông đưa tay chọn giữ hay cất.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch242-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};
