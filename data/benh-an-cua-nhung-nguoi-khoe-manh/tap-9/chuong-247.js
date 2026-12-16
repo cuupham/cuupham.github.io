@@ -25,3 +25,18 @@ export const CHUONG = {
     "Ông nhìn mẩu ấy rồi nhét vào túi áo. Ông để bìa trong tay. Lúc lên xe, ông tự đọc điểm mình sẽ xuống cho người phụ xe, chờ người ấy gật đầu rồi mới bước hẳn qua bậc."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch247.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ông Lý kê giấy lên bìa để ghi chỗ đón xe sau khi đặt điện thoại xuống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch247-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

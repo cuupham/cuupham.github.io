@@ -30,3 +30,18 @@ export const CHUONG = {
     "Cô ngồi cùng trọng lượng ấy trên đùi. Một việc vừa sức cha đã đi hết: ông thấy, gọi, chọn và giao. Phần còn lại không biến thành công ông phải canh tiếp; nó nằm trong bàn tay người con đã nhận rõ giới hạn của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch247.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân giữ hộp còn khép trên đùi, cha cúi nhìn theo mép nắp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch247-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

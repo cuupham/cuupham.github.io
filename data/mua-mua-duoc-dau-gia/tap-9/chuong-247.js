@@ -26,3 +26,18 @@ export const CHUONG = {
     "Lâm ăn trong nhà, nhìn qua cửa tới mặt kê đang trống. Nó trống vì công việc chưa bắt đầu, không phải vì người làm đã thất hứa. Chỗ cho ca ngày mai được giữ bằng một giới hạn ông vừa tự tay bỏ bớt."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch247.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm đặt chiếc ca lên tấm kê thấp; người tới xem ngồi xổm nhìn từ bên cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch247-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
