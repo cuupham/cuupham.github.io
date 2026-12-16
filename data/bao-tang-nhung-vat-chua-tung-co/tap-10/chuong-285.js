@@ -30,3 +30,18 @@ export const CHUONG = {
     "Anh ở lại bàn một lúc rồi đem khăn đi cất. Tay mình vẫn có thể giúp, nhưng không được mặc nhiên trở thành đường đi của tay thầy. Buổi chạm đã kết, còn câu hỏi trước khi chạm người khác ở lại với anh, rõ hơn một lời hứa sẽ chăm sóc thật tốt."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch285.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư gấp gọn khăn dưới mặt đỡ, rồi đặt lại chiếc bát gần tay Tấn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch285-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};

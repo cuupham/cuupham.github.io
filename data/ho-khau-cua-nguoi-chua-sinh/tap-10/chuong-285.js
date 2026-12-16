@@ -28,3 +28,18 @@ export const CHUONG = {
     "Chiều về, Túc dùng chìa tự mở cửa, đặt giày ở chỗ cũ. Miên để bản kết luận trên bàn khô, cạnh tờ lịch việc tiếp theo chưa chọn. Chỗ về đã có một căn cứ được người có trách nhiệm nhận bằng điều đang sống thật; tiếng máy ở trường ngày mai vẫn còn là một việc khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch285.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc và Miên chia khoai dưới mái hiên, mỗi người cầm một phần còn nóng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch285-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};
