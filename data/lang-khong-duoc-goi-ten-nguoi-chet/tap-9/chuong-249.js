@@ -29,3 +29,18 @@ export const CHUONG = {
     "Thêu nhìn ra sân, rồi đứng lấy chiếc áo đã sửa đem cất cho khỏi bám bụi. Buổi chiều còn dài để làm những việc không chạm tới hòm. Cô không phải chọn giữa bỏ hết câu hỏi và ngồi canh một cái nắp, dù học được cách rời mắt khỏi nó vẫn làm cô đau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch249.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu đưa miếng vải gấp cho dì Bến; chiếc hòm trên bàn vẫn đóng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch249-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

@@ -25,3 +25,18 @@ export const CHUONG = {
     "Trên đường về, cô nhắn cho đầu mối quầy rằng đã có kết quả đúng phạm vi, chưa gửi ảnh người ở cổng. Túc hỏi chị cần mua hành loại nhỏ hay cả bó; cô chọn bó nhỏ. Một lối vừa rộng hơn bằng công đo, một chỗ xe bớt và ca làm đã mất. Không ai phải được gọi trở lại để ký cho cái giá ấy trở nên có thật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch249.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Oanh dắt xe qua lối cổng đã trống, Miên ôm sổ đứng sát bên tường.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch249-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};
