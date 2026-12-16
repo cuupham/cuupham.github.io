@@ -27,3 +27,18 @@ export const CHUONG = {
     "Hai người cười rồi ăn. An kể chuyện mình xin đọc lại, không kể như một lần thắng nỗi sợ; buổi sau cô vẫn có thể mất dấu và phải hỏi. Lụa nghe hết, chẳng khuyên cô thôi nghĩ tới cha. Bà chỉ nhích bát để chiếc túi có chỗ sạch, và cô nhận ra một câu hỏi chưa được trả lời vẫn có thể nằm cạnh một bữa đang dùng, không chiếm lấy nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch272.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lụa giữ ghế để An gỡ quai túi mắc ở góc, không xách sách thay cô.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch272-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
