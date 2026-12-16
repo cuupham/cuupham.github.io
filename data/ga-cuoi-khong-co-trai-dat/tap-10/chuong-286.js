@@ -28,3 +28,18 @@ export const CHUONG = {
     "Trang truyện tới đoạn người trở về hỏi chiếc bàn đã bán cho ai. Lụa bảo hỏi để làm gì, người ở nhà cần tiền thì đã bán rồi; An đọc tiếp xem nhân vật có chịu nghe câu trả lời không. Ngoài cửa không có ai chờ đón. Cô gấp trang đúng chỗ, để phần còn lại cho một buổi tối trong kỳ ở vừa trả, một buổi chưa cần biết con tàu sau cùng sẽ tháo ở đâu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch286.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha xách hộp ra cửa; An vẫn đứng bên chiếc ghế có áo vá.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch286-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cô gấp trang lịch cùng An Kha, để câu không thể ở mặt trên. Họ chưa tìm được giờ khác. Tuy vậy, trước khi buổi đọc bắt đầu, một lời được phép giữ đã khiến cả hai phải ngừng chuẩn bị cho điều mình muốn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch286.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người phụ nữ đứng bên bàn chỉ hai ô giờ; Hà Nghi ngồi nhìn theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch286-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

@@ -30,3 +30,18 @@ export const CHUONG = {
     "Miên để đèn về phía cậu, cầm bản hướng dẫn sang mép bàn còn lại. Giấy đã có nơi để đi tiếp, sách có chỗ được mở, bát đã khô trên giá; những việc nhỏ ấy không trả hết chi phí của bản kết luận, nhưng tối nay cô có thể ngồi xuống giữa chúng mà không xin em ký thêm một lời yên lòng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch286.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc hạ chồng sách vào thùng, còn Miên giữ nắp để lối đi không bị vướng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch286-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};
