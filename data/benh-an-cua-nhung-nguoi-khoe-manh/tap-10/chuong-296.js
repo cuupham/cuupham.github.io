@@ -26,3 +26,18 @@ export const CHUONG = {
     "Anh biết số quầy, biết tờ hẹn nằm đâu, và hôm nay có thể mang tiền về mà chưa phải xin thêm ai giữ một chỗ trong ca."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch296.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đàn ông đếm lại khoản vừa được trả trên quầy; người giữ khoản đứng đối diện.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch296-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
