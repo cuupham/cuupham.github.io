@@ -31,3 +31,18 @@ export const CHUONG = {
     "Miên ghi một khoản thật nhỏ cạnh tiền xe. Bữa cơm hôm nay không chứng minh cậu đã tha thứ, giấc ngủ cũng không làm tay cô lành. Nhưng một món cậu tự thích đã có chỗ trên tờ mua thức ăn, và tối tới cô biết phải để hành chín vàng thay vì nhặt nó khỏi bát em."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch296.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc đảo hành trên chảo; Miên vừa bước vào bếp và nhìn sang.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch296-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

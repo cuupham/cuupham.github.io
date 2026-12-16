@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tới bữa tối mười sáu, cô không đưa nháp ra đọc lại. Bến hỏi ăn phần nào trước, cô chọn như người đang có mặt, không tra một câu đã viết để xin phép mình trả lời khác. Tờ riêng giữ được ý muốn của một lúc; cả hai người vẫn được đi tiếp khỏi lúc ấy mà không phải xóa nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch296.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu cầm tờ nháp ở phần lề, chờ mực khô; Bến ngồi gần cửa nhìn sang.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch296-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};
