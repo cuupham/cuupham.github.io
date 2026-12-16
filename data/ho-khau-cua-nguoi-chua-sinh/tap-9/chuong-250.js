@@ -24,3 +24,18 @@ export const CHUONG = {
     "Ở nhà, Túc mở cuốn vở tới trang sách muốn đọc. Khoản trả tiếp có ngày, đoạn phí còn tranh luận có người giữ nguồn, lịch ít giờ đã được gửi. Chuyện người không ký còn ở phía trước; tối nay cậu thôi tìm một chữ ký để khép mọi khoảng trống, và để Miên ngồi ăn bên mình mà không cần đứng tên thay ai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch250.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc trao lại tờ giấy riêng cho người rút khỏi lượt đi, không đặt nó vào xấp giấy chung.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch250-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
