@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cuối buổi, Dư lau chỗ bàn chưa hề có vật đặt xuống. Anh để nó khô rồi mới gập sổ. Lần này khách mang túi đi vì đã có đủ câu trả lời để tự quyết; anh buồn về việc không được làm, và vẫn có thể để người ấy đi hết qua cửa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch257.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn nói với khách về lượt xưởng đã lỡ; Dư ngồi bên chiếc khay trống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch257-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

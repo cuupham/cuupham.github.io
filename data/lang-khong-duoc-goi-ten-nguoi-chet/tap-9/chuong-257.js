@@ -26,3 +26,18 @@ export const CHUONG = {
     "Bữa sáng nằm lại phía sau với đủ tên của nó: bữa được dì cho và cô đã nhận. Cô không mang theo một món vay kín, cũng chưa có quyền gọi phần ngày còn lại là đã được lo. Lần đầu buổi sáng ấy, cảm giác biết ơn không buộc cô phải bớt đi một câu giận để túi mình được nhẹ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch257.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu xới cơm vào bát mình; dì Bến ngồi bên chiếc bát đã đặt sẵn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch257-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

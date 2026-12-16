@@ -22,3 +22,18 @@ export const CHUONG = {
     "Mấy người ở đây vẫn nghe thấy nhau, kể cả khi quay mặt về những việc khác. Vân để mắt rời khỏi vai người vợ lần đầu từ tiếng gọi. Phía lồng còn người giữ và người nhìn. Phần cô vừa được gọi tên duy nhất là ở cái ghế cha đang ngồi cạnh, nơi ông hỏi cô có thực sự cần đi hay không."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch257.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cha quay sang hỏi Vân; cô vẫn ngồi giữ chiếc hộp trên đùi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch257-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

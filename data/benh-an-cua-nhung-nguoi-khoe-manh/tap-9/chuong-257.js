@@ -26,3 +26,18 @@ export const CHUONG = {
     "Người ấy nhớ đã nghe ở đầu xe, chưa biết ai nói trước. Ông kéo tờ mới xuống cho anh tự đọc. Lần này ông chờ đến chỗ người đọc ngẩng lên hỏi số, rồi mới quay lại làm nốt phần đồ đã để qua một bên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch257.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chị trực quầy đọc lời sửa, người mang tạp dề miết nếp gấp trên tờ cũ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch257-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
