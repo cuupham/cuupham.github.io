@@ -28,3 +28,18 @@ export const CHUONG = {
     "Bát được dọn ra sau đó. Chưa ai thấy dễ chịu hẳn, nhưng chậu đã rời lối, khăn đã khô và chiếc áo được để chờ. Có những việc cả hai sửa được trong một buổi mà không phải nhận lại quyền bảo người kia sống thế nào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch247.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu trải chiếc áo ướt trên miếng kê, Bến chỉ vào đường chỉ đã bung.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch247-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

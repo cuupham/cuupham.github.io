@@ -26,3 +26,18 @@ export const CHUONG = {
     "Trên đường về, Kha cùng bạn ca dừng ăn phần bữa đúng giờ. Người ấy hỏi nếu không làm được từ phôi thì sao. Anh đáp sẽ báo lại tổ nước và giữ nghĩa vụ chưa trả, không giấu một kết quả không đạt. Câu trả lời làm chặng tới chậm hơn mong muốn, nhưng lần đầu người đi cùng gật mà không cần anh hứa sẽ có cách ngay chiều nay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch247.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha chụp nhãn trên túi còn nguyên, người giữ kho nhìn từ phía bên kia bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch247-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

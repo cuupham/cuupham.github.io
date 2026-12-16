@@ -27,3 +27,18 @@ export const CHUONG = {
     "Người dùng đem ghế về tư thế ngồi. Kính để cửa phòng ngoài mở, nhìn khoảng phải nhường cho chiếc giá. Không ai vỗ vai ông vì đã chọn đúng. Căn phòng vẫn chật như lúc đầu, chỉ khác là cái chật giờ nằm ở nơi chủ đã tự nhận chịu thay vì trong đường đứng lên của một người phải ở cạnh gốm cả buổi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch247.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn ghi vào sổ cạnh chiếc giá trống; Dư đứng ngoài cửa nhìn vào.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch247-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
