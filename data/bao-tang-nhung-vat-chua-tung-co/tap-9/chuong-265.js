@@ -27,3 +27,18 @@ export const CHUONG = {
     "Dư khép sổ, để tờ lỗi nằm cùng kết quả đúng như đã nhận. Giữ nguyên không phải đứng yên nhìn mọi việc tự qua; ngày tám của anh đã có nước phải lau, đồ phải phơi và một câu hỏi phải trả lời đến đúng phạm vi. Anh tắt đèn sau khi thầy đi hết lối, không để chữ giữ thay cho động tác cuối ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch265.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư cúi ghi lời báo, chiếc điện thoại đặt bên cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch265-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
