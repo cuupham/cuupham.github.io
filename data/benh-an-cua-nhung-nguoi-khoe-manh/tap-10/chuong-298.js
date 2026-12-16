@@ -24,3 +24,18 @@ export const CHUONG = {
     "Bà kéo tấm che lên lúc đã nói xong với cháu. Chỗ mép tấm che bị vướng một thanh tre ngắn. Bà nhấc thanh khỏi rãnh, đặt vào trong để hôm đi không phải dừng lại gỡ. Rồi bà mở hộp tiền, lấy đúng phần dành cho đường đi cất lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch298.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà bán ở xã xa đưa tờ hẹn cho cháu cùng xem khi cháu trở về sạp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch298-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};
