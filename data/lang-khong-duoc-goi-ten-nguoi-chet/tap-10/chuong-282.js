@@ -28,3 +28,18 @@ export const CHUONG = {
     "Trưa mồng tám, khi ngồi vào bữa đã tính, cô nghe Bến chê rau hôm nay già. Cô đưa phần mềm hơn sang theo lời nhờ, không kể rằng lá thư vừa đọc đã giúp mình hiểu hết chuyện của hai dì cháu. Người gửi còn ở ngoài nhà này, còn bát rau trước mặt cần được ăn khi chưa nguội."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch282.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu và người thuê dịch lá thư về phía sáng, giữ nguyên nếp gấp chưa mở.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch282-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

@@ -28,3 +28,18 @@ export const CHUONG = {
     "Túc tự cất phần mình, trở lại bài học bỏ dở. Cô ngồi ghi câu hỏi gửi nơi kiểm, dùng đúng số việc đã được xác nhận. Lần này tay vẫn run, nhưng cô không cố viết thẳng để tờ giấy trông đáng tin hơn; nguồn sai đã được chỉ ra, và kết quả chậm đi là phần cô phải mang theo nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch282.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên lật mặt sau của tờ bổ sung trước khi rời bàn tiếp nhận.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch282-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};

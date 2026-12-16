@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tối ấy, cô ghi công có thể mất vào ngay dòng đầu bản việc. Lần thử vẫn chưa được giao quyền, nhưng nếu nó được mở, sự từ chối sẽ không còn bị đối xử như một lỗi không ai dự trù."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch282.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi cúi đọc lại dòng về việc dừng; người xét ngồi đối diện chờ cô trả lời.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch282-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

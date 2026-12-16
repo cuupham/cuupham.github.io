@@ -16,3 +16,18 @@ export const CHUONG = {
     "Mẹ đứa nhỏ nhìn sang. Tần không biết chị nhìn vì tiếng gọi nãy hay vì lồng nảy; chỉ thấy khi anh ngừng đổi vai, chị cúi lại. Người vợ lúc này đưa được bàn tay mở xuống đùi. Anh nhìn năm đầu ngón rời nhau, biết lượt đi từ ghế đến đây đã làm được đúng việc người gọi cần nhất."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch282.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tần giữ cánh lồng, còn người vợ đỡ cổ tay và từ từ mở các ngón.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch282-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

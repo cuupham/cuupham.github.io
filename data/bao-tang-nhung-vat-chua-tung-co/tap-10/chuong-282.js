@@ -28,3 +28,18 @@ export const CHUONG = {
     "Đêm ấy, Dư nhớ câu mình đã giữ lại trước miệng. Không có chấm nào được tìm thấy bằng đầu ngón, song một điều đã rõ hơn: anh có thể nói chưa biết, rồi vẫn ngồi lại bên cạnh thầy mà không phải bù sự thiếu ấy bằng một mẹo."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch282.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư xoay chiếc bát đất trên bàn, còn Tấn nghiêng mắt nhìn phía vừa được xoay tới.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch282-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
