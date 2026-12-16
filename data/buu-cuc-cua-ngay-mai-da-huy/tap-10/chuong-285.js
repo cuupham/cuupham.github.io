@@ -20,3 +20,18 @@ export const CHUONG = {
     "Cô cháu hỏi có cần giữ hộ tờ gấp lúc bà chỉnh chăn. Bà nói đã giữ được, rồi để yên cả tờ giấy lẫn nếp chăn. Hai bà cháu thôi nói trước khi sự im lặng biến thành một lời giục đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch285.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà An giữ tờ giấy trên đùi khi kéo nhẹ một góc chăn lên gần đầu gối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch285-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};

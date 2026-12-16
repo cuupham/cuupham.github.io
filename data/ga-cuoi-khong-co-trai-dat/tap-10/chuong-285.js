@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tối, An nhắn rằng giá kỳ phòng đã đối được, sáng mai sẽ chốt sau khi đủ nguồn nhận thật. Kha xác nhận phần hỗ trợ chuyển đã tới theo lời hẹn, không hỏi cô đổi ngày học. Bên bàn, vệt trắng còn ở đúng chỗ. Lần đầu nó không giống một lời Uyên giấu anh, chỉ là đoạn công việc chưa có ai làm; anh có thể để nó trống mà vẫn tiếp tục đưa người sống tới nơi ở được."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch285.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đặt bản điều kiện cạnh bảng kết quả, chỉ vào dải trắng giữa hai nhóm số.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch285-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

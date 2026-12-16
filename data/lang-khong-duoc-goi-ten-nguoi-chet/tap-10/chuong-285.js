@@ -30,3 +30,18 @@ export const CHUONG = {
     "Đêm mồng mười, tờ hình được để yên. Thêu không ghi thêm một câu rằng hai người đã hiểu nhau. Cô chỉ nhớ phải hỏi trước khi dì nêm, và phải về tính trước trưa. Hai việc nhỏ ấy không nối được bữa cũ trong trí cô, nhưng nếu làm được, bữa kế tiếp sẽ có chỗ cho cả hai khẩu vị."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch285.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu múc phần canh của mình ra bát trước khi dì Bến nêm phần còn lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch285-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};
