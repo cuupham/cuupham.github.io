@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tờ giấy mới nằm phẳng cạnh phần sạch ít ỏi còn lại. Nó cho Thêu thêm một lựa chọn nhỏ khi có người tới thuê, lấy đi một phần tiền có thể dùng việc khác; buổi sáng kết thúc bằng cả hai điều ấy, không chỉ mặt trắng vừa mua."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch268.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu nhìn mép tờ giấy người bán nhấc lên ở quầy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch268-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

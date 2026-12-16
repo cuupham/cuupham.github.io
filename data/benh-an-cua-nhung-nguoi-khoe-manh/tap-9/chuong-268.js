@@ -24,3 +24,18 @@ export const CHUONG = {
     "Chị chỉ xin một buổi để đem phần cần chi ra hỏi những người có quyền giữ khoản và giữ ca. Trước khi đi, Thu nhìn chiếc ghế được đem trả về chỗ cũ. Giờ thử còn tùy ai thực sự lấy nó ra. Chiếc ghế trống không hứa thay cho người sẽ ngồi, giữ cửa hay nghe máy trong buổi thử."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch268.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người xếp ca đặt hai mẩu giấy cách nhau rồi nhìn sang đồng nghiệp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch268-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};

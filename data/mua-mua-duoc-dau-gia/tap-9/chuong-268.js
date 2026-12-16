@@ -27,3 +27,18 @@ export const CHUONG = {
     "Chiều, Lâm đi ngang thùng đã đậy rồi vào nhà. Nước mới nằm lại nơi nhận, chiếc ca đã úp, người mang đã về. Buổi giao có một kết thúc thật; từ mai việc dùng lượng mới vẫn phải đi qua đôi tay và những lần dừng của chính ông."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch268.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm múc phần nước đã mua bằng ca, cạnh người mang nước.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch268-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};
