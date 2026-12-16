@@ -29,3 +29,18 @@ export const CHUONG = {
     "Chiếc áo đã ráo được cậu gỡ trước lúc ngủ. Cuốn sổ gia đình vào túi cậu, chiếc thẻ đi đường vào ngăn khác. Miên kiểm phần giờ của mình rồi khép máy; căn nhà im đủ lâu để cậu học hết bài, và lần đầu một buổi hẹn quan trọng của em không có tên cô ở chỗ người đi cùng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch274.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc dịch chiếc áo học đang phơi, tránh để nước nhỏ xuống cuốn sổ gia đình cạnh cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch274-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

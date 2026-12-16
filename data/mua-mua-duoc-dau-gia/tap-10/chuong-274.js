@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cô ngồi thêm ở chỗ được phép chờ, đủ để cất giấy rồi đứng dậy. Bản mời ngắn đi, số người có thể kể là ủng hộ chưa tăng. Nhưng người không tới đã có một vị trí rõ trong câu chữ: họ vẫn sống phía dưới, dù chưa đưa cho người viết bất cứ tiếng nói nào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch274.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tuân dùng một mảnh giấy trắng che phần tên trên bản mời; Hà Nghi nhìn xuống đọc lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch274-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};
