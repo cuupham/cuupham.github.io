@@ -30,3 +30,18 @@ export const CHUONG = {
     "Khi trả kẹp giấy vào ngăn, Miên thấy nháp kết luận đầu tiên còn dấu bút trượt. Cô gạch phần suy đoán, giữ nguyên câu chưa có trang xử lý ở nơi nhận. Lần này khoảng trống có địa chỉ để hỏi, có người nhận hỏi, và không mang tên một người đã từ chối."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch261.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên đưa bản trích cho Bách xem, bên cạnh là tờ yêu cầu còn mở.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch261-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};

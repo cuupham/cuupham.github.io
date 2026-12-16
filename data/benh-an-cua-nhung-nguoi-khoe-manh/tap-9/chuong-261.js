@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ra đến cửa, ông đứng nghe người ở quầy chỉ tờ sửa cho một người khác. Câu họ hỏi cũng là câu ông đã đem tới. Ông chạm bản gấp qua lớp túi áo rồi đi, để người kia tự nghe hết lượt của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch261.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hảo để bút nằm ngang cạnh tờ đề nghị; người đưa giấy nhìn theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch261-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};
