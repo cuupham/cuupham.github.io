@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tín nhận bản theo dõi nguồn cảng, chuyển ca đúng trạng thái đứng bến. Kha cất bản trả thép vào ngăn kho, bản sinh hoạt vào ngăn riêng. Đêm ấy, cửa kho đóng trên một khối đã nhẹ đi và một quyết định chưa ai được nhận trước. Không phải mọi thứ trở về đều nguyên vẹn; ít nhất lần này, những người chờ nó đã biết chính xác phần nào về."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch262.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha cầm tờ biên, nhìn người giữ kho kiểm dấu trên khối thép ở sàn xe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch262-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

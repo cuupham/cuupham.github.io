@@ -27,3 +27,18 @@ export const CHUONG = {
     "Lịch trên bàn còn cuộc tới ngày kia, có đầu và có cuối. Nghi không đi ngủ với lời hứa mình sẽ cứu được buổi sáng của cha. Cô chỉ chuẩn bị để khi ông mời ngồi xuống, cô có thể ngồi, ăn phần đã nhận và về đúng lúc ông cần nghỉ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch262.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi cúi nhìn cuốn lịch trên bàn, cạnh chiếc điện thoại vừa đặt xuống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch262-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

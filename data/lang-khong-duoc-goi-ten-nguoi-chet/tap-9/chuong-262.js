@@ -28,3 +28,18 @@ export const CHUONG = {
     "Dì nghe, không lấy tiền bà đặt thêm vào túi cháu. Thêu ngồi xuống khi phần tính xong; sáng mồng hai còn ở phía trước. Hôm nay có một món vay đã trả và một lượt công đã giao, đủ để cô không phải kể buổi chợ như một cuộc cứu mình trọn vẹn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch262.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu cúi ghi trên tờ giấy nhỏ cạnh sổ, trước mặt là những gói hàng đã mở.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch262-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

@@ -24,3 +24,18 @@ export const CHUONG = {
     "Cha hỏi cô muốn nghỉ như thế hay còn phải động nữa. “Con nghỉ đã,” cô đáp. Cô đã nghĩ mỗi khi làm được một việc nhỏ thì nên dùng đà làm nốt việc to hơn. Hôm nay chuyện lấy quai ra đã tốn một lần dừng giữa chừng. Cô để hơi thở mình trở lại đều, nghe xem trong ngực còn cái gì đang thúc phải làm ngay. Bên cạnh, cha xoay lòng bàn tay xuống, để đó mà chờ một lời nhờ thật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch262.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân dựa thẳng vai, hai tay giữ hộp trên đùi; cha ngồi cạnh, tay đặt trên đùi mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch262-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};
