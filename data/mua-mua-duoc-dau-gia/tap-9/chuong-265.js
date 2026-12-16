@@ -30,3 +30,18 @@ export const CHUONG = {
     "Về chỗ mình, cô ghi một mầm mới trực tiếp nhìn thấy ngày hai trăm bốn mươi, đúng vật chứa cha chỉ, và bữa ăn đã xong. Những phần chưa thấy vẫn chưa biết. Nghi cất trang riêng rồi rửa tay nấu bữa tối, để lần vui có một chỗ thật trong ngày mà không phải lớn thành lời bảo đảm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch265.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi đặt món ăn lên bàn, Hà Lâm lấy bát ở phía đối diện.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch265-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
