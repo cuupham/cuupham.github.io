@@ -24,3 +24,18 @@ export const CHUONG = {
     "Chị xếp ca ngồi thử dưới mái. Từ đó chị thấy người ở quầy qua ô cửa, có thể gọi nếu cần. Chiếc ghế dành cho phần trả tiền vẫn ở phía trong; bên kia rãnh, dòng nước bắt đầu lộ lại một gờ gạch, còn biển đứng nguyên trên đoạn cao."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch282.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chị ở quầy lùi lại nhìn tấm biển vừa đặt trên nền cao; người giữ sân đứng cạnh con rãnh đọng nước.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch282-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

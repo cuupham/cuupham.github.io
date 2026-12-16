@@ -28,3 +28,18 @@ export const CHUONG = {
     "Anh cười thành tiếng. Tối ấy chiếc áo đầu vẫn chưa khô hết, nhưng An đã chọn được áo cho buổi sau. Cô đặt nó lên ghế cạnh tập bài, để miếng vá quay ra ngoài; căn phòng không mất dấu con tàu trong một ngày, và cô cũng không cần xóa sạch dấu ấy mới được ở lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch282.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An kéo nhẹ vai áo cho bạn cùng lớp xem đường vá ở mặt trong.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch282-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};
