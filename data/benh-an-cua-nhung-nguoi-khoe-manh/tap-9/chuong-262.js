@@ -25,3 +25,18 @@ export const CHUONG = {
     "Miếng che còn nằm tại chỗ khi ông khép tập. Người xem đọc cho Tâm nghe đường dẫn chị vừa kiểm được. Anh để bút yên đến hết câu, ghi riêng nguồn của lượt đối chứng với chỗ nhận nguồn mới của Đê Mù."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch262.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người giữ sổ đẩy tờ kê tới người hỏi, còn dải giấy vẫn che một hàng trong sổ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch262-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

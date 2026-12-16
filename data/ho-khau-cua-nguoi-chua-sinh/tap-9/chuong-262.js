@@ -29,3 +29,18 @@ export const CHUONG = {
     "Người cùng ca thu cốc nguội của mình. Anh không nói đã nhẹ người; ngày mai còn việc phải làm bằng tên anh. Miên nhường anh tự đóng tập, thấy một lời thú nhận chỉ bắt đầu có trọng lượng khi người nói không dùng nó để xin người chịu ảnh hưởng bước tới đỡ phần sau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch262.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người cùng ca chỉ vào dòng ghi trong sổ, Miên giữ trang và nhìn sang anh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch262-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
