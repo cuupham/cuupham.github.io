@@ -31,7 +31,7 @@ export const CHUONG = {
 
 CHUONG.minhHoa = {
   "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch281.webp",
-  "width": 1281,
+  "width": 1280,
   "height": 720,
   "alt": "Hà Nghi đẩy bàn sát tường theo hướng người giữ nhà chỉ; cửa trong vẫn đóng.",
   "variants": [

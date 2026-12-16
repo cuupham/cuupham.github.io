@@ -31,7 +31,7 @@ export const CHUONG = {
 
 CHUONG.minhHoa = {
   "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch281.webp",
-  "width": 1281,
+  "width": 1280,
   "height": 720,
   "alt": "Tấn lần đầu ngón tay lên gần vành bát trong khi Dư đứng bên quan sát.",
   "variants": [
