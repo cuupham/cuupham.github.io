@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cô cười, trả cuốn vở về phía cậu. Sáng mai bảng giờ phải sửa và một phần tiền còn nợ vẫn ở đó. Nhưng người làm sai không phải giao hết những điều mình thích cho người khác giữ; cậu chỉ cần mang đủ việc đã nhận tới ngày phải trả lời, và đêm nay được tự khép cuốn vở của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch244.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc chỉ các khoản trên tờ nháp, Miên ngồi cạnh nghe mà chưa mở ví.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch244-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
