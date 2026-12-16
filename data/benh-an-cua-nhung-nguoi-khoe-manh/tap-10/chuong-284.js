@@ -25,3 +25,18 @@ export const CHUONG = {
     "Ngoài mái, xe đồ còn ở ngoài đường. Anh nghe tiếng rè từ đầu xe khác chạy qua, bàn chân đã khô dần trong giày. Tờ hẹn mới nằm trong túi; anh đặt tờ vé xuống dưới ngón tay một lần nữa, lần này ngồi đủ gần để nhìn cùng một dòng với người đối. Anh không đứng dậy đi vòng quanh ghế để giết thời gian, vì mẩu giờ trong tay đã đủ rõ việc nào tới trước."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch284.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người thợ xoay tờ vé trên mẩu giấy, để người giữ khoản đọc cùng một dòng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch284-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};
