@@ -19,3 +19,18 @@ export const CHUONG = {
     "Vân nghe câu ấy xong thì thôi tì hai tay lên ghế. Cô không thấy phần sau chân ghế cha, chỉ thấy vệt nước ở chỗ hai người đã cùng để trống. Phía ngoài, đôi giày nằm cách nhau, một chiếc đủ gần cho lần khác. Cô nhìn cha giữ hộp rỗng trên đùi. Ông không phải đứng lên làm dấu cho một lối cũ. Khi ông hỏi con còn ngồi đây à, cô đáp còn, và ở lại ngay chỗ mình vừa trả lời."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch270.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cha mỉm cười với Vân, chiếc hộp vẫn nằm trên đùi ông.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch270-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

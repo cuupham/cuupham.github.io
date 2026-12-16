@@ -28,3 +28,18 @@ export const CHUONG = {
     "Bến hỏi mai cháu muốn ăn món gì trong phần đã góp. Thêu trả lời một món có thể nấu ở nhà, nghe bà tính lại thứ đang có. Đêm ấy kết thúc bằng việc hai người cùng chọn bữa sáng, không lấy một lời hết giận làm điều kiện để bếp ngày mai được nhóm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch270.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu đưa bát canh để Bến tự nếm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch270-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
