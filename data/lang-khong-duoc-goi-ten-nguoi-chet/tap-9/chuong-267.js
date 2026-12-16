@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cô để khoản đã tách vào chỗ riêng, hẹn tính với dì trước bếp sáng mồng ba. Một dòng trong sổ ngoài chợ còn chưa đối; ở nhà có một lượt công đã kết thúc, không ai phải đọc tiếp bằng phần ánh sáng đã hết."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch267.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu giữ cuốn sổ khi bàn hàng được dời ra mép sáng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch267-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

@@ -27,3 +27,18 @@ export const CHUONG = {
     "Chiều tới xưởng, anh đưa Tấn nghe phần buổi vừa làm và nói mình còn cần nghỉ tay một đoạn trước việc thường. Ông chừa quãng ấy sau khi đối lịch. Tiền công đã nằm trong túi Dư, nhưng một buổi lao động không tự cho tay anh quyền tỉnh mãi; anh ngồi xuống, để khoản nhận đủ đi cùng một cơ thể cần nghỉ đủ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch267.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư bê chiếc hộp rỗng sang khu để riêng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch267-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

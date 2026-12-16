@@ -21,3 +21,18 @@ export const CHUONG = {
     "Cha đặt lại ngón tay lên cạnh hộp. Lúc trước cô có thể nhầm cái ấn tay chắc ấy với dấu ông muốn làm tiếp. Lúc này ông đang giữ cái mình chọn trên đùi. Vân nói với cha cô sẽ ngồi thêm, và ông đáp ông nghe. Người phụ trách chưa gọi ai đi xuống; đôi giày ở hai chỗ đã thấy vẫn để chân cô yên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch267.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân ngồi cạnh cha, ông vẫn giữ chiếc hộp trên đùi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch267-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};

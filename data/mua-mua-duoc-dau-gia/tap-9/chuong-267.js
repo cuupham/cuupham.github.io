@@ -28,3 +28,18 @@ export const CHUONG = {
     "Nghi cười, nói mình sắp nấu. Cô không xin ông một câu tự hào để khoản tiền có thêm nghĩa. Sau cuộc gọi, cô cất riêng bản bán và trang vườn; một việc đã khép bằng người mua nhận vật mình làm, còn điều cha kể vẫn ở đúng nơi cha đã cho giữ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch267.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi cúi viết ví dụ cho trang mẫu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch267-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

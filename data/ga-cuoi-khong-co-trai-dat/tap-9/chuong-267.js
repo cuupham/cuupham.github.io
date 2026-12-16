@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tối, An đặt truyện đã đọc xong cạnh túi. Lụa nói mai muốn nghe cô chê đoạn kết, trong khoảng không phải giờ đọc dụng cụ. Cô nhận lời nếu vẫn muốn nói. Ở bên kia cảng, Kha rửa hộp trước khi tới việc kế, để ngày mai có một chỗ sạch cho bữa chưa cần hứa ngon hơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch267.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An đặt thiết bị xuống bàn, Lụa ngồi bên bát canh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch267-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
