@@ -30,3 +30,18 @@ export const CHUONG = {
     "Chiếc khăn được dùng lau phần bàn ăn sạch rồi mang giặt. Dư tự sửa chỗ hai chồng trước khi cất, báo lại cho ông. Buổi chiều kết bằng một vật đã dùng và một lỗi bố trí được sửa, còn bát thường vẫn trên giá. Bàn tay thầy không được tặng thêm một khả năng từ sự sốt ruột của người đứng cạnh."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch293.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư ngồi bên phải Tấn, chỉ mép khăn bằng lời để ông tự lần theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch293-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};

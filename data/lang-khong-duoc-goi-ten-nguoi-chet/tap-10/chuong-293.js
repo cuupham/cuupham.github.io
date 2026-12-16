@@ -28,3 +28,18 @@ export const CHUONG = {
     "Chiều mười bốn còn dài sau lúc Nhiêu về. Căn nhà không được lấp bằng một lời chứng mới, cũng không thành trống hơn vì khách đã thôi ngồi. Thêu ăn phần của mình, thấy buổi thăm có thể kết thúc đúng giờ mà vẫn là một buổi người ta đã tới, đã uống nước, và được để về làm việc còn lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch293.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nhiêu vừa đặt bát nóng xuống; Bến quay sang hỏi, Thêu ngồi bên quan sát.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch293-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

@@ -21,3 +21,18 @@ export const CHUONG = {
     "Con gà quệt móng thêm một tiếng. Người vợ nhìn cánh cửa, người chồng nhìn phần nút. Lần này tiếng ấy không đi hết các ghế dưới dạng một tiếng gọi. Đứa bé tự rúc má vào khăn. Chị mẹ có thì giờ nhìn nó ngủ lại trước khi bàn tay mình mỏi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch293.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chị mẹ đỡ má em bé tựa về phía mình giữa gian chờ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch293-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

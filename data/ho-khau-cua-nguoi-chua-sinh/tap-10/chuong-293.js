@@ -29,3 +29,18 @@ export const CHUONG = {
     "Miên lấy hai cốc, đợi nước nguội bớt mới rót. Một chuyến đi đã có người nhận mà không cần lấp vào giờ của em. Cô vẫn lo Định lạc, vẫn muốn giúp nhiều hơn; tối ấy cô có thể giữ nguyên nỗi lo và ngồi hết một cốc trà ở nhà."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch293.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Định đặt thẻ đường riêng khỏi tờ đổi buổi; Miên ngồi bên chờ anh tự đối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch293-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};

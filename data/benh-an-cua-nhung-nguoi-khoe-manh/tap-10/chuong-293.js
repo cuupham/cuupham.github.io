@@ -25,3 +25,18 @@ export const CHUONG = {
     "Lúc cất máy anh thấy dấu bút ở mép tờ đã lem lên ngón. Anh chờ cho khô rồi gấp sao để hai mốc khỏi chạm vào nhau. Bên kho có người gọi tới dỡ nốt bao, anh đi vào và tự mình nói rõ cả giờ tay anh sẽ rời việc."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch293.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đàn ông đánh dấu ngày nhận ở mép tờ giấy khi vẫn cầm điện thoại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch293-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
