@@ -30,3 +30,18 @@ export const CHUONG = {
     "Miên buộc bằng hai ngón còn cảm giác, chậm và vụng. Trên bàn, ô chữ ký vẫn trắng. Lần đầu cô không thấy nó như chỗ cần lấp cho giấy khỏi bị trả; đó là khoảng hai người còn được hỏi trước khi nhận một nghĩa vụ thật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch291.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên đẩy tờ nháp sang mép bàn, nhường chỗ cho Túc viết.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch291-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};

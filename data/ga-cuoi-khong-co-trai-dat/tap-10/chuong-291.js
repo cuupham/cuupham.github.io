@@ -25,3 +25,18 @@ export const CHUONG = {
     "Kha ghi ngày chuyển vào lịch đang dùng. Khi cuộc gọi kết thúc, bản yêu cầu mới vẫn chỉ có trạng thái đã nhận việc. Anh không tô liền mũi tên, cũng không mở tiếng để thưởng mình vì đã quyết. Chiếc hộp méo khép lại bằng chiếc khóa vừa kiểm, giữ đủ đồ cho buổi bảo dưỡng sáng mai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch291.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tín đối lại phép cộng; Kha tự ghi quyết định của mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch291-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};
