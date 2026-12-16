@@ -26,3 +26,18 @@ export const CHUONG = {
     "Nghi cất giấy. Một mầm mới có mặt trong điều cô biết, một lần ngủ vừa được cha kể đã xảy ra, còn những vườn không cứu được vẫn không được đổi tên. Cô đứng lên đi nấu; ngoài phần trang đã khép, ngày vẫn cần người sống đủ để đi tiếp qua nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch270.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi khép cuốn sổ riêng, tay vẫn đặt trên bìa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch270-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
