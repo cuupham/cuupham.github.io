@@ -24,3 +24,18 @@ export const CHUONG = {
     "Một người tới hỏi mua lúc mép dưới tấm che vừa nhấc. Bà kéo ghế ra, tìm hộp lẻ, nghe người ấy nói đã ghé một lần khi sạp đóng. Bà hỏi món họ cần còn bao nhiêu; tờ hẹn ở dưới đáy túi, chỗ bà sẽ lấy ra sau khi bán xong."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch288.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người bán kéo rổ sang một bên, chừa đầu tấm ván cho bà ngồi đợi xe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch288-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

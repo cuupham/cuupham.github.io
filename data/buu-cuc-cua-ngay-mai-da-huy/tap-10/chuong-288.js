@@ -16,3 +16,18 @@ export const CHUONG = {
     "Vân nhìn lên khoảng quay đã mất. Cô không cần đặt vật gì vào đó để thấy người mang sẽ mắc ở đâu. Trên trang sổ vừa khép có một quyết định mà người phải chờ đã nghe trước. Ngoài trang, còn nguyên một gói giấy chưa ai tới. Cô để hai việc ở đúng hai chỗ đã biết của chúng và trả cả hai tay về cái hộp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch288.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân cài bút và cất sổ vào túi; chiếc hộp vẫn nằm ngang trên đùi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch288-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

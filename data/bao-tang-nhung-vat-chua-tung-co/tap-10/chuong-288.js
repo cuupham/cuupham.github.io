@@ -28,3 +28,18 @@ export const CHUONG = {
     "Chiều, bàn khô lại. Dư đem khăn đã giặt phơi ngoài cửa, để thầy nghỉ trong phòng sạch. Tiếng bình chạm bàn buổi sáng vẫn khiến anh nhớ phải nói sớm, nhưng nó không thành một tiếng báo động theo mỗi lần ông đưa tay; hôm nay họ đã dừng được trước khi cố biến một lỗi nhỏ thành cả ngày kiệt sức."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch288.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư thấm nước trên bàn bằng khăn, còn Tấn đã đặt bình nhỏ xuống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch288-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
