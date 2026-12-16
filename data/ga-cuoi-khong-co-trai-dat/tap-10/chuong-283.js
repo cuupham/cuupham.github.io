@@ -27,3 +27,18 @@ export const CHUONG = {
     "Uyên từng biết có người sẽ muốn lấy con số đi trước lời giải thích. Kha không nghe giọng cô lần nào trong buổi này, nhưng ở chỗ phải giữ hai trang cạnh nhau anh nhận ra một thói làm việc quen thuộc. Anh nhớ người ấy, rồi dọn khay của mình; nỗi nhớ không còn được phép kéo trang sau ra khỏi phần người khác cần đọc."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch283.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha trải hai trang cạnh nhau; Tín nhìn theo từ bên kia bàn toa tàu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch283-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
