@@ -29,3 +29,18 @@ export const CHUONG = {
     "Túc nhìn nồi kho đã cạn, tự thêm nước theo phần bữa họ chọn. Cậu không hỏi cô có cần mình bỏ hẹn riêng cho đỡ mệt không. Miên xếp giấy hướng dẫn bên bản nháp, để nguyên dấu chưa ký; cô đã xin được một buổi mà hai tiếng nói không phải chen vào cùng một miệng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch292.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên ngồi tính tiền xe và giờ phải đổi ca; Túc giữ bìa hồ sơ bên mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch292-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

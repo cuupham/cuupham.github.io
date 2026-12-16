@@ -25,3 +25,18 @@ export const CHUONG = {
     "Kha chỉ hỏi cô đã cất kim ở đâu trước khi nghỉ. Khi nhận câu trả, anh chúc ngủ ngon rồi tắt cuộc gọi, không xin xem hết thành phẩm. Bên mình, anh xếp căn kiểm trở vào đúng ngăn đã ghi, đặt hộp trên bàn. Hai món đồ còn dùng được với giới hạn nhìn thấy, và hai người không cần ở cùng một nơi để giúp nhau giữ chúng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch292.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha trải khăn trên bàn toa và cúi xem bản lề hộp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch292-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};
