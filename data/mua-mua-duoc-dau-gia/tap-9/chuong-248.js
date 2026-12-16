@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ông ăn bữa trưa bằng phần đã dành riêng. Ngoài sân, thùng còn nước, dãy ngoài còn những chỗ chưa được tưới. Buổi làm đã có điểm kết, còn vườn ở lại với ông trong đúng diện tích chưa thể cứu hết."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch248.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người mang nước đặt ca xuống, Hà Lâm nhìn vệt nước trên lối đi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch248-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

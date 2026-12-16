@@ -24,3 +24,18 @@ export const CHUONG = {
     "Trước khi đứng dậy, người từ bàn ngoài lấy tờ đề nghị của mình về. Ông đã viết tên hai nơi dưới hai khoảng trắng. Ông đọc lại cho chị ở quầy mỗi nơi nhận gì, đợi chị tự chỉ trên bản to rồi mới đem nó ra chỗ chị sẽ đứng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch248.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tâm giữ bút bên tờ đối chiếu, Hảo và người xem nhìn xuống trang.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch248-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
