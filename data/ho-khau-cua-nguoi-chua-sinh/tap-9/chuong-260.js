@@ -28,3 +28,18 @@ export const CHUONG = {
     "Miên chọn trứng rán. Trước khi tắt đèn, cô đặt nhắc việc hỏi nguồn tờ tổng hợp vào lịch quầy, để nó ở đó với người có trách nhiệm trả lời. Trong nhà, Túc mở sách bằng tay mình. Một chữ từng bị kéo đi quá xa sẽ phải tìm lại đường giấy của nó; tối nay không ai bị gọi tới ký cho phần chưa biết."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch260.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Liễu đặt bản sao mang theo cạnh bản làm việc; Miên nhìn hai tờ dưới đèn quầy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch260-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

@@ -25,3 +25,18 @@ export const CHUONG = {
     "Một âm thanh tới từ ghế người phụ trách, tiếng giấy đổi chỗ trên đùi. Bên lồng, hai người còn ở đó. Vân vẫn giữ hộp trên đùi mình, còn cha nhìn ra khoảng trước ghế. Lời ông vừa nói sẽ không làm những thứ ấy nhẹ đi. Nó đã làm được một việc nhỏ hơn, cho cô nói cái mình cần trước khi hai người lại dùng tay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch260.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cha Vân nhìn chiếc hộp còn đóng nắp, Vân quay sang nghe ông hỏi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch260-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
