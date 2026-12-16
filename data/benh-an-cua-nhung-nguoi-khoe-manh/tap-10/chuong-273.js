@@ -22,3 +22,18 @@ export const CHUONG = {
     "Bà mở lại hộp để bỏ đồng tiền vừa lau vào ngăn lẻ. Vệt ẩm hình tròn in một lúc trên miếng gỗ rồi nhạt dần. Tờ hẹn được bà cất về chỗ cũ, dưới một miếng giấy đủ dày để góc vé khỏi quăn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch273.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà giơ tay ra hiệu cho cháu tiếp tục buộc bó tre trong khi bà nghe điện thoại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch273-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};
