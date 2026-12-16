@@ -24,3 +24,18 @@ export const CHUONG = {
     "Trên nong còn chỗ trống của chiếc rổ cháu đã giao. Bà kéo chiếc ghế từ bên cột ra, ngồi chờ chân bớt mỏi rồi mới lật mặt mở hàng. Người khách hôm nay sẽ phải trở lại vào ngày mai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch265.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà bán rổ đặt tờ giờ cạnh tờ hẹn bên ô kính quầy vé.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch265-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

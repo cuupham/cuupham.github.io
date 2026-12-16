@@ -32,3 +32,18 @@ export const CHUONG = {
     "Anh ngồi xuống viết phần thuộc mình. Miên trả bản kiểm vào hồ sơ, thấy nắng đã rời xấp chờ. Một đường sai đã được thay ngay tại chỗ nó sắp chạy tiếp; người ngoài tập giấy có thể giữ buổi làm của mình, còn người trong quầy giữ lấy giờ phải trả."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch265.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên đứng chờ bên bàn trong khi người trực mở phần hồ sơ được phép xem.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch265-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

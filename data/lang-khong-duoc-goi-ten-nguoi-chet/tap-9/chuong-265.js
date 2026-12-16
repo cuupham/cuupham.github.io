@@ -28,3 +28,18 @@ export const CHUONG = {
     "Bến bảo để thêm một lát. Không có lời mời khách nào theo gió ra ngoài. Hai người ngồi với một mong muốn đã được nói rõ và một việc không giao đi; sáng mai cô sẽ ra chợ với tên mình, còn căn nhà chưa được dùng để đổi lấy một lượt thuê."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch265.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dì Bến nắm mép áo mình; Thêu đã đặt chiếc áo đang gấp xuống bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch265-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
