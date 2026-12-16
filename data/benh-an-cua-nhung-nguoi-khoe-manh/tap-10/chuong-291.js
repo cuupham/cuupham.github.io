@@ -27,3 +27,18 @@ export const CHUONG = {
     "Người giữ khoản đóng hộp, lần này để tờ ngày mở dưới dây ngoài. Ông đã thường viết ngày trên tờ nằm bên trong. Qua tối nay người ở quầy có thể nhìn thấy mốc ấy ngay cả khi ông đã cầm chìa đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch291.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người giữ khoản đóng hộp gỗ, để mẩu ghi ngày mở dưới sợi dây bên ngoài.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch291-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};
