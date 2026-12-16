@@ -27,3 +27,18 @@ export const CHUONG = {
     "Nghi cất giấy trước khi đứng dậy. Ở nhà cha, một phần chiều còn được để trống theo điều ông vừa nói; cô không dùng trí tưởng thay cho việc ông sẽ làm. Cửa sổ phòng sáng lên ở một quãng, và lần rà kết ở chỗ cô vẫn có thể đi nấu bữa của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch260.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi đặt bút ở đầu trang tự rà, chừa trống dòng kết quả bên dưới.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch260-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

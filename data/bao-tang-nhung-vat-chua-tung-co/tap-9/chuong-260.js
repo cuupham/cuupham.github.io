@@ -27,3 +27,18 @@ export const CHUONG = {
     "Anh nghĩ tới căn phòng ngoài mà chủ không dùng được. Ở hai nơi, khoảng trống đều có người đang trả bằng điều họ phải bỏ, nhưng không cùng một sổ nợ. Khi Tấn khép cửa, Dư vẫn thấy tiếc buổi công chưa có; anh để nỗi tiếc ấy ngồi cùng mình, không dùng nó gọi lại một lời hứa đã từ chối."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch260.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đặt đũa xuống, cùng Tấn nghe cuộc gọi qua chiếc điện thoại trên phần bàn khô.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch260-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

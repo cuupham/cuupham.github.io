@@ -26,3 +26,18 @@ export const CHUONG = {
     "Bà ngồi lâu rồi nhờ đưa bát nước về chỗ cũ. Thêu đặt trong tầm, đợi bà tự lấy, chừa nguyên thế chân trái. Đêm ấy bàn được trả lại cho hai người đang sống; lời chưa tha vẫn có chỗ ở trong căn nhà đã cho cô một bữa sáng, không phải đứng ngoài cửa đợi mọi khoản nợ được xóa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch260.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu đọc lại phần vừa ghi; dì Bến ngồi nghe dưới ánh đèn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch260-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
