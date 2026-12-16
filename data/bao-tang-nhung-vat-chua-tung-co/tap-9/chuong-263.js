@@ -27,3 +27,18 @@ export const CHUONG = {
     "Khi đi qua cửa, Dư quay lại nhìn sổ khép ở bàn trong. Có một khoản đã vào, đã chia, và một phần đời thường được dùng bằng tiền ấy. Anh không thấy đó là cách lấy lại việc đã mất; chính vì không phải lấy lại, khoản công nhỏ mới đứng được ở ngày của nó mà không phải gánh cả một lỗi cũ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch263.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn đưa tiền công cho Dư bên cuốn sổ mở.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch263-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

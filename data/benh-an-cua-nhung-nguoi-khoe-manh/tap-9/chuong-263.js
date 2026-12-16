@@ -24,3 +24,18 @@ export const CHUONG = {
     "Bà đẩy nhẹ ngăn kéo. Hai gáy bìa nằm ở hai chỗ khác nhau. Đến giờ đóng phòng, chỗ trống chưa có gì để điền, còn trên bàn đã có giờ người sau có thể đến đọc."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch263.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người giữ sổ đỡ cuốn bìa mở; người xem nghiêng sang đầu bàn để đọc hàng gần gáy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch263-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

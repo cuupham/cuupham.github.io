@@ -28,3 +28,18 @@ export const CHUONG = {
     "Thêu gật, cất kim vào đồ mình. Ghế còn ở cửa thêm một lúc theo ý dì. Thêu đã thu áo nhưng chưa giục dì vào. Bà tự chọn thêm lúc ngồi, không phải đứng lên theo giờ xong việc của cháu. Chỗ ấy vừa được dùng để nhìn người qua và giữ một mép vải, không thành bàn xét lời; bà có thể ngồi ở đó dù người vừa hỏi đã không quay vào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch263.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu khâu mép áo bên cửa, dì Bến ngồi cạnh nhìn sang cô.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch263-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

@@ -32,3 +32,18 @@ export const CHUONG = {
     "Cậu đưa cô khăn khô rồi mở sách. Miên để nhắc việc kiểm bản nhận vào lịch ngày sau, không đưa tập về cạnh chậu. Cánh cửa tủ đã giữ được giấy khỏi rơi; phần trách nhiệm tiếp theo phải có người mở bằng đúng giờ đã nhận."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch263.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên giữ cửa tủ hồ sơ khi Bách quay sang gọi người duyệt bản sửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch263-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
