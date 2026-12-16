@@ -26,3 +26,18 @@ export const CHUONG = {
     "Nghi cầm tập giấy sát người, để lối cửa trống. Căn phòng trở về với người giữ đúng như trước, còn cô mất một lựa chọn mà hôm qua vẫn muốn dành lại: chỗ chờ cho lần mở tiếp theo."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch288.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi đặt ghế xuống theo hướng người giữ nhà chỉ, trước khi quay lại lấy túi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch288-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};

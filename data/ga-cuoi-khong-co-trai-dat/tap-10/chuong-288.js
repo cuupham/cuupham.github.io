@@ -25,3 +25,18 @@ export const CHUONG = {
     "Kha để mũi tên ở dạng đứt trên tờ làm việc, giữ phiếu gốc nguyên. Dấu nhận cũ không còn giống một lời Uyên hứa đã có người lo tất cả; nó là dấu của một người từng nhận phần việc hữu hạn. Anh tắt đèn bàn, thấy mình có thể kính trọng phần đã làm mà không ép con dấu mờ gánh nốt cả chuyến đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch288.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đặt tờ kết luận cũ cạnh tờ trả lời mới; Tín và người tới gọi bữa nhìn theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch288-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

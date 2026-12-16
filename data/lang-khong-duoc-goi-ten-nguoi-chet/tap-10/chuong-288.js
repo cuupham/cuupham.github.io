@@ -26,3 +26,18 @@ export const CHUONG = {
     "Đường về sáng mồng mười hai không cho Thêu biết hình em định làm là gì. Cô mang theo sự chưa hiểu ấy, không mang vải hay tên một trò chơi mới. Lần sau cô có thể bắt đầu bằng việc quay mắt tới em sớm hơn; điều đó còn xa một tiếng nói được trả lại, nhưng là phần cô có thể làm khi em đứng ngay cạnh."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch288.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tín đợi Thêu nhìn rồi dùng hai tay dựng hai mép vải thành một mái thấp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch288-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
