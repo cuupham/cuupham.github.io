@@ -25,3 +25,18 @@ export const CHUONG = {
     "Cửa xưởng khép khi họ đã ăn xong. Có một việc nhẹ ngày mai có thể thử, có việc nghề vẫn chưa nhận, có tiền còn thiếu chưa hứa nguồn trả. Dư tắt đèn bàn sau tiếng ông nói đã rời ghế, giữ sự phân biệt ấy nguyên vẹn trong một ngày không có câu trả lời trọn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch286.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn ngồi nghe radio, còn Dư đọc ở một bàn khác trong xưởng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch286-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};
