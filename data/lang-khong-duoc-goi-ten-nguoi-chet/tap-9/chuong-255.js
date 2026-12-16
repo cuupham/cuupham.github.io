@@ -27,3 +27,18 @@ export const CHUONG = {
     "Bà nhờ đổi chỗ bát vì tay với chưa thuận. Thêu chuyển theo lời chỉ, chừa lối chân trái. Hai người còn ở trong cùng căn nhà với câu đã được bỏ khỏi lời gửi ra ngoài, và dì không lấy bữa tối để hỏi cháu có chịu nhận phần nuôi nấng nữa hay không."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch255.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bến nắm mép áo khi nói với Sản ở ngưỡng cửa; Thêu ngồi bên cạnh lắng nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch255-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

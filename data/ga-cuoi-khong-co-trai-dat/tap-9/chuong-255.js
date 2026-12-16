@@ -28,3 +28,18 @@ export const CHUONG = {
     "Đến cuối ca, An gửi xác nhận khoảng gặp được nhận cho chiều, sau lớp và trước phần việc kế. Kha trả lời đúng giờ, không xin mang tập kiểm tới nhờ con. Anh để dưỡng giấy trong ngăn công việc. Lần này anh tới gặp con với hai bàn tay trống, còn nỗi lo được cất ở nơi có người khác đủ quyền mở ra xem."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch255.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha chỉ vào dưỡng giấy đặt cạnh bản nhu cầu, Tín ngồi bên theo dõi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch255-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

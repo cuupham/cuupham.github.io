@@ -27,3 +27,18 @@ export const CHUONG = {
     "Trước bữa tối, ông chỉ nhìn chỗ gieo từ lối đang trống rồi về nhà. Mặt đất còn sẫm, không cho biết ngày mai. Lâm đặt bát xuống bàn đã giữ lại, ăn phần của mình khi việc nhỏ ngoài sân bắt đầu có một chỗ trong ngày."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch255.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm nghiêng ca tưới lượt đầu, mắt nhìn phần đất sẫm dần trong bát gieo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch255-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
