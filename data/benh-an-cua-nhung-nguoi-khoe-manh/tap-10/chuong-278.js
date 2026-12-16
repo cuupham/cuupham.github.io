@@ -22,3 +22,18 @@ export const CHUONG = {
     "Người mua dựng xe, tìm một món để buộc sau yên. Bà lấy tiền lẻ từ ngăn trên. Hai lượt tiền ở đáy hộp nằm dưới miếng giấy đã gập. Đến khi trả đồng cuối cùng, bà còn cầm tờ hẹn đủ lâu để mực khô hẳn; tiền của bà vẫn ở đáy hộp, chưa bị một câu trả lời dở dang lấy mất quyền tự quyết."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch278.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà giữ tấm che, ngoái ra lối đi khi cháu xoay bó tre cạnh sạp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch278-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};

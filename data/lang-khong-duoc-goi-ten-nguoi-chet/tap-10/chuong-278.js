@@ -28,3 +28,18 @@ export const CHUONG = {
     "Thêu uống hết nước, tự đặt bát xuống chỗ khô. Cô đã được gọi dậy bởi một người có mặt, cũng đã ngủ qua một khoảng không giữ thành lời kể. Buổi trưa không cho lại tuổi nhỏ; nó cho cô nghỉ trong nhà dì mà không phải canh mọi tiếng để chứng mình vẫn đang tìm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch278.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu chống tay ngồi dậy trên chỗ nằm, quay nhìn sang bàn nơi dì Bến vừa gọi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch278-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};

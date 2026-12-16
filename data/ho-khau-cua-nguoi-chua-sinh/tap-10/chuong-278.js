@@ -26,3 +26,18 @@ export const CHUONG = {
     "Một lúc sau cậu tới, đặt bát lên giá rồi trả bản cho cô, không xé hay ký thêm. Cậu nói ngày mai muốn hỏi cư trú riêng bằng điều đang sống thật, chưa nhận nộp sửa quan hệ. Cô nhận đúng câu ấy, cất đủ cả hai mặt; chữ sai đã có người chịu nói tên, còn bước sửa nó vẫn phải chờ quyền lựa chọn của người mang tên bên cạnh."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch278.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc nhìn xuống đếm các trang trong lúc Miên đọc lại lời khai bên bàn ăn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch278-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};
