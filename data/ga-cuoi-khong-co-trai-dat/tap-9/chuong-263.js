@@ -27,3 +27,18 @@ export const CHUONG = {
     "Họ cười, rồi thôi. Người ấy cầm bản phôi về cho ca mình đọc, nhận việc chuyển câu hỏi chứ không nhận thuyết phục mọi người. Kha thấy một nhu cầu nhỏ đã đứng cạnh món nợ lớn mà không bị ép biến mất. Chiều, báo giá giao hàng cùng yêu cầu xác nhận ca nhận được gửi tới. Bốn vòng giấy vẫn nằm trên bàn, nhưng khoảng trống quanh chúng đã có giá và có người phải giữ, trước khi thép thật mất đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch263.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha nhìn bốn vòng giấy mà người phụ trách xưởng đặt trên bản hình phôi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch263-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

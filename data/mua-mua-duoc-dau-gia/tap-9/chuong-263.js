@@ -26,3 +26,18 @@ export const CHUONG = {
     "Trước khi ngủ, ông xem phần giấy ghi ngày. Dòng ấy vẫn chỉ đánh dấu một lượt gieo nhỏ. Ông đặt nó xuống cạnh phần riêng, tắt đèn; ngoài sân có khoảng đất chưa nhận thêm hạt, và lần này khoảng trống là phần ông đã chọn giữ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch263.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm rót nước từ ca nhỏ lên phần đất đã gieo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch263-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

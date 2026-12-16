@@ -20,3 +20,18 @@ export const CHUONG = {
     "Người phụ trách không có ai đứng cạnh báo vừa đến từ quầy. Ngoài cuộc hỏi giữa hai ghế, không có chuyến nào bắt đầu. Vân để bàn tay yên trên hộp. Cha nhìn cô, nói ông đã nghe cô chưa cần đứng. Cô đáp đúng, rồi nhìn bà An. Lời bà cần hỏi có chỗ để đợi đến khi có người thật sự nghe, còn tờ giấy đã có người giữ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch263.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà An vuốt mép tờ giấy gấp; Vân ngồi nghe, không đưa tay nhận.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch263-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};
