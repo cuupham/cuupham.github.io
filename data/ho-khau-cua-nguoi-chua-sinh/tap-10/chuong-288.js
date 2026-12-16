@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cậu kéo ghế học, không tỏ ra biết ơn vì một lỗi chưa kịp thành giấy đã được chặn. Miên rửa chiếc cốc để cạnh cửa; hôm nay họ đã giữ được câu hỏi đúng người nhận, và phải chờ người ấy trả lời thay vì tự gọi khoảng chờ là một chiến thắng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch288.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên đặt bản kết luận trước bàn tiếp nhận; Túc đứng cạnh nhìn người phụ trách đối nguồn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch288-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
