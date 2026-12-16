@@ -29,3 +29,18 @@ export const CHUONG = {
     "Khi bánh rao quay lại đầu ngõ, Túc hỏi còn đủ tiền mua hai cái nhỏ không. Họ tính phần ăn sáng trước, chọn một cái chia đôi. Miên cất hai tờ vào hai bìa khác nhau; ngày mai cô sẽ hỏi nơi có quyền nhận, còn tối nay cậu được ăn phần bánh của mình mà chưa phải chọn xong gia đình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch271.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc khoanh đoạn muốn được nghe riêng; Miên nhìn sang và chờ cậu trả lời.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch271-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};

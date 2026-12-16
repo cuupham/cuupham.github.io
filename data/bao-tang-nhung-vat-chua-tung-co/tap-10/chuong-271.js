@@ -29,3 +29,18 @@ export const CHUONG = {
     "Tấn nghe tiếng cửa, gọi anh đặt thức ăn xa bàn dọn. Dư làm theo, lấy bánh xà phòng ra trước. Khay khăn còn chưa có thanh chặn; công việc nhỏ vẫn ở nguyên chỗ hai người đã để, chờ những bàn tay tưởng như sáng nào cũng sẵn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch271.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư rà cạnh thanh gỗ, còn thầy Tấn xoay đầu bị xước về phía cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch271-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

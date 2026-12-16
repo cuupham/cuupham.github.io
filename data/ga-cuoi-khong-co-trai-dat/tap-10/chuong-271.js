@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cô chúc anh đọc được điều cần, nói giờ ấy mình có lớp và không thể cùng nghe. Kha trả lời cứ học đi, rồi đặt thiết bị xuống. Trên đơn còn tên đầy đủ Đào Kha, một người xin nghe bằng phần của mình; ngoài cửa, bữa tối của đoàn đã được giữ bằng một việc khác, không phải bằng hy vọng của anh."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch271.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha nhìn xuống giấy trước khi ký nhận lượt tra hồ sơ bằng phần tiền riêng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch271-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

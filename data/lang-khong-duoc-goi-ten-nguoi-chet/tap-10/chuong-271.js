@@ -29,3 +29,18 @@ export const CHUONG = {
     "Bà nhấc bát uống, cô bước ra ngõ. Buổi sáng đã có vị của chính nó, có phần canh nguội và một câu hỏi bỏ dở. Thêu mang theo nỗi tiếc, nhưng không còn để người đang ngồi trong nhà phải hóa thành một người khác mới được ăn cùng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch271.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu nhìn vào bát khi múc thêm canh theo phần dì Bến vừa chọn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch271-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};
