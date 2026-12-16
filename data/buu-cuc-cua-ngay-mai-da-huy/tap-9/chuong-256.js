@@ -23,3 +23,18 @@ export const CHUONG = {
     "Một âm ở cửa lẫn vào lúc hai người im. Lần này Vân nghe nó ở cửa thật, còn tờ giấy nằm im trên tay Tần. Cô không hỏi anh đứng xem. Anh cũng không cất lời chào một người chưa đến. Cô ngồi giữ hộp; ở ghế bên, anh tự đưa mép giấy quăn khỏi đường cọ của vải."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch256.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tần xoay góc giấy quăn về phía Vân, cô nhìn mà không rời tay khỏi chiếc hộp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch256-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

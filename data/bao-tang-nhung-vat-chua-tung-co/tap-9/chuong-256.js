@@ -27,3 +27,18 @@ export const CHUONG = {
     "Buổi sáng kết thúc mà giá không đổi chỗ. Lựa chọn ấy bớt dễ chịu hơn lúc còn nằm trên trang khảo sát, nhưng có người đang nhận chính phần khó chịu đó. Dư cất bút, để cái phòng xưởng không trở thành một nơi chứa miễn phí chỉ vì anh muốn câu chuyện có một cách tháo gỡ nhanh."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch256.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kính chỉ vào bản kết quả trên bàn khô; Dư và Tấn ngồi nghe ông nói về chiếc giá.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch256-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
