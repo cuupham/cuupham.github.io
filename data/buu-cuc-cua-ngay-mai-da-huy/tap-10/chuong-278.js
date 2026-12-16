@@ -18,3 +18,18 @@ export const CHUONG = {
     "Một đầu chỉ nhỏ lộ ra ở nếp vải gói. Bà nhét nó vào dưới đường gấp bằng đầu ngón, làm đúng một việc có thể thôi ngay khi cần. Rồi bà tựa lưng. Nếp vải giữ nguyên cho tới lúc người phụ trách trả lời tiếng gọi ở bên kia."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch278.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà may ôm bọc áo sát vào bụng, còn Vân ngồi đối diện nhìn phần quai dép lộ ra.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch278-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};
