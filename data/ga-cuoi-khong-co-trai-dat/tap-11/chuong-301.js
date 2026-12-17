@@ -26,3 +26,18 @@ export const CHUONG = {
     "Anh quay về bàn quỹ trước khi đóng cửa ca. Đầu bài đã có người chịu trách nhiệm xem xét, đủ để tiếp tục hỏi cho đúng chỗ. Phần khó hơn trong tối nay vẫn là trả cho ngày mai đang có thật; Kha đặt hồ sơ xuống, kéo ghế vào cùng mọi người."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch301.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người tiếp nhận xoay bản phạm vi về phía Kha và Tín.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch301-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
