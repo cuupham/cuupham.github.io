@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ở mép bậu, mảnh trắng ngắn hơn ngón tay. Khoảng người ta phải bỏ lại vì nó thì lớn hơn nhiều. Người phụ trách chờ người trong gian tự nhận đã nghe phần liên quan tới mình, rồi mới quay về phía đầu bàn trong. Bà may đổi một chút sức lên mặt ghế, giữ được bọc, và cũng giữ lời mình vừa nói về cái tay tựa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch318.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người phụ trách đưa tay về phía bậu cửa; Tần vẫn ngồi bên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch318-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cô cất áo của mình. Buổi bàn hiện tại không có hai người nhận, và nháp của ông đã có lời trực tiếp rằng sẽ được cất; điều đó đủ kết lượt hỏi này ở cửa nhà. Bữa tối vẫn là bữa đã góp, không cần mở rộng thành một cuộc gặp để làm cho việc khép lại có vẻ thuận hòa hơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch318.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu ôm chiếc áo vừa khô bên cánh tay, nghe Sản nói từ ngoài cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch318-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

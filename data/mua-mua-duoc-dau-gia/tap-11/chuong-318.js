@@ -25,3 +25,18 @@ export const CHUONG = {
     "Trên đường về, cô mua phần ăn trong tiền sống riêng. Mùi kim loại ở xưởng còn trong trí nhớ, không phải dấu một chiến thắng. Hôm nay tiền và công đã thành một vật có thật; ngày mai nó phải trả lời được cho hình dạng của mình, trước khi ai đặt một thứ khác lên đó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch318.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi nhìn phần kim loại người thợ vừa đặt cạnh tờ giấy trên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch318-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
