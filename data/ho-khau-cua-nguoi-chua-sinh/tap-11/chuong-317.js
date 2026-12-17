@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cậu chỉ chiếc ghế trống nếu cô muốn ngồi. Miên mang cốc tới, để điện thoại úp trong túi và ngồi một lát trước khi mở sách của mình. Ngoài cổng trường, đường giao ca vẫn còn phải kiểm ở lượt khác; trong nhà, hai quả trứng đã ăn hết, vỏ được gom đúng bát, và một buổi tối không cần phải trở thành phần thưởng cho hồ sơ nào vừa qua cửa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch317.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc kể chuyện bên bát trứng; Miên ngừng tay nhặt hành để nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch317-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

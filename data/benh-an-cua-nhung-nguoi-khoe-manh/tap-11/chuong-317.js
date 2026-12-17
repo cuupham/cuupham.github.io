@@ -28,3 +28,18 @@ export const CHUONG = {
     "Anh giữ cửa cho bà, nói mình đã hỏi được phần cần để kết thúc việc đối. Bà gật đầu, đi qua anh với hai bàn tay rảnh. Bản có chữ ký ở lại trên bàn người giữ, mở đến hàng đã từng khuất dưới mép sao."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch317.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tâm đọc hàng cuối tờ giấy cũ; Hảo lắng nghe bên cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch317-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
