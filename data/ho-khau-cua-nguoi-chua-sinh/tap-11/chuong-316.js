@@ -25,3 +25,18 @@ export const CHUONG = {
     "Cô trả lời đã nhận, hỏi tối cậu còn muốn trứng không. Túc nhắn có, rồi cất máy. Cậu chưa biết ngày mai cổng sẽ làm đúng giấy tới đâu, nhưng câu hỏi hôm nay đã có người nhận trách nhiệm trả lời; phần phải kiểm tiếp nằm ở một lượt dùng thật, không ở việc chị có đủ lo cho mình hay không."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch316.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc đặt bìa giấy lên bàn; người tiếp nhận đối chiếu từng phần.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch316-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

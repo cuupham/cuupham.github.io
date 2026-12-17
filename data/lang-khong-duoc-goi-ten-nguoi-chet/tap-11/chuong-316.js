@@ -25,3 +25,18 @@ export const CHUONG = {
     "Chiều nay cô giúp được đúng một đầu vải rồi phải học cách rời chỗ. Trong nhà, mẹ con chị còn công việc riêng, không thành người nhận buổi bàn chỉ vì đã cho cô ngồi; còn cô về kịp bữa của mình, hai bàn tay không giữ hộ lời ai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch316.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu đỡ đầu vải sát mép bàn, chờ Đào đổi tay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch316-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

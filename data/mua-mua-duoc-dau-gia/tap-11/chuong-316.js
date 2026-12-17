@@ -25,3 +25,18 @@ export const CHUONG = {
     "Tới cuối buổi, Nghi thu bản khảo sát đã trả, để bản làm việc của bà ở lại. Khoảng trống bên chiếc gá chưa có vật mới đứng vào, nhưng nó không còn được giải quyết bằng một câu hỏi chung. Nó đã buộc một lựa chọn cụ thể, bỏ lại một đường khác chưa đủ nguồn đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch316.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi nhìn tờ khảo sát khi người xét kết cấu đặt thêm một bản bên cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch316-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

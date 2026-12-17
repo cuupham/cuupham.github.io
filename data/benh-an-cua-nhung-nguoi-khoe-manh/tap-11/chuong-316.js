@@ -28,3 +28,18 @@ export const CHUONG = {
     "Sau đó chị lấy tờ bỏ quên khỏi mặt gỗ. Lớp giấy lót bên dưới còn ẩm. Chị đem tờ ấy đặt cùng bản của buổi hôm nay, chỉ giữ số gọi ở chỗ có thể cầm ngay khi bước qua cửa; lần này chị chạm vào mép tờ một lần nữa trước khi buông tay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch316.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chị khách đứng ở đầu bàn khuất cửa, nghe người trực đọc lại giờ hẹn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch316-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

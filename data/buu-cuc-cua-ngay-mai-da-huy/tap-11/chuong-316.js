@@ -17,3 +17,18 @@ export const CHUONG = {
     "Vân thấy người vợ quay về với cánh lồng. Chị vẫn cần dùng sức ở bàn tay, nhưng không giữ mặt hướng về phía cổng nữa. Cô cũng thôi nhìn chỗ miệng Tần để đo xem có câu nào còn phải đưa hộ. Khi anh gập tờ giấy, hai nếp giấy khép vào nhau dù phần góc vẫn gồ lên. Anh giữ tờ ấy lại, bởi điều vừa xong là phần báo. Phần sửa cái anh đã làm rách vẫn nằm ngoài tầm hai bàn tay đang gấp giấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch316.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tần quay sang người vợ để kể lại điều anh nghe từ ngoài sân.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch316-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

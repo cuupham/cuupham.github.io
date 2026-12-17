@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tới bữa, anh kể với thầy áo còn hơi ẩm nên chưa cất. Ông bảo cứ để thêm, hỏi món đang nấu. Câu chuyện về tiếng vỡ đã có một điểm dừng thật; phần nợ vẫn được giữ, còn nỗi sợ không phải khai thêm thành một chi tiết để được ngồi xuống ăn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch316.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư móc áo lên dây phơi; Tấn ngồi trong cửa nhìn ra.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch316-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

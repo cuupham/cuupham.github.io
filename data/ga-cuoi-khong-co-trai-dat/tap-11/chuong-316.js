@@ -29,3 +29,18 @@ export const CHUONG = {
     "Kha đáp chúc hai người ngủ ngon rồi tắt phần sáng không cần dùng. Một ngày không thêm kết quả vẫn có những việc được làm trọn, và anh đã ở đó đủ lâu để nhận ra chúng trước khi quay lại điều chưa biết ngày mai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch316.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chiếc đèn được chuyển sang một góc bàn để An và Lụa cùng đọc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch316-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
