@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cô cất bản kết quả vào túi phẳng để mép không quăn. Không có mức công suất mới để báo cho ai. Có một vật cụ thể cần được nhận dạng trước khi câu hỏi về nó được đi xa hơn, và cô sẽ phải trả giá cho cả bước nhỏ ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch303.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Duyên đặt tờ hồ sơ cũ cạnh mục tài sản, Hà Nghi nhìn hai trang trên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch303-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

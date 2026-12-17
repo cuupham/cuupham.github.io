@@ -27,3 +27,18 @@ export const CHUONG = {
     "Anh chưa quyết được phần tiền ấy ngay. Nhưng khi dọn sau bữa, anh không còn đứng chờ bên chiếc ghế để biết có được ở lại không. Anh báo sẽ rửa bát, nghe ông nói đường đã thoáng rồi đi; cuốn sổ trong ngăn vẫn mang tên tiền bình, và buổi học tiếp theo còn cần một lời hỏi mới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch303.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư kéo ghế khỏi chân bàn và nhìn Tấn đi qua khoảng vừa dọn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch303-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
