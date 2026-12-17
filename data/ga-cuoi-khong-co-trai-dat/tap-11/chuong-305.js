@@ -28,3 +28,18 @@ export const CHUONG = {
     "Chiều, Kha gửi An bản được chia sẻ rồi ngồi ăn khi canh còn ấm. Cô chưa trả lời. Ngoài cửa sổ toa, ánh đèn dịch vụ vẫn đứng ở xa; lần đầu sau một buổi làm không thành, anh không mở lại giọng Uyên để hỏi mình có đi nhầm đường không."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch305.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đứng cạnh khay hồ sơ, cách cánh cửa dịch vụ dưới ngọn đèn vàng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch305-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
