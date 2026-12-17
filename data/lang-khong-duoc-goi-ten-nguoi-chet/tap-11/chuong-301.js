@@ -27,3 +27,18 @@ export const CHUONG = {
     "Bến ngồi ở chỗ cũ khi cô qua cửa. Bà nhắc trước bếp trưa, cô quay lại đáp đã nhớ. Sáng mười tám có một khoảng ở được nhận rõ và một đường đi chưa có công; Thêu bước ra trong khoảng ấy, không đem lời mời hôm qua kéo dài qua hôm nay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch301.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bến đong phần gạo cho bữa sáng, Thêu đứng bên nhìn lượng còn lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch301-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
