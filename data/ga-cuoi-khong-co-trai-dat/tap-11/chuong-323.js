@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tới bữa, anh vá nốt miệng túi cá nhân đã sờn bằng kim chỉ riêng. Mũi đầu lệch, anh tháo ra làm lại, không có tám trăm người cần biết. An gửi một dòng rằng miếng vải đã cất, bà chọn truyện khác cho tối mai; Kha đáp mình cũng còn một góc túi chưa xong, rồi ăn khi thức ăn còn ấm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch323.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An giơ miếng vải trước ô sáng; Lụa ngồi bên bàn nhìn mặt vải.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch323-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

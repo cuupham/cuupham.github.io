@@ -17,3 +17,18 @@ export const CHUONG = {
     "Tần đứng lại ở đầu trong gian. Cái vai từng chịu cánh nay mỏi vì một lượt vịn thấp, anh để nó rơi tự nhiên theo tay. Người phụ trách hỏi anh muốn ngồi không. Anh nhìn ghế mình còn phía sau, rồi nhìn chỗ Vân và cha chưa đổi. Anh đáp muốn nghỉ ở chỗ này, chỉ cần đứng yên một lúc. Chỗ anh vừa giúp người chồng qua đã trống, và tiếng chị vợ nói với chồng đến đó vẫn đủ rõ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch323.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hai vợ chồng đứng sát phía trong; chị mở bàn tay cho chồng xem.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch323-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};
