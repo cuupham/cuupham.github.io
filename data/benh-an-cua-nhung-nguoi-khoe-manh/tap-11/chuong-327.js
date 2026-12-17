@@ -24,3 +24,18 @@ export const CHUONG = {
     "Khi xe rời, một đầu dây còn thật gần mép. Anh nhắc người cạnh đứng yên để mình thu nốt. Hai người cuốn đoạn ấy vào trong, vừa kịp lúc người xếp việc gọi giờ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch327.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người từ đầu bến ghi lại số liên hệ cạnh xe chở hàng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch327-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
