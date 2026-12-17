@@ -16,3 +16,18 @@ export const CHUONG = {
     "Vân nhìn bà may khi bà đứng bên kia. Ban nãy chiếc bọc và người đi cùng chiếm hết hai tay bà. Giờ bà đã qua được một đoạn bằng tay tựa; chiếc bọc còn ở lại, cách bà một quãng bà không quay lại lấy ngay được. Bà may gọi cô cháu thêm một câu, cảm ơn cô đã nhận. Rồi bà quay về phía mẹ bé, hỏi nhỏ xem ở chỗ ấy mình nói có làm nó thức không. Chị đáp bé đang nghe giọng bà, cứ nói vừa thế là được."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch322.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà may tựa một tay lên tường, nhìn lại chiếc bọc còn trên đùi cô gái.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch322-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

@@ -26,3 +26,18 @@ export const CHUONG = {
     "“Đây là giờ để hỏi, chưa phải giờ đã giữ,” họ tự nhắc trước lúc trả bút. Tờ mang về có một nếp gấp mới chạy qua quãng giờ bàn có người."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch322.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đứng cửa chỉ một mốc trên tờ chỉ đường người lập bảng vừa đưa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch322-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

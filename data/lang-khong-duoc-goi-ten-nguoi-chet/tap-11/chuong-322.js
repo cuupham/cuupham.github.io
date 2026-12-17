@@ -31,3 +31,18 @@ export const CHUONG = {
     "Thêu đi nhanh đoạn đường khô, chậm lại ở chỗ đất lồi để khỏi ngã cùng túi bút. Cô không có lời hẹn chiều đem về khoe. Trong túi là tiền thật cho phần đã hoàn tất; trên bàn người bán, các dòng mới đã có người nhận dùng, cùng một chấm mực không cần chữa thành chuyện khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch322.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người bán giấy gỡ nút bó sổ, Thêu đứng chờ bên sạp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch322-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
