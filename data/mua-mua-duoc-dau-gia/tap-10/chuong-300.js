@@ -20,3 +20,18 @@ export const CHUONG = {
     "Cô gấp phần kết quả chung vào tập đã đóng. Trang câu hỏi ở lại trên bàn, khoảng tên người thợ vẫn trống. Nghi thu bút, để khoảng trống ấy trống— và mang theo cả điều có thể mất, không chỉ điều mong giữ, khi câu hỏi được nhận thật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch300.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi gấp phần kết quả vào tập, để riêng trang câu hỏi trên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch300-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

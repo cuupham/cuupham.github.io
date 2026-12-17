@@ -31,3 +31,18 @@ export const CHUONG = {
     "Cô xê ghế. Hai chiếc bát đã úp khô, chỗ ngủ đã dọn, mỗi bìa có người giữ riêng. Trong khoảng sáng vừa đủ cho hai người, Miên ngồi xuống mà không cần tự viết thêm một dòng ruột thịt để được ở cạnh em tối ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch300.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên đã đặt đũa xuống để nghe Túc; giữa hai người chỉ còn bữa cơm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch300-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};

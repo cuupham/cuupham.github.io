@@ -28,3 +28,18 @@ export const CHUONG = {
     "Khóa vẫn giữ. Ngày mai anh còn phần bảo dưỡng, An còn lớp, Lụa còn món dụng cụ chưa về. Kha tắt đèn bàn sau khi đánh dấu giờ cần đối kỳ sinh hoạt; ở bên ngoài vách, đoàn người không được ai hẹn tới đón vẫn có một buổi sáng phải tự chuẩn bị cùng nhau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch300.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha ngồi một mình trong toa, đeo tai nghe; chiếc hộp để mở trên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch300-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};
