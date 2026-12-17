@@ -26,3 +26,18 @@ export const CHUONG = {
     "Dư sửa rồi cất tờ vào chỗ hai người biết, cuốn sổ về ngăn cũ. Buổi sáng không cho anh một quá khứ gọn hơn. Nó cho phép anh ngồi ăn cùng thầy mà không phải lặp câu đã hỏi như một tấm giấy thông hành; lần sau mở sổ, họ còn nhận ra chính nơi hôm nay mình đã dừng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch302.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư viết vào tờ giấy riêng, còn Tấn nghe với bàn tay đặt trên mép sổ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch302-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

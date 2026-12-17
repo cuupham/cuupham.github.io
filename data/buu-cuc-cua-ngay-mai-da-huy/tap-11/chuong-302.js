@@ -17,3 +17,18 @@ export const CHUONG = {
     "Tần nhớ lại lúc đã có người đứng ngay cạnh mình nhìn xuống chỗ đầu đinh. Kể từ đấy, lời về tấm bạt cứ phải đi xa hơn cái tay có thể chạm. Anh nhìn người chồng hạ mi mắt nghỉ một nhịp rồi mở lại. Anh nhắc lại câu hỏi đầu tiên một lượt. Sau khi nghe chồng chị nói ừ, anh thôi thử tìm một câu hay hơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch302.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tần nhìn tờ giấy trên đùi, người chồng đứng cạnh cửa chờ anh nói tiếp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch302-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

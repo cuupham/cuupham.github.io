@@ -24,3 +24,18 @@ export const CHUONG = {
     "Ông bảo anh cứ làm, ông vừa đủ giờ đi xem lại chỗ đón. Anh đứng ở cửa nhìn ông kẹp bìa sát người, để tay kia rảnh khi bước qua bậc."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch302.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ông Lý chỉ ngón tay vào dòng ghi trong sổ, người khám cầm bút ngồi đọc cùng ông.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch302-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};
