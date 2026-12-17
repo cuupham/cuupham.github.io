@@ -28,3 +28,18 @@ export const CHUONG = {
     "Ở xe, nút dây còn ở chỗ người kia buộc. Ông đưa tay kéo thử, nghe tiếng thừng siết vào gỗ. Khi xe lùi, ông gọi hướng theo đúng chỗ đứng của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch313.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ông Lý đưa tờ ghi giờ, giữ bìa giấy bên mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch313-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

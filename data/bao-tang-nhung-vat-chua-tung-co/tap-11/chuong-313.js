@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tấn gọi anh thử xem nắp bình nhỏ đã đặt đúng chưa. Anh trở vào, để ông tự kiểm phần nhìn thấy rồi trả lời. Họ đổi chỗ một thứ vướng thực, chưa diễn thử cả một buổi vắng. Lời nhận việc vừa có một giới hạn dùng được; ngày mai vẫn phải tới, nhìn và làm đúng trong giới hạn ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch313.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đứng ở cửa bếp, giữ máy bên tai khi nghe Hạnh nói.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch313-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

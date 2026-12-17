@@ -27,3 +27,18 @@ export const CHUONG = {
     "Nghi cất lớp đánh dấu cùng bản riêng. Lần đầu, khoảng khuất có một danh sách điều thực sự phải tìm, không có hình vẽ thay cho câu trả lời. Cô mang danh sách ấy đi xin một lượt mới, để người đo sau này không phải đo theo điều cô muốn thấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch313.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi đánh dấu trên lớp giấy phủ; người xét kết cấu ngồi nhìn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch313-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

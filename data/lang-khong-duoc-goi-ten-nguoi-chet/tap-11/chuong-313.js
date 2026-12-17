@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cô dọn bàn, để chỗ dì uống nước trống. Tiền đã được nhận và cơm đã ăn xong, hai việc có cùng buổi trưa nhưng không cần thêm một câu biết ơn kéo dài để giữ hiệu lực. Bến ngồi lại với bát nước của mình; Thêu mang áo ra giặt, chiều nay có chỗ ở thật và một việc nhỏ thuộc về chính cô."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch313.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bến đẩy phần tiền còn lại về phía Thêu trên mặt bàn khô.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch313-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

@@ -19,3 +19,18 @@ export const CHUONG = {
     "Bà An nghe được đoạn ấy. Bà ngước mắt qua phía ông, bảo việc của bà bây giờ là ngồi ở đây. Ông đáp việc ông cũng thế và nhích bàn tay để thấy lại cái nắp. Vân nhìn từ nếp giấy trên đùi bà sang nếp vải túi mình. Trước đây cô thường muốn biết mình còn cách lúc trao thư bao xa. Lúc này bà đã nói rõ một việc cô có thể làm ở giữa hai lúc ấy, ngay tại chỗ bà còn nghe cô."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch313.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà An ép phẳng nếp giấy trên đùi khi cháu ghé bên nói nhỏ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch313-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
