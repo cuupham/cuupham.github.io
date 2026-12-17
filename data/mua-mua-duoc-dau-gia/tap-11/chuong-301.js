@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tới chỗ rẽ, cô kiểm túi lần nữa. Tờ kết quả cũ vẫn ở nhà; phần được nhận hôm nay chỉ là một câu hỏi chờ xét. Nghi đi về với bản sửa, không có chiếc chìa khóa nào trong tay để khiến bước chân mình nhẹ hơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch301.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ra ngoài, Hà Nghi ngồi lại sửa phần ghi của mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch301-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

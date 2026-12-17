@@ -19,3 +19,18 @@ export const CHUONG = {
     "Tần thả ngón tay khỏi dòng đang chỉ. Trong một lượt nói, anh đã có được một câu để hỏi người có thể tới. Anh cúi nhìn tờ giấy rồi gập lại từ đầu phẳng. Góc gồ còn ở đúng chỗ cũ. Anh để nó nằm đó, nghe người vợ hỏi chồng xem anh còn cần nghe thêm câu nào lúc này."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch301.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tần gọi chị vợ rồi đặt ngón tay lên dòng đang đọc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch301-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

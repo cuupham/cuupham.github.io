@@ -26,3 +26,18 @@ export const CHUONG = {
     "Họ đặt một khoảng gặp với đầu khám. Chị ở quầy đưa mốc để chị tự tính trước với người trông. Về đến cửa chị khách dừng lại, lấy bút đánh dấu một vòng hở. Chị giữ bút ngoài túi vì còn phải sang hỏi người ở nhà."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch301.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chị ở quầy đối hai tờ giấy đặt cạnh nhau, người khách ngồi bên chờ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch301-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

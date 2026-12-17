@@ -29,3 +29,18 @@ export const CHUONG = {
     "Khi dọn bàn ăn, anh thấy ghế mình vẫn ở bên phải. Anh hỏi có trả về đối diện không. Tấn bảo để sau khi ăn hãy dời cho thoáng lối. Dư nhận lời, mang bát tới từng chiếc. Cuộc đối đã dừng ở trang có dấu, còn chỗ ngồi cạnh thầy chưa bị cuốn sổ lấy đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch301.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư mở sổ bình và đọc chậm; Tấn ngồi cùng phía để theo dõi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch301-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

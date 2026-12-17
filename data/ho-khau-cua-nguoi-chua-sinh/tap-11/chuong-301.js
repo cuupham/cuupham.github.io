@@ -30,3 +30,18 @@ export const CHUONG = {
     "Cuối ca, Miên nộp danh mục nguồn cần xin, để cột năm sau trắng có lời giải thích ngay dưới. Khoảng trắng ấy lần đầu không phải chỗ cô cuống quýt tìm cách lấp. Nó chỉ rõ thành phố đang dùng một lời hứa chưa thành người để trả cho hôm nay, và ai muốn thôi vay phải bắt đầu bằng việc thừa nhận mình chưa có đủ tiền."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch301.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bách kéo ghế sang cạnh Miên để cùng xem tờ dự toán.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch301-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
