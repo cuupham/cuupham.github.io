@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cửa khép, Nghi mang bát đã khô vào chỗ cất. Bìa kết quả vẫn ở bàn khác, không cần mở thêm để chứng minh bữa tối có ích. Cô đã được ngồi cùng một người còn muốn tới ăn với mình, và để người ấy ra về đúng lúc không còn phần việc nào giữ lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch329.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Duyên hỏi chỗ úp bát; Hà Nghi đứng bên bàn ăn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch329-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

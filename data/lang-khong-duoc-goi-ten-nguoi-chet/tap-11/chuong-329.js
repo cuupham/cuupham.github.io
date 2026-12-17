@@ -20,3 +20,18 @@ export const CHUONG = {
     "Bữa trưa có công việc bếp của hiện tại, không có tiền mới được gán cho lượt gấp. Đào vẫn còn món nợ thuê và khoản công ghe chưa rõ trả; một buổi con được thử vải không trả được chúng. Nhưng tới lúc ngồi ăn, chị không còn cần dùng món nợ ấy để quyết định từng cử động của con. Em được thử, được bực rồi được thôi, ngay trong căn nhà chưa có giọng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch329.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tín chỉ đầu vải; Đào nghiêng xuống để nhìn theo tay con.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch329-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

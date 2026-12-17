@@ -23,3 +23,18 @@ export const CHUONG = {
     "Buổi giao khay đã đến. Tâm quay lại phòng trong lúc người phụ trách cột riêng bìa câu hỏi. Bìa đã có ngày sẽ mở và tên người hiện giữ nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch329.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tâm nhìn ba mẩu giấy người phụ trách đang đối lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch329-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

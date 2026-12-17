@@ -16,3 +16,18 @@ export const CHUONG = {
     "Ông để một tay trên nắp, ngửa tay kia ra ở phía cô. Cô chạm vào lòng bàn tay ông. Nắp hộp cựa rất ít khi ông đổi sức. Cha nhìn xuống nắp, rồi lại nhìn con. Từ đầu trong chị vợ nói với chồng chị muốn giữ tay mình mở thêm một lúc. Vân nghe giọng chị và thấy bàn tay cha ở ngay dưới các ngón mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch329.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hai vợ chồng ngồi sát vách, nói nhỏ đủ để nghe nhau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch329-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
