@@ -26,3 +26,18 @@ export const CHUONG = {
     "Túi tiền đã nhẹ đi vì thức ăn. Phần nợ không giảm bởi chuyện mua bán này, nhưng Dư cũng không cần xem bữa vừa ăn là một trở ngại đáng xấu hổ. Anh đã chọn, mang về và ăn cùng thầy; tới khi rửa xong bát, anh vẫn còn quyền thấy mình được no."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch312.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư chọn một bó rau nhỏ ở quầy chợ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch312-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
