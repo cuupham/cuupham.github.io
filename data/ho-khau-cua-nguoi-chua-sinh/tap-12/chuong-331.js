@@ -27,3 +27,18 @@ export const CHUONG = {
     "Chìa khóa trở lại túi áo Nghi. Trên bàn còn vệt dầu cô chưa lau và một yêu cầu nhỏ đã có nơi trả lời. Lần đầu trong buổi sáng, Miên không thấy việc giữ nguyên chỗ trống đồng nghĩa bỏ người trước mặt ở ngoài cửa; cô đã biết phải hỏi ai trước khi hẹn chị mở nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch331.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên đẩy tờ giấy về phía Nghi; chiếc chìa khóa nằm ngay trước mặt chị.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch331-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
