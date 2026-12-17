@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tới khi ngồi ăn, Dư vẫn tiếc mình chưa trả được thêm. Nhưng câu hỏi sáng nay có đầu có cuối, không trốn trong tiếng bát hay trong lời thầy muốn nghỉ. Ông đã có thể đòi biết đúng món tiền, anh đã có thể nói chưa mà không phải hứa một ngày chưa có; cả hai vẫn còn ở bàn cho bữa thường."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch325.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đặt tay lại lên đầu gối, trả lời câu hỏi của Tấn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch325-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
