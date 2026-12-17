@@ -25,3 +25,18 @@ export const CHUONG = {
     "Tấm che khép lại. Lần này cái khuất phía sau không còn là một khoảng trắng để cô vẽ phương án vừa ý lên đó. Trong túi cô có một quan sát đủ cụ thể để làm phương án ấy khó hơn, và vì thế cũng có thể bắt đầu xét thật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch308.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Duyên chỉ chỗ nhìn được sau tấm che; Hà Nghi đứng riêng, giữ bản ghi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch308-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

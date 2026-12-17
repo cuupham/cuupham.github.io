@@ -27,3 +27,18 @@ export const CHUONG = {
     "Anh muốn xếp nó xuống dưới cho chỗ làm trông gọn rồi dừng tay. Tổ giữ nó để người đọc biết cái gì đã được sửa trước phép đo, không phải để chứng minh họ chưa từng sai. Kha nhìn vị trí máy vừa rời, đợi lượt ghi đầu tiên bắt đầu khi điều kiện đã đủ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch308.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đứng phía sau, quan sát hai người đối giấy cạnh chiếc máy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch308-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

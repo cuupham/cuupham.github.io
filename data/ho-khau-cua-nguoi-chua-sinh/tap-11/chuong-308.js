@@ -26,3 +26,18 @@ export const CHUONG = {
     "Hết ca, ông rời bàn đúng giờ đã chia, mang theo bản báo cáo bắt buộc còn phải làm trong lịch công việc. Miên giao phần đối tới đầu nhận sau, thấy người tổng hợp giữ bản sai trong hồ sơ sửa thay vì vo lại. Một lời nói mơ hồ đã suýt thuê buổi tối của người khác; lần này người nói nó trả bằng việc của chính mình bị bớt đi trước khi đề nghị rời quầy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch308.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bách cầm bản trình chưa ký; Miên cúi xem giấy trên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch308-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

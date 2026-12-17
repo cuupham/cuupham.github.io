@@ -30,3 +30,18 @@ export const CHUONG = {
     "Cô nhận, dời rá khỏi mép như dì muốn. Bữa sáng mười chín đã qua mà phần ăn ở không bị kéo sang nuôi một cuộc gặp chưa ai nhận; người nuôi cô vừa giữ bếp cho mình, và cô ở đó đủ lâu để nghe mà không sửa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch308.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bến dời chiếc rá bên phần gạo đã đong; Thêu đứng nhìn bên bếp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch308-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

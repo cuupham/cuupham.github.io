@@ -25,3 +25,18 @@ export const CHUONG = {
     "Dư cất tiền riêng trước khi mở nắp phần cơm. Một chuyến chưa tới đích đã kết ở nơi có người nhận lại, còn cái giá phải làm lại thuộc về người đang sắp lượt tiếp. Anh có thể gọi đúng kết quả ấy mà vẫn nhận công mình đã làm, không cần biến thất bại của đường giao thành một món nợ mới với người thuê."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch308.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đổi tay giữ túi khăn, đứng chờ bên cánh cửa tầng dưới.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch308-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
