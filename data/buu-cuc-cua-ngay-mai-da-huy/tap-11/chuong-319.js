@@ -29,3 +29,18 @@ export const CHUONG = {
     "Bé cất một tiếng khóc ở phía phòng. Mẹ bé đáp lại ngay, một câu ngắn nói với con, rồi báo cho người phụ trách chị vẫn đứng được. Chỗ vừa qua được thuộc về chị và đứa nhỏ, trong tư thế chị vừa chọn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch319.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Mẹ bé ôm con sát người khi người phụ trách chỉ chỗ đứng cạnh bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch319-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

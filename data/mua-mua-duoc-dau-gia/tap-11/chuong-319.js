@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ra cửa xưởng, cô quay lại nhìn vật được tách riêng. Hôm qua cô đã đi về tay trống để chờ kiểm; hôm nay vẫn tay trống, nhưng không thể chờ thêm là vật tự đúng. Muốn tiếp tục, cô phải trở lại từ chính sai khác còn nằm trên bàn ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch319.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi và người thiết kế đối chiếu hai bản; bộ đỡ rời nằm trên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch319-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
