@@ -18,3 +18,18 @@ export const CHUONG = {
     "Bàn tay dưới gáy đứa nhỏ đã tìm được thế. Chị mẹ nhìn hai má con một lúc, rồi nói với cô cháu lời cảm ơn khi cô nhìn sang. Cô gái hỏi chị có thấy dễ giữ hơn chưa. Chị đáp có và mở ngón út cho cô thấy ngón đã tự do. Đứa bé quờ một cái đúng lúc ấy. Chị đưa ngón lại gần, để nó nắm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch306.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người mẹ đỡ gáy con trong lòng, hai người đứng phía sau bàn nhìn sang.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch306-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};
