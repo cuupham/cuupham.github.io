@@ -26,3 +26,18 @@ export const CHUONG = {
     "Sau buổi, người lập bảng gom mấy tờ phát tay chưa dùng vào bìa. Chỗ đường kẻ mới kéo còn trống. Chị để bìa mở chờ người giữ sổ chi tới nhận phần cần xem sau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch321.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người lập bảng dừng thước giữa dòng kẻ, ngẩng nhìn Tâm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch321-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};
