@@ -29,3 +29,18 @@ export const CHUONG = {
     "Anh về đến chỗ giao việc khi người thay còn giữ được đầu dây. Anh cất mấy tờ vào nơi cao, trở ra nhận lại đoạn đang làm. Người kia mới kịp uống hết nửa cốc nước."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch314.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đàn ông đọc tờ đã gỡ ở bàn riêng; người phụ trách che phần giấy phía sau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch314-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

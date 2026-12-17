@@ -25,3 +25,18 @@ export const CHUONG = {
     "Cô gấp sơ đồ đã sửa, ngón tay đi qua khoảng trống từng mang tên mình. Nó sẽ được dùng cho một người có việc cụ thể. Hôm nay, muốn biết thêm về chiếc gá đã buộc cô nhường một chỗ thật, trước khi bất cứ con ốc nào được phép động tới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch314.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Duyên nhấc túi khỏi ghế; Hà Nghi đứng cạnh bàn với tờ sơ đồ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch314-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
