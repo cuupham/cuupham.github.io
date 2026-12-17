@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tối, An gửi hình góc bàn đã bớt chói sau khi người phụ giúp lắp cách giữ được duyệt. Lụa ngồi đọc, tay nghỉ trên miếng kê cũ. Kha khen chỗ sáng rồi cất máy đúng giờ; ngày mai chiếc bình sẽ được dùng bởi người có trách nhiệm, còn tối nay anh không cần đổ thêm một lời hứa vào nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch326.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha nhìn chiếc bình rỗng vừa được đặt xuống bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch326-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

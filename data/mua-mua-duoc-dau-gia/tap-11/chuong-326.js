@@ -25,3 +25,18 @@ export const CHUONG = {
     "Cô cất bản dành cho mình. Lần này cô đã có một cách hỏi thiết bị thật, có người nhận trả lời và nguồn trả cho cả việc dừng. Câu trả lời vẫn chưa có, nhưng nó sẽ không được viết bằng phép trừ trên trang giấy cũ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch326.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi giữ bìa hồ sơ, nhìn sang người kiểm thử đang ngồi đối diện.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch326-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

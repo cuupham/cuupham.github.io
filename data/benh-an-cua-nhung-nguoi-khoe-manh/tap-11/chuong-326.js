@@ -24,3 +24,18 @@ export const CHUONG = {
     "Ngoài cửa vướng một sợi dây thấp. Chị dời nó lên móc cho ngày đi khỏi phải cúi lách. Từ chỗ đứng ấy chị thấy được mặt đường lúc bóng mái đã lui khỏi bậc."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch326.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chị khách đứng cạnh cửa, gọi lại bằng số đã giữ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch326-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
