@@ -29,3 +29,18 @@ export const CHUONG = {
     "Trưa mười tám kết ở một khoản đã nhận và một người được nghỉ. Tới trước bếp sáng hai mươi, ăn ở có phần thật đứng dưới; còn câu hỏi dự hay không dự vẫn cần từng người trả lời, không được lấy sự yên trong bữa này trả thay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch305.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bến lấy gạo bên bếp, Thêu đặt rá gần chỗ lấy nước.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch305-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

@@ -27,3 +27,18 @@ export const CHUONG = {
     "Đến chiều, anh kiểm lại giấy của mình một lần khi không có ông cạnh. Dòng trả còn đó, món nợ còn đó, không chữ nào đổi người chịu phần nhận mẫu hay hợp đồng của bộ thật. Anh cất giấy rồi đi rửa rau, để lần trả này có một điểm kết thúc thay vì kéo thành lời hứa cho tất cả những ngày sau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch305.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư cúi ghi khoản vừa trả, Tấn nhìn vào cuốn sổ mở bên cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch305-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

@@ -19,3 +19,18 @@ export const CHUONG = {
     "Tần đặt tờ giấy lên phần đùi không sát mép ghế. Anh biết nếu có tiếng gọi ở đây, có thể một người cạnh anh sẽ nghe thấy trước. Lời nhờ anh vừa nói chỉ đưa tiếng ấy qua quãng ngắn từ họ tới anh. Anh nhìn lên khi người phụ trách đổi tư thế rồi thôi. Lần này không ai vừa tới. Anh dành phần sức còn lại để ngồi cho vai bớt phải giữ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch305.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cha Vân tựa tay lên ghế; Tần nghiêng đầu, còn Vân chăm chú khâu vải.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch305-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
