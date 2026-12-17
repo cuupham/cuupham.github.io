@@ -28,3 +28,18 @@ export const CHUONG = {
     "Thêu đặt túi bút xuống sau khi ông đi. Công sáng nay đã kết, câu hỏi vừa tới cũng tạm dừng đúng ở chưa nhận. Cô quay sang dì để tính bữa trưa, thấy trên bàn không còn một ô trống nào có thể tự ăn phần gạo của người chưa nói."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch303.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sản cúi sửa tờ nháp, Bến và Thêu ngồi nhìn từ hai phía.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch303-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};
