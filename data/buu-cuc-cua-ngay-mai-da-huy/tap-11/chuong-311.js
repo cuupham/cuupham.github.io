@@ -20,3 +20,18 @@ export const CHUONG = {
     "Tần nhìn xuống mũi chân mình. Một lúc trước anh đã ngồi chờ một tiếng khác, đến mức tiếng gõ đơn giản cũng làm vai anh co lên. Anh buông bàn tay đang ghì vào mép ghế. Khi người vợ gọi chồng nhìn cánh lồng, anh nghe hết câu rồi mới biết mình có thể cứ để yên tay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch311.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân cúi xem đế chiếc giày gần ghế; cha vẫn giữ hộp trên đùi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch311-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

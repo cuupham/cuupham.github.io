@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cô bước ra khi bếp đã tắt lửa. Buổi sáng được nhận đủ để đi hỏi việc mà không đói, chưa đủ để quên bếp trưa; một món quà đã nuôi cô qua bữa, còn câu không nhận buổi bàn vẫn nằm yên ở chỗ cô tự nói."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch311.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu vo gạo bên chậu; Bến ngồi nghỉ gần bếp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch311-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

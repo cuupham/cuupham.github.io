@@ -27,3 +27,18 @@ export const CHUONG = {
     "Lúc xe vào, người từng hỏi anh bước lên trước, giữ cho anh một khoảng cạnh cửa. Anh lên, cám ơn về chỗ đứng. Khi xe qua đoạn xóc, hai người cùng đưa tay giữ thanh ngang; câu chuyện vé vẫn nằm trong túi anh, chưa bị ai mở ra thay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch311.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chị trực lật tấm biển xuống; người đàn ông đứng bên quầy nhìn theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch311-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
