@@ -24,3 +24,18 @@ export const CHUONG = {
     "Cô từng nghĩ một nguồn trống tìm thấy sẽ giống cửa mở. Hôm nay nó giống một căn phòng còn phải đo lối thoát: tiền có thật, quyền chuyển còn chờ, công việc cũ phải có nơi ở mới. Cô cất bản xác nhận nguồn cùng danh mục điều kiện, mang theo một khả năng có giá thay vì một lời giải sẵn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch307.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên ngồi thử ở tầm thấp để đọc bảng; Bách đứng gần cánh cửa mở.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch307-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

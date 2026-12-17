@@ -28,3 +28,18 @@ export const CHUONG = {
     "Kha cất bản đã trả, chuyển sang bàn kỳ bến đang chờ. Anh thấy rõ mình vừa chọn thêm một khoản có thể mất, nhưng bớt muốn nói tất cả sẽ ổn. Phần anh có thể hứa với những người cùng góp chỉ là giữ đúng ranh đã nhận khi đứng trước cửa lần nữa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch307.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha và người giữ quỹ cúi nhìn hai bản giấy đang mở cạnh nhau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch307-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

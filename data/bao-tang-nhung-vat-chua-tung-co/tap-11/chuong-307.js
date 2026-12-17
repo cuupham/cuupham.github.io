@@ -26,3 +26,18 @@ export const CHUONG = {
     "Đến tối, giờ nhận túi đã được giữ trong máy. Anh đặt túi đi làm riêng khỏi túi khám, để phần ghi nguồn cũ trong ngăn xưởng. Việc ngày mai có một đường giao và một đường trở lại; lần đầu nghe Hạnh nói mang về, anh đã thấy đó là một phần của việc phải làm đúng, không phải câu để dành cho người thất bại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch307.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư nép vào mép ngõ, nghe điện thoại và để trống lối xe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch307-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
