@@ -30,3 +30,18 @@ export const CHUONG = {
     "Kha chờ người ấy chọn đủ trang rồi đóng ngăn. Lịch đã có ô dành cho việc xét, hai nơi đã trả đủ chỗ ngủ; lần này anh không cần dùng sự nóng ruột của ai để giữ một lời muốn góp. Bản đề nghị nằm yên, còn quyền nói không đã đi về cùng người cầm giấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch322.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người xét đẩy tờ đề nghị qua bàn, Kha ngồi đối diện lắng nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch322-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

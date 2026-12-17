@@ -25,3 +25,18 @@ export const CHUONG = {
     "Anh đem đồ giặt đã khô vào, gấp cho mình trước khi gấp phần dùng chung. Một ngày không có công mới vẫn có việc thật cần làm, có sự tiếc nuối không phải giấu. Buổi thứ hai đã không tách được; anh giữ nguyên điều ấy thay vì kể mình vừa đánh mất một khoản tiền vốn chưa từng được nhận."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch322.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đặt điện thoại xuống, nhìn khoảng bàn trống trước khi quay sang Tấn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch322-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

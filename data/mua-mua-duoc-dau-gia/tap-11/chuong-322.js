@@ -26,3 +26,18 @@ export const CHUONG = {
     "Nghi ra về trước người thợ. Trong bìa cô có phần việc đã làm, còn vật rời chưa thuộc tay mình. Cô đã thấy một bước được giữ đúng ngay lúc nó có thể sai, và chấp nhận để phần kết quả ngày mai thuộc về phép đối, không thuộc về cảm giác hôm nay nhìn mọi thứ đã thuận mắt."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch322.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người thợ chỉ một mặt phôi trước mặt bà thiết kế; Hà Nghi quan sát từ ngoài vạch.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch322-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
