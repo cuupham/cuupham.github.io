@@ -27,3 +27,18 @@ export const CHUONG = {
     "Chiều mười tám, lối đi qua chỗ chiếu vừa cuộn còn rộng. Sản nhìn xuống chỗ ngòi bút đã dừng, không có dấu vắng nào để dùng thay câu người sống. Ông phải nhớ một sự việc nhỏ hơn mà rõ hơn: chị đã tới, đã nói không nhận, đã ngồi nghỉ, rồi về."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch307.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lành đứng trước bàn; Sản dừng bút, còn Thêu đứng bên mép cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch307-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
