@@ -26,3 +26,18 @@ export const CHUONG = {
     "Qua cửa phòng, Tâm chỉ nghe được nửa câu. Lúc khay vào anh đang giữ đúng chỗ đã nhận. Người mang bản đi gập tờ lại khi thấy những người khác bắt đầu tới bàn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch325.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hảo chỉ vào tờ đối chiếu bên cạnh Tâm và người đến hỏi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch325-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

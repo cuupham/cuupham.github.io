@@ -15,3 +15,18 @@ export const CHUONG = {
     "Chị vợ nhìn lên, nói phía ngay trên chỗ Tần nằm khuất khỏi ngưỡng, còn đoạn sát chị thấy được. Vân nhìn từ ghế cũng chỉ thấy một đường vai sẫm trong bụi. Cha gọi tên cô. Cô đáp có, tay còn giữ cái hộp. Ngoài tiếng bụi lạo xạo trên gỗ, cô chờ một câu của Tần để biết anh đang ở đâu trong cái khoảng vừa trở thành rộng đến thế. Câu ấy không tới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch325.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân giữ chiếc hộp trên đùi, quay sang nhìn cha đang tựa tay vào ghế.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch325-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

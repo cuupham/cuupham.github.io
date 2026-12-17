@@ -26,3 +26,18 @@ export const CHUONG = {
     "“Có. Em từng muốn giữ cả khả năng cũ để khỏi phải sợ thiếu.” Cô gấp giấy. “Hôm nay nó đã không còn trên máy. Mình phải biết phần còn lại làm được gì, rồi mới nói tiếp.”"
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch325.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi đứng ngoài lối, nghe người giữ hỏi cô có muốn tiếp tục không.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch325-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ngoài cửa, trời đang tạnh. Tờ giấy thu chưa lập, nước kỳ nối chưa được xác nhận trả đủ, nhưng phần còn thiếu đã có quyết định đúng người ký và đường kiểm tới nơi nhận. Buổi trưng bày không mở cửa đã đổi được một khả năng cụ thể; ngày mai họ phải xem khả năng ấy có thành một lượt nước thật trước khi bảo Hạnh xóa ô khoanh trên lịch."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch325.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bách cúi ký giấy ở quầy, bên cạnh Miên và hai tập hồ sơ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch325-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};
