@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ăn xong, anh cất bát, để cửa mở theo ý hai người. Trong ngăn, sổ nợ có phần đã nhận và phần còn phải giữ, không có chữ đóng hết mọi chuyện. Ở ngoài, Dư đang giặt chiếc áo của mình; Tấn ngồi nghỉ gọi hỏi khăn nào dùng được. Anh chỉ đúng chiếc sạch rồi trở lại chậu, món nợ được gọi đúng tên và một ngày của họ tiếp tục bằng những việc không cần đổi thành tiền."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch330.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư giữ túi giấy cạnh cửa, quay lại nghe Tấn hỏi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch330-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
