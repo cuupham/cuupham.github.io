@@ -24,3 +24,18 @@ export const CHUONG = {
     "Tối ấy nước ở nhà họ cũng đủ rửa hai bát. Miên úp chiếc cuối, để khoảng trống trên giá còn dành cho lần dùng sau, rồi ngồi vào chỗ Túc vừa dọn. Ngoài quầy, một kỳ đã thôi vay thêm để trả chính lượt được thay; ngày mai vẫn còn những cột trắng phải tìm nguồn, nhưng tối nay không ai cần viết hộ một người chưa sinh để che chúng đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch310.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh đứng bên vòi nước, chỉ tờ giấy cho Miên đang ở ngoài cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch310-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

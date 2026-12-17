@@ -27,3 +27,18 @@ export const CHUONG = {
     "Đến trưa, Tấn tự gọi khi muốn đứng, Dư chờ rồi dời ghế cho thoáng. Họ ăn phần bữa thường, món nợ chưa hết và cuốn sổ chưa đọc xong. Nhưng trang vừa đi qua đã có thể mở lại mà không đổi một bữa ăn thành lời đòi, một buổi học thành khoản trả, hay một câu nhận lỗi thành giá để hai người tiếp tục ở cạnh nhau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch310.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư cất tờ giấy vào túi; Tấn giữ cuốn sổ mở trên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch310-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

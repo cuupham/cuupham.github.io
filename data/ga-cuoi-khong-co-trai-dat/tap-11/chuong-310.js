@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tối, anh nhận tin Lụa đã được xác nhận giờ hỏi lượt mượn dụng cụ, chưa nhận đồ, yêu cầu dụng cụ cũ vẫn chờ riêng. Kha ghi đúng câu bà nhờ báo, rồi cất máy. Ngoài vách, đoàn người vẫn ở bến đã trả; trên bàn, một góc vành đai đã có dữ liệu hôm nay, và khoảng chưa biết đủ rõ để họ chọn việc ngày mai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch310.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha chỉ cho người cùng toa xem bản kết quả đặt giữa hai người.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch310-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
