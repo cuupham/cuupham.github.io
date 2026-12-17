@@ -32,3 +32,18 @@ export const CHUONG = {
     "Miên dành một dòng đúng tên cho thời gian và tiền trông thêm, tách khỏi chi dịch vụ. Hạnh đi khi mưa còn nặng, mang theo phần gốc và quyền chưa đồng ý với phương án chưa ra đời. Trên bàn chỉ có những tờ chị chọn để lại; chính chừng ấy, ít hơn điều Miên từng mong nhận, mới đủ thật để bắt đầu tính tiếp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch302.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh vuốt tờ giấy trên đầu gối, Miên đưa tấm bìa khô cho chị.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch302-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};

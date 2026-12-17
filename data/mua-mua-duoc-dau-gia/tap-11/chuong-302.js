@@ -26,3 +26,18 @@ export const CHUONG = {
     "Nghi thu trang có hai câu. Cô đã tìm được người nhận một việc có giới hạn, và phải bỏ ý muốn được nghe một lời chắc chắn hơn. Duyên mang theo phần chị nhận, để lại phần quyết định chưa thuộc về ai trên bàn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch302.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Duyên chỉ một dòng trên trang, Hà Nghi nhìn theo và giữ tờ câu hỏi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch302-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};
