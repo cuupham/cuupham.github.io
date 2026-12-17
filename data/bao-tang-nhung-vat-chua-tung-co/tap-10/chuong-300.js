@@ -25,3 +25,18 @@ export const CHUONG = {
     "Chiều, ông muốn ngồi ở bàn sạch một lúc rồi tự xin nghỉ. Dư chờ ông đứng trước khi dời ghế, báo xong mới đi nấu. Chỗ ngồi không bị dẹp thành chỗ của người đã hết nghề, nhưng bàn cũng chưa được gọi là đã trở lại làm việc. Trong căn phòng ấy, thầy còn được hỏi, còn được dừng, còn có một việc ngày mai hai người sẽ cùng đối bằng lời của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch300.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đặt khay lên chiếc khăn Tấn gấp; Tấn ngồi cạnh bàn nhìn phần khăn được dùng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch300-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};
