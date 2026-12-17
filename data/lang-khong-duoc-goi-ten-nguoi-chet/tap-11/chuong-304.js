@@ -24,3 +24,18 @@ export const CHUONG = {
     "Ra khỏi nhà, cô thấy mình vẫn muốn đem điều vừa hiểu về làm một lời đáp cho ông. Cô để ý muốn đó đi cùng mình mà không làm theo. Sau lưng, tay Đào đã trở về vải; cuộc ghé kết ở việc chị được làm tiếp, không ở một câu trả lời bị khách mang đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch304.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tín giữ phần vải bên khung, Đào cúi nhìn, còn Thêu đứng né sang bên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch304-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
