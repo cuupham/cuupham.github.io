@@ -27,3 +27,18 @@ export const CHUONG = {
     "Trong ngăn, sổ bình và lời riêng không chạm nhau. Ngoài cửa, anh nghe người đi qua hỏi một quầy hàng phía trước còn mở không. Anh chỉ điều mình nhìn thấy rồi thôi. Buổi sáng vừa có thể kết thúc bằng một câu trả lời ngắn, không cần người biết mọi đường đi hay mọi điều rồi sẽ xảy ra."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch327.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư ngừng đọc, nhìn về ngăn đóng kín trong khi Tấn đợi nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch327-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

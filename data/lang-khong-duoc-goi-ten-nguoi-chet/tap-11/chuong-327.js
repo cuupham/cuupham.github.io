@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cửa còn mở cho ánh sáng. Ai qua hỏi, ông sẽ phải nói đúng phần chưa có ngày; không tờ treo nào làm việc đáp thay ông. Nhưng lần này khi đứng dậy, ngón tay ông không còn quờ tìm nháp ngay trên lối tay. Một lượt hỏi đã thôi điều khiển việc ông làm tiếp trong buổi chiều."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch327.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sản đặt tờ nháp trên bàn gần cửa, giữ giấy về phía mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch327-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

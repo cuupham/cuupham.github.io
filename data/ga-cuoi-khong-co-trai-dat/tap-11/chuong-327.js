@@ -27,3 +27,18 @@ export const CHUONG = {
     "Về tối, anh gửi bản cấp nước vào ngăn được xem. Người giữ lịch viết cạnh đó rằng ngày mai đọc điều kiện thử và quyền rút, chưa công bố tên ai. Tiếng nước trong đường ống toa ăn vẫn đều; anh rửa tay ở nơi được cấp, nghĩ tới đầu thu đã buộc cả ca dừng rồi mới cho câu trả lời đáng giữ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch327.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha dừng bên bàn nhóm, nơi hai người ngẩng lên nghe anh báo kết quả.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch327-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
