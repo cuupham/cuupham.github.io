@@ -29,3 +29,18 @@ export const CHUONG = {
     "Miên đóng bộ bảng đã sửa, đặt yêu cầu nguồn thay ở ngăn buổi sau. Lỗi cộng đôi đã khép bằng chứng từ và người nhận thật; gia đình chưa được trả lại thời gian đã mất. Bắt đầu từ con số nhỏ hơn, họ mới có thể hỏi một câu lớn mà không vay thêm sự thật của ai để nói cho đủ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch305.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên cúi giữ mép tập giấy trên bàn, người đối sổ ngồi bên kia nhìn sang.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch305-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

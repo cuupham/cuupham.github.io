@@ -24,3 +24,18 @@ export const CHUONG = {
     "“Chị muốn dùng bản đang giữ như thế nào?” Đầu kia chưa mở lời về ngày tới, người khám hỏi trước như vậy. Chị gọi tên phần muốn tự đưa khi tới, rồi nói điều cần xem lại theo lời mình. Mãi đến khi người ấy đọc được một giờ cụ thể, chị mới đặt bút khép vòng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch305.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người phụ nữ khoác áo màu mận nhìn về phía xe buýt; người bán vé cuộn dây bên quầy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch305-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

@@ -25,3 +25,18 @@ export const CHUONG = {
     "Ra khỏi chỗ đứng được giao, cô quay nhìn thêm một lần. Máy còn nguyên như lúc vào. Điều đổi là cô đã có căn cứ gọi đúng vật trong câu hỏi tiếp, và không còn được vin vào việc chưa tìm thấy nó để hoãn đối diện phần khó hơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch305.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Duyên nhìn bảng gắn trên máy, Hà Nghi đối lại với tờ ghi mà không chạm vào thiết bị.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch305-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};
