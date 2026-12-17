@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tâm nghe người gọi khay từ hành lang. Khi anh đứng dậy, người phụ trách đã ghi thêm dưới ngày mở bìa một việc có người nhận. Chìa đi về phía bến cùng người vẫn phải dùng nó để mở cửa phòng đọc."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch331.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người phụ trách kéo ghế ra; người vừa giao hàng vẫn cầm nón ở cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch331-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

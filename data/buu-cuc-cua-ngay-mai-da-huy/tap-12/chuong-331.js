@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cha chờ cô khép sổ mới đưa hộp về giữa đùi. Cái nắp lại kêu, lần này ông cũng nghe và vuốt ngón tay dọc theo mép. Vân cất sổ vào ngăn vẫn lấy được khi ngồi. Cô để cây bút lộ đầu vừa đủ cho lần sau, thử rút bằng hai ngón cho khỏi phải nhấc túi. Cạnh Tần, người phụ trách đổi tay trên gối. Cô thấy ông còn đó trước khi kịp hỏi thêm lần nữa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch331.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cha đặt tay xuống chiếc hộp; Vân quay sang nghe ông nói.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch331-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

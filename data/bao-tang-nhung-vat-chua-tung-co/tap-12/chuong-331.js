@@ -28,3 +28,18 @@ export const CHUONG = {
     "Nói thành tiếng, khoảng cách ấy bớt giống một thất bại. Hôm nay anh đã tìm được cách hỏi mà không đẩy chiếc xe tưởng tượng vào trước người chịu trách nhiệm. Chiếc bàn được trả lại cho bữa trưa; tờ giấy không có ngày giao nằm trong ngăn riêng, đủ chỗ cho câu trả lời thật khi nó tới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch331.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đặt điện thoại cạnh tờ giấy trắng; Tấn nhìn sang từ cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch331-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

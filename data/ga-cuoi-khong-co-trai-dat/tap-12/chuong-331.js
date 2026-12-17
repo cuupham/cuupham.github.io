@@ -26,3 +26,18 @@ export const CHUONG = {
     "Chiều, bản bàn giao đủ người nằm trong ngăn chung. Kha nhìn sáu giường giữ lại trên sơ đồ tàu, không tìm cách dùng chúng cho việc khác. Ở khoang, người trực báo đã nhận giờ sinh hoạt đầu tiên đúng phạm vi; anh trả lời đã nhận, cất máy. Đêm đầu của họ cần có chỗ cho những việc xảy ra khi người hộ tống không đứng cạnh."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch331.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đứng bên cửa toa, nhìn người khách tự chỉnh quai túi vải.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch331-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

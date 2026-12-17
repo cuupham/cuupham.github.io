@@ -28,3 +28,18 @@ export const CHUONG = {
     "Khi anh gấp giấy, trên mặt bàn không xuất hiện một con mương mới. Nhưng nơi định gọi là chỗ trống đã có người sử dụng trong câu hỏi của họ. Nghi thu bìa, biết lần tới mình sẽ phải nghe một câu trả lời có thể khiến phương án ấy dừng ngay từ đất."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch331.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tuân chỉ vào tờ ghi việc ở kho; Hà Nghi lắng nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch331-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
