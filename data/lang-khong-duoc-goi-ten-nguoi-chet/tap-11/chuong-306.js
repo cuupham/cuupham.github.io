@@ -29,3 +29,18 @@ export const CHUONG = {
     "Thêu chưa đi ngay vì nghe tiếng chân tới lối. Cô né sang một bên để người khác vào, giữ nguyên khoảng trống mình vừa để lại. Một chỗ đã cuộn lên không đòi người kế tiếp phải trải ra, và cô không cần đứng đó làm người giải thích cho câu trả lời của họ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch306.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu dừng ở cửa, nhìn chiếc chiếu mới trải một nửa dưới chân bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch306-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

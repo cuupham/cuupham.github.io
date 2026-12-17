@@ -29,3 +29,18 @@ export const CHUONG = {
     "Về tàu, anh cất hồ sơ nơi người được quyền có thể xem và rửa chiếc bát đã mang. Câu hỏi ca mới vẫn mở, bức xạ và nước vẫn chưa đặt; ở cảng bên kia, hai người cũng chưa có một nơi ở vĩnh viễn. Nhưng phần canh nóng hôm nay đã được ăn khi còn nóng, không đem cất làm phần thưởng cho một kết quả ngày mai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch306.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lụa và Kha ăn canh; tập giấy của anh nằm trên ghế bên cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch306-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

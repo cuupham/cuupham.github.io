@@ -26,3 +26,18 @@ export const CHUONG = {
     "Trên đường về, cô bỏ dòng dự kiến nguồn bù Đông khỏi bản riêng. Phần trống hiện ra lớn hơn khi không còn chữ dự kiến che nó. Lần kiểm tiếp, nếu được nhận, sẽ không đi cùng lời hứa rằng bất kỳ thứ gì mất ở Tây cũng có người khác nhận trả."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch306.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi đặt tờ giấy úp xuống bàn; An Kha ngồi đối diện lắng nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch306-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

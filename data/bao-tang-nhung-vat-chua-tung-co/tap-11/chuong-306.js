@@ -28,3 +28,18 @@ export const CHUONG = {
     "Khi trở lại, Tấn đang nghỉ. Dư đặt đồ ở bếp, ngồi một lúc cho tay rảnh rồi mới nấu. Sổ bình ở ngăn của nó, khoản trả đã được nhận không bị thu lại vì anh chưa làm thêm việc nào cho chủ bộ sưu tập. Bữa ăn hôm ấy có một cuộc gọi được trả lời trọn bởi người nhận nó, và có khoảng yên anh không phải dùng món nợ của mình để lấp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch306.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đưa điện thoại cho Tấn, chờ ông cầm chắc rồi mới buông.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch306-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
