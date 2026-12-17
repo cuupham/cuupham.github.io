@@ -29,3 +29,18 @@ export const CHUONG = {
     "Chiếc áo không mặc vẫn nằm trong nhà. Dì bảo để đó mai gấp, hôm nay chưa giặt hay sửa. Thêu đặt nước xuống rồi rửa tay chuẩn bị bữa tối đã góp. Buổi chiều có hai lần đổi ý, cả hai được làm theo; không lời đổi ý nào rút trách nhiệm cũ, cũng không cần một tờ giấy để có hiệu lực với chiếc áo và chỗ ngồi này."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch328.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu để chiếc áo trong tầm với của Bến rồi dời dép khỏi lối cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch328-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

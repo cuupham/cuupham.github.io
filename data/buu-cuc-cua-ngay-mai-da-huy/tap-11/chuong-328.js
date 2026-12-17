@@ -18,3 +18,18 @@ export const CHUONG = {
     "Một lát sau Vân đặt lòng bàn tay lên nền cạnh Tần. Ông phụ trách còn ngồi đó. Cô nói muốn ở lại thêm một lúc, và nếu phía trên còn có tiếng gì xin ông nói cho cô nghe ngay. Ông đáp được. Cha cũng đáp từ ghế mình, ông vẫn ở đó. Lần này Vân nghe tiếng ông rõ đến hết câu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch328.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Mẹ ôm con đã dịu tiếng; bên cạnh, bà may ngồi chờ tin.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch328-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

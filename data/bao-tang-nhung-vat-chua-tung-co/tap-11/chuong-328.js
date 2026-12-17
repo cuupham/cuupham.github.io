@@ -28,3 +28,18 @@ export const CHUONG = {
     "Anh hỏi chỗ đặt và làm đúng, sau đó trở lại ghế riêng. Buổi đọc tới cuối phần đang có không làm anh thành người hết nợ; nó kết được một việc đã kéo dài nhiều sáng mà không bỏ phần thiếu cho người khác đoán. Họ ngồi trong căn phòng còn cần sống tiếp, cuốn sổ đã khép mà không ai phải đứng lên rời đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch328.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư giữ góc trang đang cong, đợi Tấn nhờ đọc tiếp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch328-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
