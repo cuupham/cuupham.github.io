@@ -25,3 +25,18 @@ export const CHUONG = {
     "Ông nhận, quay lại đường tài chính đang chờ. Miên nhìn lịch ca, nhớ cánh cửa đóng trước khi trời tối; cô đã muốn mang về một dấu hiệu người ta thấy công của mình. Thay vào đó, điều có thể giữ đúng hôm nay là một gia đình được ngủ mà không phải tiếp tục làm vật chứng cho sự cần thiết của chính chỗ ở họ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch306.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh ngồi bên rổ rau, tự đọc tờ đối chiếu; Miên chờ yên bên cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch306-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
