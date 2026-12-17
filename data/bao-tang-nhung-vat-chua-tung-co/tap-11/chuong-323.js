@@ -26,3 +26,18 @@ export const CHUONG = {
     "Sau bữa, anh đặt túi về ngăn thường dùng. Không có biên nhận để cất, không có tin mới về bộ gốm để chuyển. Chân còn nhớ mặt đường, đầu còn lo tiền; cả hai điều ấy có thể đi cùng anh tới tối mà không làm lời đã nói về việc ở cạnh thầy thành giả."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch323.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư dừng bên ngõ nhìn chiếc kệ hàng, tay giữ quai túi vải.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch323-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
