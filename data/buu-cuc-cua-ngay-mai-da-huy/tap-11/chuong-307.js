@@ -21,3 +21,18 @@ export const CHUONG = {
     "Vân nghe cha hỏi cạnh hộp đang quay về đâu. Cô hỏi ông muốn nhìn cạnh nào, rồi đưa mắt theo ngón tay ông chỉ. Tần ngồi im một lúc, bàn tay mở. Khi nghe người phụ trách trở lại chuyện của gian, anh để mình lắng nghe cho hết một câu mà chưa cần nghĩ phải sửa vật gì."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch307.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân giữ hộp trên đùi; cha cô nhìn sang Tần đang cầm tờ giấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch307-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

@@ -25,3 +25,18 @@ export const CHUONG = {
     "Chị đợi nghe người cùng ca trả lời rồi bước đi. Sau lưng chị, một người mới tới xin được nói ở chỗ trong và được chỉ tới ghế."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch307.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hai người trực trao đổi nhỏ gần ngưỡng cửa, cạnh chiếc ghế chưa kéo ra.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch307-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

@@ -25,3 +25,18 @@ export const CHUONG = {
     "Nghi cất giấy. Câu hỏi đã tới được trước tấm che bằng đúng nguồn công, quyền và người nhận việc. Không ai hứa thứ ở sau tấm ấy sẽ thuận với điều cô muốn mang về."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch307.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi kéo bản nháp về mình trong lúc Duyên và người thợ ngồi chờ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch307-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
