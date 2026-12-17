@@ -29,3 +29,18 @@ export const CHUONG = {
     "Nhiêu về với hai bàn tay không mang thêm giấy. Bà còn việc riêng chưa kể, câu riêng chưa giao và thời gian buổi sáng đã mất cho đoạn tới cửa. Câu không tới không trả lại đoạn đường ấy, nhưng từ ngưỡng cửa trở đi, nó để bà được đi tiếp mà không có ai theo sau xin một lời dễ nghe hơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch309.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nhiêu đứng cạnh chiếc ghế trống, nghe Sản đọc lại điều ông vừa ghi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch309-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

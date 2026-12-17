@@ -25,3 +25,18 @@ export const CHUONG = {
     "Về đến nhà, người giữ hộ đang đứng cạnh bếp. Chị nói mình đã xem xong, báo quãng cần hỏi họ cho lần sau. Họ chờ chị rửa tay rồi giao lại việc. Chị đặt tờ ở ngăn mình có thể mở và ra nhận lấy chiếc chậu còn ấm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch309.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chị khách nghiêng người về phía người khám, bên tờ giấy mở trên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch309-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

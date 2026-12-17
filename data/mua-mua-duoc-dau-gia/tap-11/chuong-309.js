@@ -25,3 +25,18 @@ export const CHUONG = {
     "Buổi trả việc kết thúc mà không có đề nghị mới kèm sẵn. Nghi đem về quan sát đã nhận và câu hỏi khó hơn. Máy vẫn ở đó, nhưng không còn đứng trong bản của cô như một vật tự hứa thay tất cả những gì đã mất."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch309.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi sửa bản ghi, Duyên nhìn phần giấy hai người đang đối chiếu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch309-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

@@ -28,3 +28,18 @@ export const CHUONG = {
     "Đến chiều, Dư đem khăn vừa giặt ra phơi. Tấn ngồi nghỉ bên trong, gọi hỏi gió có làm cửa đập không. Anh nhìn chốt, sửa nó rồi đáp đã yên. Câu hỏi được trả lời bằng cánh cửa thật; lần này anh không tìm một lời về nợ giấu sau tiếng thầy gọi, cũng không cần lấy ví ra để được trở vào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch309.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đặt bát cơm lên bàn; Tấn ngồi bên chiếc cốc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch309-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};
