@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cô chưa ăn ngoài. Phần tiền mới phải đối với dì rồi mới thành phần ở nối, và lời hẹn về vẫn còn nguyên. Khi rời chợ, túi giấy nhẹ đi đúng một tờ; cô đi nhanh vừa đủ, mang về một việc đã kết thay vì một đường đưa có thể kéo dài không biết hết ở đâu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch302.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu cúi viết bên mép bàn chợ, người khách ôm giỏ đứng chờ mực khô.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch302-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

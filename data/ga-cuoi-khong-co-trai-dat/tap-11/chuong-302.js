@@ -28,3 +28,18 @@ export const CHUONG = {
     "Anh nhận đúng ranh ấy. Sau cuộc gọi, Kha viết câu hỏi vào tập việc của mình; An gấp tờ kỳ phòng, dành phần bàn trống cho bài học. Ngày mai của hai người đều đã có chỗ trả tiền, không cần nằm trên cùng một con tàu để điều đó thành thật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch302.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An và bà Lụa ngồi cùng người quản phòng để đọc lại giấy gia hạn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch302-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};
