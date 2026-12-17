@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cuối ca, người nhận bàn đọc lại hai mốc tách biệt. Miên giao bản nháp nguyên trạng và đường chờ trả lời, thấy mép trắng đã thôi rung dưới chân máy. Một lượt nước hôm qua vẫn là thật; để giữ nó đúng nghĩa, hôm nay cô phải ngăn nó bị kéo dài thành lời hứa mà chưa ai trả nổi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch311.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên dùng kẹp kéo tờ giấy mắc dưới chân máy in.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch311-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

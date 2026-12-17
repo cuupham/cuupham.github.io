@@ -26,3 +26,18 @@ export const CHUONG = {
     "Bản khí giữ những gì đã đo. Bản bức xạ chỉ có các điểm đề nghị, chưa một kết quả nào. Trước khi về toa ăn, Kha kẻ lại khoảng trắng sau lớp vách bằng nét rõ hơn; nó đã thôi là chỗ anh quên hỏi và trở thành phần anh sẽ phải để mọi người cùng thấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch311.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha xóa đường nối trên tờ sơ đồ; người khảo sát đứng cạnh bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch311-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

@@ -26,3 +26,18 @@ export const CHUONG = {
     "Nghi cất tiền sống vào chỗ riêng, đặt câu hỏi đã sửa trên tập nguồn. Hôm nay cô kiếm được một phần ngày mai bằng việc hữu hạn. Nhờ thế, khi nhìn khoảng trống cạnh chiếc gá, cô không còn phải lấp nó bằng một người thợ chưa hề đồng ý."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch311.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi đặt hai tờ cạnh nhau; người mua kéo bản gốc về phía mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch311-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
