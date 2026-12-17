@@ -17,3 +17,18 @@ export const CHUONG = {
     "“Cháu cứ đứng bên bà,” bà An bảo cháu. Tờ gấp vẫn trên đùi bà, còn cháu đang nhìn về phía người phụ trách hơn là về phía cửa. “Cháu có nghe ai tới không?” “Chưa, bà ạ.” Bà gật, chừa cho lời ấy hết một khoảng yên, để người bên nền còn có thể nghe tiếng gọi của chính ông phụ trách."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch326.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân chuyền chiếc hộp sang cho cha; cả hai vẫn ngồi ở ghế.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch326-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

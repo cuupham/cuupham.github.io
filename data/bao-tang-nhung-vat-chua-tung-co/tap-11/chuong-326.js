@@ -28,3 +28,18 @@ export const CHUONG = {
     "Dư nói muốn xem lời riêng về việc mẫu trước, nếu ông còn quãng nghe. Ông nhận sẽ hỏi lại tình trạng lúc ấy, chưa nhận trước cả buổi. Anh vâng, giữ cuộc hẹn ở đúng mức ấy; giấy chi khám đã về nơi của nó, bữa tối không cần mang theo một phép tính nữa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch326.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đặt tờ giấy đã lấy ra cạnh tay Tấn, chờ ông hỏi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch326-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

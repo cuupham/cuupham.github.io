@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cậu nhận vo gạo, bảo chị nghỉ tay trước. Miên ngồi, nhìn vệt nước trên nền nhạt dần. Ở nhà Hạnh có một ô lịch đã xóa, tại quầy có một kỳ đã trả đủ trong phạm vi thí điểm; bữa cơm tối vẫn cần người nấu, và ngày mai họ còn phải tìm cách đừng bắt một buổi trưng bày khác biến mất mỗi khi cần giữ nước cho một gia đình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch326.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh đọc tờ giấy cạnh thau giặt, Miên đứng đợi bên phiến đá.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch326-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
