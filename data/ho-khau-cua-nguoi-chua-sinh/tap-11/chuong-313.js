@@ -27,3 +27,18 @@ export const CHUONG = {
     "Miên nhấc cẳng tay khỏi mép xe, mới thấy vệt đỏ do sức nặng tì lên. Đầu ngón vẫn tê, cô nhờ người trực đóng kẹp giúp rồi tự đọc lại phần kết luận. Họ chưa tìm được nguồn nối, nhưng đã lấy một khoản tiết kiệm tưởng tượng ra khỏi bản tính; phần còn lại nhỏ hơn, đủ thật để phải hỏi người sẽ chịu thay đổi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch313.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên dùng cẳng tay giữ tập giấy đang trượt trên xe đẩy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch313-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

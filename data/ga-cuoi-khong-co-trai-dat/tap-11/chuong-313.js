@@ -28,3 +28,18 @@ export const CHUONG = {
     "Người không góp ngồi cạnh người vừa góp, cùng hỏi chỗ nhận bản khi cấp. Kha chỉ chiếc bàn rồi đi lấy phần mình. Hai biên nhận sinh hoạt đã vào đúng hồ sơ, và lần đầu trong ngày anh có thể nhìn báo giá đã trả mà không còn phải giấu dưới nó một cái hạn sắp hết."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch313.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha trao đổi với người giữ quỹ; hai biên nhận nằm tách nhau trên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch313-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
