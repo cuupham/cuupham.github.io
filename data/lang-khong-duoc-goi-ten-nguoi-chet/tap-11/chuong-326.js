@@ -32,3 +32,18 @@ export const CHUONG = {
     "Bến bảo để chén đó một lát, bà muốn ngồi yên. Thêu nhận rồi về chỗ áo mình. Trong nhà còn hai khoảng ngồi khác bóng, đủ cho một người nghỉ và một người gấp đồ; hôm nay sự gần nhau đã không cần đo bằng việc ai phải chuyển theo ai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch326.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu mang chén qua khoảng sáng giữa chỗ Nhiêu ngồi và bàn của Bến.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch326-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
