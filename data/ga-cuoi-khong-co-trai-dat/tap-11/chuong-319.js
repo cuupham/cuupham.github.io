@@ -28,3 +28,18 @@ export const CHUONG = {
     "Người ấy gật, bảo sẽ nghe khi đủ bản chứ không cần được báo riêng sớm vì đã hỏi. Kha cất giấy công cạnh đơn, thấy hai khoảng trống có tên rõ: phòng xác nhận nhận hợp lệ, rồi phép thử trả lời. Anh đi lấy bữa, để cái chai trống lúc đầu vẫn thuộc câu chuyện sẽ kể, vì chính nó đã giữ được điều họ muốn biết."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch319.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha khoanh tay nhìn về phía vòi; người lấy mẫu vẫn giữ chai đóng nắp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch319-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

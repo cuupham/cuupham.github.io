@@ -31,3 +31,18 @@ export const CHUONG = {
     "Thu đang ở cửa bên. Chị nhìn khoảng trống nơi bánh xe vừa đi, thấy người giữ cửa gài chốt rồi quay mặt ra sân. Từ phía ấy chỉ nghe tiếng chân ghế kéo một lần."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch319.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thu nhìn khoảng lối đi khi người cùng ca kéo chiếc ghế ra khỏi bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch319-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

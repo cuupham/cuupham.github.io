@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cuối ngày, phụ lục còn thiếu được cất cùng bản có dấu. Một khoản giảm giấy đã phải trả bằng thay đổi công việc thật, nay có người chịu trách nhiệm cho chuyển; ngày mai cần kiểm nó tới đâu. Cô không dùng nửa dòng được ký để tô hết tờ giấy, cũng không xóa nó chỉ vì nửa còn lại chưa có ai ký."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch319.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bách đặt bản thiếu hụt cạnh tờ quyết định; Miên nhìn hai tờ giấy để riêng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch319-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
