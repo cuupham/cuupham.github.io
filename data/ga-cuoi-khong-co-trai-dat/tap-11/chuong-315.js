@@ -29,3 +29,18 @@ export const CHUONG = {
     "Dưới sơ đồ là tờ hỏi cho khoảng thời gian chưa được trả lời. Kha khép ngăn, ra giúp xếp bát trong phần việc của mình. Một buổi sáng đã có kết quả tốt được giữ nguyên là một buổi sáng, đủ để hôm nay nhẹ hơn mà không phải gánh cả những tháng họ còn chưa đo."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch315.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha giải thích bản kết quả; người đối diện vừa đặt bát xuống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch315-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

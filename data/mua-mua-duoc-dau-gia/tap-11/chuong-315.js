@@ -26,3 +26,18 @@ export const CHUONG = {
     "Khi cửa khép, Nghi nhìn bìa giấy thay vì nhìn chìa khóa. Vật định bỏ vẫn nằm nguyên trong máy. Phần sẽ ở lại vừa có một con đường để được xét riêng, và con đường ấy đi vòng qua một mặt mà họ đã thực sự không thể đo."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch315.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi giữ xấp giấy ở chỗ đợi, đứng ngoài nơi người khảo sát đang làm việc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch315-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
