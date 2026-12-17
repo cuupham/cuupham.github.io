@@ -18,3 +18,18 @@ export const CHUONG = {
     "Vân để hai bàn tay trống qua một lúc lâu hơn lúc đầu. Cô có thể mở túi dễ hơn thế trước, nhưng bà An chưa hỏi tới thư và sổ đã cất. Cô nhìn về phía người phụ trách rồi thôi. Cha hỏi tay con đã bớt tê chưa. Cô nói đã bớt ở ngón ấy. Ông vẫn giữ nắp về phía mình. Lần này hai người ngồi cùng nhau với cái hộp ở trên đùi ông, ngay cả khi chưa có ai ở chỗ khác gọi cô."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch309.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân để tay nghỉ trên đùi; cha giữ chiếc hộp đã đặt vững trên chân.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch309-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
