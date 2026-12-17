@@ -26,3 +26,18 @@ export const CHUONG = {
     "Miên tự cất hai tờ vào bìa có vách, thấy chiếc kẹp nằm rời trên mặt bàn. Buổi trước cô muốn giữ bản nháp để đừng mở thêm khoản mặc định; hôm nay câu hỏi ấy đã trả được trong phạm vi đã xin. Cô giao tiếp phần thiếu nguồn cho người đang xét, không để việc phân biệt được hai món khiến mình báo rằng món nào cũng đã có tiền trả."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch318.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bách giữ chiếc kẹp để hai tờ giấy không bị ghim chung; Miên đứng bên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch318-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

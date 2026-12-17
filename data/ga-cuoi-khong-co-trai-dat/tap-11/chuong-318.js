@@ -26,3 +26,18 @@ export const CHUONG = {
     "Kha chuyển bản cần biết cho người giữ lịch sinh hoạt rồi đi ăn phần để lại. Chín toa vẫn đứng ở chỗ được trả, ở cảng bên kia hai người giữ phòng của mình; ngày mai sẽ có một việc được phép thử làm, còn tối nay đã có chỗ cho mọi người nằm xuống trước khi biết nó thành hay không."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch318.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha ngồi chờ trong khi người giữ quỹ đối chiếu biên nhận.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch318-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
