@@ -19,3 +19,18 @@ export const CHUONG = {
     "Trong gian, chị vợ hỏi Tần anh đã nghe được từ đâu. Anh trả lời bà vừa nhìn từ trong mái sân; anh mới nghe lời bà, chưa tới xem. Anh nhìn sang người chồng. Anh còn cần nói cho xong phần mình đã hẹn, và giờ câu nói ấy có một mép nắp thật để bắt đầu. Anh lấy tờ giấy sát người ra bằng hai tay, giữ trên đùi một lúc cho vai xuống trước."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch315.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân hướng mặt ra cổng, nhắc lại câu hỏi của Tần.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch315-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
