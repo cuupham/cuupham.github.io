@@ -1,6 +1,6 @@
 // The game library imports its own registry, never the story or article data.
 import { GAME_CATEGORIES, gameCategoryLabel, gameMatchesCategory, selectGameCategory } from '../../../data/game-categories.js?v=92c7901d6709';
-import { LISTED_GAMES } from '../../../data/games.js?v=d4bf979bf959';
+import { LISTED_GAMES } from '../../../data/games.js?v=2c23eccffe0f';
 import { gameCard } from './game-card.js?v=47ef7bf8a44c';
 
 export function featuredGame(items, now = new Date()) {

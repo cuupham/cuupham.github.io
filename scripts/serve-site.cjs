@@ -22,6 +22,7 @@ const mimeTypes = {
   '.woff2': 'font/woff2',
   '.mp3': 'audio/mpeg',
   '.ogg': 'audio/ogg',
+  '.m4a': 'audio/mp4',
   '.wav': 'audio/wav',
 };
 
