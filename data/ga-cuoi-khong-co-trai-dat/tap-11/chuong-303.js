@@ -26,3 +26,18 @@ export const CHUONG = {
     "Kha lấy một bản không có chỗ ký đi tàu, chỉ có phạm vi xin chọn chi. Lượt sớm đã hết trong lúc họ chờ, nhưng ô trách nhiệm không còn trắng. Anh mang tờ ấy về bàn, thấy tiếc một buổi sáng đã mất và lần đầu không muốn trả thêm để biến nó thành một buổi sáng được cứu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch303.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha kéo tờ giấy khỏi mép bàn, Tín ngồi bên cạnh đọc tờ đang cầm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch303-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

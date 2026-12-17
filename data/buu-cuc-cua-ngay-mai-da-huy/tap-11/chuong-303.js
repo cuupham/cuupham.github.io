@@ -18,3 +18,18 @@ export const CHUONG = {
     "Tiếng hai người trở về đúng quãng giữa họ. Tần ngồi với hai bàn tay hạ thấp. Anh nhìn lại đầu giấy vừa đẩy vào, nghĩ đến lúc có thể phải đứng bên tấm bạt thật. Lời anh vừa nghe cho anh một việc để làm từ trước lúc có tay sẵn ở đó. Anh phải đưa được điều người ta thấy về cho đúng hai người, đủ để họ chọn việc kế."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch303.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người vợ nhìn xuống tay mình khi nói với Tần; chồng chị ngồi gần đó lắng nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch303-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

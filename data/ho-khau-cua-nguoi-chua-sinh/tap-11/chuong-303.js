@@ -30,3 +30,18 @@ export const CHUONG = {
     "Miên đối lại tổng sau sửa, tự đọc phần nhỏ hơn thành tiếng. Lần chuyển và lần dùng được nối đúng nguồn; khoản chưa rõ vẫn chưa rõ. Cuối buổi, hồ sơ chưa đủ để xin quyết định, nhưng đã thôi đòi hai đồng thay cho một đồng. Cô đặt cả vết sửa vào bản giao, chấp nhận một sự thật ít vang hơn mà người nhận sau có thể kiểm được."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch303.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bách đặt máy tính xuống bàn, Miên chỉ vào một mã khoản trên tờ đối sổ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch303-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
