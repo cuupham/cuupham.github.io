@@ -27,3 +27,18 @@ export const CHUONG = {
     "Anh đem túi cất trước khi ra chỗ giặt. Những thứ vừa đối không đi theo anh thành một bài học kéo dài suốt ngày. Có chỗ dừng đủ rõ, buổi đọc có thể kết thúc; anh vò chiếc áo của mình, nhìn nước đục chảy xuống rồi thay chậu, làm một việc không ghi vào dòng trả nào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch311.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư tìm lại tờ giấy trong ngăn bàn; Tấn chờ bên cuốn sổ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch311-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
