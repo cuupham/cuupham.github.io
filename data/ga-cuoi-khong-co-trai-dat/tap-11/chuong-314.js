@@ -28,3 +28,18 @@ export const CHUONG = {
     "Người lái hỏi có tới được điểm đã chọn không. Kha đáp có, sau khi phía quản dời vật và tổ đối lại trước đo; bản đủ còn chờ. Anh kể cả khoảng đứng đợi, không rút nó đi để câu chuyện trở thành một buổi mọi thứ thuận tay, rồi cùng Tín đi ăn trong lúc những người làm số tiếp tục phần trách nhiệm của họ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch314.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đứng sau vạch quan sát, nhìn về chiếc giá chắn lối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch314-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

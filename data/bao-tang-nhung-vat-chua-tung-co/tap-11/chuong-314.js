@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ông bảo thấy rồi, hỏi tay có mỏi không. Anh nói có, ngồi xuống nghỉ trước khi làm bữa. Tiền công còn trong túi, chồng khăn còn ở chỗ Hạnh. Anh đã kết thúc một buổi thật mà không mang phần chưa xong của người khác về làm lời buộc cho ngày mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch314.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư gấp thử một chồng khăn; Hạnh nhấc chiếc bị xếp lẫn ra.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch314-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
