@@ -20,3 +20,18 @@ export const CHUONG = {
     "Chị bảo được, rồi nói với chồng rằng lần này chị đã nghe phần anh hỏi. Từ lúc đó, nếu có nguồn, Tần phải trả lời hai câu khác nhau. Anh thấy dễ chịu vì cuối cùng mình biết sự khác nhau ấy trước khi có một tiếng gọi bắt anh phải nói nhanh."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch312.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hai vợ chồng ngồi cạnh nhau, chị đổi tay đặt lên cánh lồng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch312-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

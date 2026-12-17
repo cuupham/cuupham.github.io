@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cái hộp ở cảng chưa sửa xong, còn bản khảo sát chưa được đặt. Hai việc ấy không nuốt mất buổi tối đã dành cho một câu chuyện vui. Kha treo thìa lên móc khô, để phần còn lại của ngày không cần làm chứng rằng họ đang tiến gần một nơi ở hơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch312.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lụa đặt chiếc kìm xuống cạnh hộp thìa; người phụ giúp vẫn giữ hộp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch312-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

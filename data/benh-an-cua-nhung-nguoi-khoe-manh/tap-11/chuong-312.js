@@ -28,3 +28,18 @@ export const CHUONG = {
     "Ngoài cửa, tờ hướng dẫn nằm trên mặt bàn trống. Người tới hỏi đưa bàn tay đang cầm một chiếc vé lên, đủ cao để người trực nhìn thấy. Chị ấy kéo ghế cho họ rồi quay tờ về phía người đang đứng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch312.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chị trực chỉ hai ngăn thấp; Hảo và Tâm nhìn theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch312-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

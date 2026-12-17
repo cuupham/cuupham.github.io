@@ -27,3 +27,18 @@ export const CHUONG = {
     "Trên đường về quầy, cô mua một phần bánh nhỏ cho bữa xế của mình, ngồi ăn trước khi mở tập tiếp. Một cột thiếu không thể được lấp bằng việc người làm nó bỏ bữa. Khi cô trở lại bàn, ô năm thứ hai vẫn trắng, nhưng giờ có câu hỏi gửi đúng nơi và một lượt công việc thực sự có người nhận."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch312.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bách kéo tờ gốc ra đối; Miên theo dõi từ bên cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch312-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
