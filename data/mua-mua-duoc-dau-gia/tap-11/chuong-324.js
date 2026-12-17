@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ra khỏi trạm, cô thấy mỏi vì đã chờ, một điều nhỏ và không đáng ghi thành công thợ. Cái đã thay trên máy là có thật. Cô đi về mà không cần kéo nốt động cơ ra trong đầu để làm ngày hôm nay trông đủ hơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch324.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi ngồi ghi chép ở bàn ngoài, ngẩng lên khi người thiết kế trở lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch324-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

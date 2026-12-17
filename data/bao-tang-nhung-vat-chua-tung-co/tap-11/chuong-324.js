@@ -25,3 +25,18 @@ export const CHUONG = {
     "Tấn hỏi hôm nay nấu gì. Anh đáp rồi đi lấy đồ. Sổ đã khép, sự chưa trọn vẹn không theo ra bàn ăn thành một lời thúc trả. Dòng vừa đọc được đứng yên ở nơi của nó; cả hai có thể trở lại mà không phải giả rằng họ đã cùng xác nhận những phần còn thiếu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch324.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn giữ ngón tay ở mép giấy; Dư rút tay, chờ ông đọc hết dòng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch324-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
