@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tới tối, bát dùng được lấy ra cho bữa kế. Anh mang nó bằng cách vừa đủ chắc, không kể lại đường đã đi như một thành tích. Vật thường được rửa, cất rồi dùng tiếp; cuộc sống của họ có thể chứa từng ấy việc mà không phải biến nó thành học phí, khoản trả hay một lời hứa phục hồi nghề."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch321.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư giữ chiếc bát bằng hai tay cạnh chậu, mắt nhìn xuống lòng bát.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch321-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

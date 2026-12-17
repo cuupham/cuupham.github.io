@@ -29,3 +29,18 @@ export const CHUONG = {
     "Anh sửa động từ trên phiếu, đọc lại cho cô nghe. Miên đợi xác nhận rồi ra về. Tại ô lịch trong nhà Hạnh, số tiền chưa xuất hiện, nhưng ngày phải biết đã có người chịu trách nhiệm; ở quầy, lượt rà nguồn ngày mai còn nguyên câu hỏi, chưa được gọi bằng một lời hứa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch321.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh ngồi đọc, Miên chỉ mốc bên cạnh ô lịch đã khoanh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch321-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
