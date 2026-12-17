@@ -27,3 +27,18 @@ export const CHUONG = {
     "Buổi sáng ấy cô không đi hỏi việc ngay. Giờ đáng lẽ có thể ra chợ được dùng để giữ một tờ giấy và dọn đường mưa vừa vào. Hình bát nằm trên mặt khô, còn một phần bóng đã mất đường cũ; cơn mưa không cho cô chọn lại thứ tự đóng cửa và giữ hình, chỉ để lại việc phải làm sau lựa chọn đã chậm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch331.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu kéo cánh cửa khép lại, mưa đã làm loang mép tờ giấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch331-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
