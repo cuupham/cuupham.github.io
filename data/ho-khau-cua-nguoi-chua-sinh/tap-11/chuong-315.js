@@ -28,3 +28,18 @@ export const CHUONG = {
     "Miên đứng nhìn đường đọc được giữ thông, nhớ đoạn dẫn sai vừa sửa ở cuộc họp. Hôm nay khoản giảm đã có người chịu phần việc thay thế, có giá và có nơi nhận xét. Nó chưa đủ để nối cả kỳ; lần đầu cô thấy một đề nghị thiếu mà không cần cúi giọng khi trao, bởi chỗ thiếu đã được đưa ra trước khi ai phải sống theo nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch315.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bách đẩy bộ giấy thứ hai sang; Miên nhìn hai bộ tài liệu trên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch315-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

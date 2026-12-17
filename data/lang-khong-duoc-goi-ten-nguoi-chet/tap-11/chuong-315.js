@@ -29,3 +29,18 @@ export const CHUONG = {
     "Đến lúc lau bàn, Thêu mở chạn lấy giẻ, thấy bát thứ ba nằm ngay ngắn cạnh những bát khác. Nó chưa bị loại khỏi nhà, chỉ chưa có người được mời dùng trong bữa này. Cô khép chạn nhẹ tay, để dì ngồi uống nước sau bếp của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch315.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu cất chiếc bát thứ ba; Bến vẫn đứng phía cửa bếp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch315-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
