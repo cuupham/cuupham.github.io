@@ -28,3 +28,18 @@ export const CHUONG = {
     "Thêu để bút khô, cất nháp vào chỗ nghề. Mai còn một câu phải mở miệng trước khi lấy gạo; chuyện lịch sử vẫn còn nhiều câu chưa nguồn. Nhưng tối nay không ai bị gom vào một hàng người vắng, và dì ngồi đối diện được uống nốt nước mà không phải nhận thêm việc nào để giữ cô ở nhà."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch310.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sau bữa tối, Thêu đặt tờ nháp cạnh túi bút; Bến đứng bên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch310-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
