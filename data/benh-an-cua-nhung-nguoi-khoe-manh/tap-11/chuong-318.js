@@ -30,3 +30,18 @@ export const CHUONG = {
     "Mẩu chỉ chỗ ở lại trên bậu. Qua cánh cửa đang khép, ông thấy người quen đặt cốc cách nó một khoảng, chỗ nước chảy xuống sẽ dừng trước mép giấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch318.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ông Lý giữ tờ giấy trên đầu gối, nghe người quen kể lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch318-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

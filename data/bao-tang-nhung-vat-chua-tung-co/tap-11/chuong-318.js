@@ -27,3 +27,18 @@ export const CHUONG = {
     "Chiều ấy không có buổi trả tiền. Dư mang giấy nháp đi bỏ, giữ phần trống đủ sạch cho lần cần dùng. Anh đã chi một khoản thật để việc sau bớt lẫn; khoản chi ấy không tự thành tiền trả bình, cũng không khiến Nam biết thêm quá khứ mà hai thầy trò chưa đối được."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch318.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nam đặt hai mẫu giấy trắng lên quầy trước mặt Dư.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch318-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
