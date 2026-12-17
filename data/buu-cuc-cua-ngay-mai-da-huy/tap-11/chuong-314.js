@@ -18,3 +18,18 @@ export const CHUONG = {
     "Một tiếng cựa nhỏ đến từ trong cánh gỗ lúc có gió. Không ai tới thử lại nút hay lấy cuộn dây. Trên bậu, hạt còn khô đủ nhỏ để bà may mất nó khỏi mắt khi cúi nhìn bọc. Khoảng trống dưới bậu vẫn còn nguyên khi bà ngẩng lên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch314.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tần nhìn về phía bậu cửa; người phụ trách vẫn ngồi, không bước tới.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch314-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

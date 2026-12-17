@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cô ghi vào tờ đi chợ, không ghi cạnh lịch rà trường. Túc kéo sách về phía mình, để giữa hai người một khoảng bàn vừa đủ cho chiếc cốc. Trong căn nhà chưa có thủ tục gia đình hoàn tất, họ vẫn có thể tự nhận một việc nhỏ cho ngày mai mà không ký thay phần đời còn lại của nhau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch314.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên đặt bìa giấy xuống bàn; Túc kéo nhẹ mép tờ bị mắc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch314-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
