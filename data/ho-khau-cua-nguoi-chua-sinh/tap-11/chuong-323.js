@@ -29,3 +29,18 @@ export const CHUONG = {
     "Anh cất kính, đợi người hỗ trợ tới cửa. Trên bàn còn bản xin chuyển với tổng nhỏ hơn và một khoản công được giữ lại đầy đủ. Miên ký phần đối mình thực làm; cô muốn nước tiếp tục chảy, nhưng không muốn ngày mai người chuẩn bị căn phòng phải tới quầy hỏi vì sao công của họ đã bị biến thành một khoản tiết kiệm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch323.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên đặt hai bản tính tách nhau trên bàn, Bách ngồi bên nhìn theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch323-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

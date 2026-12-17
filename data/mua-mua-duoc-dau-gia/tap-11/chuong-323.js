@@ -25,3 +25,18 @@ export const CHUONG = {
     "Cô ra khỏi kho khi bộ đỡ còn trên bàn nhận. Lần đầu đường đi của nó đã tới được chiếc máy bằng một công việc được nhận thật. Cô không thấy mình lấy lại máy; trái lại, ngay trước cửa kho, cô biết rõ những người khác sẽ có quyền bảo cô đứng ra và bảo công việc dừng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch323.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi nhìn người thiết kế đối lại bộ đỡ vừa được đưa vào kho.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch323-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

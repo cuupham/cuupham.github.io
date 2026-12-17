@@ -29,3 +29,18 @@ export const CHUONG = {
     "Buổi trưa khép mà không cần hai người cùng vui một lúc. Dì hơi mệt, cô còn nóng vì đường chợ; họ được ngồi riêng những khoảng ấy. Tiền đã có người nhận, mốc sáng hai mươi tám đã nói, chiếc giường tối nay không chờ cô tìm thêm một lời để xứng đáng nằm xuống."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch323.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bến đẩy phần tiền còn lại về phía Thêu trên mặt bàn gỗ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch323-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

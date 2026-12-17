@@ -25,3 +25,18 @@ export const CHUONG = {
     "Lúc về nhà anh đặt tờ bác sĩ vào ngăn cũ. Tờ xác nhận còn gập ở đường anh đã vuốt ngay trước cửa khám. Anh lấy nó ra để mai tự đối lại giờ nếu người tính công hỏi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch323.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người trực đưa tờ xác nhận qua quầy, anh vẫn giữ giấy khám riêng trong tay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch323-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
