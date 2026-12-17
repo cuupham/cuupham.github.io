@@ -28,3 +28,18 @@ export const CHUONG = {
     "Đêm ấy, Miên ghi giờ mình đưa Định đi rồi đóng lịch. Ở nhà anh, chiếc ấm đã được rút khỏi điện; ở nhà cô, sách nằm thấp và khô. Buổi làm việc chưa xảy ra, thủ tục đại diện chưa được quyết, nhưng lần đầu cô không mang khoảng chờ chưa ai nhận về giấu dưới gối mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch324.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên đẩy điện thoại về phía Định, giữ tờ lịch ở phần bàn của mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch324-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

@@ -28,3 +28,18 @@ export const CHUONG = {
     "Người hôm trước hỏi có quá chậm không tự chép dòng hồ sơ đã đối, kết luận chưa cấp. Ông bảo vẫn nóng ruột, nhưng hôm nay ít nhất biết họ đang chờ ai. Kha ngồi cạnh, không bắt ông cảm ơn việc phải chờ; khi bữa đến, cả hai xếp giấy để chừa chỗ cho khay, để khoảng trắng đã trả lời không lấn sang một lời hứa mới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch324.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đứng cạnh bàn, nhìn người phụ trách dừng bút giữa hai trang hồ sơ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch324-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
