@@ -24,3 +24,18 @@ export const CHUONG = {
     "Tại bến, ông đứng tránh người đang hạ một gánh khỏi xe. Trong khoảng đợi, ông lấy mẩu việc ra xem lúc nhận lại dây. Tờ buổi khám còn ở trong bìa, cùng số ông sẽ gọi nếu lượt thay đổi. Khi xe tới ông cất hai thứ, nhường người có gánh bước lên trước mình rồi mới theo sau, tay vẫn giữ bìa sát người."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch330.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ông Lý giữ bìa hồ sơ, đối giờ giao việc cùng người thay bên đầu xe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch330-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

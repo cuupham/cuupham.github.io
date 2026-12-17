@@ -17,3 +17,18 @@ export const CHUONG = {
     "Bà An hỏi cha cô ông có nghe tiếng bé trở mình không. Cha đáp có, rồi bảo ông cũng vừa nghe Vân nói tên người thợ. Ông hỏi con có muốn ông nhắc lại tên ấy để ông nghe cho rõ không. Vân quay cả mặt về ông. “Lê Tần,” cô nói. Cha nhắc lại từng tiếng, vẫn giữ một tay trên hộp. Vân để mặc những tiếng khác của gian trở lại, từ tiếng khăn của em bé đến tiếng nước dưới bậu. Chỗ dành cho tên anh đã có người nghe."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch330.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân quay sang nói với bà An; cả hai vẫn ngồi ở chỗ cũ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch330-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

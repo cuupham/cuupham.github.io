@@ -29,3 +29,18 @@ export const CHUONG = {
     "Miên đặt túi vào chỗ khô, rửa tay rồi ngồi. Cậu chuyển nồi lại gần cho cô tự múc, không đòi nghe cả ngày trước miếng đầu. Chiếc kệ còn chưa có; trên bàn chỉ đủ chỗ cho sách, bát và hai bàn tay đã chọn ngồi cùng. Ngoài quầy, kỳ nước đã được trả bằng tiền có thật, tương lai vẫn để trống nơi chưa đủ, chờ những người đang sống tiếp tục quyết cách ở lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch330.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên giữ mép thông báo để người nhận ca đọc ở bảng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch330-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

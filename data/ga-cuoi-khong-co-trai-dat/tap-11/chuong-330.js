@@ -26,3 +26,18 @@ export const CHUONG = {
     "Chiều, Kha nhìn bản vẽ chiếc bàn trong nắp ngăn. Anh không xóa nó, cũng không đặt nó lên giấy phép như đồ đã được chia. Ngày mai sáu người sẽ có thể khép một cánh cửa để ngủ và mở nó để đi; anh cất bản vẽ, ra toa ăn giữa những người còn phải hộ tống, thấy con đường dài lần đầu có một chỗ dừng không cần ai bị giữ lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch330.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người tình nguyện đặt ngón tay lên tờ điều kiện, Kha ngồi đối diện nghe hỏi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch330-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

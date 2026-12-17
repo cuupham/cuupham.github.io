@@ -28,3 +28,18 @@ export const CHUONG = {
     "Ngoài lối, chiếc ghế đã được cất đúng chỗ. Hai người ở trong nhà, không một chỗ ngồi nào được giữ sẵn để biến người vắng thành người đến muộn. Bến uống hết chén trước, Thêu để chén mình nguội hơn; đêm ấy mỗi người được kết buổi theo giờ của mình, và lượt cũ không còn giữ họ ở bàn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch330.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bến đặt chén xuống, hỏi Thêu đang ngồi bên bàn sau bữa tối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch330-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
