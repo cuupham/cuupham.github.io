@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tờ kết quả cuối cùng có cả lúc bắt đầu và lúc kết thúc, cùng nguồn đã tiêu cho làm nguội. Nghi cất nó trên bản đã tháo. Bây giờ phần còn lại có một mức được biết bằng việc đã làm, và giới hạn ấy không cần bị kéo rộng để ngày hôm nay thành một kết quả thật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch327.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi nhìn ra lối đi, lắng nghe trong lúc chờ sau lượt thử.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch327-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

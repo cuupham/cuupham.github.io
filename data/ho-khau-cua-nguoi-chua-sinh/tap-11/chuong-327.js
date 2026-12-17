@@ -26,3 +26,18 @@ export const CHUONG = {
     "Trước lúc đóng tập, cô viết câu hỏi thử ngay ở trang đầu: nếu không có nguồn năm sau, bản này có tự mở khoản ứng mới không? Người giữ nguồn yêu cầu chuyển đúng thẩm quyền trả lời về quy trình, chưa trả bằng cảm giác an toàn của người đang ngồi tại bàn. Miên nhận việc gửi; câu hỏi sẽ phải có đáp án trước khi bất kỳ ai dùng hai chữ hai năm để gọi một phần đã xong."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch327.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên kéo tờ thông báo lại gần, Bách ngồi bên cạnh nghe góp ý.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch327-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

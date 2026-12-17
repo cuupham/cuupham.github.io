@@ -16,3 +16,18 @@ export const CHUONG = {
     "Vân nhìn người phụ trách. Ông đang cúi gần để nghe hơi thở kế tiếp. Cô ở yên chỗ mình vừa tới. Cái gót bắt đầu đập theo sức dồn từ lúc đứng; cô đổi rất ít để không chạm vào Tần. Anh vẫn nằm trong tầm tay cô, và cô đã tới được đó bằng hai bước cuối cùng mà cô phải tự nhìn từng bước."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch327.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân đứng dậy cạnh ghế; cha vẫn ngồi giữ chiếc hộp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch327-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
