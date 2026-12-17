@@ -28,3 +28,18 @@ export const CHUONG = {
     "Anh lấy bữa, ngồi vào chiếc ghế còn trống. Chưa có chỗ ở vĩnh viễn, nhưng một câu hỏi nhỏ đã được trả bằng thứ họ thực sự đo hôm nay. Kha để mình vui trong phạm vi ấy, không cần gọi nó là dấu hiệu Uyên đã dẫn đúng đường để niềm vui được ở lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch309.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha nhìn xuống vạch dưới chân, đứng ngoài khu làm việc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch309-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

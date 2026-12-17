@@ -24,3 +24,18 @@ export const CHUONG = {
     "Miên nhìn cột năm sau trắng qua mép thước. Một kỳ tiền thật đã có người nhận trách nhiệm quyết, còn các năm khác phải đi tiếp bằng nguồn khác và quyền khác. Cô không còn muốn tô cả dải ấy thành cùng một màu đỏ; dấu ký hữu hạn hôm nay đáng giữ chính vì nó chưa nhận thay những điều người ký chưa cấp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch309.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên ngồi xuống ghế hành lang; Bách ngồi cách cô một chỗ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch309-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};
