@@ -27,3 +27,18 @@ export const CHUONG = {
     "Sau khi dọn, Dư mở cửa cho thoáng. Anh chưa biết khi nào mình thôi chờ một câu giải hết quá khứ. Hôm nay anh đã nghe được một lời có phạm vi, nhận nó mà chưa phải trao lại sự tha thứ toàn bộ; buổi sáng vẫn tiếp tục được bằng chậu nước đã mang và bữa ăn đã xong."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch317.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư ngồi đối diện Tấn, lắng nghe; chiếc chậu nằm ngoài lối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch317-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

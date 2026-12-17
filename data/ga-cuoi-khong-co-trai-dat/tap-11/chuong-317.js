@@ -29,3 +29,18 @@ export const CHUONG = {
     "Kha nói chưa ai được thu cho đơn này, ngày mai phải chọn theo phần thực có sau sinh hoạt. Anh trả tờ phạm vi để người ấy mang đọc cùng gia đình, không giữ một lời muốn góp như món đã vào quỹ. Câu hỏi nước đã có đường làm cụ thể, còn quyền bước lên đường ấy vẫn ở những bàn tay chưa ký."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch317.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đặt hai tờ sơ đồ cạnh nhau khi người phụ trách giải thích.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch317-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

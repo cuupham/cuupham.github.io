@@ -17,3 +17,18 @@ export const CHUONG = {
     "Tần đặt hai tay lên đùi. Phần trên ngực áo anh trống đến mức anh phải đưa tay lên một lần mới nhớ vừa gửi gì. Anh hỏi người vợ có muốn nghe nữa câu nào hôm nay không. Chị nói có một câu chị muốn nói với anh: lúc có chỗ xem tận nơi, hãy hỏi chị trước khi tính chuyện đền bằng một món khác. Tần đáp được. Bây giờ câu ấy nằm ở hai người đang nhìn nhau, chưa có món nào được chọn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch317.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân đưa bút qua khoảng giữa hai ghế để Tần ghi thêm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch317-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
