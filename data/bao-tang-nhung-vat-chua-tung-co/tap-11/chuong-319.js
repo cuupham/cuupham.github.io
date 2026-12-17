@@ -26,3 +26,18 @@ export const CHUONG = {
     "Về nhà, Tấn hỏi anh đi đâu. Dư kể đã gặp Hạnh, uống một món và trả phần mình, rồi cất tiền còn lại. Anh không đem một cuộc gặp bình thường về làm nguồn xác nhận rằng mọi người đã hiểu hết chuyện thầy trò. Chị chỉ biết phần được nói; như vậy vẫn đủ cho hai người ngồi cạnh nhau một lúc mà không ai phải trả thêm một lời riêng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch319.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh cầm cốc, hỏi thăm Tấn khi ngồi trò chuyện với Dư ngoài quán.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch319-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

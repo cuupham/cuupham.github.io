@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cơm lên, hai người ăn khi còn vừa miệng. Thêu không hỏi dì có ngủ ngon đủ để hết buồn vì chuyện cũ chưa. Bà được ngủ, cô được vá áo, rồi họ cùng ăn trong một buổi chiều có đoạn không ở cạnh nhau; tới khi dọn bát, khoảng cách ấy không cần ai đứng ra xin lỗi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch319.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu mang chiếc chén ra bàn; Bến tựa ghế nghỉ, mắt nhắm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch319-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
