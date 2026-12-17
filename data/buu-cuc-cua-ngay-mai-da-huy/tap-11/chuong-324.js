@@ -16,3 +16,18 @@ export const CHUONG = {
     "Vân nghe bà An thở chậm lại. Bà nhìn cô: “Phần bà thử xong rồi. Cháu cứ giữ thư yên.” Cô gật. Từ trong phòng, người có giấy hỏi những người sát ngưỡng có muốn ông dọn thêm chỗ chân mình không. “Tôi ngồi được rồi,” mẹ bé nói. “Bọc về tay tôi rồi,” bà may nói. Bà An đặt tờ gấp ngay ngắn, giữ chỗ cho một lần thử chỉ khi chính bà còn có thể nói dừng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch324.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà An chống tay vào mép ghế để thử đứng; cô cháu giữ nguyên cánh tay bên bà.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch324-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

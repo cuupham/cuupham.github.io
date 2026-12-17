@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cô làm xong việc nhỏ rồi gấp áo. Buổi sáng không có công, không có nguồn cũ mới, cũng không có tờ từ chối mang về. Ngoài đường mẹ con Đào đang có cuộc đi của họ; trong nhà này Thêu có chỗ ngồi đã trả tới mốc rõ ràng, đủ để không phải biến mọi lần gặp thành một nhiệm vụ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch324.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tín chỉ vào quai túi, Đào cúi gỡ vạt vải mắc cạnh túi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch324-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

@@ -25,3 +25,18 @@ export const CHUONG = {
     "Ra khỏi sân, hai chị em phải đi chậm một đoạn vì nền lún ở rìa. Qua được chỗ ấy, Thu bảo Tâm cứ đi giao đầu việc. Chị còn thấy bến từ đây và có đủ giờ tới trước chuyến."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch324.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thu ngồi nghỉ dưới mái; Tâm cúi đặt mẩu giấy lên bệ bên cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch324-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};
