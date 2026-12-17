@@ -26,3 +26,18 @@ export const CHUONG = {
     "Sau cuộc gọi, Kha bỏ tên mình khỏi ô người phát biểu thay cả sáu. Người giữ lịch để phần báo riêng cho từng người khi trở lại. Lần đầu họ chuẩn bị đi ngủ ở một chỗ mới mà việc quay về đã có trên giấy trước; anh gấp sơ đồ bến, thấy sáu khoảng trống giữ lại cũng cần được bảo vệ như sáu cánh cửa sắp mở."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch328.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người vừa nhận công kho hỏi về chỗ trở lại; Kha đứng nghe ở đầu bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch328-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

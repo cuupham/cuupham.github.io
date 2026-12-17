@@ -28,3 +28,18 @@ export const CHUONG = {
     "Khi đóng tập, cột năm sau trắng trở lại. Nó không còn là khoảng giấy có thể âm thầm nhận một món vay mới nhờ số được kéo xuống, nhưng vẫn là nhu cầu chưa trả. Miên đặt câu trả lời lên trên bản trình, để người ký nhìn thấy điều mình chưa được phép làm trước khi chọn phần mình có thể nhận."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch328.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên chỉ vào dòng cần đối lại, người tổng hợp kéo bản trình về phía mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch328-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

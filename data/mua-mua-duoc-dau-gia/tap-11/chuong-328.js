@@ -25,3 +25,18 @@ export const CHUONG = {
     "Tối ấy, cô ngồi ăn trước khi mở bìa. Trong kho có một vật cần người giữ, trên máy có một mức thấp hơn, và trên bàn cô có bữa ăn đã trả tiền. Không thứ nào trong ba thứ ấy làm công việc của hai thứ kia, nhưng cô đã thôi cần gom chúng thành một câu tất cả rồi sẽ đủ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch328.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi cúi sửa dòng ghi chú của mình trước mặt người giữ thiết bị.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch328-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
