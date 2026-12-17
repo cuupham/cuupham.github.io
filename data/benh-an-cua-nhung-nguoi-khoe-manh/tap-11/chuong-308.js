@@ -25,3 +25,18 @@ export const CHUONG = {
     "Ở ngoài cửa có tiếng người nhắc tới chợ. Chị cám ơn, cất tờ sửa và tờ mang đi khám vào hai ngăn. Chị mở cửa thay người đã chờ giúp. Lần này người ấy về kịp lúc quầy hàng còn mở, còn chị đã nghe lời mình đi tới đúng tờ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch308.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chị xếp ca dừng tay ở chiếc kẹp trên bản đối ghế đã mở.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch308-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
