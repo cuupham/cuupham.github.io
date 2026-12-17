@@ -28,3 +28,18 @@ export const CHUONG = {
     "Trước khi về quầy, cô kiểm bản trích được giao có đủ dấu dẫn và người giữ bản gốc. Ngày mai họ sẽ đối khoản thực còn lại, có thể nhỏ hơn số ở đầu bảng. Tờ mời được cất đi đã là một việc có thật; nguồn chuyển vẫn còn là đề nghị. Lần này, hai điều ấy được để cách nhau đủ chỗ cho một người khác kiểm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch322.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bách hạ mắt nhìn tờ mời; Miên và người phụ trách ngồi chờ ông lên tiếng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch322-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};
