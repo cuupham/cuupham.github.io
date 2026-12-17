@@ -27,3 +27,18 @@ export const CHUONG = {
     "Khi chị đi, ông ngồi lại nhìn bàn không còn giấy. Việc thêm một câu đã làm phạm vi giữ lời hẹp hơn, không làm món nợ lịch sử nhỏ đi. Nháp vẫn thuộc phần ông phải cất, yêu cầu riêng vẫn chưa có nguồn trả; cả hai tồn tại mà không cần một bảng tên người vắng nối giữa chúng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch317.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sản úp tờ nháp xuống khi nghe Lành nói rõ điều chị cho phép.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch317-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

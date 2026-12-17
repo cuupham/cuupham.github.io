@@ -25,3 +25,18 @@ export const CHUONG = {
     "Cô cất bản đã sửa xuống dưới phiếu hẹn ở xưởng. Máy vẫn nguyên tại chỗ người giữ. Ngày mai người thợ sẽ làm một vật rời, còn câu bảo đảm sẽ ở lại trong hồ sơ cũ, chờ một quyết định thật mà hôm nay cô vẫn có quyền chưa làm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch317.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi nhìn người giữ thiết bị đặt hai bản cạnh nhau trên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch317-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
