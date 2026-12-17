@@ -26,3 +26,18 @@ export const CHUONG = {
     "Chiều, anh phơi chiếc túi vải sau khi lau phần quai ẩm. Phần trả ngày mai ở chỗ riêng, gạo đã về ngăn, bữa sau có thức ăn. Món nợ vẫn còn nguyên qua ngày này, nhưng quyết định trả đã đi qua một lần mua, mang, nghỉ và ăn thật, không chỉ qua một câu hứa trước trang sổ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch304.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đếm tiền lẻ dưới mái quầy, chiếc túi đựng gạo và thức ăn đặt cạnh tay anh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch304-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

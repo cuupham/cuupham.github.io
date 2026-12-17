@@ -17,3 +17,18 @@ export const CHUONG = {
     "Vân thấy anh gập tờ giấy lần nữa, chừa cái đầu còn phẳng ở phía dễ mở. Anh chẳng đứng dậy sau khi đã hẹn xong. Anh hạ vai vào lưng ghế, mặt thay đổi rất ít, như người vừa đặt một món xuống đúng nơi mình còn có thể lấy lại. Bên kia, người vợ gọi khẽ chồng khi đã cần anh nhìn. Anh mở mắt đúng lúc chị nói đến mép nút."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch304.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tần gấp tờ giấy trên đùi, Vân ngồi bên và nhìn phần mép anh chừa lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch304-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};

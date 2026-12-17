@@ -25,3 +25,18 @@ export const CHUONG = {
     "Chị thử lấy nó ra ở bến, đọc số đầu liên hệ rồi gấp lại trước khi gió lùa qua mái."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch304.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người phụ nữ đọc lại tờ hẹn ở bến, hai tay giữ mép giấy trước gió.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch304-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};
