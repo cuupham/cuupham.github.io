@@ -23,3 +23,18 @@ export const CHUONG = {
     "Tần cất tờ giấy sát người, chỗ anh đã từng để khi cần hai tay rảnh. Anh làm chậm, đỡ trọng lượng cánh tay cho đến khi giấy đã nằm yên và không còn ép góc gồ dưới khuỷu. Chẳng có người nào từ mái sân đến hết lượt nói ấy. Anh hạ tay xuống chỗ ít kéo vai, ngồi đủ gần để nếu người vợ gọi anh hỏi về tấm bạt, anh có thể trả lời bằng tiếng của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch310.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tần giữ tờ giấy chưa mở khi nói với hai vợ chồng ngồi đối diện.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch310-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

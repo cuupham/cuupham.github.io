@@ -19,3 +19,18 @@ export const CHUONG = {
     "Nghi gấp kết quả đã nhận vào tập nguồn, giữ câu hỏi chưa gửi ở ngoài. Nét khoảng trống vẫn còn, nhưng giờ nó đi cùng hai chỗ giữ đã thấy và cái giá của việc chờ: muốn lấy một thứ ra, cô phải trả lời phần sẽ ở lại dựa vào đâu, bằng người và nguồn chưa hề nhận lời."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch310.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi gấp bản kết quả, để riêng tờ câu hỏi chưa gửi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch310-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

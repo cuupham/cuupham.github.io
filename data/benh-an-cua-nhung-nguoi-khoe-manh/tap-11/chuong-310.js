@@ -26,3 +26,18 @@ export const CHUONG = {
     "Trong phòng, người xem đã mở bản chị ký cho người tới hỏi. Hảo gọi Tâm vào đoạn anh nhận. Ngoài quầy, tờ hướng dẫn nằm dưới kẹp, người đứng có thể tự đọc. Người đàn ông đi từ phòng khám ra, cài tờ mình vừa nhận vào túi trong rồi dùng một tay mở cửa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch310.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tâm dừng ở ngưỡng cửa; ông Lý ngồi bên trong, giữ bìa hồ sơ trên gối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch310-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
