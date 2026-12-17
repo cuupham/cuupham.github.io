@@ -30,3 +30,18 @@ export const CHUONG = {
     "Chỗ dưới mái còn một ghế sát cột. Bà ngồi xuống, đặt bìa lên đầu gối để lấy vé. Khoản mua chiều về bằng với điều bà đã tính, và thời gian đợi vừa đủ để bóng cột chuyển qua cả hai dép; bà nhìn bóng ấy như nhìn phần buổi bán đã mất."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch320.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà giữ bìa giấy trên đùi khi ngồi chờ ở hàng ghế ngoài.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch320-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

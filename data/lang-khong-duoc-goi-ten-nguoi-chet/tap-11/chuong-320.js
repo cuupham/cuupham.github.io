@@ -29,3 +29,18 @@ export const CHUONG = {
     "Thêu cất bút khô, chừa chỗ cho dì đặt chén. Nháp của Sản có lời báo khép lượt hỏi hiện tại, giấy ở bàn cô giữ những khoảng còn thiếu; không tờ nào làm giọng trở về. Tối ấy hai người uống nốt nước, chưa phải đồng ý một ngày giỗ, nhưng cũng không mắc thêm một lời chỉ vì đã ngồi cùng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch320.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu đặt tờ nháp lên bàn đã khô; Bến ngồi bên hỏi cô đang rà gì.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch320-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cô nhận phần vừa tay, đợi cậu lau khô chỗ đặt rồi mới hạ xuống. Túc giữ phần nặng hơn theo ý mình, chừa trên bàn chỗ hai chiếc bát. Chiếc kệ chưa có, thủ tục gia đình chưa xong, và họ không vay một lời hứa để lấp chỗ ấy tối nay; bên ngoài, một phần nước đã được trả, còn phần chưa trả cuối cùng được báo trước khi người dùng phải tự đoán."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch320.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh đặt giấy lên chỗ khô sau khi úp rổ; Miên đứng chờ bên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch320-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
