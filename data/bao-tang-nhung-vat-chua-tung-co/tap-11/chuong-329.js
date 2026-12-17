@@ -29,3 +29,18 @@ export const CHUONG = {
     "Anh đáp bằng giọng bình thường. Một điều không đồng ý đã đi qua nồi canh, hai phần ăn và một vật rửa thêm, không cần lấy tiền hay lòng biết ơn để xử. Cuốn sổ vẫn ở ngăn cũ; bữa hôm nay xong bằng việc cả hai đều đã ăn được phần mình, chứ không bằng một người nhịn để giữ buổi sáng khỏi mất ý nghĩa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch329.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư giữ muôi trên nồi, Tấn ngồi bên bàn nói về vị canh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch329-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
