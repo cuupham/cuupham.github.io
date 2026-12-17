@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Theo An qua vùng kênh mùa mưa. Móc dây, né đòn và thắp lại ba trạm đèn dẫn đường.">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4f3ef">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#141414">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Tobirift">
+  <meta property="og:title" content="Trạm Đèn Mùa Nước | Tobirift">
+  <meta property="og:description" content="Theo An qua vùng kênh mùa mưa. Móc dây, né đòn và thắp lại ba trạm đèn dẫn đường.">
+  <meta property="og:url" content="https://cuupham.github.io/games/tram-den-mua-nuoc.html">
+  <meta property="og:image" content="https://cuupham.github.io/assets/images/games/tram-den-mua-nuoc/cover-wide.webp">
+  <meta property="og:image:width" content="640">
+  <meta property="og:image:height" content="360">
+  <title>Trạm Đèn Mùa Nước | Tobirift</title>
+  <link rel="icon" type="image/svg+xml" sizes="any" href="/assets/images/brand/favicon.svg">
+  <link rel="apple-touch-icon" href="/assets/images/brand/apple-touch-icon.png">
+  <script>
+    var tobiriftTheme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    try {
+      var savedTheme = localStorage.getItem('tobirift-theme');
+      if (savedTheme === 'dark' || savedTheme === 'light') tobiriftTheme = savedTheme;
+    } catch (e) {}
+    document.documentElement.dataset.theme = tobiriftTheme;
+    if (document.documentElement.hasAttribute('data-reader')) {
+      try {
+        var readerTheme = JSON.parse(localStorage.getItem('tobirift:settings'))?.theme;
+        if (['trang', 'sepia', 'den'].includes(readerTheme)) {
+          document.documentElement.dataset.readerTheme = readerTheme;
+        }
+      } catch (e) {}
+    }
+  </script>
+  <meta name="color-scheme" content="light dark">
+  <style>
+    html { background: #f4f3ef; color-scheme: light; }
+    html[data-theme="dark"] { background: #141414; color-scheme: dark; }
+    @media (prefers-color-scheme: dark) {
+      html:not([data-theme="light"]) { background: #141414; }
+    }
+  </style>
+  <link rel="stylesheet" href="/assets/styles/novel-fonts.css">
+  <link rel="stylesheet" href="/assets/styles/base.css">
+  <link rel="stylesheet" href="/assets/styles/games.css?v=bd6f32366f38">
+  <link rel="stylesheet" href="/assets/styles/covers.css?v=1a24122f5a21">
+  <link rel="stylesheet" href="/assets/styles/tram-den-mua-nuoc.css">
+  <script type="module" src="/src/pages/tram-den-mua-nuoc.js"></script>
+</head>
+<body class="td-body">
+  <header class="site-header shell">
+    <a class="wordmark" href="/"><img src="/assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</a>
+    <nav class="site-nav" aria-label="Điều hướng chính">
+      <a href="/">Trang chủ</a>
+      <a href="/truyen/">Truyện</a>
+      <a href="/games/">Game</a>
+      <a href="/bai-viet/">Bài viết</a>
+    </nav>
+    <a class="game-header-search" href="/games/" aria-label="Tìm trò chơi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4 4"></path></svg></a>
+    <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
+  </header>
+  <main class="td-page shell game-page">
+    <div class="td-intro">
+      <div>
+        <div class="game-meta"><a class="game-category-link" href="/games/?cat=action_fighting#game-library-title">Hành động và đối kháng</a></div>
+        <h1 id="game-title">Trạm Đèn<br class="td-title-break"> Mùa Nước</h1>
+      </div>
+      <p>Móc dây qua bến nước, vượt ba trạm máy và thắp lại đường về cho đoàn ghe.</p>
+    </div>
+    <section class="td-game" data-game-id="tram-den-mua-nuoc" aria-labelledby="game-title">
+      <div class="td-top">
+        <p class="td-stage-name" id="td-stage-name">Chuyến đi của An</p>
+        <div class="td-tools" role="group" aria-label="Công cụ trò chơi">
+          <button id="td-mute" type="button" aria-pressed="false" aria-label="Tắt âm thanh" title="Tắt âm thanh">Âm thanh</button>
+          <button id="td-fullscreen" type="button" aria-label="Toàn màn hình" title="Toàn màn hình">⛶</button>
+          <button id="td-pause" type="button" aria-label="Tạm dừng" aria-keyshortcuts="Escape" title="Tạm dừng" disabled>Ⅱ</button>
+        </div>
+      </div>
+      <div class="td-player" id="td-player" data-screen="home">
+        <div class="td-picture">
+          <canvas id="td-canvas" width="960" height="540" tabindex="-1" role="img" aria-label="Sân chơi Trạm Đèn Mùa Nước" aria-describedby="td-guide"></canvas>
+          <div class="td-hud" id="td-hud" hidden>
+            <div class="td-hud-player">
+              <img src="/assets/images/games/tram-den-mua-nuoc/an.webp" alt="" width="48" height="48">
+              <div>
+                <div class="td-meter td-hp"><span>Máu</span><meter id="td-hp" min="0" max="100" value="100" aria-label="Máu"></meter><output id="td-hp-number" aria-hidden="true">100</output></div>
+                <div class="td-meter td-energy"><span>Khí</span><meter id="td-energy" min="0" max="100" value="50" aria-label="Khí"></meter><output id="td-energy-number" aria-hidden="true">50</output></div>
+              </div>
+            </div>
+            <div class="td-hud-right">
+              <div id="td-checkpoint">Đầu khu</div>
+              <div id="td-combo" hidden></div>
+            </div>
+            <div class="td-boss" id="td-boss" hidden>
+              <label id="td-boss-name" for="td-boss-meter"></label>
+              <meter id="td-boss-meter" min="0" max="100" value="100"></meter>
+              <p id="td-boss-posture"></p>
+            </div>
+          </div>
+          <div class="td-cue" id="td-cue" hidden></div>
+        </div>
+        <section class="td-overlay" id="td-overlay" aria-labelledby="td-panel-title">
+          <div class="td-panel">
+            <p class="td-kicker" id="td-panel-kicker">PHIÊU LƯU HÀNH ĐỘNG</p>
+            <h2 id="td-panel-title" tabindex="-1">Đưa ánh đèn trở lại</h2>
+            <p id="td-panel-description">An mang theo một sợi dây móc và lời hẹn với đoàn ghe lúc nước lên.</p>
+            <div class="td-panel-actions" id="td-panel-actions">
+              <button class="td-primary" type="button" disabled>Đang mở game…</button>
+            </div>
+          </div>
+        </section>
+      </div>
+      <div class="td-controls" id="td-controls" role="group" aria-label="Điều khiển cảm ứng" hidden>
+        <div class="td-directions">
+          <button type="button" data-input="left" aria-label="Trái"><span aria-hidden="true">←</span></button>
+          <button type="button" data-input="down" aria-label="Xuống bệ"><span aria-hidden="true">↓</span></button>
+          <button type="button" data-input="right" aria-label="Phải"><span aria-hidden="true">→</span></button>
+        </div>
+        <div class="td-actions">
+          <button type="button" data-input="dodge">Né</button>
+          <button type="button" data-input="pulse">Quét</button>
+          <button type="button" data-input="jump">Nhảy</button>
+          <button type="button" data-input="hook">Móc</button>
+          <button type="button" data-input="attack">Đánh</button>
+        </div>
+      </div>
+      <p class="td-status" id="td-status" role="status" aria-atomic="true"></p>
+      <noscript><p>Bật JavaScript để chơi Trạm Đèn Mùa Nước.</p></noscript>
+    </section>
+    <section class="td-guide" aria-labelledby="td-guide-title">
+      <div>
+        <h2 id="td-guide-title">Điều khiển</h2>
+        <p id="td-guide">Dùng dây móc để đổi tầng và tránh đòn. Đứng gần một vòng neo theo hướng nhìn rồi bấm Móc.</p>
+      </div>
+      <dl class="td-keylist">
+        <div><dt><kbd>A</kbd><kbd>D</kbd></dt><dd>Di chuyển</dd></div>
+        <div><dt><kbd>Space</kbd></dt><dd>Nhảy</dd></div>
+        <div><dt><kbd>J</kbd></dt><dd>Đánh</dd></div>
+        <div><dt><kbd>K</kbd></dt><dd>Né</dd></div>
+        <div><dt><kbd>L</kbd></dt><dd>Móc</dd></div>
+        <div><dt><kbd>U</kbd></dt><dd>Quét điện</dd></div>
+      </dl>
+    </section>
+  </main>
+  <footer class="td-footer shell"><a href="/games/">Tobirift · Thư viện game</a> · <a data-game-next href="/games/an-kiem-tran-phong.html">Trò chơi tiếp theo</a></footer>
+</body>
+</html>

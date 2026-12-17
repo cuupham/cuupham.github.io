@@ -1,0 +1,4 @@
+project_id = "tram-den-mua-nuoc"
+
+[functions.tram-den-mua-nuoc]
+verify_jwt = false
