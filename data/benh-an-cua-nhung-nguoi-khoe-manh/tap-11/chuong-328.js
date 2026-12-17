@@ -24,3 +24,18 @@ export const CHUONG = {
     "“Có cần đổi chỗ ghế chị ngồi không?” chị cùng ca hỏi khi kéo ghế về phía vách một lần nữa để lau nền. Thu đưa tay phải chỉ khoảng mình tự đứng được, nơi chị không phải vịn vào ghế khi người khác kéo nó qua."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch328.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thu nhìn tờ giao ca; người cùng ca đặt giấy trong tầm tay chị.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch328-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
