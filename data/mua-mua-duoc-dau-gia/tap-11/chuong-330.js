@@ -18,3 +18,18 @@ export const CHUONG = {
     "Căn phòng yên khi cô cất giấy. Ngày mai chưa có một lượt máy hay một buổi đo dòng nước nào được hứa. Nhưng tối nay cô biết mình đang sống sau một việc đã làm, với phần còn lại ít hơn và rõ hơn; cô đứng dậy nấu ăn bằng phần thời gian còn thuộc về mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch330.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi cúi viết phần tự rà trên tờ giấy trước mặt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch330-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
