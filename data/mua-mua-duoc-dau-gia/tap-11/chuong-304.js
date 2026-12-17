@@ -24,3 +24,18 @@ export const CHUONG = {
     "Nghi gửi đúng đề nghị nhận dạng, rồi gấp phần chưa xin vào tập đang dùng. Buổi chiều đã hết. Lần này cô chịu để nó hết, không viết thêm một công việc ban đêm nhằm khiến cả việc có tiền lẫn việc chưa có tiền đều trông như còn kịp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch304.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi cúi nhặt hai tờ giấy trên sàn, ánh chiều rọi qua mép trang.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch304-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};

@@ -30,3 +30,18 @@ export const CHUONG = {
     "Sau bữa, Túc tự đặt nhắc buổi hỏi. Tấm ván chưa được mua, tiền xe chưa bị tiêu, khoảng cạnh cửa còn thông. Miên cất ảnh người bán khỏi màn hình của mình theo lời cậu, để em giữ đường liên hệ; tối nay sách vẫn ở hộp, nhưng không có một vật chưa chắc thuộc về họ được dựng sẵn trong lời hứa của cô."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch304.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc đo khoảng dưới cửa sổ bên ba quyển sách; Miên nhìn từ cạnh hộp sách.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch304-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

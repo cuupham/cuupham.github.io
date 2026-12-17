@@ -26,3 +26,18 @@ export const CHUONG = {
     "Đêm, anh nhắn An việc đã đặt. Cô gửi lại một câu ngắn rằng muốn xem kết quả có điều kiện kèm theo. Kha trả lời sẽ gửi đúng phần được phép, rồi thôi; anh không cần con hứa thích nơi chưa đo để thấy khoản tiền vừa trả đáng giá."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch304.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha ngồi ăn cùng người đã chọn giữ tiền mua thuốc; họ quay sang nói chuyện qua bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch304-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};
