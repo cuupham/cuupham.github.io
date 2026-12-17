@@ -29,3 +29,18 @@ export const CHUONG = {
     "Khí và bức xạ đã có những câu trả lời hữu hạn; nước vừa qua được đoạn bàn giao, sinh kế cùng quyền ở còn phía trước. Kha giữ bản vẽ chiếc bàn ở mặt trong nắp ngăn, nơi không ai nhầm nó với giấy phép, rồi ra toa ăn ngồi giữa những người anh vẫn phải đưa tới một nơi có thể ở lâu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch320.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đặt sơ đồ cạnh tờ nhận mẫu trong khi người giữ tiền thuốc nhìn theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch320-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

@@ -30,3 +30,18 @@ export const CHUONG = {
     "Mẹ bé lên tiếng từ ghế mới: bé đã thôi khóc, chị muốn ngồi lại ở đó. Người phụ trách nghe rõ; bà may cũng thấy đầu ghế qua khoảng vừa trống. Chỗ của một người đã đổi thật. Chỗ dưới cửa sổ vẫn được để trống."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch320.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người phụ trách ngồi lại, giữ tập giấy trên đùi và nhìn sang Tần.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch320-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

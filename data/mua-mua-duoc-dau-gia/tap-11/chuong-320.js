@@ -18,3 +18,18 @@ export const CHUONG = {
     "Nghi gấp bản kiểm lên trên cùng. Khoảng trống cạnh gá vẫn chưa có chỗ đỡ thay, nhưng giờ có một vật sai được giữ ngoài máy và một khoản đã tiêu không trở lại ô trống. Bước sau sẽ bắt đầu bằng việc nhìn thẳng vào mất mát ấy, không xóa nó để bản vẽ trông nhẹ hơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch320.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi mở bìa hồ sơ bên cửa sổ, nhìn xuống các tờ giấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch320-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

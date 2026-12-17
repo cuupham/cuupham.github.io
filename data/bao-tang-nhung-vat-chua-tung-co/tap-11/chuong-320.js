@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tới trưa, bàn đã trống. Dư biết nơi cất câu hỏi và biết lý do hôm nay nó chưa được trả lời. Anh còn phần lịch sử tiền cần đối, một khoản thực cần sống, một người thầy đang nghỉ. Không điều nào phải treo theo tiếng vỡ tám năm trước mới có quyền tiếp tục trong buổi sáng này."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch320.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đặt tờ câu hỏi bên cuốn sổ đang đóng; Tấn ngồi chờ anh đọc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch320-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
