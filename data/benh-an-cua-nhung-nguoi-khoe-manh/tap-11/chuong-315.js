@@ -30,3 +30,18 @@ export const CHUONG = {
     "Cuối buổi, chị gạch mốc bút chì khi đã viết giờ được nhận ở bên dưới. Tờ sửa cũ ở nguyên ngăn. Chị đặt tờ mới cao hơn một đốt tay để sáng đi lấy được ngay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch315.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chị khách gọi lại từ nhà, giữ tờ hẹn trong tay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch315-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

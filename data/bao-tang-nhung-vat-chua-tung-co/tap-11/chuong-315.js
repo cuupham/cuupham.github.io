@@ -26,3 +26,18 @@ export const CHUONG = {
     "Chiều anh mở túi lấy đồ giặt, giấy không còn nằm cạnh quần áo. Việc cất lại từ sáng giúp anh khỏi phải tìm, một kết quả nhỏ không ai cần ký nhận. Hôm nay chưa có khoản trả mới; anh biết rõ điều đó mà vẫn có thể kết buổi đọc, làm bữa và đem áo phơi cho kịp khô."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch315.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư cất ví, để chiếc túi cạnh ghế; Tấn ngồi chờ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch315-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
