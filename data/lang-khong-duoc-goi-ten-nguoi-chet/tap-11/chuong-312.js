@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cô rời bàn khi người bán đã cất sổ. Công thật nằm trong túi, còn giấy và hàng ở lại đúng chủ. Chưa mua bữa ngoài, cô đi thẳng về để đối khoản ăn ở trước bếp trưa; hôm nay đường về có một việc đã hoàn tất, không có lời hẹn chiều nào được lấy làm tiền."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch312.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chủ hàng nhấc gói khỏi cuốn sổ để Thêu nhìn phần nhãn cũ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch312-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

@@ -27,3 +27,18 @@ export const CHUONG = {
     "Khi gấp giấy, cô thấy tờ hỏi nhẹ hơn bản mang đi. Nó mất một lời hứa cô không đủ sức làm, đổi lại đã tới đúng người có quyền tìm chuyên môn. Máy chưa thay đổi; đường tới một thay đổi thật vừa bớt một bước giả."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch312.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi chỉ vào phần giới hạn trên tờ đề nghị; người giữ thiết bị ngồi đối diện.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch312-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
