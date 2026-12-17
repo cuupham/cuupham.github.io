@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cửa thử còn ở phía trước, đủ nhiều việc có thể khiến họ không chọn. Anh để nguyên ngày hết hạn trên đầu bảng, rồi xuống toa ăn trả chiếc đĩa đã mượn. Người rửa hỏi có cần giữ lại để mai chia nữa không; Kha bảo trả hôm nay, lần sau nếu cần sẽ hỏi, và thấy một việc tốt nhỏ cũng có thể kết thúc mà không mất giá trị."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch325.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đưa tờ giấy cho người giữ tiền thuốc đọc phần giới hạn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch325-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

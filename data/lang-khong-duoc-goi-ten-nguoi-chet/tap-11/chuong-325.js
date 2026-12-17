@@ -30,3 +30,18 @@ export const CHUONG = {
     "Đến bữa tối, hai người ăn đúng phần đã tính. Chỗ ngồi dành cho khách ngày mai vẫn chưa có người; nó không đòi được lấp bằng giấy tờ hay câu chuyện cũ. Bến đã mời, Nhiêu đã nhận một khoảng ngắn, Thêu biết giới hạn ấy từ chính lời hai bà, đủ để đêm nay khỏi chuẩn bị thêm một vai cho mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch325.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bến nhấc chén lên xem, Thêu cúi dời chiếc chậu đất ngoài hiên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch325-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
