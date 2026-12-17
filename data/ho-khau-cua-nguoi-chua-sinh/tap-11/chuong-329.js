@@ -29,3 +29,18 @@ export const CHUONG = {
     "Người nhận giữ nguyên chỗ ấy, gài tập vào ngăn có đường tra. Cột trắng giờ có mốc phải quay lại và người phải báo, vẫn chưa có tiền. Miên rời bàn với kết quả nhỏ hơn một lời bảo đảm hai năm, nhưng đủ rõ để không ai phải đem một đứa trẻ chưa có mặt ra lấp khoảng chưa được ký."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch329.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên kê thước ngay dưới dòng còn trống trên bản khung.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch329-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

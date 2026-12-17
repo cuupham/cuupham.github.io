@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tối, An nhắn hỏi ba đã xong việc chưa. Anh nói phần hôm nay xong, còn phép cuối ngày mai; không gửi ảnh lỗi đèn bắt cô phải lo cùng. Cô chúc ngủ ngon từ phòng của mình, và Kha tắt màn hình để người muốn đọc tới sáng được giữ cả một đêm không có anh đứng đợi câu trả lời."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch329.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đứng ngoài vạch, chờ người phụ trách cho hỏi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch329-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
