@@ -25,3 +25,18 @@ export const CHUONG = {
     "Thu đi đến bậc thì gặp Tâm từ phòng xuống. Chị nhờ anh giữ túi một đoạn, tự vuốt chỗ tay áo bị gấp. Họ chờ người ở quầy đưa khách qua rồi đi. Sau lưng họ người khách đang đọc từng chữ, dừng đủ lâu ở chữ mình muốn hỏi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch300.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thu gặp Tâm ở bậc cửa và nhờ anh giữ túi một đoạn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch300-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

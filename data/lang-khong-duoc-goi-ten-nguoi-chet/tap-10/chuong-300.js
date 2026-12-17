@@ -29,3 +29,18 @@ export const CHUONG = {
     "Tối mười bảy khép khi dì chọn uống nốt nước, còn Thêu chọn ngồi thêm mà không lấy bút. Tuổi nhỏ không trở về ở chỗ bát vừa dời. Người đang ngồi trước mặt cũng không phải đứng vào chỗ cũ cho cô nhớ; cô có thể hỏi nước còn đủ không, nghe câu trả lời, rồi chăm đúng người vừa nói."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch300.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu dời món đồ chắn lối để Bến tự với bình nước.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch300-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

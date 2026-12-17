@@ -16,3 +16,18 @@ export const CHUONG = {
     "Cô nhìn Tần, định hỏi chuyện tờ giấy đang nằm trên đùi anh. Anh đã cúi xuống chặn cái góc gồ bằng một ngón tay. Vân thấy vừa lúc cha nhấc mắt hỏi chiều nắp hộp, cô cũng muốn nhìn cho rõ vật đang ở tay mình. Cô quay lại với cha. Ông chỉ đúng cạnh ông thấy rồi rút ngón, đã có câu trả lời cho việc ông vừa hỏi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch300.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân mở sơ đồ trên nắp hộp, đánh dấu chỗ dừng cạnh nét đã gạch.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch300-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
