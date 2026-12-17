@@ -16,3 +16,18 @@ export const CHUONG = {
     "“Con giữ hộp có mỏi không?” cha hỏi. Cô định đáp ngay vẫn được, rồi nhìn đầu ngón đã ép lâu dưới cạnh. “Có một chút ạ.” Ông nghe cô nói xong mới hỏi: “Mỏi ở cách đỡ hay vì hộp trượt?” Cô cúi xuống, thử tách hai điều ấy trước khi trả lời. Bên kia, Tần để tờ giấy trên đùi. Lần này không có tiếng nào cần mang qua phía lồng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch308.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân chỉnh lại hộp trên đùi dưới ánh mắt của cha; Tần ngồi bên với tờ giấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch308-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
