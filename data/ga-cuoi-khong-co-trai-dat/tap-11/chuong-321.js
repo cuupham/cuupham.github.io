@@ -30,3 +30,18 @@ export const CHUONG = {
     "Kha rót từ bình sinh hoạt của toa ăn. Tiếng nước chạm đáy cốc nhỏ hơn điều anh từng tưởng tượng khi chờ bản thử, nhưng đó là tiếng của một thứ thực có. Anh uống, để câu hỏi sáu người ở hai đêm nằm nguyên trên giấy, đủ rõ cho ngày mai có người nhận hoặc từ chối."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch321.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha cầm bút trên tờ sơ đồ đã trải, chiếc cốc đặt riêng bên tay trái.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch321-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

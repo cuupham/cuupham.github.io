@@ -20,3 +20,18 @@ export const CHUONG = {
     "Cha xòe bàn tay vừa rảnh ra trên đầu gối. Ông không thử xoay thêm. Cái hộp đã sang đùi con và ông đã nói được điều người khác cần hỏi ông trước khi đưa một cánh tay tới. Với ông, như thế là đủ việc cho lần nhích chân ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch321.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cha Vân giữ một góc hộp trong lúc cô đưa hai tay đón.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch321-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

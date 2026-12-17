@@ -31,3 +31,18 @@ export const CHUONG = {
     "Bữa sáng đã được ăn, phần ở sáng nay đã được nhận rõ. Ngoài ngõ vẫn chưa có ai chờ thuê cô; khoảng trống ấy theo cô ra chợ, không được lấp bằng tiền chưa kiếm hoặc một đêm chưa ai cho."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch321.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bến đong thêm gạo vào rá, Thêu cúi nhìn bên bếp nguội.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch321-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

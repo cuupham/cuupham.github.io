@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ở nhà, cô thôi tìm chỗ để gạch chữ không đạt trên bản cũ. Cô viết bên dưới đường xử lý đã được nhận. Vật đúng còn phải được làm; ít nhất lần này, trước phôi mới đã có một chỗ buộc dấu hướng phải dừng lại cho người khác nhìn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch321.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà thiết kế đặt miếng kim loại sang một khay riêng, Hà Nghi dõi theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch321-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
