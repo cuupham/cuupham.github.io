@@ -25,3 +25,18 @@ export const CHUONG = {
     "Ngoài sân, người giữ dây đã cuộn xong đoạn lỏng. Anh chạy tới giữ đầu dây, mất một lúc mới phải dùng cả hai tay. Mẩu câu của chính anh nằm ở ngăn ngoài cùng số bàn; phần công hụt buổi khám trước vẫn ở tờ đối riêng tại nhà."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch333.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đàn ông dừng bút trên mẩu giấy; người giữ bìa ngồi chờ bên cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch333-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

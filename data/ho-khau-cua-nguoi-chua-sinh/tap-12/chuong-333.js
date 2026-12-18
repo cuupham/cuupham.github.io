@@ -28,3 +28,18 @@ export const CHUONG = {
     "Chị nhận lời báo ấy, không hứa có thể nghỉ thêm. Khi trả cuộc gọi, Miên nhìn chiếc máy sao đã chạy sang việc khác. Một bản chưa được tạo ra đã ngăn được một vòng chứng minh bằng chính địa chỉ sai của nó; đổi lại, buổi kiểm chưa thể hẹn. Cô ghi phần chậm cùng tên người phải trả lời, rồi rời bàn khi đầu ngón không còn giữ chắc mép giấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch333.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên kéo tờ giấy thuê khỏi khay máy sao trước khi đồng nghiệp bấm nút.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch333-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

@@ -27,3 +27,18 @@ export const CHUONG = {
     "Khi người bán quay lại, Thêu hỏi lại đúng giá mảnh đã chọn và được đáp không đổi. Cô nói mình sẽ lấy vật bọc, không lấy tờ viết. Bàn tay vừa nắm tiền hơi ướt mồ hôi; cô lau trước khi đặt tiền xuống, lần này sự chọn bắt đầu bằng thứ sẽ thật sự rời túi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch333.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu giữ mép tờ giấy bọc, người bán đỡ đầu bên kia để tờ giấy không rơi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch333-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

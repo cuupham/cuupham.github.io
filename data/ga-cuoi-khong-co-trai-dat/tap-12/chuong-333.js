@@ -26,3 +26,18 @@ export const CHUONG = {
     "Kha đưa lịch, không ghi anh vào danh sách đi lại. Qua cửa toa, năm giường còn trống trên sơ đồ giữ chỗ khiến anh hơi nhói: chuyến thử sẽ không có bức ảnh sáu người cùng về. Nhưng bát đã ăn hết nằm trước mặt mới là điều lời hứa của anh phải chứa được. Anh cầm bát tới bồn, để người vừa trở lại nằm xuống mà không cần chịu thêm ánh nhìn thất vọng của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch333.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha kéo ghế bên bàn ăn cho người vừa trở về, vẫn mang theo chiếc túi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch333-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};

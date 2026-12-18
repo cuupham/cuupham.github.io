@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ra về, Nghi thấy nhẹ hơn mà không thấy vùng đất rộng thêm. Câu hỏi vẫn nhỏ, nhưng đã thôi đè lên một người thợ máy hoặc người giữ hàng không thể trả lời nó. Cô cất bản phác riêng khỏi túi tài liệu được nhận, để buổi ngày mai bắt đầu bằng đúng chỗ còn thiếu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch333.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người khảo sát đặt bút xuống cạnh sơ đồ; Hà Nghi và Tuân nhìn theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch333-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
