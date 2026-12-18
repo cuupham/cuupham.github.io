@@ -25,3 +25,18 @@ export const CHUONG = {
     "Trước khi về, họ trả ghế về cạnh cửa sổ. Người coi phòng mở hai cánh cho hơi trong nhà thoát ra; bên dưới có người hỏi xe đã vào bến chưa. Hảo nghe đủ lời ở gian đầu, rồi qua gian nhỏ xem cửa khép được tới đâu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch332.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hảo nhìn sang người khách cầm quyển sách đang mở ở ngưỡng cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch332-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

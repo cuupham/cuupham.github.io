@@ -28,3 +28,18 @@ export const CHUONG = {
     "Dư gấp giẻ khô khác cho buổi tối, để chiếc đang phơi ở nguyên dây. Đầu nhận đã trả lời một câu thật; chỗ đặt vẫn chưa có người nhận. Giữa hai điều ấy, sáng mai có một buổi bàn do chủ đồng ý, và anh biết mình được tới chiếc bàn nào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch332.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư kéo bìa ghi chú về phía mình và viết lên tờ giấy trắng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch332-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

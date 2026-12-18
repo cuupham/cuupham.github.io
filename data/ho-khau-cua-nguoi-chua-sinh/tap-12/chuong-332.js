@@ -28,3 +28,18 @@ export const CHUONG = {
     "Nghi đội mũ, hỏi có phải ở lại nghe phần cán bộ chia việc không. Cô trả lời không, đọc lại đầu liên hệ và ngày báo tình trạng. Chị đi kịp chuyến xe, còn phương án vẫn chưa được duyệt. Trên trang mới, lời từ chối nằm cạnh căn cứ phải tìm, không nằm dưới một kết luận về thái độ của chị."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch332.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên đọc bản trả lời; Nghi vẫn đội mũ đi đường, lắng nghe dưới mái hiên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch332-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

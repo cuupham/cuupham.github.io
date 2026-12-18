@@ -27,3 +27,18 @@ export const CHUONG = {
     "Phía trong, bà trải lại tấm bọc và trở về chỗ đầu bàn. Chiếc ghế trống không còn là dấu một người chưa chịu hợp tác. Đó là khoảng bà vừa phải giữ để ngày làm việc tiếp tục, và là thứ phương án của họ phải trả lời trước khi xin lấy đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch332.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người phụ nữ trải tấm bọc trên bàn đóng hàng để Hà Nghi thấy khoảng trống cần dùng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch332-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

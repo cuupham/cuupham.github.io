@@ -25,3 +25,18 @@ export const CHUONG = {
     "Trước giờ ngủ, đầu trực gửi báo vận hành theo lịch và xác nhận kênh báo còn được giữ. Anh nhận trong phạm vi được xem, không hỏi thêm tên người thức. Ở chiếc bàn khác, người phụ nữ uống cạn cốc rồi tự dọn; chị để một khoảng trống cạnh giường cho đôi dép, thứ nhỏ nhất mình đã mang tới mà tối nay không phải giấu dưới ghế để chờ tàu chạy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch332.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người phụ nữ ôm cốc nước ấm khi bạn cùng bàn ngồi xuống lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch332-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
