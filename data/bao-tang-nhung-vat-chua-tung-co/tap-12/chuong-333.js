@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ra ngõ, anh gửi Hạnh đúng câu xin trao đổi. Lần đầu trong buổi, điện thoại có một lời của chủ đi từ phía chủ, thay vì mong muốn của Dư đội tên người khác. Chưa có chuyến giao; đã có người tự đứng sau câu muốn bắt đầu và một giới hạn đủ rõ để người được hỏi có thể từ chối."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch333.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kính cầm điện thoại soạn lời đề nghị; Dư ngồi đối diện và lắng nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch333-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};
