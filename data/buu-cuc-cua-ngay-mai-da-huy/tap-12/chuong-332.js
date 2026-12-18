@@ -26,3 +26,18 @@ export const CHUONG = {
     "Hai người nhìn nhau qua phần khoảng vừa đủ cho khuỷu tay. Chị thôi ghé đầu ra để xem ai ngoài gian có nghe tiếng con. Từ thế ngồi mới, chị thấy bóng bàn tay mình lên xuống trên lưng nó. Chị giữ nhịp đó, đến lúc tiếng thở ngắn của bé đã nghe lẫn được với tiếng nước."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch332.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Mẹ bé xoay người khỏi tường; bà may chỉ chỗ để chị đặt chân.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch332-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
