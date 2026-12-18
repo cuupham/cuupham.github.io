@@ -1,4 +1,4 @@
-import { ARTICLES_DEC_02 } from './articles/articles-dec-02.js?v=20261212-tin-tuc';
+import { ARTICLES_DEC_02 } from './articles/articles-dec-02.js?v=20261218-bai-viet';
 
 // Canonical article registry; listing metadata and static fallback are derived from this array.
 // Article form follows ARTICLE-STANDARD.md v1.0.0: lede first, one image slot,

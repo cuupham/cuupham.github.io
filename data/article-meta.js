@@ -6,42 +6,27 @@
 export const ARTICLE_META = [
   {
     "id": "tin-cong-nghe-cuoi-thang-12",
-    "title": "Tin công nghệ 30/11–01/12: Clipstral, chip AMD và ứng dụng",
+    "title": "Quên tên tệp? Clipstral tìm cảnh quay bằng mô tả",
     "date": "2026-12-02",
     "category": "Tin tức & xu hướng",
-    "excerpt": "Mistral mở trọng số Clipstral để tìm ảnh và video. Waymo chọn chip AMD, Amazon ra mắt eero Enterprise và djay Pro 6 thêm TrackSense.",
-    "href": "/bai-viet/bai-viet.html?bai=tin-cong-nghe-cuoi-thang-12",
-    "thumbnail": {
-      "path": "/assets/images/articles/tin-cong-nghe-cuoi-thang-12-640.webp",
-      "width": 640,
-      "height": 360
-    }
+    "excerpt": "Gõ “xe chạy qua cầu lúc trời mưa” thay vì dò từng tệp: Clipstral của Mistral xếp ảnh và clip theo mức độ khớp với mô tả. Cùng đợt, Waymo chọn chip AMD cho nền tảng xe tự lái.",
+    "href": "/bai-viet/bai-viet.html?bai=tin-cong-nghe-cuoi-thang-12"
   },
   {
     "id": "tin-cong-nghe-giua-thang-12",
-    "title": "Tin 01–02/12: Amazon Ergo, trí nhớ robot, Google Favorites",
+    "title": "Robot nhớ đường về ngăn kéo: MIT thử cách nào?",
     "date": "2026-12-02",
     "category": "Tin tức & xu hướng",
-    "excerpt": "Bản tin ngày 2/12 điểm qua mô hình Ergo của Amazon, bộ nhớ cho robot của MIT và Carnegie Mellon, cùng mục Yêu thích mới của Google.",
-    "href": "/bai-viet/bai-viet.html?bai=tin-cong-nghe-giua-thang-12",
-    "thumbnail": {
-      "path": "/assets/images/articles/tin-cong-nghe-giua-thang-12-640.webp",
-      "width": 640,
-      "height": 360
-    }
+    "excerpt": "Thay vì xem lại cả đoạn video, robot học cách giữ những chi tiết cần cho động tác tiếp theo. Trong thử nghiệm của MIT và Carnegie Mellon, hệ thống gắp và cất khối lập phương thành công khoảng 92% số lần.",
+    "href": "/bai-viet/bai-viet.html?bai=tin-cong-nghe-giua-thang-12"
   },
   {
     "id": "tin-cong-nghe",
-    "title": "Tin công nghệ đầu tháng 12: AI, Android và chip mới",
+    "title": "Máy tính ngủ, Codex Cloud vẫn chạy việc",
     "date": "2026-12-02",
     "category": "Tin tức & xu hướng",
-    "excerpt": "Codex tiếp tục chạy khi người dùng tắt máy, còn Android mở rộng tính năng chia sẻ và điều khiển bằng giọng nói. NVIDIA đưa Vera Rubin lên AWS, trong khi Anthropic lùi lịch tiền huấn luyện mô hình kế tiếp.",
-    "href": "/bai-viet/bai-viet.html?bai=tin-cong-nghe",
-    "thumbnail": {
-      "path": "/assets/images/articles/tin-cong-nghe-640.webp",
-      "width": 640,
-      "height": 360
-    }
+    "excerpt": "Tác vụ đã gửi lên Codex Cloud có thể chạy tiếp khi máy cá nhân ở chế độ ngủ. Bản tin cũng điểm qua cách Android chia sẻ ảnh bằng một cú chạm, chip Vera Rubin trên AWS và quyết định hoãn huấn luyện của Anthropic.",
+    "href": "/bai-viet/bai-viet.html?bai=tin-cong-nghe"
   }
 ];
 export const ARTICLE_BODY_MODULES = {"tin-cong-nghe":"/data/articles/body-tin-cong-nghe.js"};
