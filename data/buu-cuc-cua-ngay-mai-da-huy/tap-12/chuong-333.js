@@ -24,3 +24,18 @@ export const CHUONG = {
     "Ngoài cổng, tiếng động rời đi hoặc đã dừng. Trong gian, người phụ trách nói ông muốn đổi đầu gối đang co. Vân trông thấy vai ông dịch xuống, rồi dừng ở độ cao mới. Cô thôi hướng cổ ra ngoài. Sau lần gọi ấy, cô vẫn còn giọng để nói với người ngay bên mình. Cô hỏi cha bàn tay ông đã hết cấn chưa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch333.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân buông quai túi sau tiếng gọi; cha dịch chiếc hộp trên đùi và mở bàn tay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch333-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};
