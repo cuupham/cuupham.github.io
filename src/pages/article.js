@@ -1,8 +1,9 @@
 import { restoreLibraryReturn } from '../features/catalog/return-link.js';
-import * as ArticleCatalog from '../../data/article-meta.js?v=20261218-bai-viet';
+import * as ArticleCatalog from '../../data/article-meta.js?v=20261218-editorial';
 import { articleCard } from '../features/catalog/article-card.js';
 import { articleCategoryTone, normalizeArticleCategory } from '../features/catalog/article-category.js';
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
+import { articleHeadingId } from '../features/catalog/article-heading.js';
 import { initReveal } from '../features/reveal/reveal.js';
 
 // A cached older metadata module has no override map; retain the batch path.
@@ -17,7 +18,7 @@ async function loadArticleEntry(meta) {
       // A stale or failed pilot asset must not make an existing article unavailable.
     }
   }
-  const { ARTICLES } = await import('../../data/articles.js?v=20261218-bai-viet');
+  const { ARTICLES } = await import('../../data/articles.js?v=20261218-editorial');
   return ARTICLES.find(({ id }) => id === meta.id) ?? null;
 }
 
@@ -124,6 +125,10 @@ const meta = ARTICLE_META.find(({ id }) => id === articleId);
 if (!meta) {
   const title = document.querySelector('#article-not-found h1').textContent;
   document.title = 'Không tìm thấy bài viết — Tobirift';
+  const robots = document.createElement('meta');
+  robots.name = 'robots';
+  robots.content = 'noindex';
+  document.head.append(robots);
   document.querySelector('meta[name="description"]').content = title;
   document.querySelector('meta[property="og:title"]').content = document.title;
   document.querySelector('meta[property="og:description"]').content = title;
@@ -174,6 +179,7 @@ if (!meta) {
       image.loading = 'lazy';
       image.sizes = '(max-width: 39rem) calc(100vw - 2rem), 36rem';
       image.srcset = [...variants, { path, width }].map(candidate => `${candidate.path} ${candidate.width}w`).join(', ');
+      image.addEventListener('error', () => slot.remove(), { once: true });
       image.src = path;
       const figcaption = document.createElement('figcaption');
       figcaption.textContent = caption;
@@ -185,18 +191,19 @@ if (!meta) {
     }
 
     // Retain legacy heading fragments even without a visible table of contents.
-    const slugify = text => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '')
-      .replace(/đ/g, 'd').replace(/Đ/g, 'D').toLowerCase()
-      .replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
     for (const heading of body.querySelectorAll('h2')) {
-      if (!heading.id) heading.id = slugify(heading.textContent);
+      if (!heading.id) heading.id = articleHeadingId(heading.textContent);
     }
 
-    if (body.firstElementChild?.textContent !== meta.excerpt) {
-      const excerpt = document.querySelector('#article-excerpt');
+    const excerpt = document.querySelector('#article-excerpt');
+    const lede = body.firstElementChild;
+    if (lede?.tagName === 'P' && lede.textContent === meta.excerpt && !lede.attributes.length) {
+      excerpt.append(...lede.childNodes);
+      lede.remove();
+    } else {
       excerpt.textContent = meta.excerpt;
-      excerpt.hidden = false;
     }
+    excerpt.hidden = false;
 
     // Chia sẻ dưới byline + cuối bài.
     const shareTop = document.createElement('div');

@@ -1,6 +1,8 @@
 import { toArticleListing } from '../data/article-listing.js';
-import { readFileSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { PILOT_IDS, readingHref, readingLinks, readingPage } from './article-static.mjs';
 import { gzipSync } from 'node:zlib';
+import { createHash } from 'node:crypto';
 import { STORIES, TRANG_THAI, TRANG_THAI_LABEL } from '../data/stories.js';
 import { layCacTap } from '../src/features/novel/story-data.js';
 
@@ -65,7 +67,7 @@ const articleMeta = `// GENERATED — do not edit by hand. Regenerate with: npm 
 // every data/articles/*.js body module; check-site asserts this matches
 // ARTICLES, so a new article without a rebuild fails loudly.
 export const ARTICLE_META = ${JSON.stringify(ARTICLES.map(toArticleListing), null, 2)};
-export const ARTICLE_BODY_MODULES = ${JSON.stringify({ [pilotId]: `/data/articles/${pilotName}` })};
+export const ARTICLE_BODY_MODULES = ${JSON.stringify({ [pilotId]: `/data/articles/${pilotName}?v=${createHash('sha256').update(pilotBody).digest('hex').slice(0, 12)}` })};
 `;
 const articleMetaPath = new URL('../data/article-meta.js', import.meta.url);
 if (checkOnly) {
@@ -101,6 +103,30 @@ if (checkOnly) {
   if (next !== html) throw new Error('Stale article fallback: npm run build:catalog');
 } else writeFileSync(path, next);
 console.log(`Article fallback: ${items.length} records, page size ${config.pageSize}`);
+
+// Keep old URLs canonical. Companion pages give no-JS readers full pilot text.
+const readingPilots = PILOT_IDS.map(id => {
+  const article = ARTICLES.find(entry => entry.id === id);
+  if (!article) throw new Error(`Missing reading pilot: ${id}`);
+  return article;
+});
+function verifyOrWrite(url, expected) {
+  if (checkOnly) {
+    if (readFileSync(url, 'utf8') !== expected) throw new Error(`Stale reading fallback: ${url.pathname}`);
+  } else writeFileSync(url, expected);
+}
+if (!checkOnly) mkdirSync(new URL('../bai-viet/doc/', import.meta.url), { recursive: true });
+for (const article of readingPilots) {
+  verifyOrWrite(new URL(`..${readingHref(article)}`, import.meta.url), readingPage(article));
+}
+for (const file of ['index.html', 'bai-viet.html']) {
+  const url = new URL(`../bai-viet/${file}`, import.meta.url);
+  const input = readFileSync(url, 'utf8');
+  const marker = /<!-- reading-static:start -->[\s\S]*?<!-- reading-static:end -->/g;
+  if ([...input.matchAll(marker)].length !== 1) throw new Error(`Missing or duplicate reading fallback in ${file}`);
+  verifyOrWrite(url, input.replace(marker, () =>
+    `<!-- reading-static:start -->\n      ${readingLinks(readingPilots)}\n      <!-- reading-static:end -->`));
+}
 
 // Keep the native story filter and its status labels in sync with the registry.
 // SEO counts are also a build artifact from the same registry and chapter metadata.

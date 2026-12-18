@@ -59,7 +59,7 @@
 .article-card-meta { grid-row: 3; align-self: end; }
 .article-card-category { display: inline-block; padding: .125rem .5rem; border-radius: var(--radius-pill); background: var(--article-tint); color: var(--article-tone); font-size: var(--font-sm); }
 
-.article-card-title { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; font-size: 1.1875rem; font-weight: 400; line-height: 1.4; }
+.article-card-title { font-size: 1.1875rem; font-weight: 600; line-height: 1.35; overflow-wrap: anywhere; }
 .article-card-meta { color: var(--muted); font-size: .9375rem; line-height: 1.55; }
 .article-card-excerpt {
   margin: 0;
@@ -109,10 +109,11 @@
   font-size: 1.125rem;
 }
 .article-head { max-width: var(--article-reading-width); }
-.article-head h1 { font-weight: 600; line-height: 1.2; text-wrap: pretty; font-size: clamp(1.875rem, 5vw, 3rem); margin-bottom: var(--space-1); }
+.article-head h1 { font-weight: 600; line-height: 1.2; text-wrap: pretty; overflow-wrap: anywhere; font-size: clamp(1.75rem, 5vw, 3.25rem); margin-bottom: var(--space-1); }
 .article-meta { display: flex; gap: .5rem .75rem; align-items: center; flex-wrap: wrap; margin: 0 0 .75rem; color: var(--muted); font-size: .9375rem; line-height: 1.55; }
-.article-excerpt { max-width: var(--article-reading-width); margin: var(--space-2) 0 0; color: var(--muted); font-size: 1.1875rem; line-height: 1.6; }
-.article-body { max-width: var(--article-reading-width); margin-top: var(--space-3); line-height: 1.7; }
+.article-excerpt { max-width: var(--article-reading-width); margin: var(--space-2) 0 0; color: var(--ink); font-size: 1.1875rem; line-height: 1.6; }
+.article-body { max-width: var(--article-reading-width); margin-top: var(--space-3); line-height: 1.72; overflow-wrap: anywhere; }
+.article-body > h2:first-child { margin-top: 0; }
 .article-body p { margin: 0 0 var(--space-3); }
 .article-body a {
   color: var(--accent);
@@ -125,7 +126,7 @@
 .article-body p:last-child { margin-bottom: 0; }
 
 /* Article standard (ARTICLE-STANDARD.md): H2 sections, H3 subsections,
-   lists for 3+ items, one callout max, image slots, auto table of contents. */
+   lists for 3+ items, one callout max and optional image slots. */
 .article-body h2 { font-weight: 600; margin: var(--space-5) 0 var(--space-3); font-size: 1.5rem; line-height: 1.35; scroll-margin-top: calc(4.5rem + var(--space-2)); }
 .article-body h3 { margin: var(--space-2) 0 var(--space-1); font-size: 1.1875rem; line-height: 1.4; scroll-margin-top: calc(4.5rem + var(--space-2)); }
 .article-body ul, .article-body ol { margin: 0 0 var(--space-2); padding-left: 1.5rem; line-height: 1.7; }
