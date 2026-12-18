@@ -25,11 +25,13 @@ To add a story, register it in `data/stories.js`, set `trangChiTiet` to `truyen/
 
 ## Articles
 
-`data/articles.js` is the canonical registry for published news. The newsroom lists all items in a single newest-first stream grouped by Vietnam publication date; do not re-add category filters to the public list. `data/article-meta.js` is a generated projection of it — never edit it by hand; regenerate with `npm run build:catalog`, which also renders the `/bai-viet/` listing cards and the no-JavaScript article fallback from the same registry. At `/bai-viet/bai-viet.html?bai=<id>`, `src/pages/article.js` looks up the article in `data/articles.js` and renders its content, document title, description, Open Graph metadata, and canonical URL. The `body` array contains trusted, authored paragraph HTML following ARTICLE-STANDARD: lede first, H2 sections (max 7 words), short paragraphs, lists for 3+ items, at most one callout, closing section with links.
+`data/articles.js` is the canonical registry for published news. The newsroom lists all items in a single newest-first stream grouped by Vietnam publication date; do not re-add category filters to the public list. `data/article-meta.js` is a generated projection of it — never edit it by hand; regenerate with `npm run build:catalog`, which also renders the `/bai-viet/` listing cards and three pilot reader copies under `/bai-viet/doc/` from the same registry. The existing query URLs remain canonical and keep their fragments; on a no-JavaScript visit, the shared shell offers links to the pilot copies. A non-JavaScript crawler fetching the old query URL still sees generic metadata because GitHub Pages does not serve different files by query string. At `/bai-viet/bai-viet.html?bai=<id>`, `src/pages/article.js` looks up the article in `data/articles.js` and renders its content, document title, description, Open Graph metadata, and canonical URL. The `body` array contains trusted, authored paragraph HTML following the [editorial standard](docs/editorial/article-standard.md): lede first, H2 sections (max 7 words), short paragraphs, lists for 3+ items, at most one callout, closing section with links.
 
 1. Add a registry record with `id`, `title`, `date`, `category`, `excerpt`, `slug`, `href`, and `body`. Set `href` to `/bai-viet/bai-viet.html?bai=<id>` and use one `<p>…</p>` string per body paragraph.
 2. Run `npm run build:catalog` to regenerate `data/article-meta.js`, the listing cards, and the static fallback; `npm run check` rejects a stale projection.
 3. Add the absolute query URL to `sitemap.xml` and update the article count on the home page.
+
+For draft intake, duplicate checks and the human approval step, see [editorial intake](docs/editorial/intake.md).
 
 ## Games
 
@@ -41,7 +43,7 @@ Add `games/<id>.html` with its matching controller under `src/pages/` and a root
 
 ## Legacy URLs
 
-GitHub Pages serves the old root paths as static HTML documents with HTTP 200. Each redirect stub uses an immediate client-side meta refresh and includes a canonical URL and a Vietnamese fallback link. Site navigation and the sitemap use the current URLs. The story, reader, and character templates can recover query parameters from legacy bookmarks when the browser supplies a same-origin referrer. `npm run check:site` verifies every stub: refresh, canonical, and fallback link must agree and point at an existing file, and every registered game and story must have its root stub. Only the eight existing article stubs are checked; new articles do not need one.
+GitHub Pages serves the old root paths as static HTML documents with HTTP 200. Each redirect stub uses an immediate client-side meta refresh and includes a canonical URL and a Vietnamese fallback link. Site navigation and the sitemap use the current URLs. The story, reader, and character templates can recover query parameters from legacy bookmarks when the browser supplies a same-origin referrer. `npm run check:site` verifies every stub: refresh, canonical, and fallback link must agree and point at an existing file, and every registered game and story must have its root stub. The registered root article redirect is the listing bookmark `/bai-viet.html`. Eight retired article stubs were removed in #445; new articles do not need root stubs.
 
 ## Checks and local preview
 
