@@ -1,8 +1,8 @@
 // Per-catalog entry (L1-P2-16): the article list imports only the
 // lightweight article metadata, never the story or game registries and
 // never the article bodies (those load per article on the detail page).
-import { ARTICLE_META } from '../../../data/article-meta.js?v=20261212-tin-tuc';
-import { articleFeedNodes } from './article-card.js?v=20261212-tin-tuc';
+import { ARTICLE_META } from '../../../data/article-meta.js?v=20261218-bai-viet';
+import { articleFeedNodes } from './article-card.js?v=20261218-bai-viet';
 
 import { normalizeArticleCategory } from './article-category.js';
 

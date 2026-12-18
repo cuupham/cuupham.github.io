@@ -1,5 +1,5 @@
-import { ARTICLES_COLLECTION } from '../features/catalog/articles-collection.js?v=20261212-tin-tuc';
-import { mountCollection, normalize } from '../features/catalog/engine.js?v=20261212-tin-tuc';
+import { ARTICLES_COLLECTION } from '../features/catalog/articles-collection.js?v=20261218-bai-viet';
+import { mountCollection, normalize } from '../features/catalog/engine.js?v=20261218-bai-viet';
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 

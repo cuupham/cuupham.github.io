@@ -1,5 +1,5 @@
 import { restoreLibraryReturn } from '../features/catalog/return-link.js';
-import * as ArticleCatalog from '../../data/article-meta.js?v=20261212-tin-tuc';
+import * as ArticleCatalog from '../../data/article-meta.js?v=20261218-bai-viet';
 import { articleCard } from '../features/catalog/article-card.js';
 import { articleCategoryTone, normalizeArticleCategory } from '../features/catalog/article-category.js';
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
@@ -17,7 +17,7 @@ async function loadArticleEntry(meta) {
       // A stale or failed pilot asset must not make an existing article unavailable.
     }
   }
-  const { ARTICLES } = await import('../../data/articles.js?v=20261212-tin-tuc');
+  const { ARTICLES } = await import('../../data/articles.js?v=20261218-bai-viet');
   return ARTICLES.find(({ id }) => id === meta.id) ?? null;
 }
 
@@ -106,42 +106,6 @@ function renderRelated(current) {
   document.querySelector('.article-page').append(section);
 }
 
-function trackArticleSections(body, sectionLinks) {
-  if (!sectionLinks.length) return;
-  let activeLink = null;
-  let frame = null;
-  const update = () => {
-    frame = null;
-    // Mốc cuộn khớp vị trí của fragment gốc: padding trang + margin đề mục.
-    const padding = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0;
-    const margin = parseFloat(getComputedStyle(sectionLinks[0].heading).scrollMarginTop) || 0;
-    const readingLine = Math.min(innerHeight, padding + margin + 1);
-    let nextLink = null;
-    for (const { heading, link } of sectionLinks) {
-      if (heading.getBoundingClientRect().top > readingLine) break;
-      nextLink = link;
-    }
-    if (activeLink === nextLink) return;
-    if (activeLink) {
-      activeLink.classList.remove('is-active');
-      activeLink.removeAttribute('aria-current');
-    }
-    if (nextLink) {
-      nextLink.classList.add('is-active');
-      nextLink.setAttribute('aria-current', 'true');
-    }
-    activeLink = nextLink;
-  };
-  const queue = () => {
-    if (frame === null) frame = requestAnimationFrame(update);
-  };
-  window.addEventListener('scroll', queue, { passive: true });
-  window.addEventListener('resize', queue);
-  // Nội dung có thể đổi chiều cao khi font hoặc ảnh tải xong.
-  if (typeof ResizeObserver === 'function') new ResizeObserver(queue).observe(body);
-  update();
-}
-
 function revealRequestedSection(body) {
   if (!location.hash) return;
   let id;
@@ -220,35 +184,12 @@ if (!meta) {
       for (const slot of placeholders) slot.remove();
     }
 
-    // Auto table of contents from H2s (ARTICLE-STANDARD.md §2): shown only
-    // for long articles (4+ sections, max 12 items); heading ids are
-    // slugified for anchors.
-    const headings = Array.from(body.querySelectorAll('h2'));
-    const sectionLinks = [];
-    if (headings.length >= 4) {
-      const slugify = text => text.normalize('NFD').replace(/[̀-ͯ]/g, '')
-        .replace(/đ/g, 'd').replace(/Đ/g, 'D').toLowerCase()
-        .replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
-      const nav = document.createElement('nav');
-      nav.className = 'article-toc';
-      nav.setAttribute('aria-label', 'Mục lục bài viết');
-      const tocTitle = document.createElement('p');
-      tocTitle.className = 'article-toc-title';
-      tocTitle.textContent = 'Trong bài này';
-      nav.append(tocTitle);
-      const list = document.createElement('ul');
-      headings.slice(0, 12).forEach(heading => {
-        if (!heading.id) heading.id = slugify(heading.textContent);
-        const item = document.createElement('li');
-        const link = document.createElement('a');
-        link.href = `#${heading.id}`;
-        link.textContent = heading.textContent;
-        sectionLinks.push({ heading, link });
-        item.append(link);
-        list.append(item);
-      });
-      nav.append(list);
-      body.before(nav);
+    // Retain legacy heading fragments even without a visible table of contents.
+    const slugify = text => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+      .replace(/đ/g, 'd').replace(/Đ/g, 'D').toLowerCase()
+      .replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
+    for (const heading of body.querySelectorAll('h2')) {
+      if (!heading.id) heading.id = slugify(heading.textContent);
     }
 
     if (body.firstElementChild?.textContent !== meta.excerpt) {
@@ -256,14 +197,6 @@ if (!meta) {
       excerpt.textContent = meta.excerpt;
       excerpt.hidden = false;
     }
-
-    // Thời gian đọc ước tính (~200 từ/phút cho tiếng Việt).
-    const words = body.textContent.trim().split(/\s+/).filter(Boolean).length;
-    const minutes = Math.max(1, Math.round(words / 200));
-    const readingTime = document.createElement('span');
-    readingTime.id = 'article-reading-time';
-    readingTime.textContent = ` · ${minutes} phút đọc`;
-    document.querySelector('.article-meta').append(readingTime);
 
     // Chia sẻ dưới byline + cuối bài.
     const shareTop = document.createElement('div');
@@ -278,10 +211,7 @@ if (!meta) {
     renderRelated(meta);
     document.querySelector('#article-error').hidden = true;
     document.querySelector('#article-content').hidden = false;
-    requestAnimationFrame(() => {
-      revealRequestedSection(body);
-      trackArticleSections(body, sectionLinks);
-    });
+    requestAnimationFrame(() => revealRequestedSection(body));
   } catch {
     document.querySelector('#article-error').hidden = false;
   } finally {

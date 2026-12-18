@@ -182,81 +182,19 @@
   margin: 0 auto .75rem;
 }
 
-.article-toc {
-  max-width: var(--article-reading-width);
-  margin-top: var(--space-3);
-  padding: var(--space-2) var(--space-3);
-  border: 1px solid var(--line);
-  border-radius: var(--radius-lg);
-  background: var(--surface);
-  font-size: 1rem;
-}
-.article-toc-title { margin: 0 0 var(--space-1); font-weight: var(--weight-ui, 600); }
-.article-toc ul { margin: 0; padding-left: 1.25rem; line-height: 1.7; }
-.article-toc li { margin-bottom: .25rem; }
-.article-toc li:last-child { margin-bottom: 0; }
-.article-toc a { display: flex; align-items: center; min-height: var(--touch); }
-.article-toc a.is-active { color: var(--accent); font-weight: var(--weight-ui, 600); }
-
-/* Desktop: nới cột nội dung theo viewport, không kéo chữ ra toàn chiều ngang. */
+/* Desktop: giữ một cột đọc ở giữa, không kéo dài dòng văn bản. */
 @media (min-width: 75rem) {
   .article-page { --article-shell: 86rem; }
   #article-content {
     --article-reading-width: clamp(40rem, 48vw, 46rem);
     display: grid;
-    grid-template-columns: minmax(0, var(--article-reading-width)) 16.25rem;
-    column-gap: var(--space-5);
+    grid-template-columns: minmax(0, var(--article-reading-width));
     justify-content: center;
     align-items: start;
   }
-  .article-head { grid-column: 1; grid-row: 1; }
-  .article-toc {
-    grid-column: 2;
-    grid-row: 1 / span 2;
-    max-width: none;
-    margin-top: 0;
-    padding: 0 0 0 var(--space-2);
-    border: 0;
-    border-radius: 0;
-    background: transparent;
-    font-size: .875rem;
-    position: sticky;
-    top: calc(4.5rem + var(--space-2));
-    max-height: calc(100vh - 7.5rem);
-    overflow-y: auto;
-  }
-  .article-toc ul { padding-left: 0; list-style: none; }
-  .article-toc li { margin-bottom: .125rem; }
-  .article-toc a {
-    min-height: 0;
-    padding: .25rem 0 .25rem .75rem;
-    border-left: 2px solid var(--line);
-    color: var(--muted);
-    text-decoration: none;
-    line-height: 1.5;
-  }
-  .article-toc a:focus-visible { outline-offset: -3px; }
-  .article-toc a:hover { color: var(--ink); }
-  .article-toc a.is-active { border-left-color: var(--accent); color: var(--accent); }
-  .article-body { grid-column: 1; grid-row: 2; }
-  .article-share--end { grid-column: 1; grid-row: 3; }
 }
-/* Without a rail, desktop uses just the reading column. */
-@media (min-width: 75rem) {
-  #article-content:not(:has(> .article-toc)) { grid-template-columns: minmax(0, var(--article-reading-width)); }
-}
-/* Hai cột bên bằng nhau giữ tâm bài và dành chỗ cho mục lục bên phải. */
-@media (min-width: 80rem) {
-  #article-content:has(> .article-toc) {
-    grid-template-columns: minmax(0, 1fr) minmax(0, var(--article-reading-width)) minmax(0, 1fr);
-    column-gap: var(--space-4);
-  }
-  #article-content:has(> .article-toc) > :is(.article-head, .article-body, .article-share--end) { grid-column: 2; }
-  #article-content:has(> .article-toc) > .article-toc { grid-column: 3; }
-}
-/* Dưới 75rem: cột đơn căn giữa (kiểu Medium), TOC là hộp inline như cũ. */
 @media (max-width: 74.99rem) {
-  .article-head, .article-excerpt, .article-body, .article-toc { margin-inline: auto; }
+  .article-head, .article-excerpt, .article-body { margin-inline: auto; }
   .article-share--end { max-width: var(--article-reading-width); margin-inline: auto; }
 }
 
