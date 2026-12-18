@@ -27,3 +27,18 @@ export const CHUONG = {
     "Trước khi đi, cô ngồi nhìn một lần nữa. Vệt mực đã nằm yên trong phần nhìn thấy, cái bóng chưa trở lại hình cũ. Cô để bút ở xa nước, để mặt giấy mở theo khoảng đã xin, rồi bước ra cửa; lần này công việc cần người khác làm chỉ là bán cho cô một vật có giới hạn, không phải trả lại buổi chiều đã vẽ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch332.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu dọn chén về phía dì Bến, chừa tờ hình nằm phẳng ở đầu kia của bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch332-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
