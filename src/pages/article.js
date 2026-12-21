@@ -119,7 +119,11 @@ function revealRequestedSection(body) {
 restoreLibraryReturn(document.querySelector('.article-page > .back-link'));
 
 const articleId = new URLSearchParams(location.search).get('bai');
-const meta = ARTICLE_META.find(({ id }) => id === articleId);
+const publicArticle = ARTICLE_META.find(({ id }) => id === articleId);
+const archivedArticle = !publicArticle && articleId === 'tap-hat-karaoke-o-nha'
+  ? (await import('../../data/articles/archive-karaoke.js?v=4c29e46371df').catch(() => ({}))).KARAOKE_GUIDE
+  : null;
+const meta = publicArticle ?? archivedArticle;
 
 if (!meta) {
   const title = document.querySelector('#article-not-found h1').textContent;
@@ -147,6 +151,13 @@ if (!meta) {
   document.querySelector('meta[property="og:title"]').content = document.title;
   document.querySelector('meta[property="og:description"]').content = meta.excerpt;
 
+  if (archivedArticle) {
+    const robots = document.createElement('meta');
+    robots.name = 'robots';
+    robots.content = 'noindex';
+    document.head.append(robots);
+  }
+
   const publication = document.createElement('meta');
   publication.setAttribute('property', 'article:published_time');
   publication.content = meta.date;
@@ -162,7 +173,7 @@ if (!meta) {
   // A body that cannot load must show an error, not an empty page with the
   // article shell hidden forever (L1-P1-13).
   try {
-    const entry = await loadArticleEntry(meta);
+    const entry = archivedArticle ?? await loadArticleEntry(meta);
     if (!entry) throw new Error(`Article body not found for "${meta.id}"`);
     const body = document.querySelector('.article-body');
     body.innerHTML = (await loadArticleBody(entry)).join('\n');
