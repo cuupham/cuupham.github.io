@@ -59,6 +59,15 @@ export function mergeSave(raw, mode, expected, next, muted) {
   return data;
 }
 
+export function stageStatus(run, chapter, step) {
+  if (!LEVELS[chapter]?.steps[step]) return 'locked';
+  if (run?.screen === 'ending' || run?.screen === 'finished') return 'cleared';
+  const difference = chapter - (run?.chapter ?? 0) || step - (run?.step ?? 0);
+  if (difference > 0) return 'locked';
+  if (difference < 0 || run?.screen === 'outcome') return 'cleared';
+  return 'available';
+}
+
 export function finishObjective(run) {
   return run.screen === 'play' ? { ...run, screen: 'outcome', line: 0 } : run;
 }

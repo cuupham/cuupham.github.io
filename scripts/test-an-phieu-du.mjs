@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { createGame, GROUND } from '../src/features/games/an-phieu-du/engine.js';
 import { ENDING, GEAR, INTRO, LEVELS } from '../src/features/games/an-phieu-du/levels.js';
-import { advanceStory, decodeSave, finishObjective, getStory, mergeSave, startRun } from '../src/features/games/an-phieu-du/progress.js';
+import { advanceStory, decodeSave, finishObjective, getStory, mergeSave, stageStatus, startRun } from '../src/features/games/an-phieu-du/progress.js';
 
 const TICK = 1 / 60;
 const MODES = ['assist', 'standard'];
@@ -568,4 +568,25 @@ test('a released hook carries the tuck pose into the jump and a new strike takes
   game.step(TICK, { attack: true });
   assert.equal(hero.pose, 'strike');
   assert.deepEqual(hero.movingStrike, { form: 'air', phase: 'strike' });
+});
+
+test('stage selection unlocks only the saved route and preserves finished campaigns', () => {
+  assert.equal(stageStatus(null, 0, 0), 'available');
+  assert.equal(stageStatus(null, 0, 1), 'locked');
+  assert.equal(stageStatus(null, 5, 0), 'locked');
+
+  const halfway = { ...startRun(), chapter: 2, step: 1, screen: 'play' };
+  assert.equal(stageStatus(halfway, 2, 0), 'cleared');
+  assert.equal(stageStatus(halfway, 2, 1), 'available');
+  assert.equal(stageStatus(halfway, 2, 2), 'locked');
+  assert.equal(stageStatus(halfway, 3, 0), 'locked');
+  assert.equal(stageStatus({ ...halfway, screen: 'outcome' }, 2, 1), 'cleared');
+  assert.equal(stageStatus({ ...halfway, screen: 'outcome' }, 2, 2), 'locked');
+
+  for (const screen of ['ending', 'finished']) {
+    const completed = { ...halfway, chapter: LEVELS.length - 1, step: 2, screen };
+    for (const [chapter, region] of LEVELS.entries()) {
+      for (const step of region.steps.keys()) assert.equal(stageStatus(completed, chapter, step), 'cleared');
+    }
+  }
 });

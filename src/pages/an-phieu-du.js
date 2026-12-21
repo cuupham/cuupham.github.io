@@ -2,7 +2,7 @@ import { LEVELS, GEAR, ENDING } from '../features/games/an-phieu-du/levels.js';
 import { createGame } from '../features/games/an-phieu-du/engine.js?v=75849cb477e6';
 import { createRenderer } from '../features/games/an-phieu-du/render.js?v=019196db6e3d';
 import { createAudio } from '../features/games/an-phieu-du/audio.js';
-import { SLOT_KEY, startRun, decodeSave, mergeSave, getStory, advanceStory, finishObjective } from '../features/games/an-phieu-du/progress.js';
+import { SLOT_KEY, startRun, decodeSave, mergeSave, getStory, advanceStory, finishObjective, stageStatus } from '../features/games/an-phieu-du/progress.js?v=9a553ecb527a';
 
 const get = id => document.getElementById('apd-' + id);
 const canvas = get('canvas');
@@ -32,6 +32,12 @@ const finePointer = matchMedia('(any-pointer: fine)');
 function preferTouch() {
   return coarsePointer.matches || (navigator.maxTouchPoints > 0 && !finePointer.matches);
 }
+const guideIcons = get('guide-icons');
+guideIcons.replaceChildren(...controls.map(control => {
+  const item = document.createElement('li');
+  item.append(control.querySelector('svg').cloneNode(true), control.getAttribute('aria-label'));
+  return item;
+}));
 let recentInput;
 let showPad = preferTouch();
 function syncPad() {
@@ -41,6 +47,7 @@ function syncPad() {
   get('guide-intro').hidden = showPad;
   get('guide-keys').hidden = showPad;
   get('guide-touch').hidden = !showPad;
+  guideIcons.hidden = !showPad;
   canvas.setAttribute('aria-describedby', showPad ? 'apd-guide-touch' : 'apd-guide-intro');
 }
 for (const query of [coarsePointer, anyCoarsePointer, finePointer]) {
@@ -60,6 +67,7 @@ let saveConflict = false;
 let view = 'menu';
 let mode = 'assist';
 let run = null;
+let replaying = false;
 let game = null;
 let muted = false;
 let animationFrame = null;
@@ -98,6 +106,7 @@ function reportSave() {
     : storeOkay ? '' : 'Chưa lưu được tiến độ. Bạn có thể chơi tiếp khi còn mở trang này.';
 }
 function save(progress = true) {
+  if (progress && replaying) return;
   const slot = progress && run ? mode : null;
   if (slot) saves[mode] = { ...run };
   try {
@@ -162,6 +171,7 @@ function setView(next) {
   if (entering) setArtOnly(false);
   view = next;
   scene.dataset.view = next;
+  delete scene.dataset.mainMenu;
   clearInput();
   const playing = next === 'play';
   get('overlay').hidden = playing;
@@ -275,6 +285,7 @@ function route() {
   }));
 }
 function home() {
+  replaying = false;
   run = null;
   game = null;
   if (storeOkay || saveConflict) load();
@@ -291,12 +302,58 @@ function home() {
     resume.append(position);
     return resume;
   });
-  actions.push(button('Chuyến mới', chooseMode, !actions.length));
+  actions.push(button('Game mới', chooseMode, !actions.length));
+  actions.push(button('Chọn màn', () => showStages(Object.keys(saves)[0] ?? mode)));
   if (Object.values(saves).some(item => ['ending', 'finished'].includes(item.screen))) actions.push(button('Xem lại đoạn kết', ending));
-  actions.push(button('Điều khiển', showGuide));
   panel('menu', 'An Phiêu Du', 'Lần theo ba nút dây Linh để lại. Vượt năm vùng trước khi nước cắt lối ra Mũi Hải Âu.', actions);
+  scene.dataset.mainMenu = '';
   route();
 }
+const stagePicker = get('stage-picker');
+const stageList = get('stage-list');
+const stageModes = get('stage-modes');
+function showStages(difficulty) {
+  const selected = stageModes.querySelector('[value="' + difficulty + '"]');
+  selected.checked = true;
+  renderStages(difficulty);
+  stagePicker.showModal();
+  selected.focus({ preventScroll: true });
+}
+function renderStages(difficulty) {
+  const saved = saves[difficulty];
+  const stages = LEVELS.map((level, chapter) => {
+    const group = document.createElement('section');
+    const title = document.createElement('h3');
+    title.textContent = level.name;
+    const grid = document.createElement('div');
+    for (const [step, objective] of level.steps.entries()) {
+      const status = stageStatus(saved, chapter, step);
+      const node = button(objective.label, () => {
+        if (stageStatus(saves[difficulty], chapter, step) === 'locked') return;
+        stagePicker.close();
+        audio.unlock();
+        mode = difficulty;
+        replaying = true;
+        const gear = saved && GEAR[saved.gear].unlock <= chapter ? saved.gear : 'sword';
+        run = { chapter, step, screen: 'play', line: 0, gear };
+        showRun();
+      });
+      node.dataset.stage = chapter + '-' + step;
+      node.disabled = status === 'locked';
+      if (status === 'available') node.setAttribute('aria-current', 'step');
+      const badge = document.createElement('small');
+      badge.textContent = { cleared: 'Đã qua', available: 'Đã mở', locked: 'Đã khóa' }[status];
+      node.append(badge);
+      grid.append(node);
+    }
+    group.append(title, grid);
+    return group;
+  });
+  stageList.replaceChildren(...stages);
+  stageList.scrollTop = 0;
+}
+stageModes.addEventListener('change', event => renderStages(event.target.value));
+
 function chooseMode() {
   audio.unlock();
   const details = {
@@ -342,7 +399,13 @@ function showRun() {
     () => nextStory(false), () => nextStory(true));
 }
 function nextStory(skip) {
-  run = advanceStory(run, skip);
+  const next = advanceStory(run, skip);
+  if (replaying && next.screen !== 'outcome') {
+    home();
+    showStages(mode);
+    return;
+  }
+  run = next;
   save();
   showRun();
 }
@@ -399,7 +462,7 @@ async function playCheckpoint() {
 }
 function checkpointWon() {
   audio.play('win');
-  if (run.chapter === LEVELS.length - 1 && run.step === LEVELS[run.chapter].steps.length - 1) {
+  if (!replaying && run.chapter === LEVELS.length - 1 && run.step === LEVELS[run.chapter].steps.length - 1) {
     loadArt(weddingArt);
   }
   run = finishObjective(run);
@@ -428,14 +491,11 @@ function ending() {
   advance();
   frame.scrollIntoView({ block: 'start' });
 }
-function showGuide() {
-  get('guide').showModal();
-}
 function pause() {
   if (view === 'pause') { setView('play'); return; }
   if (view !== 'play') return;
   panel('pause', 'Tạm dừng', '', [
-    button('Tiếp tục', () => setView('play'), true), button('Điều khiển', showGuide), button('Về đầu', home),
+    button('Tiếp tục', () => setView('play'), true), button('Về đầu', home),
   ]);
 }
 function updateTask(hero, enemies, key, goal) {
@@ -555,7 +615,17 @@ get('gear').addEventListener('change', event => {
 });
 window.addEventListener('keydown', event => {
   if (event.altKey || event.ctrlKey || event.metaKey) return;
-  if (get('history').open || get('guide').open || get('settings').open) return;
+  if (get('history').open || stagePicker.open || get('settings').open) return;
+  if (scene.hasAttribute('data-main-menu') && ['ArrowUp', 'ArrowDown'].includes(event.code)
+    && (event.target === get('title') || get('actions').contains(event.target))) {
+    event.preventDefault();
+    const choices = [...get('actions').querySelectorAll('button:enabled')];
+    const index = choices.indexOf(document.activeElement);
+    const next = index < 0 ? (event.code === 'ArrowUp' ? choices.length - 1 : 0)
+      : (index + (event.code === 'ArrowDown' ? 1 : -1) + choices.length) % choices.length;
+    choices[next]?.focus();
+    return;
+  }
   if (event.isTrusted && (bindings[event.code] || event.code === 'KeyQ' || event.code === 'Escape')) {
     recentInput = 'keyboard';
     syncPad();
@@ -622,7 +692,7 @@ window.addEventListener('blur', clearInput);
 document.addEventListener('visibilitychange', () => {
   if (document.hidden) {
     clearInput();
-    if (view === 'play') pause();
+    if (view === 'play' && !get('settings').open) pause();
     audio.pause(true);
   } else if (view !== 'pause' && !get('settings').open) audio.pause(false);
 });
@@ -656,7 +726,7 @@ window.addEventListener('storage', event => {
   if (!run && view === 'menu' && !game) {
     load();
     home();
-  } else if (run) {
+  } else if (run && !replaying) {
     const disk = decodeSave(event.newValue);
     if (JSON.stringify(disk[mode] ?? null) !== JSON.stringify(lastWritten)) {
       saveConflict = true;

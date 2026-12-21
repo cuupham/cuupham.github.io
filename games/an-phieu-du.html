@@ -45,8 +45,8 @@
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/games.css?v=66cddb5987c9">
   <link rel="stylesheet" href="/assets/styles/covers.css?v=5b55b9f29c29">
-  <link rel="stylesheet" href="/assets/styles/an-phieu-du.css?v=4085274f0884">
-  <script type="module" src="/src/pages/an-phieu-du.js?v=8735c2f24722"></script>
+  <link rel="stylesheet" href="/assets/styles/an-phieu-du.css?v=d5bbb27eb25a">
+  <script type="module" src="/src/pages/an-phieu-du.js?v=4e4e8c3fdcf4"></script>
 </head>
 <body class="apd-body">
   <header class="site-header shell">
@@ -121,21 +121,11 @@
           <form method="dialog"><button type="submit" autofocus>Đóng</button></form>
         </header>
         <label class="apd-audio-option"><span>Âm thanh</span><input id="apd-audio-enabled" type="checkbox"></label>
-      </dialog>
-      <dialog class="apd-history" id="apd-history" aria-labelledby="apd-history-title">
-        <header>
-          <h2 id="apd-history-title">Nhật ký thoại</h2>
-          <form method="dialog"><button type="submit" autofocus>Đóng</button></form>
-        </header>
-        <ol id="apd-history-lines"></ol>
-      </dialog>
-      <dialog class="apd-history apd-guide-dialog" id="apd-guide" aria-labelledby="apd-guide-title">
-        <header>
-          <h2 id="apd-guide-title">Điều khiển</h2>
-          <form method="dialog"><button type="submit" autofocus>Đóng</button></form>
-        </header>
+        <details class="apd-settings-guide" id="apd-guide">
+          <summary>Hướng dẫn điều khiển</summary>
         <p id="apd-guide-intro">Dùng các phím dưới đây khi chơi.</p>
-        <p id="apd-guide-touch" hidden>Giữ mũi tên để di chuyển hoặc xuống bệ. Dùng các nút bên phải để nhảy, né, móc dây, đánh, tung chiêu và tương tác. Đổi trang bị khi tạm dừng.</p>
+        <p id="apd-guide-touch" hidden>Giữ mũi tên để di chuyển. Đổi trang bị khi tạm dừng.</p>
+        <ul class="apd-guide-icons" id="apd-guide-icons" hidden></ul>
         <dl class="apd-key-list" id="apd-guide-keys">
           <div><dt>Di chuyển</dt><dd><kbd>A</kbd> <kbd>D</kbd></dd></div>
           <div><dt>Nhảy</dt><dd><kbd>Space</kbd></dd></div>
@@ -148,6 +138,26 @@
           <div><dt>Đổi trang bị</dt><dd><kbd>Q</kbd></dd></div>
           <div><dt>Tạm dừng</dt><dd><kbd>Esc</kbd></dd></div>
         </dl>
+        </details>
+      </dialog>
+      <dialog class="apd-history apd-stage-picker" id="apd-stage-picker" aria-labelledby="apd-stage-title">
+        <header>
+          <h2 id="apd-stage-title">Chọn màn</h2>
+          <form method="dialog"><button type="submit">Đóng</button></form>
+        </header>
+        <fieldset class="apd-stage-modes" id="apd-stage-modes">
+          <legend>Độ khó</legend>
+          <label><input type="radio" name="apd-stage-mode" value="assist"><span>Hỗ trợ</span></label>
+          <label><input type="radio" name="apd-stage-mode" value="standard"><span>Chuẩn</span></label>
+        </fieldset>
+        <div class="apd-stage-list" id="apd-stage-list" tabindex="0" aria-label="Các màn theo vùng"></div>
+      </dialog>
+      <dialog class="apd-history" id="apd-history" aria-labelledby="apd-history-title">
+        <header>
+          <h2 id="apd-history-title">Nhật ký thoại</h2>
+          <form method="dialog"><button type="submit" autofocus>Đóng</button></form>
+        </header>
+        <ol id="apd-history-lines"></ol>
       </dialog>
       <noscript><p>Bật JavaScript để chơi An Phiêu Du.</p></noscript>
     </section>
