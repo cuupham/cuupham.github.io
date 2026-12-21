@@ -29,20 +29,19 @@ async function loadArticleBody(entry) {
   return entry.loadLede ? [await entry.loadLede(), ...entry.body] : entry.body;
 }
 
-// Thanh tiến độ đọc 2-3px trên cùng, tính theo bài (không tính footer).
+// Đo phần nội dung đã lọt vào khung đọc.
 function initReadingProgress() {
   const fill = document.querySelector('#article-progress-fill');
-  const article = document.querySelector('#article-content');
-  if (!fill || !article) return;
+  const body = document.querySelector('.article-body');
+  if (!fill || !body) return;
   const update = () => {
-    if (article.hidden) { fill.style.width = '0%'; return; }
-    const top = article.getBoundingClientRect().top + scrollY;
-    const total = article.offsetHeight - innerHeight;
-    const ratio = total > 0 ? Math.min(1, Math.max(0, (scrollY - top) / total)) : 0;
+    const { top, height } = body.getBoundingClientRect();
+    const ratio = height ? Math.min(1, Math.max(0, (innerHeight - top) / height)) : 0;
     fill.style.width = `${(ratio * 100).toFixed(1)}%`;
   };
   addEventListener('scroll', update, { passive: true });
   addEventListener('resize', update);
+  if (typeof ResizeObserver === 'function') new ResizeObserver(update).observe(body);
   update();
 }
 
