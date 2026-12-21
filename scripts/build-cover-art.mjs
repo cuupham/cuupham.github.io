@@ -9,7 +9,6 @@ const curated = new Map([
   ['hung-mua', 'hung-mua.svg'],
   ['keo-co', 'keo-co.svg'],
   ['noi-cap', 'noi-cap.svg'],
-  ['tram-den-mua-nuoc', '../tram-den-mua-nuoc/cover-wide.webp'],
 ]);
 const designs = new Map();
 const preview = process.argv.includes('--preview');

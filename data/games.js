@@ -10,16 +10,6 @@ export const GAMES = [
     cover: '<img class="game-thumb-img" src="/assets/images/games/an-phieu-du/cover.webp?v=2b450f1d695c" alt="" width="800" height="450" loading="lazy">',
   },
   {
-    id: "tram-den-mua-nuoc",
-    releasedAt: "2026-12-17",
-    pendingRelease: true,
-    title: "Trạm Đèn Mùa Nước",
-    description: "Theo An qua vùng kênh mùa mưa. Móc dây, né đòn và thắp lại ba trạm đèn dẫn đường.",
-    category: "action_fighting",
-    href: "/games/tram-den-mua-nuoc.html",
-    cover: '<img class="game-thumb-img" src="/assets/images/games/tram-den-mua-nuoc/cover-wide.webp?v=07187c9ab310" alt="" width="640" height="360" loading="lazy">',
-  },
-  {
     id: "an-kiem-tran-phong",
     releasedAt: "2026-12-11",
     pendingRelease: true,
