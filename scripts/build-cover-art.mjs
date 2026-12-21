@@ -5,6 +5,7 @@ import { GAMES } from '../data/games.js';
 const designDir = new URL('./game-cover-designs/', import.meta.url);
 const assetDir = new URL('../assets/images/games/covers/', import.meta.url);
 const curated = new Map([
+  ['an-phieu-du', '../an-phieu-du/cover.webp'],
   ['hung-mua', 'hung-mua.svg'],
   ['keo-co', 'keo-co.svg'],
   ['noi-cap', 'noi-cap.svg'],

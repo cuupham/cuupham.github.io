@@ -1,5 +1,15 @@
 export const GAMES = [
   {
+    id: "an-phieu-du",
+    releasedAt: "2026-12-17",
+    pendingRelease: true,
+    title: "An Phiêu Du",
+    description: "Móc dây vượt năm vùng và lần theo tín hiệu để cứu Linh trước khi nước lớn.",
+    category: "action_fighting",
+    href: "/games/an-phieu-du.html",
+    cover: '<img class="game-thumb-img" src="/assets/images/games/an-phieu-du/cover.webp?v=2b450f1d695c" alt="" width="800" height="450" loading="lazy">',
+  },
+  {
     id: "tram-den-mua-nuoc",
     releasedAt: "2026-12-17",
     pendingRelease: true,
