@@ -6,13 +6,13 @@
 **Thể loại** · Phiêu lưu hành động chibi cuộn ngang\
 **Câu chuyện** · An, một chàng chuyển thư tập sự, lần theo dấu đường của Linh để cứu cô bạn thân khỏi ngọn hải đăng bị khóa. Đường cứu Linh đi qua bến sông, chợ đồi, rừng trúc, đèo tuyết và bờ biển. Hai người gặp lại nhau ở cao trào. Đoạn kết sau toàn bộ chiến dịch có cảnh cầu hôn và đám cưới.
 
-### Cốt lõi đã đối chiếu với game hiện có
+### Bài học từ bản thử nghiệm trước
 
-Bản Trạm Đèn Mùa Nước có ba khu và tám tổ hợp chế độ, nâng cấp được kiểm tra đến đoạn kết. Chuỗi thao tác tự động vượt cả tám tổ hợp mà không gửi lệnh móc. Theo hành vi đang có, người chơi vào đấu trường, dọn hết địch rồi đi tiếp. Đổi tên và thay phông cảnh vẫn sẽ giữ vòng lặp này.
+Bản thử nghiệm trước có ba khu và tám tổ hợp chế độ, nâng cấp đã được kiểm tra đến đoạn kết. Chuỗi thao tác tự động vượt cả tám tổ hợp mà không dùng móc. Người chơi vào đấu trường, dọn hết địch rồi đi tiếp. Đổi tên và thay phông cảnh vẫn sẽ giữ vòng lặp này.
 
 An Phiêu Du đặt một lựa chọn trước mỗi thử thách. Người chơi đọc địa hình, dùng móc để đổi tầng hoặc kéo một thiết bị, rồi tận dụng vị trí mới để mở lối hoặc phản công. Ở Bến Lạch, thao tác đó cứu phà. Lên đèo, nó giúp nối dây cứu hộ. Ra biển, nó giúp An và Linh đổi đường thoát khi cầu chính hỏng. Neo dành cho việc đi đường dùng được khi hết khí. Lối thấp đi chậm nhưng có chỗ đứng an toàn, nhất là ở chế độ Hỗ trợ.
 
-Tên **An Phiêu Du** giữ được khi mở thêm vùng. **Trạm Đèn Mùa Nước** có thể dùng làm tên nhiệm vụ thắp đèn ở đoạn cuối, sau khi người chơi đã qua nhiều địa hình. Hướng tham khảo là một động từ chính dùng được ở nhiều bối cảnh và một mức dung thứ ngắn cho thao tác bấm sớm. [Grapple Dog](https://store.steampowered.com/app/1345860/Grapple_Dog/) · [Flinthook](https://store.steampowered.com/app/401710/Flinthook/) · [Celeste & Forgiveness](https://www.mattmakesgames.com/articles/celeste_and_forgiveness/index.html)
+Tên **An Phiêu Du** phù hợp với một hành trình có thể mở thêm vùng. Nhiệm vụ thắp đèn có thể đặt ở đoạn cuối, sau khi người chơi đã vượt qua nhiều địa hình. Hướng tham khảo là một động từ chính dùng được ở nhiều bối cảnh và một mức dung thứ ngắn cho thao tác bấm sớm. [Grapple Dog](https://store.steampowered.com/app/1345860/Grapple_Dog/) · [Flinthook](https://store.steampowered.com/app/401710/Flinthook/) · [Celeste & Forgiveness](https://www.mattmakesgames.com/articles/celeste_and_forgiveness/index.html)
 
 ### Nhân vật và động cơ
 
