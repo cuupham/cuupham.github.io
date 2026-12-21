@@ -1,6 +1,6 @@
 import { LEVELS, GEAR, ENDING } from '../features/games/an-phieu-du/levels.js';
-import { createGame } from '../features/games/an-phieu-du/engine.js';
-import { createRenderer } from '../features/games/an-phieu-du/render.js';
+import { createGame } from '../features/games/an-phieu-du/engine.js?v=75849cb477e6';
+import { createRenderer } from '../features/games/an-phieu-du/render.js?v=019196db6e3d';
 import { createAudio } from '../features/games/an-phieu-du/audio.js';
 import { SLOT_KEY, startRun, decodeSave, mergeSave, getStory, advanceStory, finishObjective } from '../features/games/an-phieu-du/progress.js';
 
@@ -26,19 +26,33 @@ const held = new Map();
 const pointers = new Map();
 const queued = new Map();
 const controls = [...get('controls').querySelectorAll('[data-key]')];
-let showPad = matchMedia('(any-pointer: coarse)').matches;
-function syncPad() {
-  get('controls').hidden = view !== 'play' || !showPad;
-  get('pad').setAttribute('aria-pressed', String(showPad));
+const coarsePointer = matchMedia('(pointer: coarse)');
+const anyCoarsePointer = matchMedia('(any-pointer: coarse)');
+const finePointer = matchMedia('(any-pointer: fine)');
+function preferTouch() {
+  return coarsePointer.matches || (navigator.maxTouchPoints > 0 && !finePointer.matches);
 }
-get('pad').addEventListener('click', () => {
-  clearInput();
-  showPad = !showPad;
+let recentInput;
+let showPad = preferTouch();
+function syncPad() {
+  frame.toggleAttribute('data-touch-capable', navigator.maxTouchPoints > 0 || anyCoarsePointer.matches);
+  showPad = (recentInput ?? (preferTouch() ? 'touch' : 'keyboard')) === 'touch' || pointers.size > 0;
+  get('controls').hidden = view !== 'play' || !showPad;
+  get('guide-intro').hidden = showPad;
+  get('guide-keys').hidden = showPad;
+  get('guide-touch').hidden = !showPad;
+  canvas.setAttribute('aria-describedby', showPad ? 'apd-guide-touch' : 'apd-guide-intro');
+}
+for (const query of [coarsePointer, anyCoarsePointer, finePointer]) {
+  query.addEventListener('change', syncPad);
+}
+frame.closest('main').addEventListener('pointerdown', event => {
+  if (!event.isTrusted) return;
+  const isTouch = event.pointerType === 'touch' || event.pointerType === 'pen';
+  if (!isTouch && event.pointerType !== 'mouse') return;
+  recentInput = isTouch ? 'touch' : 'keyboard';
   syncPad();
-  refreshHUD();
-  canvas.focus({ preventScroll: true });
-});
-const outsideFrame = document.querySelectorAll('.site-header, .apd-footer');
+}, { capture: true });
 let storeOkay = true;
 let saves = {};
 let lastWritten = null;
@@ -80,8 +94,8 @@ load();
 function reportSave() {
   get('status').toggleAttribute('data-warning', saveConflict || !storeOkay);
   get('status').textContent = saveConflict
-    ? 'Ô lưu vừa đổi ở tab khác. Về đầu để mở tiến độ mới nhất.'
-    : storeOkay ? 'Tiến độ lưu trên thiết bị này.' : 'Thiết bị chưa lưu được. Tiến độ còn trong phiên này.';
+    ? 'Tiến độ vừa đổi ở tab khác. Về đầu để mở bản mới nhất.'
+    : storeOkay ? '' : 'Chưa lưu được tiến độ. Bạn có thể chơi tiếp khi còn mở trang này.';
 }
 function save(progress = true) {
   const slot = progress && run ? mode : null;
@@ -104,6 +118,7 @@ function clearInput() {
   pointers.clear();
   queued.clear();
   controls.forEach(button => button.removeAttribute('data-held'));
+  syncPad();
 }
 function button(text, click, main = false) {
   const node = document.createElement('button');
@@ -153,8 +168,6 @@ function setView(next) {
   canvas.hidden = !playing && next !== 'pause' && next !== 'lost';
   horizon.hidden = canvas.hidden;
   get('hud').hidden = !playing;
-  syncPad();
-  get('pad').hidden = !playing;
   get('task').hidden = !playing;
   get('objective').hidden = next !== 'pause';
   get('pause').hidden = !playing;
@@ -169,7 +182,7 @@ function setView(next) {
     cancelAnimationFrame(animationFrame);
     animationFrame = null;
   }
-  if ((playing || (entering && next === 'story')) && !frame.classList.contains('apd-expanded')) {
+  if ((playing || (entering && next === 'story'))) {
     frame.scrollIntoView({ block: 'start', behavior: 'instant' });
   }
 }
@@ -270,7 +283,6 @@ function home() {
   reportSave();
   audio.scene('menu');
   setArt('title-screen');
-  get('location').textContent = 'Bến Lạch';
   const actions = Object.entries(saves).filter(([, item]) => item.screen !== 'finished').map(([difficulty, item]) => {
     const resume = button('Tiếp tục · ' + labels[difficulty], () => begin(difficulty, true), true);
     const chapter = LEVELS[item.chapter];
@@ -319,13 +331,12 @@ function begin(difficulty, resume) {
 function showRun() {
   const level = LEVELS[run.chapter];
   route();
-  if (run.screen !== 'ending' && run.screen !== 'finished') prepare(level);
+  if (run.screen !== 'ending' && run.screen !== 'finished') prepare(level)?.catch(() => {});
   if (run.screen === 'play') { playCheckpoint(); return; }
   if (run.screen === 'finished') { finishPanel(); return; }
   const endingScene = run.screen === 'ending';
   if (endingScene) loadArt(weddingArt);
   audio.scene(endingScene ? 'ending' : level.id);
-  get('location').textContent = endingScene ? 'Kết bài · Về cùng một đường' : level.name + ' · Độ khó: ' + labels[mode];
   const sceneData = getStory(run);
   showDialogue(sceneData.lines, run.line, sceneData.title, sceneData.art,
     () => nextStory(false), () => nextStory(true));
@@ -335,8 +346,24 @@ function nextStory(skip) {
   save();
   showRun();
 }
-function playCheckpoint() {
-  const level = LEVELS[run.chapter];
+async function playCheckpoint() {
+  const checkpoint = run;
+  const level = LEVELS[checkpoint.chapter];
+  setArt(level.art);
+  const pending = prepare(level, checkpoint.step);
+  if (pending) {
+    panel('loading', 'Đang tải chặng…', '', []);
+    try {
+      await pending;
+    } catch {
+      if (run !== checkpoint) return;
+      panel('loading', 'Chưa tải được chặng', '', [
+        button('Thử lại', playCheckpoint, true), button('Về đầu', home),
+      ]);
+      return;
+    }
+    if (run !== checkpoint) return;
+  }
   audio.scene(level.id);
   const gear = Object.keys(GEAR).filter(id => GEAR[id].unlock <= run.chapter);
   const selected = gear.includes(run.gear) ? run.gear : 'sword';
@@ -363,7 +390,6 @@ function playCheckpoint() {
   }));
   game = createGame(level, { mode, checkpoint: run.step, gear: selected });
   get('gear-note').textContent = GEAR[selected].description;
-  get('location').textContent = (run.chapter + 1) + '/5 · ' + level.name + ' · ' + (run.step + 1) + '/' + level.steps.length;
   get('mission-art').src = artRoot + level.art + '.webp';
   get('mission-region').textContent = level.name + ' · ' + (run.step + 1) + '/' + level.steps.length;
   get('detail').textContent = game.state.objective.label;
@@ -390,7 +416,6 @@ function finishPanel() {
 function ending() {
   audio.scene('ending');
   loadArt(weddingArt);
-  get('location').textContent = 'Kết bài · Về cùng một đường';
   let index = 0;
   function advance() {
     if (index === ENDING.length) {
@@ -419,8 +444,9 @@ function updateTask(hero, enemies, key, goal) {
   const text = get('task-text');
   const meter = get('threat-meter');
   // A live attack takes priority over a different machine in recovery.
-  const threat = compactCombat.matches && enemies.find(enemy => enemy.hp > 0 && enemy.attack);
-  const opening = !threat && compactCombat.matches && enemies.some(enemy =>
+  const threat = enemies.find(enemy => enemy.hp > 0 && enemy.action === 'strike' && enemy.attack)
+    ?? enemies.find(enemy => enemy.hp > 0 && enemy.attack);
+  const opening = !threat && enemies.some(enemy =>
     enemy.hp > 0 && enemy.profile.boss && enemy.action === 'recover' && Math.abs(hero.x - enemy.x) <= 180);
   const phase = threat ? threat.action : opening ? 'opening' : '';
   const label = threat ? '▲ ' + threat.attack.spec.name : opening ? '◇ Hở lõi · Phản công' : goal;
@@ -445,6 +471,10 @@ function refreshHUD() {
   if (energyMeter.value !== hero.energy) energyMeter.value = hero.energy;
   if (get('hp-value').textContent !== String(hero.hp)) get('hp-value').textContent = hero.hp;
   if (get('energy-value').textContent !== String(hero.energy)) get('energy-value').textContent = hero.energy;
+  const boss = compactCombat.matches ? enemies.find(enemy => enemy.hp > 0 && enemy.profile.boss) : null;
+  const bossLabel = get('boss');
+  bossLabel.toggleAttribute('hidden', !boss);
+  if (boss && bossLabel.textContent !== boss.profile.name) bossLabel.textContent = boss.profile.name;
   const badge = get('signal');
   const useSignal = objective.action === 'signal' || objective.action === 'special';
   const water = !useSignal && objective.hazards?.some(hazard => hazard.type === 'water');
@@ -466,11 +496,11 @@ function refreshHUD() {
   const rescueHint = objective.action === 'rescue' && linked.length && objective.rescue[rescued];
   let help = objective.hint;
   if (alive) help = 'Còn ' + alive + ' máy · ' + help;
-  else if (rescueHint) help = rescueHint + ' · Nhấn E hoặc Tương tác (' + rescued + '/2)';
+  else if (rescueHint) help = rescueHint + (showPad ? ' · Bấm Tương tác (' : ' · Nhấn E (') + rescued + '/2)';
   else if (objective.action === 'special' && linked.length === anchorCount) {
     help = mode === 'standard'
-      ? 'Đến cọc bờ, chờ đèn xanh rồi bấm U hoặc Chiêu. Nếu đang giữ, nhả ra rồi bấm lại.'
-      : 'Đến cọc bờ và giữ U hoặc Chiêu đến khi đèn xanh.';
+      ? 'Đến cọc bờ, chờ đèn xanh rồi bấm ' + (showPad ? 'Chiêu' : 'U') + '. Nếu đang giữ, nhả ra rồi bấm lại.'
+      : 'Đến cọc bờ và giữ ' + (showPad ? 'Chiêu' : 'U') + ' đến khi đèn xanh.';
   }
   const needHook = objective.action === 'hook' || (objective.action === 'rescue' && !linked.length)
     || (objective.action === 'special' && linked.length < anchorCount);
@@ -483,6 +513,7 @@ function nextFrame(now) {
   animationFrame = null;
   if (view !== 'play' || !game || document.hidden) return;
   animationFrame = requestAnimationFrame(nextFrame);
+  if (get('settings').open) return;
   if (previousTime !== undefined) accumulator += Math.min(.075, (now - previousTime) / 1000);
   previousTime = now;
   while (accumulator >= 1 / 60 && game.state.phase === 'playing') {
@@ -524,16 +555,15 @@ get('gear').addEventListener('change', event => {
 });
 window.addEventListener('keydown', event => {
   if (event.altKey || event.ctrlKey || event.metaKey) return;
-  if (get('history').open || get('guide').open) return;
+  if (get('history').open || get('guide').open || get('settings').open) return;
+  if (event.isTrusted && (bindings[event.code] || event.code === 'KeyQ' || event.code === 'Escape')) {
+    recentInput = 'keyboard';
+    syncPad();
+  }
   if (event.code === 'Escape' && scene.hasAttribute('data-art-only')) {
     event.preventDefault();
     setArtOnly(false);
     get('title').focus({ preventScroll: true });
-    return;
-  }
-  if (event.code === 'Escape' && frame.classList.contains('apd-expanded') && !document.fullscreenElement) {
-    event.preventDefault();
-    if (!event.repeat) exitExpandedView();
     return;
   }
   if (event.code === 'Escape' && ['play', 'pause'].includes(view)) {
@@ -577,6 +607,7 @@ for (const node of controls) {
       const pointer = pointers.get(event.pointerId);
       if (!pointer) return;
       pointers.delete(event.pointerId);
+      syncPad();
       if (type !== 'pointerup') queued.delete(pointer);
       if (![...pointers.values()].some(active => active.name === name)) {
         node.removeAttribute('data-held');
@@ -593,50 +624,32 @@ document.addEventListener('visibilitychange', () => {
     clearInput();
     if (view === 'play') pause();
     audio.pause(true);
-  } else if (view !== 'pause') audio.pause(false);
+  } else if (view !== 'pause' && !get('settings').open) audio.pause(false);
 });
 get('pause').addEventListener('click', pause);
-const full = get('full');
-full.hidden = false;
-function setExpanded(expanded) {
-  frame.classList.toggle('apd-expanded', expanded);
-  outsideFrame.forEach(element => { element.inert = expanded; });
-  full.textContent = expanded ? 'Thu gọn' : 'Toàn màn hình';
-  full.setAttribute('aria-pressed', String(expanded));
-}
-function exitExpandedView() {
-  setExpanded(false);
-  const focusTarget = view === 'play' ? canvas : full;
-  focusTarget.focus({ preventScroll: true });
-  frame.scrollIntoView({ block: 'start' });
-}
-document.addEventListener('fullscreenchange', () => {
-  if (!document.fullscreenElement && frame.classList.contains('apd-expanded')) exitExpandedView();
+const settings = get('settings');
+get('settings-button').addEventListener('click', () => {
+  if (view === 'play') {
+    clearInput();
+    previousTime = undefined;
+    accumulator = 0;
+    audio.pause(true);
+  }
+  settings.showModal();
 });
-get('full').addEventListener('click', async () => {
-  if (document.fullscreenElement === frame) {
-    await document.exitFullscreen();
-    return;
-  }
-  if (frame.classList.contains('apd-expanded')) {
-    exitExpandedView();
-    return;
-  }
-  setExpanded(true);
-  if (document.fullscreenEnabled) frame.requestFullscreen().catch(() => {});
+settings.addEventListener('close', () => {
+  if (view !== 'pause' && !document.hidden) audio.pause(false);
   if (view === 'play') canvas.focus({ preventScroll: true });
 });
 function syncMute() {
   audio.mute(muted);
-  get('mute').textContent = muted ? 'Bật âm thanh' : 'Tắt âm thanh';
-  get('mute').setAttribute('aria-pressed', String(muted));
+  get('audio-enabled').checked = !muted;
 }
-get('mute').addEventListener('click', () => {
+get('audio-enabled').addEventListener('change', event => {
   audio.unlock();
-  muted = !muted;
+  muted = !event.currentTarget.checked;
   syncMute();
   save(false);
-  if (view === 'play') canvas.focus({ preventScroll: true });
 });
 window.addEventListener('storage', event => {
   if (event.key !== SLOT_KEY && event.key !== null) return;

@@ -6,7 +6,7 @@ export const VIEW_WIDTH = 960;
 const DODGE_DURATION = .22;
 const DODGE_DIRECTION_GRACE = .05;
 
-const SETS = {
+export const SETS = {
   sword: { reach: 98, damage: 22, recovery: .29 },
   shield: { reach: 75, damage: 18, recovery: .35 },
   katana: { reach: 118, damage: 26, recovery: .39 },

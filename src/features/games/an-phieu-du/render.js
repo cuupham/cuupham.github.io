@@ -1,4 +1,5 @@
 import { ENEMIES } from './enemies.js';
+import { SETS } from './engine.js?v=75849cb477e6';
 
 const WIDTH = 960;
 const HEIGHT = 540;
@@ -44,7 +45,7 @@ function stroke(ctx, color, width, points) {
 
 function text(ctx, value, x, y, fill = COLORS.ink, size = 14, align = 'center') {
   ctx.textAlign = align;
-  ctx.font = '700 ' + size + 'px system-ui, sans-serif';
+  ctx.font = '700 ' + size + 'px "Be Vietnam Pro", system-ui, sans-serif';
   ctx.fillStyle = fill;
   ctx.fillText(value, x, y);
 }
@@ -152,43 +153,55 @@ function terrain(ctx, step, palette, level, atlas) {
   }
 }
 
-function hazards(ctx, state) {
+function hazards(ctx, state, time) {
   for (const hazard of state.hazards ?? state.objective.hazards ?? []) {
-    const x = hazard.x;
-    const y = hazard.y ?? GROUND - 2;
-    const h = hazard.h ?? (hazard.type === 'wind' ? 72 : 14);
-    if (!Number.isFinite(x) || !Number.isFinite(hazard.w)) continue;
-    const water = hazard.type === 'water';
-    const wind = hazard.type === 'wind';
+    const { x, w, type } = hazard;
+    if (!Number.isFinite(x) || !Number.isFinite(w)) continue;
     const active = state.signal === 'red';
-    const color = water ? (active ? '#9e3929db' : '#318ea5b0')
-      : wind ? (active ? '#c8edff45' : '#d6f3ff16') : '#bceafaaf';
-    block(ctx, color, x, y, hazard.w, h, 3);
-    if (wind) {
-      if (active) {
-        for (let row = y + 18; row < y + h; row += 23) {
-          for (let end = x + 36; end <= x + hazard.w; end += 62) {
-            stroke(ctx, '#e9f9ffda', 2, [[end, row], [end - 27, row], [end - 19, row - 5]]);
-          }
+    if (type === 'ice') {
+      const platform = (state.objective.platforms ?? []).find(p => p.x === x && p.w === w
+        && p.y >= hazard.y && p.y <= hazard.y + hazard.h);
+      if (!platform) continue;
+      const y = platform.y;
+      // Ice or wet bamboo follows the solid surface, not the simulation band above it.
+      stroke(ctx, state.level.id === 'rung-truc' ? '#c8e99d' : '#d3f6ff', 2,
+        [[x + 5, y + 2], [x + w - 5, y + 2]]);
+      for (let i = 12; i < w - 15; i += 29) {
+        stroke(ctx, '#d2fff0a0', 1.3, [[x + i, y + 7], [x + i + 7, y + 4], [x + i + 15, y + 5]]);
+      }
+      continue;
+    }
+    if (type === 'wind') {
+      if (!active) continue;
+      for (let row = hazard.y + 18; row < hazard.y + hazard.h; row += 23) {
+        for (let end = x + 36; end <= x + w; end += 62) {
+          const drift = Math.sin(time * 9 + row + end) * 4;
+          stroke(ctx, '#effcffcc', 2,
+            [[end + drift, row], [end - 27 + drift, row], [end - 19 + drift, row - 5]]);
         }
       }
       continue;
     }
-    if (water && active) {
-      stroke(ctx, '#ffdf8c', 2.5, [[x, y - 3], [x + hazard.w, y - 3]]);
-      for (let pos = x + 13; pos < x + hazard.w - 8; pos += 23) {
-        shape(ctx, '#ffdf8c', [[pos - 4, y + 5], [pos, y - 6], [pos + 4, y + 5]]);
-      }
-      continue;
-    }
-    ctx.save();
+    if (type !== 'water') continue;
+    const y = GROUND;
     ctx.beginPath();
-    ctx.rect(x, y, hazard.w, h);
-    ctx.clip();
-    for (let i = -10; i < hazard.w + h; i += 13) {
-      stroke(ctx, '#244d6070', 2, [[x + i, y + h], [x + i + h, y]]);
+    ctx.moveTo(x, y + 2);
+    for (let pos = x; pos <= x + w; pos += 5) {
+      ctx.lineTo(pos, y + Math.sin(pos * .14 + time * 7) * 2);
     }
-    ctx.restore();
+    ctx.lineTo(x + w, y + 15);
+    ctx.lineTo(x, y + 15);
+    ctx.closePath();
+    const wash = ctx.createLinearGradient(0, y - 2, 0, y + 15);
+    wash.addColorStop(0, active ? '#ffbc6ee8' : '#9deef1bd');
+    wash.addColorStop(1, '#296d8a00');
+    ctx.fillStyle = wash;
+    ctx.fill();
+    if (active) {
+      for (let pos = x + 12; pos < x + w - 8; pos += 23) {
+        shape(ctx, '#fff2b7', [[pos - 4, y + 4], [pos, y - 5], [pos + 4, y + 4]]);
+      }
+    }
   }
 }
 
@@ -209,14 +222,12 @@ function anchor(ctx, point, active, past, inReach, palette, time, index) {
   }
 }
 
-function goal(ctx, state, accent, time) {
+function goal(ctx, state, accent, time, compact) {
   const { target, action } = state.objective;
   const { x } = target;
   const y = target.y ?? GROUND;
   const color = action === 'signal' ? ({red: COLORS.red, yellow: COLORS.gold, green: COLORS.green}[state.signal] ?? accent) : accent;
   const floatY = Math.sin(time * 4) * 3;
-  const label = action === 'rescue' ? state.linked.length ? state.objective.rescue[state.rescued] ?? 'An toàn' : 'Móc dây'
-    : { interact: 'Hành động', hook: 'Móc dây', signal: 'Tín hiệu', special: 'Nối hai bờ' }[action] ?? 'Mục tiêu';
   oval(ctx, COLORS.shadow, x, y + 2, 31, 8);
   block(ctx, COLORS.ink, x - 4, y - 42, 8, 43, 3);
   block(ctx, COLORS.ink, x - 22, y - 50, 44, 26, 5);
@@ -224,6 +235,9 @@ function goal(ctx, state, accent, time) {
   const mark = state.signal === 'green' ? '✓' : state.signal === 'red' ? '×' : '·';
   text(ctx, action === 'signal' ? mark : '•', x, y - 31, COLORS.ink, 19);
   shape(ctx, COLORS.paper, [[x - 7, y - 66 + floatY], [x + 7, y - 66 + floatY], [x, y - 57 + floatY]]);
+  if (compact) return;
+  const label = action === 'rescue' ? state.linked.length ? state.objective.rescue[state.rescued] ?? 'An toàn' : 'Móc dây'
+    : { interact: 'Hành động', hook: 'Móc dây', signal: 'Tín hiệu', special: 'Nối hai bờ' }[action] ?? 'Mục tiêu';
   block(ctx, COLORS.ink, x - 53, y - 95 + floatY, 106, 24, 12);
   text(ctx, label, x, y - 78 + floatY, COLORS.paper, 12);
 }
@@ -257,31 +271,56 @@ const bladeSwings = {
   2: { strike: [0, 385, 425, 386, 230, 749, 367, 477], recover: [425, 385, 425, 386, 650, 749, 768, 524] },
 };
 const bladeArcs = [
-  { start: -1.10, end: .64, sweep: .60, bladeAngle: .54 },
-  { start: .75, end: -.18, sweep: -.68, bladeAngle: 1.00 },
-  { start: -1.52, end: .32, sweep: .85, bladeAngle: -.25 },
+  { start: -1.10, end: .64, sweep: .60 },
+  { start: .75, end: -.18, sweep: -.68 },
+  { start: -1.52, end: .32, sweep: .85 },
 ];
 const movingBlades = {
   air: {
     strike: [0, 0, 660, 650, 342, 528, 552, 388],
     recover: [660, 0, 657, 650, 965, 593, 1157, 301],
-    arc: { start: -.51, end: .95, sweep: .82, bladeAngle: .64 },
+    arc: { start: -.51, end: .95, sweep: .82 },
   },
   low: {
     strike: [0, 650, 660, 544, 325, 1149, 597, 989],
     recover: [660, 650, 657, 544, 998, 1150, 1165, 944],
-    arc: { start: -.21, end: .64, sweep: .50, bladeAngle: .15 },
+    arc: { start: -.21, end: .64, sweep: .50 },
   },
 };
 
 const gearPoses = {
-  sword: [0, 0, 46, .26, .76, .54],
   shield: [1, 0, 38, .50, .59, .04],
-  katana: [0, 1, 52, .23, .80, .54],
   wind: [1, 1, 43, .27, .72, .40],
 };
+const gripAngles = {
+  launch: -.71, rise: -.62, fall: -.35, guard: -.67, recover: -.57,
+  duck: -2.65, slide: -2.97, brake: -.42,
+};
+const strikeAngles = [-.22, .17, -.68];
 
-function actor(ctx, hero, image, sheet, actions, blades, moving, equipment, floor) {
+function heldBlade(ctx, gear, angle, reach, handX, hit) {
+  const katana = gear === 'katana';
+  const length = hit
+    ? Math.min(katana ? 83 : 68, Math.max(48, (reach - handX - 4) / Math.cos(angle)))
+    : katana ? 64 : 52;
+  const width = katana ? 4.4 : 6;
+
+  ctx.rotate(angle);
+  // Leave the center of the leather grip open so the drawn fingers wrap it.
+  stroke(ctx, '#222032', 7, [[-14, 0], [-4, 0]]);
+  stroke(ctx, '#95603c', 3.5, [[-13, 0], [-5, 0]]);
+  oval(ctx, '#e6ba62', -14, 0, 3, 3);
+  shape(ctx, '#253247', [[4, -width], [length - 12, -width + 1],
+    [length, katana ? -4 : 0], [length - 11, width - 2], [4, width]]);
+  shape(ctx, '#7ea8b5', [[7, -width + 2], [length - 12, -width + 2],
+    [length - 3, katana ? -3 : 0], [length - 12, width - 3], [7, width - 2]]);
+  shape(ctx, '#f4ffff', [[8, -width + 2], [length - 12, -width + 2],
+    [length - 3, katana ? -3 : 0], [10, 0]]);
+  stroke(ctx, '#2b2733', 4, [[5, -width - 3], [5, width + 3]]);
+  stroke(ctx, '#e6ba62', 2, [[5, -width - 2], [5, width + 2]]);
+}
+
+function actor(ctx, hero, image, sheet, actions, blades, moving, equipment, floor, hurtAge) {
   const { x, y, face, gear, action, rope } = hero;
   const run = action === 'run';
   const phase = hero.runDistance / 96;
@@ -297,8 +336,10 @@ function actor(ctx, hero, image, sheet, actions, blades, moving, equipment, floo
   const pose = movingPose || alternate || (actions?.naturalWidth ? actionPoses[poseName] : null);
   const drawScale = movingPose ? .153 : alternate ? .245 : .255;
   const spritePivotY = pose?.[5];
-  const handX = pose ? (pose[6] - pose[4]) * drawScale : 10;
-  const handY = pose ? (pose[7] - spritePivotY) * drawScale : -34;
+  const runIndex = Math.floor(phase * runPoses.length) % runPoses.length;
+  const runCell = !pose && run && sheet?.naturalWidth ? runPoses[runIndex] : null;
+  const handX = pose ? (pose[6] - pose[4]) * drawScale : runCell ? (runCell[1] - 128) * .35 : 14;
+  const handY = pose ? (pose[7] - spritePivotY) * drawScale : runCell ? (runCell[2] - runCell[0]) * .35 : -31;
   const direction = face < 0 ? -1 : 1;
   const elevation = Math.max(0, floor - y);
   const shadowSize = 1 - Math.min(.56, elevation / 230);
@@ -311,6 +352,7 @@ function actor(ctx, hero, image, sheet, actions, blades, moving, equipment, floo
   ctx.save();
   ctx.translate(x, y);
   ctx.scale(direction, 1);
+  if (!rope && hurtAge >= 0 && hurtAge < .16) ctx.rotate(-.12 * (1 - hurtAge / .16));
   if (!pose && action === 'dodge') {
     ctx.rotate(Math.PI / 9);
     ctx.scale(1.13, .82);
@@ -319,14 +361,10 @@ function actor(ctx, hero, image, sheet, actions, blades, moving, equipment, floo
     const [sx, sy, width, height, pivotX] = pose;
     ctx.drawImage(movingPose ? moving : alternate ? blades : actions, sx, sy, width, height,
       (sx - pivotX) * drawScale, (sy - spritePivotY) * drawScale, width * drawScale, height * drawScale);
-    ctx.translate(handX - 18, handY + 32);
-  } else if (run && sheet?.naturalWidth) {
-    const index = Math.floor(phase * runPoses.length) % runPoses.length;
-    const [ground, handX, handY] = runPoses[index];
+  } else if (runCell) {
     const scale = .35;
-    ctx.drawImage(sheet, index % 3 * 256, Math.floor(index / 3) * 256, 256, 256,
-      -128 * scale, -ground * scale, 256 * scale, 256 * scale);
-    ctx.translate((handX - 128) * scale - 18, (handY - ground) * scale + 32);
+    ctx.drawImage(sheet, runIndex % 3 * 256, Math.floor(runIndex / 3) * 256, 256, 256,
+      -128 * scale, -runCell[0] * scale, 256 * scale, 256 * scale);
   } else if (image?.naturalWidth) {
     const height = 82;
     const width = image.naturalWidth * height / image.naturalHeight;
@@ -348,25 +386,22 @@ function actor(ctx, hero, image, sheet, actions, blades, moving, equipment, floo
     ctx.restore();
     return;
   }
-  if (equipment?.naturalWidth) {
-    const [column, row, size, gripX, gripY, followThrough] = gearPoses[gear] ?? gearPoses.sword;
+  ctx.translate(handX, handY);
+  if (gear === 'sword' || gear === 'katana') {
+    const angle = hit ? movingPose ? (hero.movingStrike.form === 'low' ? .12 : .22) : strikeAngles[bladeIndex]
+      : runCell ? -.62 + Math.sin(phase * Math.PI * 2) * .16 : gripAngles[poseName] ?? -.62;
+    heldBlade(ctx, gear, angle, SETS[gear].reach, handX, hit);
+  } else if (equipment?.naturalWidth) {
+    const [column, row, size, gripX, gripY, followThrough] = gearPoses[gear];
     const cell = equipment.naturalWidth / 2;
-    ctx.translate(18, -32);
-    if (hit) ctx.rotate(movingPose ? movingBlade.arc.bladeAngle : alternate ? bladeArcs[bladeIndex].bladeAngle : followThrough);
-    else if (movingPose || alternate) ctx.rotate(.24);
+    if (hit) ctx.rotate(followThrough);
     ctx.drawImage(equipment, column * cell, row * cell, cell, cell, -size * gripX, -size * gripY, size, size);
   } else if (gear === 'shield') {
-    shape(ctx, '#264c68', [[13, -44], [37, -44], [37, -28], [25, -18], [13, -28]]);
-    shape(ctx, '#92ccce', [[17, -40], [33, -40], [33, -29], [25, -23], [17, -30]]);
+    shape(ctx, '#264c68', [[-5, -12], [19, -12], [19, 4], [7, 14], [-5, 4]]);
+    shape(ctx, '#92ccce', [[-1, -8], [15, -8], [15, 3], [7, 9], [-1, 3]]);
   } else if (gear === 'wind') {
-    block(ctx, '#31566a', 14, -37, 30, 13, 5);
-    oval(ctx, '#bcece6', 41, -30, 6, 5);
-  } else {
-    stroke(ctx, '#533a38', 6, [[15, -29], [25, -39]]);
-    const bladeLength = gear === 'katana' ? 42 : 30;
-    const blade = [[24, -38], [hit ? 24 + bladeLength : 34, hit ? -35 : -38 - bladeLength]];
-    stroke(ctx, '#76a7aa', 7, blade);
-    stroke(ctx, '#fff6d7', 3, blade);
+    block(ctx, '#31566a', -4, -5, 30, 13, 5);
+    oval(ctx, '#bcece6', 23, 2, 6, 5);
   }
   ctx.restore();
 }
@@ -428,64 +463,30 @@ function attackMotion(ctx, enemy, progress) {
 
 function enemyWarning(ctx, enemy, reduced) {
   const { left, right, top, bottom, spec } = enemy.attack;
-  const width = right - left;
   const firing = enemy.action === 'strike';
   const progress = 1 - enemy.timer / enemy.duration;
-  const shine = firing ? enemy.profile.color : '#fff2cb';
-
-  ctx.save();
-  ctx.beginPath();
-  ctx.rect(left, top, width, bottom - top);
-  ctx.clip();
-  ctx.globalAlpha = firing ? .66 - progress * .30 : .61;
-  ctx.fillStyle = firing ? enemy.profile.color : '#491923';
-  ctx.fillRect(left, top, width, bottom - top);
-  ctx.globalAlpha = 1;
-  const edge = [[left + 2, top + 2], [right - 2, top + 2], [right - 2, bottom - 2],
-    [left + 2, bottom - 2], [left + 2, top + 2]];
-  stroke(ctx, '#201b29', 4, edge);
-  stroke(ctx, shine, 1.4, edge);
-  const baseline = bottom - 7;
-  for (let x = left + 8; x < right; x += 23) {
-    const dir = enemy.face;
-    if (spec.style === 'pulse') {
-      stroke(ctx, shine, 2, [[x - 6, baseline], [x, baseline - 5], [x + 6, baseline]]);
-    } else if (spec.style === 'trap') {
-      stroke(ctx, shine, 2, [[x - 5, baseline + 3], [x, baseline - 10], [x + 5, baseline + 3], [x - 5, baseline + 3]]);
-    } else if (spec.style === 'cleave') {
-      stroke(ctx, shine, 2.5, [[x - 4 * dir, baseline - 13], [x + 4 * dir, baseline + 3]]);
-    } else if (spec.style === 'beam') {
-      stroke(ctx, shine, 2, [[x - 6, baseline], [x + 6, baseline]]);
-      oval(ctx, shine, x, baseline - 7, 2, 2);
-    } else if (spec.style === 'chain') {
-      ctx.beginPath();
-      ctx.ellipse(x, baseline - 3, 5, 3, 0, 0, Math.PI * 2);
-      ctx.strokeStyle = shine;
-      ctx.lineWidth = 2;
-      ctx.stroke();
+  const shine = firing ? '#fff8da' : '#ffe2a0';
+  if (spec.style === 'beam') {
+    const y = top + 13;
+    if (!firing) {
+      for (let x = left + 5; x < right - 4; x += 17) oval(ctx, shine, x, y, 2.3, 2.3);
+    } else attackMotion(ctx, enemy, reduced ? .55 : progress);
+    return;
+  }
+  if (firing) {
+    attackMotion(ctx, enemy, reduced ? .55 : progress);
+    return;
+  }
+  const y = bottom - 5;
+  for (let x = left + 8; x < right - 4; x += 21) {
+    oval(ctx, '#482532de', x, y, 7, 4);
+    if (spec.style === 'trap' || spec.style === 'pulse') {
+      shape(ctx, shine, [[x - 4, y + 2], [x, y - 4], [x + 4, y + 2]]);
     } else {
-      stroke(ctx, shine, 2.5, [[x - 5 * dir, baseline - 6], [x + 2 * dir, baseline - 1], [x - 5 * dir, baseline + 4]]);
+      const offset = enemy.face * 4;
+      stroke(ctx, shine, 2, [[x - offset, y - 3], [x + offset, y], [x - offset, y + 3]]);
     }
   }
-  if (firing && !reduced) attackMotion(ctx, enemy, progress);
-  if (firing && reduced && spec.style === 'beam') {
-    stroke(ctx, '#fffdeb', 5, [[left, top + 13], [right, top + 13]]);
-  }
-  ctx.restore();
-
-}
-
-function enemyAttackLabel(ctx, enemy) {
-  if (enemy.action !== 'windup' || !enemy.attack) return;
-  const { left, right, top, spec } = enemy.attack;
-  const mid = (left + right) / 2;
-  const outsideSprite = Math.abs(enemy.x - mid) > enemy.profile.size * .78;
-  const y = outsideSprite ? top - 25 : Math.min(top - 25, enemy.y - enemy.profile.size - 42);
-  const progress = 1 - enemy.timer / enemy.duration;
-  const labelWidth = Math.max(84, spec.name.length * 7 + 22);
-  block(ctx, '#20151e', mid - labelWidth / 2, y, labelWidth, 21, 6);
-  text(ctx, spec.name, mid, y + 15, '#fff5dc', 12);
-  block(ctx, '#ffd57a', mid - labelWidth / 2 + 3, y + 19, (labelWidth - 6) * progress, 2, 1);
 }
 
 const ATTACK_BODY = {
@@ -576,17 +577,12 @@ function foes(ctx, enemies, time, image, reduced, compact) {
       if (showName) {
         block(ctx, '#171d2cec', x - bar / 2, barY, bar, 20, 5);
         text(ctx, name, x, barY + 14, '#fff3d1', 12);
-        if (recovering) {
-          block(ctx, '#132a24', x - 30, barY - 21, 60, 18, 4);
-          text(ctx, 'HỞ LÕI', x, barY - 8, '#c8ffd5', 11);
-        }
       }
       const hpY = barY + (showName ? 19 : 0);
       block(ctx, '#1d1526', x - bar / 2, hpY, bar, 6, 3);
       block(ctx, color, x - bar / 2 + 1, hpY + 1, (bar - 2) * hp / maxHp, 4, 2);
     }
     ctx.restore();
-    if (!compact) enemyAttackLabel(ctx, enemy);
   }
 }
 
@@ -644,7 +640,7 @@ function effects(ctx, points, reduced) {
         stroke(ctx, '#dbfcff', 2, [[travel - 25, 0], [travel, 0]]);
       } else {
         const guard = effect.gear === 'shield';
-        const radius = effect.gear === 'katana' ? 83 : guard ? 47 : 67;
+        const radius = SETS[effect.gear]?.reach ?? SETS.sword.reach;
         const { start, end, sweep } = movingBlades[effect.movingStrike]?.arc ?? bladeArcs[effect.swing ?? 0];
         const from = start + age * sweep;
         const to = end + age * sweep;
@@ -687,28 +683,36 @@ export function createRenderer(canvas, backdrop) {
   let painted;
   backdrop.addEventListener('contextrestored', () => { painted = undefined; });
 
-  function image(name) {
-    if (!name || typeof Image !== 'function') return null;
+  function requestImage(name) {
     if (!images.has(name)) {
       const element = new Image();
       const entry = { decoded: null };
-      images.set(name, entry);
       element.decoding = 'async';
-      element.fetchPriority = 'low';
       element.src = ASSETS + name + '.webp';
-      element.decode().then(() => { entry.decoded = element; }, () => {});
+      entry.ready = element.decode().then(() => {
+        entry.decoded = element;
+      }, error => {
+        images.delete(name);
+        throw error;
+      });
+      images.set(name, entry);
     }
-    return images.get(name).decoded;
+    return images.get(name);
   }
 
-  function prepare(level) {
-    image(level.art);
-    for (const name of ['terrain', 'an', 'an-run', 'an-actions', 'an-swings', 'an-moving-strikes', 'gear-icons']) {
-      image(name);
+  function image(name) {
+    return images.get(name)?.decoded;
+  }
+
+  function prepare(level, checkpoint = null) {
+    const steps = checkpoint === null ? level.steps : [level.steps[checkpoint]];
+    const names = new Set([level.art, 'terrain', 'an', 'an-run', 'an-actions',
+      'an-swings', 'an-moving-strikes', 'gear-icons']);
+    for (const step of steps) {
+      for (const enemy of step.enemies) names.add(ENEMIES[enemy.type].art);
     }
-    for (const step of level.steps) {
-      for (const enemy of step.enemies) image(ENEMIES[enemy.type]?.art);
-    }
+    const pending = [...names].map(requestImage).filter(entry => !entry.decoded);
+    return pending.length ? Promise.all(pending.map(entry => entry.ready)) : null;
   }
 
   function draw(state, reduced = false, compact = false) {
@@ -733,8 +737,8 @@ export function createRenderer(canvas, backdrop) {
     ctx.save();
     ctx.translate(-camera, 0);
     terrain(ctx, step, palette, level.id, image('terrain'));
-    hazards(ctx, state);
-    goal(ctx, state, palette.accent, time);
+    hazards(ctx, state, time);
+    goal(ctx, state, palette.accent, time, compact);
     const sequence = step.action === 'special' ? step.sequence ?? step.anchors?.map(point => point.id) ?? [] : [];
     const next = step.action === 'special' ? sequence[state.hookIndex ?? 0] : step.anchor;
     for (const point of step.anchors ?? []) {
@@ -749,7 +753,8 @@ export function createRenderer(canvas, backdrop) {
       }
     }
     actor(ctx, hero, image('an'), image('an-run'), image('an-actions'), image('an-swings'),
-      image('an-moving-strikes'), image('gear-icons'), floor);
+      image('an-moving-strikes'), image('gear-icons'), floor,
+      reduced ? -1 : state.time - (state.lastDamage?.time ?? -1));
     effects(ctx, state.effects, reduced);
     ctx.restore();
   }
