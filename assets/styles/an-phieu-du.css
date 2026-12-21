@@ -40,11 +40,11 @@
   background: #10252a;
   overflow: hidden;
   box-shadow: 0 22px 55px #05080e90;
-  scroll-margin-top: 12px;
+  scroll-margin-top: 66px;
 }
 .apd-page [hidden] { display: none !important; }
 .apd-tools, .apd-actions, .apd-story-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; }
-.apd-frame button {
+:is(.apd-frame, .apd-tools) button {
   min-height: 44px;
   padding: 6px 14px;
   border-radius: 6px;
@@ -61,8 +61,8 @@
 .apd-frame button:disabled { opacity: .65; cursor: default; }
 .apd-frame .apd-primary { background: linear-gradient(125deg, #ffe0a5, #e8b96b); color: #201a16; border-color: #efcc8c; }
 .apd-frame .apd-primary:hover:enabled { background: #ffe6ba; border-color: #fff3db; }
-.apd-tools { position: absolute; z-index: 3; inset: 8px 8px auto auto; }
-.apd-frame #apd-art-toggle {
+.apd-tools { margin-inline-start: auto; }
+.apd-tools #apd-art-toggle {
   padding-inline: 9px; border-color: #a98d5e; background: #152337ee; color: #ffedbd; font-size: .73rem;
 }
 .apd-tools button[aria-pressed="true"] { border-color: #a98d5e83; color: var(--apd-warm); }
@@ -352,7 +352,7 @@
 /* Keep the playfield clear. The pause panel carries the full mission and loadout. */
 html:has(.apd-body) { scroll-padding-top: 0; background: #0b1e23; }
 .apd-frame { position: relative; }
-.apd-status:not([data-warning]), .apd-page:has([data-view="play"]) .apd-page-meta { display: none; }
+.apd-status:not([data-warning]), .apd-page:has([data-view="play"]) .apd-page-meta .game-category-link { display: none; }
 #apd-task {
   position: absolute; bottom: 3%; left: 50%; transform: translateX(-50%);
   width: max-content; max-width: 98%; text-align: center; margin: 0;
@@ -429,7 +429,7 @@ html:has(.apd-body) { scroll-padding-top: 0; background: #0b1e23; }
   visibility: hidden;
 }
 .apd-controls > div { display: flex; align-items: center; gap: clamp(5px, 1vw, 14px); }
-.apd-controls button, .apd-frame :is(#apd-settings-button, #apd-pause) {
+.apd-controls button, .apd-tools :is(#apd-settings-button, #apd-pause) {
   --shine: #76d9ff;
   --core: #1c6088;
   width: clamp(46px, 5vw, 60px); min-height: 44px; cursor: pointer; aspect-ratio: 1; padding: 0; display: grid; place-items: center;
@@ -439,7 +439,7 @@ html:has(.apd-body) { scroll-padding-top: 0; background: #0b1e23; }
   box-shadow: inset 0 0 0 2px #061322, inset 0 0 9px var(--core), 0 2px 5px #030911ab;
   color: var(--shine); touch-action: none; user-select: none;
 }
-.apd-frame :is(#apd-settings-button, #apd-pause) { width: 44px; --core: #243346; --shine: #fff2c9; }
+.apd-tools :is(#apd-settings-button, #apd-pause) { width: 44px; --core: #243346; --shine: #fff2c9; }
 :is(.apd-controls, .apd-tools) svg {
   width: 57%; fill: none; stroke: currentColor; stroke-width: 2;
   stroke-linecap: round; stroke-linejoin: round; pointer-events: none;
@@ -450,7 +450,7 @@ html:has(.apd-body) { scroll-padding-top: 0; background: #0b1e23; }
 .apd-controls button[data-key="special"] { --core: #763bb6; --shine: #f8c6ff; }
 .apd-controls button[data-key="hook"] { --core: #007c76; --shine: #9bffec; }
 .apd-controls button[data-key="interact"] { --core: #8c6121; --shine: #ffe79e; }
-.apd-controls button:hover:enabled, .apd-frame #apd-settings-button:hover, .apd-frame #apd-pause:hover { filter: brightness(1.25); }
+.apd-controls button:hover:enabled, .apd-tools #apd-settings-button:hover, .apd-tools #apd-pause:hover { filter: brightness(1.25); }
 .apd-controls button[data-held] { transform: scale(.93); box-shadow: inset 0 0 16px var(--shine), 0 0 10px var(--core); }
 @media (max-width: 580px) {
   #apd-gear label { grid-template-columns: 27px minmax(0, 1fr); gap: 5px; min-height: 48px; }
@@ -511,7 +511,7 @@ html:has(.apd-body) { scroll-padding-top: 0; background: #0b1e23; }
   .apd-body:has(.apd-scene[data-view="play"]) .site-header { display: none; }
 }
 @media (min-width: 581px) {
-  .apd-frame:has(.apd-scene[data-view="play"]), .apd-controls { width: min(100%, calc((100dvh - 32px) * 16 / 9)); margin-inline: auto; }
+  .apd-frame:has(.apd-scene[data-view="play"]), .apd-page:has([data-view="play"]) .apd-page-meta, .apd-controls { width: min(100%, calc((100dvh - 32px) * 16 / 9)); margin-inline: auto; }
 }
 @media (max-width: 640px) {
   .apd-page { width: calc(100% - max(12px, env(safe-area-inset-left)) - max(12px, env(safe-area-inset-right))); }
@@ -549,13 +549,13 @@ html:has(.apd-body) { scroll-padding-top: 0; background: #0b1e23; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .apd-frame button { transition: none; }
+  :is(.apd-frame, .apd-tools) button { transition: none; }
 }
 
 /* Keep all nine touch controls reachable on short landscape screens. */
 @media (orientation: landscape) and (min-width: 581px) and (max-height: 500px) {
-  .apd-frame[data-touch-capable]:has(.apd-scene[data-view="play"]), .apd-frame[data-touch-capable] + .apd-controls {
-    width: min(100%, max(445px, calc((100dvh - 72px - env(safe-area-inset-bottom)) * 16 / 9)));
+  .apd-frame[data-touch-capable]:has(.apd-scene[data-view="play"]), .apd-page:has(.apd-frame[data-touch-capable] [data-view="play"]) .apd-page-meta, .apd-frame[data-touch-capable] + .apd-controls {
+    width: min(100%, max(445px, calc((100dvh - 126px - env(safe-area-inset-bottom)) * 16 / 9)));
   }
   .apd-controls { padding-block: 5px max(5px, env(safe-area-inset-bottom)); gap: 6px; }
   .apd-controls > div { gap: 3px; }
@@ -563,7 +563,7 @@ html:has(.apd-body) { scroll-padding-top: 0; background: #0b1e23; }
   .apd-controls button[data-key="attack"] { width: 50px; }
 }
 
-.apd-page-meta { margin-bottom: 10px; }
+.apd-page-meta { width: 100%; min-height: 44px; margin: 0 auto 10px; }
 .apd-page-meta .game-category-link {
   min-height: 36px;
   color: #f4dca5;
@@ -594,7 +594,11 @@ html:has(.apd-body) { scroll-padding-top: 0; background: #0b1e23; }
   width: min(100%, 250px);
 }
 .apd-scene[data-main-menu] .apd-actions button { text-align: start; }
-.apd-scene[data-main-menu] .apd-card h2 { font-size: clamp(2.25rem, 5.45vw, 4.9rem); }
+.apd-scene[data-main-menu] { container-type: inline-size; }
+.apd-scene[data-main-menu] .apd-card h2 {
+  font-size: min(4.25rem, 6.2cqi);
+  white-space: nowrap;
+}
 .apd-scene[data-main-menu] .apd-copy { margin-block: 11px 14px; }
 .apd-scene[data-main-menu] .apd-actions button:focus-visible {
   outline: 2px solid #fff0b6;
@@ -652,7 +656,7 @@ html:has(.apd-body) { scroll-padding-top: 0; background: #0b1e23; }
 .apd-guide-icons svg { width: 26px; height: 26px; padding: 4px; border: 1px solid #9e824f; border-radius: 50%; fill: none; stroke: #e0f6ff; stroke-width: 2; }
 @media (max-width: 640px) {
   .apd-stage-list section > div { grid-template-columns: 1fr; }
-  .apd-scene[data-main-menu] .apd-card h2 { font-size: clamp(1.9rem, 8.2vw, 2.8rem); }
+  .apd-scene[data-main-menu] .apd-card h2 { font-size: min(2.8rem, 8.2cqi); }
   .apd-scene[data-main-menu] .apd-actions { gap: 6px; }
   .apd-scene[data-main-menu] .apd-actions button { min-height: 44px; }
   .apd-scene[data-main-menu] .apd-overlay { padding-bottom: 16px; }
