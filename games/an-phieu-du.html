@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="description" content="Cùng An vượt năm vùng, nối dây cứu hộ và lần theo tín hiệu của Linh.">
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4f3ef">
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#141414">
@@ -45,8 +45,8 @@
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/games.css?v=66cddb5987c9">
   <link rel="stylesheet" href="/assets/styles/covers.css?v=5b55b9f29c29">
-  <link rel="stylesheet" href="/assets/styles/an-phieu-du.css">
-  <script type="module" src="/src/pages/an-phieu-du.js"></script>
+  <link rel="stylesheet" href="/assets/styles/an-phieu-du.css?v=4085274f0884">
+  <script type="module" src="/src/pages/an-phieu-du.js?v=8735c2f24722"></script>
 </head>
 <body class="apd-body">
   <header class="site-header shell">
@@ -55,17 +55,13 @@
   </header>
   <main class="apd-page">
     <h1 class="sr-only">An Phiêu Du</h1>
+    <div class="game-meta apd-page-meta"><a class="game-category-link" href="/games/?cat=action_fighting#game-library-title">Hành động và đối kháng</a></div>
     <section class="apd-frame" id="apd-player" aria-label="Trò chơi An Phiêu Du">
-      <header class="apd-top">
-        <p class="apd-location" id="apd-location">An Phiêu Du</p>
         <div class="apd-tools">
-          <button id="apd-mute" type="button" aria-pressed="false">Âm thanh</button>
           <button id="apd-art-toggle" type="button" aria-pressed="false" hidden>Xem tranh</button>
-          <button id="apd-pad" type="button" aria-label="Nút cảm ứng" title="Nút cảm ứng" aria-pressed="false" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h12q3 0 4 11 0 4-6-1H8q-6 5-6 1Q3 6 6 6zM6 11h4M8 9v4M15 12h.1M18 10h.1"/></svg></button>
+          <button id="apd-settings-button" type="button" aria-label="Cài đặt" title="Cài đặt" aria-haspopup="dialog" aria-controls="apd-settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 3h4l.5 2.5 2 .9 2.3-1.3 2.1 2.1-1.3 2.3.9 2L23 12v3l-2.5.5-.9 2 1.3 2.3-2.1 2.1-2.3-1.3-2 .9L14 24h-4l-.5-2.5-2-.9-2.3 1.3-2.1-2.1 1.3-2.3-.9-2L1 15v-3l2.5-.5.9-2-1.3-2.3 2.1-2.1 2.3 1.3 2-.9z" transform="translate(2 0) scale(.83)"/><circle cx="12" cy="11.2" r="3"/></svg></button>
           <button id="apd-pause" type="button" hidden aria-label="Tạm dừng" title="Tạm dừng và trang bị"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12M15 6v12"/></svg></button>
-          <button id="apd-full" type="button" hidden>Toàn màn hình</button>
         </div>
-      </header>
       <div class="apd-scene" id="apd-scene" data-view="menu" data-art="title-screen">
         <img class="apd-art" src="/assets/images/games/an-phieu-du/title-screen.webp" width="1439" height="810" alt="" decoding="async" fetchpriority="high">
         <canvas id="apd-horizon" width="960" height="540" aria-hidden="true" hidden></canvas>
@@ -75,6 +71,7 @@
             <div><label for="apd-hp">Máu</label><meter id="apd-hp" min="0" max="100" value="100"></meter><span id="apd-hp-value" aria-hidden="true">100</span></div>
             <div><label for="apd-energy">Khí</label><meter id="apd-energy" min="0" max="100" value="50"></meter><span id="apd-energy-value" aria-hidden="true">50</span></div>
           </div>
+          <p class="apd-boss" id="apd-boss" hidden></p>
           <p class="apd-signal" id="apd-signal" hidden></p>
           <p class="apd-damage" id="apd-damage" hidden></p>
         </div>
@@ -117,6 +114,43 @@
           </div>
         </div>
       </div>
+      <p class="apd-status" id="apd-status" role="status"></p>
+      <dialog class="apd-history apd-settings" id="apd-settings" aria-labelledby="apd-settings-title">
+        <header>
+          <h2 id="apd-settings-title">Cài đặt</h2>
+          <form method="dialog"><button type="submit" autofocus>Đóng</button></form>
+        </header>
+        <label class="apd-audio-option"><span>Âm thanh</span><input id="apd-audio-enabled" type="checkbox"></label>
+      </dialog>
+      <dialog class="apd-history" id="apd-history" aria-labelledby="apd-history-title">
+        <header>
+          <h2 id="apd-history-title">Nhật ký thoại</h2>
+          <form method="dialog"><button type="submit" autofocus>Đóng</button></form>
+        </header>
+        <ol id="apd-history-lines"></ol>
+      </dialog>
+      <dialog class="apd-history apd-guide-dialog" id="apd-guide" aria-labelledby="apd-guide-title">
+        <header>
+          <h2 id="apd-guide-title">Điều khiển</h2>
+          <form method="dialog"><button type="submit" autofocus>Đóng</button></form>
+        </header>
+        <p id="apd-guide-intro">Dùng các phím dưới đây khi chơi.</p>
+        <p id="apd-guide-touch" hidden>Giữ mũi tên để di chuyển hoặc xuống bệ. Dùng các nút bên phải để nhảy, né, móc dây, đánh, tung chiêu và tương tác. Đổi trang bị khi tạm dừng.</p>
+        <dl class="apd-key-list" id="apd-guide-keys">
+          <div><dt>Di chuyển</dt><dd><kbd>A</kbd> <kbd>D</kbd></dd></div>
+          <div><dt>Nhảy</dt><dd><kbd>Space</kbd></dd></div>
+          <div><dt>Xuống bệ</dt><dd><kbd>S</kbd></dd></div>
+          <div><dt>Móc dây</dt><dd><kbd>L</kbd></dd></div>
+          <div><dt>Đánh</dt><dd><kbd>J</kbd></dd></div>
+          <div><dt>Né</dt><dd><kbd>K</kbd></dd></div>
+          <div><dt>Tuyệt chiêu</dt><dd><kbd>U</kbd></dd></div>
+          <div><dt>Tương tác</dt><dd><kbd>E</kbd></dd></div>
+          <div><dt>Đổi trang bị</dt><dd><kbd>Q</kbd></dd></div>
+          <div><dt>Tạm dừng</dt><dd><kbd>Esc</kbd></dd></div>
+        </dl>
+      </dialog>
+      <noscript><p>Bật JavaScript để chơi An Phiêu Du.</p></noscript>
+    </section>
       <div class="apd-controls" id="apd-controls" role="group" aria-label="Điều khiển cảm ứng" hidden>
         <div class="apd-directions">
           <button type="button" data-key="left" aria-label="Trái" title="Trái"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 5 8 12l8 7 M11 12h10"/></svg></button>
@@ -132,36 +166,6 @@
           <button type="button" data-key="interact" aria-label="Tương tác" title="Tương tác"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 14V5a1.5 1.5 0 0 1 3 0v6-8a1.5 1.5 0 0 1 3 0v8-6a1.5 1.5 0 0 1 3 0v7-4a1.5 1.5 0 0 1 3 0v7q0 7-7 7-4 0-6-3l-4-6q-1-3 2-2z"/></svg></button>
         </div>
       </div>
-      <p class="apd-status" id="apd-status" role="status"></p>
-      <dialog class="apd-history" id="apd-history" aria-labelledby="apd-history-title">
-        <header>
-          <h2 id="apd-history-title">Nhật ký thoại</h2>
-          <form method="dialog"><button type="submit" autofocus>Đóng</button></form>
-        </header>
-        <ol id="apd-history-lines"></ol>
-      </dialog>
-      <dialog class="apd-history apd-guide-dialog" id="apd-guide" aria-labelledby="apd-guide-title">
-        <header>
-          <h2 id="apd-guide-title">Điều khiển</h2>
-          <form method="dialog"><button type="submit" autofocus>Đóng</button></form>
-        </header>
-        <p id="apd-guide-intro">Dùng bàn phím hoặc nút cảm ứng. Có thể mở lại hướng dẫn từ menu tạm dừng.</p>
-        <dl class="apd-key-list">
-          <div><dt>Di chuyển</dt><dd><kbd>A</kbd> <kbd>D</kbd></dd></div>
-          <div><dt>Nhảy</dt><dd><kbd>Space</kbd></dd></div>
-          <div><dt>Xuống bệ</dt><dd><kbd>S</kbd></dd></div>
-          <div><dt>Móc dây</dt><dd><kbd>L</kbd></dd></div>
-          <div><dt>Đánh</dt><dd><kbd>J</kbd></dd></div>
-          <div><dt>Né</dt><dd><kbd>K</kbd></dd></div>
-          <div><dt>Tuyệt chiêu</dt><dd><kbd>U</kbd></dd></div>
-          <div><dt>Tương tác</dt><dd><kbd>E</kbd></dd></div>
-          <div><dt>Đổi trang bị</dt><dd><kbd>Q</kbd></dd></div>
-          <div><dt>Tạm dừng</dt><dd><kbd>Esc</kbd></dd></div>
-        </dl>
-      </dialog>
-      <noscript><p>Bật JavaScript để chơi An Phiêu Du.</p></noscript>
-    </section>
   </main>
-  <footer class="apd-footer shell"><div class="game-meta"><a class="game-category-link" href="/games/?cat=action_fighting#game-library-title">Hành động và đối kháng</a></div><a data-game-next href="/games/an-kiem-tran-phong.html">Trò chơi tiếp theo →</a></footer>
 </body>
 </html>

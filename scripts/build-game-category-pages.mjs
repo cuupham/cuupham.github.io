@@ -58,10 +58,14 @@ export function syncGameCategoryPages(root, { check = false } = {}) {
         field(/(<nav class="game-breadcrumb"[^>]*>\s*<ol>\s*<li>[^\n]+<\/li>\s*<li>[^\n]+<\/li>\s*<li>)(?:[^<]*|<a (?:class="game-category-link" )?href="[^"]*">[^<]*<\/a>)(<\/li>\s*<li aria-current="page">)/,
           (_, before, after) => before + anchor + after, 'breadcrumb category');
       }
-      field(/(<div class="game-meta"[^>]*>\s*)(?:<span>[^<]*<\/span>|<a (?:class="game-category-link" )?href="[^"]*">[^<]*<\/a>)/,
+      field(/(<div class="game-meta(?: [^"]*)?"[^>]*>\s*)(?:<span>[^<]*<\/span>|<a (?:class="game-category-link" )?href="[^"]*">[^<]*<\/a>)/,
         (_, before) => before + anchor, 'metadata category');
-      field(/(<a data-game-next href=")([^"]+)(")/, (_, before, href, after) =>
-        before + (nextGameInCategory(game, LISTED_GAMES, href)?.href ?? '/games/') + after, 'next game');
+      if (game.href === '/games/an-phieu-du.html') {
+        assert.ok(!html.includes('data-game-next'), path + ': the game uses the library link in its header');
+      } else {
+        field(/(<a data-game-next href=")([^"]+)(")/, (_, before, href, after) =>
+          before + (nextGameInCategory(game, LISTED_GAMES, href)?.href ?? '/games/') + after, 'next game');
+      }
       return html.replace(/(<li><a class="card game-card" href="([^"]+)">[\s\S]*?<span class="game-card-meta"><span>)[^<]*(<\/span>)/g,
         (_, before, href, after) => {
           const related = byHref.get(href);
