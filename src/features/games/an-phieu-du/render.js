@@ -290,25 +290,21 @@ const movingBlades = {
 
 const gearPoses = {
   shield: [1, 0, 38, .50, .59, .04],
-  wind: [1, 1, 43, .27, .72, .40],
-};
-const gripAngles = {
-  launch: -.71, rise: -.62, fall: -.35, guard: -.67, recover: -.57,
-  duck: -2.65, slide: -2.97, brake: -.42,
 };
 const strikeAngles = [-.22, .17, -.68];
+const recoverAngles = [-.92, -.66, -1.09];
 
 function heldBlade(ctx, gear, angle, reach, handX, hit) {
   const katana = gear === 'katana';
   const length = hit
     ? Math.min(katana ? 83 : 68, Math.max(48, (reach - handX - 4) / Math.cos(angle)))
-    : katana ? 64 : 52;
-  const width = katana ? 4.4 : 6;
+    : katana ? 55 : 44;
+  const width = katana ? 3.4 : 4.6;
 
   ctx.rotate(angle);
-  // Leave the center of the leather grip open so the drawn fingers wrap it.
-  stroke(ctx, '#222032', 7, [[-14, 0], [-4, 0]]);
-  stroke(ctx, '#95603c', 3.5, [[-13, 0], [-5, 0]]);
+  // The hand sprite is composited over the continuous handle.
+  stroke(ctx, '#222032', 7, [[-14, 0], [6, 0]]);
+  stroke(ctx, '#95603c', 3.5, [[-13, 0], [4, 0]]);
   oval(ctx, '#e6ba62', -14, 0, 3, 3);
   shape(ctx, '#253247', [[4, -width], [length - 12, -width + 1],
     [length, katana ? -4 : 0], [length - 11, width - 2], [4, width]]);
@@ -318,6 +314,32 @@ function heldBlade(ctx, gear, angle, reach, handX, hit) {
     [length - 3, katana ? -3 : 0], [10, 0]]);
   stroke(ctx, '#2b2733', 4, [[5, -width - 3], [5, width + 3]]);
   stroke(ctx, '#e6ba62', 2, [[5, -width - 2], [5, width + 2]]);
+}
+
+function sheathedBlade(ctx, gear, poseName, lean) {
+  const length = gear === 'katana' ? 58 : 49;
+  ctx.save();
+  const low = poseName === 'duck' || poseName === 'slide' || poseName === 'brake';
+  ctx.translate(poseName === 'slide' ? -6 : -14, low ? -33 : -54);
+  ctx.rotate((poseName === 'slide' ? 2.92 : low ? 2.62 : 2.12) + lean);
+  stroke(ctx, '#282331', 9, [[0, 0], [length, 0]]);
+  stroke(ctx, '#75503b', 6, [[2, 0], [length - 2, 0]]);
+  stroke(ctx, '#e6ba62', 3, [[length - 3, -2], [length - 3, 2]]);
+  stroke(ctx, '#253247', 6, [[-12, 0], [1, 0]]);
+  stroke(ctx, '#bd8757', 3, [[-11, 0], [-3, 0]]);
+  stroke(ctx, '#e6ba62', 2, [[1, -5], [1, 5]]);
+  ctx.restore();
+}
+
+function launcher(ctx, equipment, hit) {
+  if (!equipment?.naturalWidth) {
+    block(ctx, '#31566a', -4, -5, 30, 13, 5);
+    oval(ctx, '#bcece6', 23, 2, 6, 6);
+    return;
+  }
+  const cell = equipment.naturalWidth / 2;
+  ctx.rotate(hit ? .26 : -.13);
+  ctx.drawImage(equipment, cell, cell, cell, cell, -9, -25, 35, 35);
 }
 
 function actor(ctx, hero, image, sheet, actions, blades, moving, equipment, floor, hurtAge) {
@@ -357,6 +379,33 @@ function actor(ctx, hero, image, sheet, actions, blades, moving, equipment, floo
     ctx.rotate(Math.PI / 9);
     ctx.scale(1.13, .82);
   }
+  const usesBlade = gear === 'sword' || gear === 'katana';
+  const hit = movingPose ? hero.movingStrike.phase === 'strike' : hero.pose === 'strike' || (!pose && action === 'attack');
+  if (usesBlade) {
+    const drawn = !rope && (action === 'attack' || movingPose);
+    if (drawn) {
+      const angle = hit ? movingPose ? .12 : strikeAngles[bladeIndex]
+        : poseName === 'guard' ? -.96 : recoverAngles[bladeIndex];
+      ctx.save();
+      ctx.translate(handX, handY);
+      heldBlade(ctx, gear, angle, SETS[gear].reach, handX, hit);
+      ctx.restore();
+    } else {
+      sheathedBlade(ctx, gear, poseName, run ? stride * .018 : 0);
+    }
+  } else if (gear === 'wind' || rope || hero.pose === 'vault') {
+    // Sling gear across the back while both hands are occupied by the hook.
+    const slung = rope || hero.pose === 'vault';
+    ctx.save();
+    ctx.translate(slung ? -12 : handX, slung ? -44 : handY);
+    if (slung) ctx.rotate(-.95);
+    if (gear === 'wind') launcher(ctx, equipment, hit && !slung);
+    else if (equipment?.naturalWidth) {
+      const cell = equipment.naturalWidth / 2;
+      ctx.drawImage(equipment, cell, 0, cell, cell, -18, -18, 36, 36);
+    }
+    ctx.restore();
+  }
   if (pose) {
     const [sx, sy, width, height, pivotX] = pose;
     ctx.drawImage(movingPose ? moving : alternate ? blades : actions, sx, sy, width, height,
@@ -381,17 +430,12 @@ function actor(ctx, hero, image, sheet, actions, blades, moving, equipment, floo
     oval(ctx, '#263948', 12, -48, 1.4, 2);
     oval(ctx, '#f4b585', 14, -31, 6, 6);
   }
-  const hit = movingPose ? hero.movingStrike.phase === 'strike' : hero.pose === 'strike' || (!pose && action === 'attack');
-  if (rope || (hero.pose === 'vault' && pose)) {
+  if (usesBlade || gear === 'wind' || rope || hero.pose === 'vault') {
     ctx.restore();
     return;
   }
   ctx.translate(handX, handY);
-  if (gear === 'sword' || gear === 'katana') {
-    const angle = hit ? movingPose ? (hero.movingStrike.form === 'low' ? .12 : .22) : strikeAngles[bladeIndex]
-      : runCell ? -.62 + Math.sin(phase * Math.PI * 2) * .16 : gripAngles[poseName] ?? -.62;
-    heldBlade(ctx, gear, angle, SETS[gear].reach, handX, hit);
-  } else if (equipment?.naturalWidth) {
+  if (equipment?.naturalWidth) {
     const [column, row, size, gripX, gripY, followThrough] = gearPoses[gear];
     const cell = equipment.naturalWidth / 2;
     if (hit) ctx.rotate(followThrough);
