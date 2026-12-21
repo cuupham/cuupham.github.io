@@ -1,6 +1,6 @@
 import { LEVELS, GEAR, ENDING } from '../features/games/an-phieu-du/levels.js';
 import { createGame } from '../features/games/an-phieu-du/engine.js?v=75849cb477e6';
-import { createRenderer } from '../features/games/an-phieu-du/render.js?v=6f65956e2fb7';
+import { createRenderer } from '../features/games/an-phieu-du/render.js?v=62f3d8efab18';
 import { createAudio } from '../features/games/an-phieu-du/audio.js';
 import { SLOT_KEY, startRun, decodeSave, mergeSave, getStory, advanceStory, finishObjective, stageStatus } from '../features/games/an-phieu-du/progress.js?v=9a553ecb527a';
 

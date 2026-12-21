@@ -316,7 +316,7 @@ function heldBlade(ctx, gear, angle, reach, handX, hit) {
   stroke(ctx, '#e6ba62', 2, [[5, -width - 2], [5, width + 2]]);
 }
 
-function sheathedBlade(ctx, gear, poseName, lean) {
+function scabbard(ctx, gear, poseName, lean, drawn) {
   const length = gear === 'katana' ? 58 : 49;
   ctx.save();
   const low = poseName === 'duck' || poseName === 'slide' || poseName === 'brake';
@@ -325,8 +325,10 @@ function sheathedBlade(ctx, gear, poseName, lean) {
   stroke(ctx, '#282331', 9, [[0, 0], [length, 0]]);
   stroke(ctx, '#75503b', 6, [[2, 0], [length - 2, 0]]);
   stroke(ctx, '#e6ba62', 3, [[length - 3, -2], [length - 3, 2]]);
-  stroke(ctx, '#253247', 6, [[-12, 0], [1, 0]]);
-  stroke(ctx, '#bd8757', 3, [[-11, 0], [-3, 0]]);
+  if (!drawn) {
+    stroke(ctx, '#253247', 6, [[-12, 0], [1, 0]]);
+    stroke(ctx, '#bd8757', 3, [[-11, 0], [-3, 0]]);
+  }
   stroke(ctx, '#e6ba62', 2, [[1, -5], [1, 5]]);
   ctx.restore();
 }
@@ -383,6 +385,7 @@ function actor(ctx, hero, image, sheet, actions, blades, moving, equipment, floo
   const hit = movingPose ? hero.movingStrike.phase === 'strike' : hero.pose === 'strike' || (!pose && action === 'attack');
   if (usesBlade) {
     const drawn = !rope && (action === 'attack' || movingPose);
+    scabbard(ctx, gear, poseName, run ? stride * .018 : 0, drawn);
     if (drawn) {
       const angle = hit ? movingPose ? .12 : strikeAngles[bladeIndex]
         : poseName === 'guard' ? -.96 : recoverAngles[bladeIndex];
@@ -390,8 +393,6 @@ function actor(ctx, hero, image, sheet, actions, blades, moving, equipment, floo
       ctx.translate(handX, handY);
       heldBlade(ctx, gear, angle, SETS[gear].reach, handX, hit);
       ctx.restore();
-    } else {
-      sheathedBlade(ctx, gear, poseName, run ? stride * .018 : 0);
     }
   } else if (gear === 'wind' || rope || hero.pose === 'vault') {
     // Sling gear across the back while both hands are occupied by the hook.
