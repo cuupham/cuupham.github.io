@@ -43,7 +43,9 @@ let showPad = preferTouch();
 function syncPad() {
   frame.toggleAttribute('data-touch-capable', navigator.maxTouchPoints > 0 || anyCoarsePointer.matches);
   showPad = (recentInput ?? (preferTouch() ? 'touch' : 'keyboard')) === 'touch' || pointers.size > 0;
-  get('controls').hidden = view !== 'play' || !showPad;
+  const pad = get('controls');
+  pad.hidden = view !== 'play' || !showPad;
+  pad.inert = pad.hidden;
   get('guide-intro').hidden = showPad;
   get('guide-keys').hidden = showPad;
   get('guide-touch').hidden = !showPad;

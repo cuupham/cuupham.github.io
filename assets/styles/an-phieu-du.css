@@ -423,6 +423,11 @@ html:has(.apd-body) { scroll-padding-top: 0; background: #0b1e23; }
   margin-inline: auto;
   padding: 8px max(6px, env(safe-area-inset-right)) max(8px, env(safe-area-inset-bottom)) max(6px, env(safe-area-inset-left));
 }
+/* Preserve scroll position and scrollbar width during hybrid input changes. */
+.apd-frame[data-touch-capable]:has(.apd-scene[data-view="play"]) + .apd-controls[hidden] {
+  display: flex !important;
+  visibility: hidden;
+}
 .apd-controls > div { display: flex; align-items: center; gap: clamp(5px, 1vw, 14px); }
 .apd-controls button, .apd-frame :is(#apd-settings-button, #apd-pause) {
   --shine: #76d9ff;
