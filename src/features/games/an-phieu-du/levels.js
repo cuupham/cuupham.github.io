@@ -1,4 +1,4 @@
-const line = (speaker, text) => ({ speaker, text });
+const line = (speaker, text, cutaway) => cutaway ? { speaker, text, cutaway } : { speaker, text };
 const target = (x, y = 440) => ({ x, y });
 const platform = (x, y, w) => ({ x, y, w });
 const anchor = (id, x, y) => ({ id, x, y });
@@ -111,7 +111,7 @@ export const LEVELS = [
     art: 'rung-truc',
     palette: { sky: '#a2c89d', hill: '#376749', ground: '#343b2e', accent: '#f2d283' },
     intro: [
-      line('Dẫn truyện', 'Hộp chuông gõ hai ngắn, một dài. Cờ còn đỏ, nhưng An tưởng Linh đáp nên kéo cần. Cầu tre xoay ngang, Hạ mắc giữa khe cùng kiện thuốc.'),
+      line('Dẫn truyện', 'Hộp chuông gõ hai ngắn, một dài. Cờ còn đỏ, nhưng An tưởng Linh đáp nên kéo cần. Cầu tre xoay ngang, Hạ mắc giữa khe cùng kiện thuốc.', 'turning-bridge'),
       line('Hạ', 'An, buông cần ra! Tớ đang đứng ngay trên khớp quay.'),
       line('Duy', 'Khoan đã. Chuông chỉ phát lại bản tin cũ. Nhìn cờ kìa, bên kia vẫn đỏ.'),
     ],
@@ -236,7 +236,7 @@ export const LEVELS = [
         done: [
           line('Dẫn truyện', 'An đỡ ông gác đèn xuống bệ khô trước. Từ cửa sườn, Linh buộc nốt dây vào chốt rồi bám sang.'),
           line('An', 'Linh, nhìn tớ này. Nắm tay tớ!'),
-          line('Dẫn truyện', 'Linh vừa lên bệ thì chốt cửa bật tung. Cả hai kéo sợi dây rơi lên. Họ đã ra khỏi phòng đèn, nhưng bệ đá vẫn cách bờ.'),
+          line('Dẫn truyện', 'Linh vừa lên bệ thì chốt cửa bật tung. Cả hai kéo sợi dây rơi lên. Họ đã ra khỏi phòng đèn, nhưng bệ đá vẫn cách bờ.', 'breaking-latch'),
         ],
       }),
       step({

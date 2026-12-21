@@ -1,6 +1,7 @@
 import { LEVELS, GEAR, ENDING } from '../features/games/an-phieu-du/levels.js';
 import { createGame } from '../features/games/an-phieu-du/engine.js?v=75849cb477e6';
 import { createRenderer } from '../features/games/an-phieu-du/render.js?v=b31bc709360c';
+import { createCutaway } from '../features/games/an-phieu-du/cutaways.js';
 import { createAudio } from '../features/games/an-phieu-du/audio.js';
 import { SLOT_KEY, startRun, decodeSave, mergeSave, getStory, advanceStory, finishObjective, stageStatus, resumeMode } from '../features/games/an-phieu-du/progress.js?v=5f3fd1970461';
 
@@ -12,6 +13,7 @@ const scene = get('scene');
 const { prepare, draw } = createRenderer(canvas, horizon);
 const audio = createAudio();
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+const showCutaway = createCutaway(get('cutaway'), reduced);
 const compactCombat = matchMedia('(max-width: 740px), (pointer: coarse) and (orientation: landscape) and (max-height: 500px)');
 const artRoot = '/assets/images/games/an-phieu-du/';
 const weddingArt = artRoot + 'wedding.webp';
@@ -176,6 +178,7 @@ async function setArt(art) {
 }
 function setView(next) {
   const entering = next !== view;
+  if (next !== 'story') showCutaway();
   if (entering) setArtOnly(false);
   view = next;
   scene.dataset.view = next;
@@ -266,10 +269,17 @@ get('history').addEventListener('keydown', event => {
 });
 function showDialogue(lines, index, title, art, advance, skip) {
   const line = lines[index];
-  setArt(line.art ?? art);
+  const ready = setArt(line.art ?? art);
+  const passage = { lines, index, skip };
+  showCutaway();
   panel('story', title, line.text, [
     button(index === lines.length - 1 ? 'Tiếp tục' : 'Tiếp', advance, true),
-  ], { lines, index, skip });
+  ], passage);
+  if (line.cutaway) {
+    ready.then(() => {
+      if (view === 'story' && dialogue === passage) showCutaway(line.cutaway);
+    });
+  }
 }
 get('skip').addEventListener('click', () => {
   if (view === 'story') dialogue?.skip();

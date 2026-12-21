@@ -45,8 +45,8 @@
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/games.css?v=66cddb5987c9">
   <link rel="stylesheet" href="/assets/styles/covers.css?v=5b55b9f29c29">
-  <link rel="stylesheet" href="/assets/styles/an-phieu-du.css?v=f447b8db5839">
-  <script type="module" src="/src/pages/an-phieu-du.js?v=510eb502ad9b"></script>
+  <link rel="stylesheet" href="/assets/styles/an-phieu-du.css?v=cd241ba02673">
+  <script type="module" src="/src/pages/an-phieu-du.js?v=a84eddf611e9"></script>
 </head>
 <body class="apd-body">
   <header class="site-header shell">
@@ -66,6 +66,7 @@
     <section class="apd-frame" id="apd-player" aria-label="Trò chơi An Phiêu Du">
       <div class="apd-scene" id="apd-scene" data-view="menu" data-art="title-screen">
         <img class="apd-art" src="/assets/images/games/an-phieu-du/title-screen.webp" width="1439" height="810" alt="" decoding="async" fetchpriority="high">
+        <canvas id="apd-cutaway" class="apd-cutaway" width="560" height="300" aria-hidden="true" hidden></canvas>
         <canvas id="apd-horizon" width="960" height="540" aria-hidden="true" hidden></canvas>
         <canvas id="apd-canvas" width="960" height="540" tabindex="-1" aria-label="Sân chơi" aria-describedby="apd-guide-intro" hidden></canvas>
         <div id="apd-hud" class="apd-hud" hidden>
