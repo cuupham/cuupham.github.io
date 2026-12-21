@@ -633,6 +633,9 @@ html:has(.apd-body) { scroll-padding-top: 0; background: #0b1e23; }
 .apd-stage-modes input { accent-color: #ffdc97; }
 .apd-stage-modes label:has(:checked) { background: #f4d59b; color: #262032; }
 .apd-stage-modes label:has(:focus-visible) { outline: 2px solid #9cd9fa; outline-offset: 2px; }
+.apd-stage-resume { padding: 4px 16px 8px; }
+.apd-stage-resume button { text-align: start; }
+.apd-stage-resume small { display: block; margin-top: 2px; font-size: .72rem; }
 .apd-stage-list {
   max-height: min(60dvh, 32rem);
   overflow: auto;

@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { createGame, GROUND } from '../src/features/games/an-phieu-du/engine.js';
 import { ENDING, GEAR, INTRO, LEVELS } from '../src/features/games/an-phieu-du/levels.js';
-import { advanceStory, decodeSave, finishObjective, getStory, mergeSave, stageStatus, startRun } from '../src/features/games/an-phieu-du/progress.js';
+import { advanceStory, decodeSave, finishObjective, getStory, mergeSave, resumeMode, stageStatus, startRun } from '../src/features/games/an-phieu-du/progress.js';
 
 const TICK = 1 / 60;
 const MODES = ['assist', 'standard'];
@@ -318,9 +318,27 @@ test('save merges independent tabs and rejects an older writer on the same diffi
   const raw = JSON.stringify({ assist: newer, muted: true });
   assert.equal(mergeSave(raw, 'assist', original, original), null);
   assert.deepEqual(mergeSave(raw, 'standard', null, original), {
-    assist: newer, standard: original, muted: true,
+    assist: newer, standard: original, lastPlayed: 'standard', muted: true,
   });
   assert.deepEqual(mergeSave(raw, null, null, null, false), { assist: newer, muted: false });
+});
+
+test('one continue target follows the last campaign played, even at an earlier checkpoint', () => {
+  const early = startRun();
+  const later = { ...early, chapter: 2, step: 1, screen: 'play' };
+  const legacy = JSON.stringify({ assist: later, standard: early });
+  assert.equal(resumeMode(decodeSave(legacy)), 'assist');
+  const resumed = mergeSave(legacy, 'standard', early, early);
+  assert.equal(resumeMode(resumed, resumed.lastPlayed), 'standard');
+  assert.deepEqual(resumed.assist, later);
+  assert.deepEqual(resumed.standard, early);
+
+  const muted = mergeSave(JSON.stringify(resumed), null, null, null, true);
+  assert.equal(muted.lastPlayed, 'standard');
+  muted.standard = { ...early, chapter: 4, step: 2, screen: 'finished' };
+  assert.equal(resumeMode(muted, muted.lastPlayed), 'assist');
+  assert.equal(resumeMode({ standard: muted.standard }, 'standard'), undefined);
+  assert.equal(decodeSave(JSON.stringify({ assist: later, lastPlayed: 'standard' })).lastPlayed, undefined);
 });
 
 test('legacy saves migrate and malformed gear or story cursors fall back safely', () => {
