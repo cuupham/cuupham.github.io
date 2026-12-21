@@ -256,7 +256,7 @@ get('history-toggle').addEventListener('click', () => {
   list.scrollTop = list.scrollHeight;
 });
 get('history').addEventListener('close', () => {
-  if (view === 'story') get('title').focus({ preventScroll: true });
+  if (view === 'story') get('history-toggle').focus({ preventScroll: true });
 });
 get('history').addEventListener('keydown', event => {
   if (event.key === 'Escape') {

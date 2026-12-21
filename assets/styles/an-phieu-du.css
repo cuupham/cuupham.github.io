@@ -199,7 +199,6 @@
   background: #173a3e;
   color: #fff8e6;
 }
-.apd-scene[data-view="story"] .apd-story-tools button:hover:enabled { background: #eae0c3; }
 .apd-speaker {
   position: absolute;
   top: 0;
@@ -258,12 +257,31 @@
 .apd-portrait[data-title-portrait] img { display: none; }
 .apd-scene[data-portrait] .apd-speaker { left: calc(var(--portrait-size) + 48px); }
 .apd-line-count { color: #5c4c34; font-size: .76rem; font-variant-numeric: tabular-nums; }
-.apd-story-tools button, .apd-scene[data-view="story"] .apd-actions button:not(.apd-primary) {
+.apd-scene[data-view="story"] .apd-actions button:not(.apd-primary) {
   border-color: transparent;
   background: transparent;
   color: #364a43;
   padding-inline: 8px;
   font-size: .76rem;
+}
+.apd-frame #apd-history-toggle {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  padding: 0;
+  border-color: #b49a6b66;
+  background: #eadbbb66;
+  color: #274849;
+}
+.apd-frame #apd-history-toggle:hover { background: #eae0c3; }
+#apd-history-toggle svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 .apd-scene[data-view="story"] .apd-primary { min-width: 94px; }
 .apd-scene[data-view="story"] .apd-primary::after { content: "›"; margin-inline-start: 10px; font-size: 1.1em; }
