@@ -178,16 +178,68 @@ async function marked(paragraphs, names = []) {
   return paragraphs.map(p => highlight(p).map(s => p.slice(s.start, s.end)));
 }
 
-// L2-P2-19: every canonical story page must be listed in the sitemap, so a
-// new story can never again be silently omitted from it.
 async function checkSitemap() {
   const { STORIES } = await import('../data/stories.js');
+  const { GAMES, LISTED_GAMES } = await import('../data/games.js');
+  const { ARTICLES } = await import('../data/articles.js');
+  const origin = 'https://cuupham.github.io';
   const sitemap = readFileSync(join(root, 'sitemap.xml'), 'utf8');
-  const missing = STORIES
-    .map(story => `https://cuupham.github.io/${story.trangChiTiet}`)
-    .filter(url => !sitemap.includes(`<loc>${url}</loc>`));
-  assert.deepEqual(missing, [], `Sitemap is missing story URLs: ${missing.join(', ')}`);
-  return STORIES.length;
+  const urls = Array.from(sitemap.matchAll(/<loc>([^<]*)<\/loc>/g),
+    ([, url]) => decodeEntities(url.trim()));
+  const indexed = new Set(urls);
+  assert.equal(indexed.size, urls.length, 'Duplicate sitemap URLs');
+
+  const routes = [
+    ...STORIES.map(story => `/${story.trangChiTiet}`),
+    ...LISTED_GAMES.map(game => game.href),
+    ...ARTICLES.map(article => article.href),
+  ];
+  const missing = routes.filter(route => !indexed.has(`${origin}${route}`));
+  assert.deepEqual(missing, [], `Missing public URLs: ${missing.join(', ')}`);
+  for (const { href, listed } of GAMES) {
+    if (listed === false) assert.ok(!indexed.has(`${origin}${href}`), `Unlisted game: ${href}`);
+  }
+
+  const publicArticles = new Set(ARTICLES.map(({ href }) => href));
+  for (const url of urls) {
+    const { pathname, search } = new URL(url);
+    const file = pathname.endsWith('/') ? `${pathname}index.html` : pathname;
+    assert.ok(statSync(join(root, decodeURIComponent(file)), { throwIfNoEntry: false })?.isFile(),
+      `Missing sitemap target: ${url}`);
+    if (pathname === '/bai-viet/bai-viet.html') {
+      assert.ok(publicArticles.has(pathname + search), `Unregistered article: ${url}`);
+    }
+  }
+  return routes.length;
+}
+
+async function checkArticleLinks() {
+  const { ARTICLES, loadArticleBody } = await import('../data/articles.js');
+  const origin = 'https://cuupham.github.io';
+  const { KARAOKE_GUIDE } = await import('../data/articles/archive-karaoke.js');
+  assert.ok(!ARTICLES.some(({ id }) => id === KARAOKE_GUIDE.id), 'Archived article must stay out of the public feed');
+  const readable = [...ARTICLES, KARAOKE_GUIDE];
+  const articleIds = new Set(readable.map(({ id }) => id));
+  let checked = 0;
+  for (const article of readable) {
+    const blocks = await loadArticleBody(article);
+    for (const [, closing, tag, source] of stripNonContent(blocks.join('\n')).matchAll(htmlTag)) {
+      if (closing || tag.toLowerCase() !== 'a') continue;
+      const href = attributes(source).get('href');
+      if (!href) continue;
+      const url = new URL(href, origin + article.href);
+      if (url.origin !== origin) continue;
+      const { pathname, searchParams } = url;
+      const file = pathname.endsWith('/') ? `${pathname}index.html` : pathname;
+      assert.ok(statSync(join(root, decodeURIComponent(file)), { throwIfNoEntry: false })?.isFile(),
+        `${article.id}: missing page ${href}`);
+      if (pathname === '/bai-viet/bai-viet.html') {
+        assert.ok(articleIds.has(searchParams.get('bai')), `${article.id}: missing article ${href}`);
+      }
+      checked++;
+    }
+  }
+  return checked;
 }
 
 async function checkStoryShareImages() {
@@ -315,9 +367,13 @@ async function checkLegacyRedirects() {
 async function main() {
   const { infos } = await check('Story registry and volumes', checkRegistry);
   await check('Home, story index, and overview totals', checkTotals);
-  await check('Sitemap covers all stories', async () => {
+  await check('Sitemap covers public content', async () => {
     const checked = await checkSitemap();
-    console.log(`Sitemap: ${checked} story URLs present`);
+    console.log(`Sitemap: ${checked} public story, game, and article URLs present`);
+  });
+  await check('Article body links', async () => {
+    const checked = await checkArticleLinks();
+    console.log(`Article bodies: ${checked} internal links checked`);
   });
   await check('Story share images match the registry', checkStoryShareImages);
   await check('404 is not indexable', checkErrorPageIndexing);
