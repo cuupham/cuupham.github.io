@@ -12,7 +12,8 @@
     "check:catalog": "node scripts/check-catalog.mjs && node scripts/build-catalog.mjs --check",
     "check:noi-cap": "node --test tests/noi-cap/*.test.mjs",
     "test:tram-den": "node --test scripts/test-tram-den-mua-nuoc.mjs supabase/functions/tram-den-mua-nuoc/handler.test.mjs",
-    "test": "npm run check:noi-cap && npm run check:gold-miner && npm run check:catalog && npm run check:covers && npm run check:site && npm run check:html && npm run test:tram-den && npm run check:editorial",
+    "test:an-phieu-du": "node --test scripts/test-an-phieu-du.mjs",
+    "test": "npm run check:noi-cap && npm run check:gold-miner && npm run check:catalog && npm run check:covers && npm run check:site && npm run check:html && npm run test:tram-den && npm run check:editorial && npm run test:an-phieu-du",
     "preview": "node scripts/serve-site.cjs",
     "check:gold-miner": "node --test tests/gold-miner/*.test.mjs",
     "check:editorial": "node --test tests/editorial-*.test.mjs"

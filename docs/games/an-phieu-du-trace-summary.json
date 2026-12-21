@@ -1,0 +1,503 @@
+{
+  "scenes": {
+    "winch": {
+      "frames": 700,
+      "seconds": 12.05,
+      "fps": 58.094,
+      "median": 16.7,
+      "p95": 16.8,
+      "ge50": 4,
+      "ge100": 2,
+      "max": 150.0,
+      "jsP95": 1.8
+    },
+    "beetle": {
+      "frames": 721,
+      "seconds": 12.016,
+      "fps": 60.002,
+      "median": 16.7,
+      "p95": 16.7,
+      "ge50": 0,
+      "ge100": 0,
+      "max": 16.8,
+      "jsP95": 1.2
+    },
+    "cape": {
+      "frames": 722,
+      "seconds": 12.033,
+      "fps": 60.002,
+      "median": 16.7,
+      "p95": 16.7,
+      "ge50": 0,
+      "ge100": 0,
+      "max": 16.8,
+      "jsP95": 1.5
+    }
+  },
+  "total": {
+    "frames": 2143,
+    "seconds": 36.099,
+    "fps": 59.365,
+    "median": 16.7,
+    "p95": 16.7,
+    "ge50": 4,
+    "ge100": 2,
+    "max": 150.0,
+    "jsP95": 1.5
+  },
+  "spans": [
+    {
+      "scene": "winch",
+      "index": 9,
+      "interval": 150.0,
+      "frameAt": 2124.8,
+      "frameWork": 0.5,
+      "stepWork": 0.1,
+      "drawWork": 0.4,
+      "previousWork": 0.2,
+      "hostTimerMax": 13.817,
+      "hostTimerLate": [],
+      "traceMatched": true,
+      "mainThread": "CrRendererMain",
+      "mainTasks": [
+        {
+          "task": "ThreadControllerImpl::RunTask",
+          "offset": -146.479,
+          "duration": 148.744,
+          "args": {
+            "src_file": "cc/trees/proxy_impl.cc",
+            "src_func": "ScheduledActionSendBeginMainFrame",
+            "src_line": 849
+          }
+        },
+        {
+          "task": "ProxyMain::BeginMainFrame",
+          "offset": -146.477,
+          "duration": 148.738,
+          "args": {
+            "begin_frame_id": 156287,
+            "main_frame_pipeline": {
+              "main_frame_id": 12649465219964992916,
+              "step": "BEGIN_MAIN_FRAME"
+            }
+          }
+        },
+        {
+          "task": "LayerTreeHost::DoUpdateLayers",
+          "offset": -145.961,
+          "duration": 148.053,
+          "args": {
+            "source_frame_number": 26
+          }
+        },
+        {
+          "task": "ThreadControllerImpl::RunTask",
+          "offset": 4.206,
+          "duration": 33.641,
+          "args": {
+            "src_file": "cc/trees/proxy_impl.cc",
+            "src_func": "ScheduledActionSendBeginMainFrame",
+            "src_line": 849
+          }
+        },
+        {
+          "task": "ProxyMain::BeginMainFrame",
+          "offset": 4.212,
+          "duration": 33.633,
+          "args": {
+            "begin_frame_id": 156296,
+            "main_frame_pipeline": {
+              "main_frame_id": 12649465219964992904,
+              "step": "BEGIN_MAIN_FRAME"
+            }
+          }
+        },
+        {
+          "task": "LayerTreeHost::DoUpdateLayers",
+          "offset": 5.071,
+          "duration": 32.695,
+          "args": {
+            "source_frame_number": 27
+          }
+        }
+      ],
+      "maxRasterTask": 0.0,
+      "droppedFrames": 8,
+      "skipReasons": {
+        "2": 8
+      }
+    },
+    {
+      "scene": "winch",
+      "index": 29,
+      "interval": 116.7,
+      "frameAt": 2591.6,
+      "frameWork": 10.2,
+      "stepWork": 0.1,
+      "drawWork": 5.9,
+      "previousWork": 0.4,
+      "hostTimerMax": 12.973,
+      "hostTimerLate": [],
+      "traceMatched": true,
+      "mainThread": "CrRendererMain",
+      "mainTasks": [
+        {
+          "task": "ThreadControllerImpl::RunTask",
+          "offset": -95.333,
+          "duration": 110.578,
+          "args": {
+            "src_file": "cc/trees/proxy_impl.cc",
+            "src_func": "ScheduledActionSendBeginMainFrame",
+            "src_line": 849
+          }
+        },
+        {
+          "task": "ProxyMain::BeginMainFrame",
+          "offset": -95.324,
+          "duration": 110.486,
+          "args": {
+            "begin_frame_id": 156317,
+            "main_frame_pipeline": {
+              "main_frame_id": 12649465219964992590,
+              "step": "BEGIN_MAIN_FRAME"
+            }
+          }
+        },
+        {
+          "task": "LayerTreeHost::DoUpdateLayers",
+          "offset": -94.677,
+          "duration": 109.747,
+          "args": {
+            "source_frame_number": 46
+          }
+        },
+        {
+          "task": "ThreadControllerImpl::RunTask",
+          "offset": 15.378,
+          "duration": 28.137,
+          "args": {
+            "src_file": "cc/trees/proxy_impl.cc",
+            "src_func": "ScheduledActionSendBeginMainFrame",
+            "src_line": 849
+          }
+        },
+        {
+          "task": "ProxyMain::BeginMainFrame",
+          "offset": 15.38,
+          "duration": 28.131,
+          "args": {
+            "begin_frame_id": 156324,
+            "main_frame_pipeline": {
+              "main_frame_id": 12649465219964992678,
+              "step": "BEGIN_MAIN_FRAME"
+            }
+          }
+        },
+        {
+          "task": "LayerTreeHost::DoUpdateLayers",
+          "offset": 25.81,
+          "duration": 17.586,
+          "args": {
+            "source_frame_number": 47
+          }
+        },
+        {
+          "task": "ThreadControllerImpl::RunTask",
+          "offset": -115.703,
+          "duration": 14.033,
+          "args": {
+            "src_file": "cc/trees/proxy_impl.cc",
+            "src_func": "ScheduledActionSendBeginMainFrame",
+            "src_line": 849
+          }
+        },
+        {
+          "task": "ProxyMain::BeginMainFrame",
+          "offset": -115.7,
+          "duration": 14.026,
+          "args": {
+            "begin_frame_id": 156316,
+            "main_frame_pipeline": {
+              "main_frame_id": 12649465219964992580,
+              "step": "BEGIN_MAIN_FRAME"
+            }
+          }
+        },
+        {
+          "task": "LayerTreeHost::DoUpdateLayers",
+          "offset": -113.525,
+          "duration": 11.76,
+          "args": {
+            "source_frame_number": 45
+          }
+        },
+        {
+          "task": "FireAnimationFrame",
+          "offset": 15.413,
+          "duration": 10.217,
+          "args": {
+            "data": {
+              "frame": "EB5EDADB379FD98BD71766F4F2AC14BE",
+              "id": 45
+            }
+          }
+        },
+        {
+          "task": "FunctionCall",
+          "offset": 15.427,
+          "duration": 10.192,
+          "args": {
+            "data": {
+              "columnNumber": 19,
+              "frame": "EB5EDADB379FD98BD71766F4F2AC14BE",
+              "functionName": "nextFrame",
+              "isolate": "11963060173498957062",
+              "lineNumber": 493,
+              "sampleTraceId": 3357466308639913,
+              "scriptId": "380",
+              "url": "http://127.0.0.1:4187/src/pages/an-phieu-du.js"
+            }
+          }
+        },
+        {
+          "task": "GpuChannelHost::VerifyFlush",
+          "offset": -38.461,
+          "duration": 9.21,
+          "args": {}
+        }
+      ],
+      "maxRasterTask": 0.259,
+      "droppedFrames": 7,
+      "skipReasons": {
+        "2": 5,
+        "1": 1
+      }
+    },
+    {
+      "scene": "winch",
+      "index": 45,
+      "interval": 50,
+      "frameAt": 2924.8,
+      "frameWork": 0.5,
+      "stepWork": 0.1,
+      "drawWork": 0.4,
+      "previousWork": 4.4,
+      "hostTimerMax": 13.092,
+      "hostTimerLate": [],
+      "traceMatched": true,
+      "mainThread": "CrRendererMain",
+      "mainTasks": [
+        {
+          "task": "ThreadControllerImpl::RunTask",
+          "offset": -50.703,
+          "duration": 40.507,
+          "args": {
+            "src_file": "v8/src/heap/incremental-marking-job.cc",
+            "src_func": "void v8::internal::IncrementalMarkingJob::ScheduleTask()",
+            "src_line": 67
+          }
+        },
+        {
+          "task": "MajorGC",
+          "offset": -50.613,
+          "duration": 39.824,
+          "args": {
+            "type": "finalize incremental marking via task",
+            "usedHeapSizeAfter": 4043328,
+            "usedHeapSizeBefore": 4768832
+          }
+        },
+        {
+          "task": "V8.GC_MARK_COMPACTOR",
+          "offset": -50.598,
+          "duration": 39.619,
+          "args": {
+            "epoch": 510
+          }
+        },
+        {
+          "task": "V8.GC_MC_MARK",
+          "offset": -50.564,
+          "duration": 15.935,
+          "args": {
+            "UseBackgroundThreads": true
+          }
+        },
+        {
+          "task": "ThreadControllerImpl::RunTask",
+          "offset": -10.002,
+          "duration": 15.784,
+          "args": {
+            "src_file": "cc/trees/proxy_impl.cc",
+            "src_func": "ScheduledActionSendBeginMainFrame",
+            "src_line": 849
+          }
+        },
+        {
+          "task": "V8.GC_MC_MARK_FULL_CLOSURE_PARALLEL",
+          "offset": -50.447,
+          "duration": 15.781,
+          "args": {}
+        },
+        {
+          "task": "ProxyMain::BeginMainFrame",
+          "offset": -10.0,
+          "duration": 15.778,
+          "args": {
+            "begin_frame_id": 156341,
+            "main_frame_pipeline": {
+              "main_frame_id": 12649465219964992282,
+              "step": "BEGIN_MAIN_FRAME"
+            }
+          }
+        },
+        {
+          "task": "V8.GC_MC_MARK_WEAK_CLOSURE_EPHEMERON_MARKING",
+          "offset": -50.437,
+          "duration": 9.267,
+          "args": {}
+        },
+        {
+          "task": "V8.GC_MC_MARK_EMBEDDER_TRACING",
+          "offset": -50.433,
+          "duration": 9.185,
+          "args": {}
+        },
+        {
+          "task": "V8.GC_MC_CLEAR",
+          "offset": -34.624,
+          "duration": 8.68,
+          "args": {}
+        },
+        {
+          "task": "V8.GC_MC_CLEAR_JOIN_JOB",
+          "offset": -34.598,
+          "duration": 8.65,
+          "args": {}
+        },
+        {
+          "task": "LayerTreeHost::DoUpdateLayers",
+          "offset": -3.025,
+          "duration": 8.621,
+          "args": {
+            "source_frame_number": 62
+          }
+        }
+      ],
+      "maxRasterTask": 0.793,
+      "droppedFrames": 2,
+      "skipReasons": {
+        "2": 2
+      }
+    },
+    {
+      "scene": "winch",
+      "index": 629,
+      "interval": 50,
+      "frameAt": 12691.1,
+      "frameWork": 0.4,
+      "stepWork": 0.0,
+      "drawWork": 0.3,
+      "previousWork": 3.2,
+      "hostTimerMax": 23.413,
+      "hostTimerLate": [],
+      "traceMatched": true,
+      "mainThread": "CrRendererMain",
+      "mainTasks": [
+        {
+          "task": "ThreadControllerImpl::RunTask",
+          "offset": -16.801,
+          "duration": 20.24,
+          "args": {
+            "src_file": "cc/trees/proxy_impl.cc",
+            "src_func": "ScheduledActionSendBeginMainFrame",
+            "src_line": 849
+          }
+        },
+        {
+          "task": "ProxyMain::BeginMainFrame",
+          "offset": -16.751,
+          "duration": 20.187,
+          "args": {
+            "begin_frame_id": 156927,
+            "main_frame_pipeline": {
+              "main_frame_id": 12649465219964987336,
+              "step": "BEGIN_MAIN_FRAME"
+            }
+          }
+        },
+        {
+          "task": "LayerTreeHost::DoUpdateLayers",
+          "offset": -7.533,
+          "duration": 10.863,
+          "args": {
+            "source_frame_number": 646
+          }
+        },
+        {
+          "task": "FireAnimationFrame",
+          "offset": -15.803,
+          "duration": 7.227,
+          "args": {
+            "data": {
+              "frame": "EB5EDADB379FD98BD71766F4F2AC14BE",
+              "id": 644
+            }
+          }
+        },
+        {
+          "task": "FunctionCall",
+          "offset": -13.297,
+          "duration": 4.708,
+          "args": {
+            "data": {
+              "columnNumber": 19,
+              "frame": "EB5EDADB379FD98BD71766F4F2AC14BE",
+              "functionName": "nextFrame",
+              "isolate": "11963060173498957062",
+              "lineNumber": 493,
+              "sampleTraceId": 3357466308634163,
+              "scriptId": "380",
+              "url": "http://127.0.0.1:4187/src/pages/an-phieu-du.js"
+            }
+          }
+        },
+        {
+          "task": "ThreadControllerImpl::RunTask",
+          "offset": 8.399,
+          "duration": 3.29,
+          "args": {
+            "src_file": "cc/trees/proxy_impl.cc",
+            "src_func": "ScheduledActionSendBeginMainFrame",
+            "src_line": 849
+          }
+        },
+        {
+          "task": "ProxyMain::BeginMainFrame",
+          "offset": 8.407,
+          "duration": 3.28,
+          "args": {
+            "begin_frame_id": 156930,
+            "main_frame_pipeline": {
+              "main_frame_id": 12649465219964986932,
+              "step": "BEGIN_MAIN_FRAME"
+            }
+          }
+        },
+        {
+          "task": "LayerTreeHost::DoUpdateLayers",
+          "offset": 9.011,
+          "duration": 2.626,
+          "args": {
+            "source_frame_number": 647
+          }
+        }
+      ],
+      "maxRasterTask": 0.0,
+      "droppedFrames": 2,
+      "skipReasons": {
+        "2": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,654 @@
+import { LEVELS, GEAR, ENDING } from '../features/games/an-phieu-du/levels.js';
+import { createGame } from '../features/games/an-phieu-du/engine.js';
+import { createRenderer } from '../features/games/an-phieu-du/render.js';
+import { createAudio } from '../features/games/an-phieu-du/audio.js';
+import { SLOT_KEY, startRun, decodeSave, mergeSave, getStory, advanceStory, finishObjective } from '../features/games/an-phieu-du/progress.js';
+
+const get = id => document.getElementById('apd-' + id);
+const canvas = get('canvas');
+const horizon = get('horizon');
+const frame = get('player');
+const scene = get('scene');
+const { prepare, draw } = createRenderer(canvas, horizon);
+const audio = createAudio();
+const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+const compactCombat = matchMedia('(max-width: 740px), (pointer: coarse) and (orientation: landscape) and (max-height: 500px)');
+const artRoot = '/assets/images/games/an-phieu-du/';
+const weddingArt = artRoot + 'wedding.webp';
+const bindings = {
+  KeyA: 'left', ArrowLeft: 'left', KeyD: 'right', ArrowRight: 'right',
+  Space: 'jump', ArrowUp: 'jump', KeyS: 'drop', ArrowDown: 'drop',
+  KeyL: 'hook', KeyJ: 'attack', KeyK: 'dodge', KeyU: 'special', KeyE: 'interact',
+};
+const labels = { assist: 'Hỗ trợ', standard: 'Chuẩn' };
+const signalLabels = { red: '■ Dừng', yellow: '▲ Chuẩn bị', green: '● Đi tiếp' };
+const held = new Map();
+const pointers = new Map();
+const queued = new Map();
+const controls = [...get('controls').querySelectorAll('[data-key]')];
+let showPad = matchMedia('(any-pointer: coarse)').matches;
+function syncPad() {
+  get('controls').hidden = view !== 'play' || !showPad;
+  get('pad').setAttribute('aria-pressed', String(showPad));
+}
+get('pad').addEventListener('click', () => {
+  clearInput();
+  showPad = !showPad;
+  syncPad();
+  refreshHUD();
+  canvas.focus({ preventScroll: true });
+});
+const outsideFrame = document.querySelectorAll('.site-header, .apd-footer');
+let storeOkay = true;
+let saves = {};
+let lastWritten = null;
+let saveConflict = false;
+let view = 'menu';
+let mode = 'assist';
+let run = null;
+let game = null;
+let muted = false;
+let animationFrame = null;
+let previousTime;
+let accumulator = 0;
+const artwork = new Map();
+let requestedArt;
+let visibleArt = scene.querySelector('.apd-art');
+let dialogue = null;
+const portraitPositions = new Map([
+  ['An', [0, 0]], ['Linh', [1, 0]], ['Bà Năm', [2, 0]],
+  ['Hạ', [0, 1]], ['Duy', [1, 1]], ['Kha', [2, 1]],
+  ['Lời nhắn của Linh', [1, 0]], ['Tin của Linh', [1, 0]],
+]);
+const portraitFrame = get('portrait');
+let portraitReady = false;
+get('portrait-sheet').decode().then(() => {
+  portraitReady = true;
+  if (scene.hasAttribute('data-portrait')) portraitFrame.hidden = false;
+}, () => {});
+
+function load() {
+  try {
+    const { muted: soundOff, ...slots } = decodeSave(localStorage.getItem(SLOT_KEY));
+    saves = slots;
+    muted = soundOff;
+    storeOkay = true;
+  } catch { storeOkay = false; }
+}
+load();
+
+function reportSave() {
+  get('status').toggleAttribute('data-warning', saveConflict || !storeOkay);
+  get('status').textContent = saveConflict
+    ? 'Ô lưu vừa đổi ở tab khác. Về đầu để mở tiến độ mới nhất.'
+    : storeOkay ? 'Tiến độ lưu trên thiết bị này.' : 'Thiết bị chưa lưu được. Tiến độ còn trong phiên này.';
+}
+function save(progress = true) {
+  const slot = progress && run ? mode : null;
+  if (slot) saves[mode] = { ...run };
+  try {
+    const data = mergeSave(localStorage.getItem(SLOT_KEY), slot, lastWritten, run, progress ? undefined : muted);
+    if (data) {
+      localStorage.setItem(SLOT_KEY, JSON.stringify(data));
+      if (slot) {
+        lastWritten = data[slot];
+        saveConflict = false;
+      }
+      storeOkay = true;
+    } else saveConflict = true;
+  } catch { storeOkay = false; }
+  reportSave();
+}
+function clearInput() {
+  held.clear();
+  pointers.clear();
+  queued.clear();
+  controls.forEach(button => button.removeAttribute('data-held'));
+}
+function button(text, click, main = false) {
+  const node = document.createElement('button');
+  node.type = 'button';
+  node.textContent = text;
+  if (main) node.className = 'apd-primary';
+  node.addEventListener('click', click);
+  return node;
+}
+function loadArt(url) {
+  if (visibleArt.getAttribute('src') === url) return Promise.resolve(visibleArt);
+
+  if (!artwork.has(url)) {
+    const image = new Image();
+    image.className = 'apd-art';
+    image.alt = '';
+    image.src = url;
+    artwork.set(url, image.decode().then(() => image, () => {
+      artwork.delete(url);
+      return null;
+    }));
+  }
+  return artwork.get(url);
+}
+async function setArt(art) {
+  const url = artRoot + art + '.webp';
+  requestedArt = url;
+  if (scene.dataset.art === art) return;
+
+  const image = await loadArt(url);
+  if (!image || requestedArt !== url || visibleArt === image) return;
+
+  // Use the decoded node itself so the previous art stays in place until the swap.
+  visibleArt.replaceWith(image);
+  visibleArt = image;
+  scene.dataset.art = art;
+  artwork.delete(url);
+}
+function setView(next) {
+  const entering = next !== view;
+  if (entering) setArtOnly(false);
+  view = next;
+  scene.dataset.view = next;
+  clearInput();
+  const playing = next === 'play';
+  get('overlay').hidden = playing;
+  canvas.hidden = !playing && next !== 'pause' && next !== 'lost';
+  horizon.hidden = canvas.hidden;
+  get('hud').hidden = !playing;
+  syncPad();
+  get('pad').hidden = !playing;
+  get('task').hidden = !playing;
+  get('objective').hidden = next !== 'pause';
+  get('pause').hidden = !playing;
+  get('art-toggle').hidden = next !== 'story' && next !== 'finish';
+  audio.pause(next === 'pause');
+  previousTime = undefined;
+  accumulator = 0;
+  if (playing) {
+    animationFrame ??= requestAnimationFrame(nextFrame);
+    canvas.focus({ preventScroll: true });
+  } else if (animationFrame !== null) {
+    cancelAnimationFrame(animationFrame);
+    animationFrame = null;
+  }
+  if ((playing || (entering && next === 'story')) && !frame.classList.contains('apd-expanded')) {
+    frame.scrollIntoView({ block: 'start', behavior: 'instant' });
+  }
+}
+function panel(next, title, copy, actions, passage = null) {
+  setView(next);
+  dialogue = passage;
+  const speaker = passage?.lines[passage.index].speaker;
+  const portrait = portraitPositions.get(speaker);
+  scene.toggleAttribute('data-portrait', Boolean(portrait));
+  portraitFrame.hidden = !portrait || !portraitReady;
+  if (portrait) {
+    portraitFrame.style.setProperty('--portrait-x', (-100 * portrait[0]) + '%');
+    portraitFrame.style.setProperty('--portrait-y', (-100 * portrait[1]) + '%');
+  }
+  get('overlay').scrollTop = 0;
+  get('title').textContent = title;
+  get('speaker').hidden = !speaker;
+  get('speaker').textContent = speaker ?? '';
+  get('copy').textContent = copy;
+  get('story-tools').hidden = !passage;
+  get('skip').hidden = !passage;
+  if (passage) get('line-count').textContent = (passage.index + 1) + ' / ' + passage.lines.length;
+  get('actions').replaceChildren(...actions);
+  get('title').focus({ preventScroll: true });
+}
+function setArtOnly(active) {
+  scene.toggleAttribute('data-art-only', active);
+  get('overlay').inert = active;
+  get('art-toggle').textContent = active ? 'Hiện giao diện' : 'Xem tranh';
+  get('art-toggle').setAttribute('aria-pressed', String(active));
+}
+get('art-toggle').addEventListener('click', () => {
+  const active = !scene.hasAttribute('data-art-only');
+  setArtOnly(active);
+  if (!active) get('title').focus({ preventScroll: true });
+});
+get('history-toggle').addEventListener('click', () => {
+  if (!dialogue) return;
+  const list = get('history-lines');
+  list.replaceChildren(...dialogue.lines.slice(0, dialogue.index + 1).map(line => {
+    const row = document.createElement('li');
+    const name = document.createElement('strong');
+    const copy = document.createElement('p');
+    name.textContent = line.speaker;
+    copy.textContent = line.text;
+    row.append(name, copy);
+    return row;
+  }));
+  get('history').showModal();
+  list.scrollTop = list.scrollHeight;
+});
+get('history').addEventListener('close', () => {
+  if (view === 'story') get('title').focus({ preventScroll: true });
+});
+get('history').addEventListener('keydown', event => {
+  if (event.key === 'Escape') {
+    event.preventDefault();
+    get('history').close();
+  }
+});
+function showDialogue(lines, index, title, art, advance, skip) {
+  const line = lines[index];
+  setArt(line.art ?? art);
+  panel('story', title, line.text, [
+    button(index === lines.length - 1 ? 'Tiếp tục' : 'Tiếp', advance, true),
+  ], { lines, index, skip });
+}
+get('skip').addEventListener('click', () => {
+  if (view === 'story') dialogue?.skip();
+});
+get('overlay').addEventListener('click', event => {
+  if (view !== 'story' || event.target.closest('button, .apd-panel-footer')) return;
+  if (!event.target.closest('.apd-card')) return;
+  if (window.getSelection()?.isCollapsed === false) return;
+  get('actions').firstElementChild.click();
+});
+function route() {
+  const progress = run ?? Object.values(saves).sort((a, b) => b.chapter - a.chapter || b.step - a.step)[0];
+  const finished = ['ending', 'finished'].includes(progress?.screen);
+  get('route').replaceChildren(...LEVELS.map((level, index) => {
+    const node = document.createElement('li');
+    const title = document.createElement('strong');
+    const state = document.createElement('span');
+    title.textContent = level.name;
+    const active = !finished && index === (progress?.chapter ?? 0);
+    if (active) node.setAttribute('aria-current', 'step');
+    state.textContent = finished || index < (progress?.chapter ?? 0) ? 'Đã qua' : active ? 'Đang đi' : 'Chưa đến';
+    node.append(title, state);
+    return node;
+  }));
+}
+function home() {
+  run = null;
+  game = null;
+  if (storeOkay || saveConflict) load();
+  saveConflict = false;
+  syncMute();
+  reportSave();
+  audio.scene('menu');
+  setArt('title-screen');
+  get('location').textContent = 'Bến Lạch';
+  const actions = Object.entries(saves).filter(([, item]) => item.screen !== 'finished').map(([difficulty, item]) => {
+    const resume = button('Tiếp tục · ' + labels[difficulty], () => begin(difficulty, true), true);
+    const chapter = LEVELS[item.chapter];
+    const position = document.createElement('small');
+    position.textContent = item.screen === 'ending' ? 'Đoạn kết' : chapter.name + ' · ' + (item.step + 1) + '/' + chapter.steps.length;
+    resume.append(position);
+    return resume;
+  });
+  actions.push(button('Chuyến mới', chooseMode, !actions.length));
+  if (Object.values(saves).some(item => ['ending', 'finished'].includes(item.screen))) actions.push(button('Xem lại đoạn kết', ending));
+  actions.push(button('Điều khiển', showGuide));
+  panel('menu', 'An Phiêu Du', 'Lần theo ba nút dây Linh để lại. Vượt năm vùng trước khi nước cắt lối ra Mũi Hải Âu.', actions);
+  route();
+}
+function chooseMode() {
+  audio.unlock();
+  const details = {
+    assist: 'Dấu báo lâu hơn, chịu ít sát thương hơn.',
+    standard: 'Nhịp chiến đấu và sát thương nguyên bản.',
+  };
+  const choices = Object.keys(labels).map(difficulty => {
+    const choice = button(labels[difficulty], () => {
+      if (!saves[difficulty]) begin(difficulty, false);
+      else panel('menu', 'Bắt đầu lại chuyến này?', 'Chuyến mới sẽ thay tiến độ ở chế độ ' + labels[difficulty] + '.', [
+        button('Giữ tiến độ cũ', chooseMode, true),
+        button('Bắt đầu lại', () => begin(difficulty, false)),
+      ]);
+    }, difficulty === 'assist');
+    choice.classList.add('apd-mode-option');
+    const description = document.createElement('small');
+    description.textContent = details[difficulty];
+    choice.append(description);
+    return choice;
+  });
+  panel('menu', 'Chọn độ khó', 'Mỗi chế độ lưu một tiến độ riêng.', [...choices, button('Về đầu', home)]);
+}
+function begin(difficulty, resume) {
+  audio.unlock();
+  mode = difficulty;
+  lastWritten = saves[difficulty] ?? null;
+  run = resume ? { ...lastWritten } : startRun();
+  if (!resume) save();
+  showRun();
+  frame.scrollIntoView({ block: 'start' });
+}
+function showRun() {
+  const level = LEVELS[run.chapter];
+  route();
+  if (run.screen !== 'ending' && run.screen !== 'finished') prepare(level);
+  if (run.screen === 'play') { playCheckpoint(); return; }
+  if (run.screen === 'finished') { finishPanel(); return; }
+  const endingScene = run.screen === 'ending';
+  if (endingScene) loadArt(weddingArt);
+  audio.scene(endingScene ? 'ending' : level.id);
+  get('location').textContent = endingScene ? 'Kết bài · Về cùng một đường' : level.name + ' · Độ khó: ' + labels[mode];
+  const sceneData = getStory(run);
+  showDialogue(sceneData.lines, run.line, sceneData.title, sceneData.art,
+    () => nextStory(false), () => nextStory(true));
+}
+function nextStory(skip) {
+  run = advanceStory(run, skip);
+  save();
+  showRun();
+}
+function playCheckpoint() {
+  const level = LEVELS[run.chapter];
+  audio.scene(level.id);
+  const gear = Object.keys(GEAR).filter(id => GEAR[id].unlock <= run.chapter);
+  const selected = gear.includes(run.gear) ? run.gear : 'sword';
+  get('gear').replaceChildren(...gear.map(id => {
+    const label = document.createElement('label');
+    const input = document.createElement('input');
+    input.type = 'radio';
+    input.name = 'apd-loadout';
+    input.value = id;
+    input.checked = id === selected;
+    const icon = document.createElement('span');
+    icon.className = 'apd-gear-icon';
+    icon.dataset.gear = id;
+    icon.setAttribute('aria-hidden', 'true');
+    const copy = document.createElement('span');
+    const caption = document.createElement('strong');
+    caption.textContent = GEAR[id].name;
+    const description = document.createElement('small');
+    description.textContent = GEAR[id].description;
+    input.setAttribute('aria-description', GEAR[id].description);
+    copy.append(caption, description);
+    label.append(input, icon, copy);
+    return label;
+  }));
+  game = createGame(level, { mode, checkpoint: run.step, gear: selected });
+  get('gear-note').textContent = GEAR[selected].description;
+  get('location').textContent = (run.chapter + 1) + '/5 · ' + level.name + ' · ' + (run.step + 1) + '/' + level.steps.length;
+  get('mission-art').src = artRoot + level.art + '.webp';
+  get('mission-region').textContent = level.name + ' · ' + (run.step + 1) + '/' + level.steps.length;
+  get('detail').textContent = game.state.objective.label;
+  get('hint').textContent = game.state.objective.hint;
+  setView('play');
+  refreshHUD();
+}
+function checkpointWon() {
+  audio.play('win');
+  if (run.chapter === LEVELS.length - 1 && run.step === LEVELS[run.chapter].steps.length - 1) {
+    loadArt(weddingArt);
+  }
+  run = finishObjective(run);
+  save();
+  showRun();
+}
+function finishPanel() {
+  setArt('wedding');
+  panel('finish', 'Hai người, một đường về', 'Đã hoàn thành năm vùng. An và Linh đã về Bến Lạch.', [
+    button('Xem lại đoạn kết', ending, true),
+    button('Về đầu', home),
+  ]);
+}
+function ending() {
+  audio.scene('ending');
+  loadArt(weddingArt);
+  get('location').textContent = 'Kết bài · Về cùng một đường';
+  let index = 0;
+  function advance() {
+    if (index === ENDING.length) {
+      finishPanel();
+      return;
+    }
+    showDialogue(ENDING, index, 'Về cùng một đường', LEVELS[0].art, advance, finishPanel);
+    index += 1;
+  }
+  advance();
+  frame.scrollIntoView({ block: 'start' });
+}
+function showGuide() {
+  get('guide').showModal();
+}
+function pause() {
+  if (view === 'pause') { setView('play'); return; }
+  if (view !== 'play') return;
+  panel('pause', 'Tạm dừng', '', [
+    button('Tiếp tục', () => setView('play'), true), button('Điều khiển', showGuide), button('Về đầu', home),
+  ]);
+}
+function updateTask(hero, enemies, key, goal) {
+  const task = get('task');
+  const keycap = get('task-key');
+  const text = get('task-text');
+  const meter = get('threat-meter');
+  // A live attack takes priority over a different machine in recovery.
+  const threat = compactCombat.matches && enemies.find(enemy => enemy.hp > 0 && enemy.attack);
+  const opening = !threat && compactCombat.matches && enemies.some(enemy =>
+    enemy.hp > 0 && enemy.profile.boss && enemy.action === 'recover' && Math.abs(hero.x - enemy.x) <= 180);
+  const phase = threat ? threat.action : opening ? 'opening' : '';
+  const label = threat ? '▲ ' + threat.attack.spec.name : opening ? '◇ Hở lõi · Phản công' : goal;
+
+  if (task.dataset.threat !== phase) task.dataset.threat = phase;
+  if (text.textContent !== label) text.textContent = label;
+  keycap.toggleAttribute('hidden', showPad || Boolean(phase));
+  if (keycap.textContent !== key) keycap.textContent = key;
+  meter.toggleAttribute('hidden', phase !== 'windup');
+  if (!meter.hidden) {
+    // Keep the visible countdown tied to the simulation clock.
+    const progress = 1 - threat.timer / threat.duration;
+    meter.style.transform = 'scaleX(' + progress + ')';
+  }
+}
+
+function refreshHUD() {
+  const { hero, signal, objective, linked, enemies, rescued, lastDamage, time } = game.state;
+  const healthMeter = get('hp');
+  const energyMeter = get('energy');
+  if (healthMeter.value !== hero.hp) healthMeter.value = hero.hp;
+  if (energyMeter.value !== hero.energy) energyMeter.value = hero.energy;
+  if (get('hp-value').textContent !== String(hero.hp)) get('hp-value').textContent = hero.hp;
+  if (get('energy-value').textContent !== String(hero.energy)) get('energy-value').textContent = hero.energy;
+  const badge = get('signal');
+  const useSignal = objective.action === 'signal' || objective.action === 'special';
+  const water = !useSignal && objective.hazards?.some(hazard => hazard.type === 'water');
+  const anchorCount = objective.sequence?.length ?? objective.anchors.length;
+  badge.toggleAttribute('hidden', !useSignal && !water);
+  if (!badge.hidden) {
+    if (badge.dataset.signal !== signal) badge.dataset.signal = signal;
+    const waterLabels = { red: '▲ Nước xiết · Lên bệ', yellow: '◇ Nước đang rút', green: '● Nước êm' };
+    const label = (water ? waterLabels[signal] : signalLabels[signal]) + (objective.action === 'special' ? ' · Neo ' + linked.length + '/' + anchorCount : '');
+    if (badge.textContent !== label) badge.textContent = label;
+  }
+  const damage = get('damage');
+  damage.toggleAttribute('hidden', !lastDamage || time - lastDamage.time > 1);
+  if (!damage.hidden) {
+    const label = '−' + lastDamage.amount + ' · ' + lastDamage.source;
+    if (damage.textContent !== label) damage.textContent = label;
+  }
+  const alive = enemies.filter(enemy => enemy.hp > 0).length;
+  const rescueHint = objective.action === 'rescue' && linked.length && objective.rescue[rescued];
+  let help = objective.hint;
+  if (alive) help = 'Còn ' + alive + ' máy · ' + help;
+  else if (rescueHint) help = rescueHint + ' · Nhấn E hoặc Tương tác (' + rescued + '/2)';
+  else if (objective.action === 'special' && linked.length === anchorCount) {
+    help = mode === 'standard'
+      ? 'Đến cọc bờ, chờ đèn xanh rồi bấm U hoặc Chiêu. Nếu đang giữ, nhả ra rồi bấm lại.'
+      : 'Đến cọc bờ và giữ U hoặc Chiêu đến khi đèn xanh.';
+  }
+  const needHook = objective.action === 'hook' || (objective.action === 'rescue' && !linked.length)
+    || (objective.action === 'special' && linked.length < anchorCount);
+  const key = alive ? 'J' : needHook ? 'L' : objective.action === 'special' ? 'U' : 'E';
+  const goal = alive ? 'Còn ' + alive + ' máy' : rescueHint || (needHook && objective.action !== 'hook' ? 'Móc vào điểm neo' : objective.label);
+  updateTask(hero, enemies, key, goal);
+  if (get('hint').textContent !== help) get('hint').textContent = help;
+}
+function nextFrame(now) {
+  animationFrame = null;
+  if (view !== 'play' || !game || document.hidden) return;
+  animationFrame = requestAnimationFrame(nextFrame);
+  if (previousTime !== undefined) accumulator += Math.min(.075, (now - previousTime) / 1000);
+  previousTime = now;
+  while (accumulator >= 1 / 60 && game.state.phase === 'playing') {
+    accumulator -= 1 / 60;
+    const pressed = new Set(queued.values());
+    const touching = [...pointers.values()].map(pointer => pointer.name);
+    const input = Object.fromEntries([...held.values(), ...touching, ...pressed].map(name => [name, true]));
+    queued.clear();
+    game.step(1 / 60, input, pressed);
+  }
+  for (const effect of game.state.effects) {
+    if (!effect.heard && effect.kind !== 'land') {
+      effect.heard = true;
+      audio.play(effect.kind);
+    }
+  }
+  draw(game.state, reduced.matches, compactCombat.matches);
+  refreshHUD();
+  if (game.state.phase === 'won') checkpointWon();
+  else if (game.state.phase === 'lost') {
+    audio.play('lose');
+    panel('lost', 'An cần lấy lại sức', 'Thử lại từ đầu mục tiêu hiện tại.', [
+      button('Thử lại', playCheckpoint, true), button('Về đầu', home),
+    ]);
+  }
+}
+function setGear(value) {
+  if (!game || !GEAR[value] || GEAR[value].unlock > run.chapter) return;
+  if (game.state.hero.gear !== value) game.state.hero.swing = null;
+  game.state.hero.gear = value;
+  get('gear-note').textContent = GEAR[value].description;
+  run = { ...run, gear: value };
+  for (const option of get('gear').querySelectorAll('input')) option.checked = option.value === value;
+  audio.play('select');
+  save();
+}
+get('gear').addEventListener('change', event => {
+  setGear(event.target.value);
+});
+window.addEventListener('keydown', event => {
+  if (event.altKey || event.ctrlKey || event.metaKey) return;
+  if (get('history').open || get('guide').open) return;
+  if (event.code === 'Escape' && scene.hasAttribute('data-art-only')) {
+    event.preventDefault();
+    setArtOnly(false);
+    get('title').focus({ preventScroll: true });
+    return;
+  }
+  if (event.code === 'Escape' && frame.classList.contains('apd-expanded') && !document.fullscreenElement) {
+    event.preventDefault();
+    if (!event.repeat) exitExpandedView();
+    return;
+  }
+  if (event.code === 'Escape' && ['play', 'pause'].includes(view)) {
+    event.preventDefault();
+    if (!event.repeat) pause();
+    return;
+  }
+  if (view === 'story' && ['Enter', 'Space'].includes(event.code) && event.target === get('title')) {
+    event.preventDefault();
+    if (!event.repeat) get('actions').firstElementChild?.click();
+    return;
+  }
+  if (view !== 'play' || event.target?.closest?.('button, select, summary, a')) return;
+  if (event.code === 'KeyQ' && !event.repeat) {
+    const choices = [...get('gear').querySelectorAll('input')];
+    const current = choices.findIndex(option => option.checked);
+    setGear(choices[(current + 1) % choices.length].value);
+    return;
+  }
+  const name = bindings[event.code];
+  if (!name) return;
+  event.preventDefault();
+  if (event.repeat) return;
+  queued.set(event.code, name);
+  held.set(event.code, name);
+});
+window.addEventListener('keyup', event => held.delete(event.code));
+for (const node of controls) {
+  const name = node.dataset.key;
+  node.addEventListener('pointerdown', event => {
+    if (view !== 'play' || event.button !== 0) return;
+    event.preventDefault();
+    node.setPointerCapture(event.pointerId);
+    const pointer = { name };
+    pointers.set(event.pointerId, pointer);
+    queued.set(pointer, name);
+    node.setAttribute('data-held', '');
+  });
+  for (const type of ['pointerup', 'pointercancel', 'lostpointercapture']) {
+    node.addEventListener(type, event => {
+      const pointer = pointers.get(event.pointerId);
+      if (!pointer) return;
+      pointers.delete(event.pointerId);
+      if (type !== 'pointerup') queued.delete(pointer);
+      if (![...pointers.values()].some(active => active.name === name)) {
+        node.removeAttribute('data-held');
+      }
+    });
+  }
+  node.addEventListener('click', event => {
+    if (view === 'play' && event.detail === 0) queued.set(node, name);
+  });
+}
+window.addEventListener('blur', clearInput);
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) {
+    clearInput();
+    if (view === 'play') pause();
+    audio.pause(true);
+  } else if (view !== 'pause') audio.pause(false);
+});
+get('pause').addEventListener('click', pause);
+const full = get('full');
+full.hidden = false;
+function setExpanded(expanded) {
+  frame.classList.toggle('apd-expanded', expanded);
+  outsideFrame.forEach(element => { element.inert = expanded; });
+  full.textContent = expanded ? 'Thu gọn' : 'Toàn màn hình';
+  full.setAttribute('aria-pressed', String(expanded));
+}
+function exitExpandedView() {
+  setExpanded(false);
+  const focusTarget = view === 'play' ? canvas : full;
+  focusTarget.focus({ preventScroll: true });
+  frame.scrollIntoView({ block: 'start' });
+}
+document.addEventListener('fullscreenchange', () => {
+  if (!document.fullscreenElement && frame.classList.contains('apd-expanded')) exitExpandedView();
+});
+get('full').addEventListener('click', async () => {
+  if (document.fullscreenElement === frame) {
+    await document.exitFullscreen();
+    return;
+  }
+  if (frame.classList.contains('apd-expanded')) {
+    exitExpandedView();
+    return;
+  }
+  setExpanded(true);
+  if (document.fullscreenEnabled) frame.requestFullscreen().catch(() => {});
+  if (view === 'play') canvas.focus({ preventScroll: true });
+});
+function syncMute() {
+  audio.mute(muted);
+  get('mute').textContent = muted ? 'Bật âm thanh' : 'Tắt âm thanh';
+  get('mute').setAttribute('aria-pressed', String(muted));
+}
+get('mute').addEventListener('click', () => {
+  audio.unlock();
+  muted = !muted;
+  syncMute();
+  save(false);
+  if (view === 'play') canvas.focus({ preventScroll: true });
+});
+window.addEventListener('storage', event => {
+  if (event.key !== SLOT_KEY && event.key !== null) return;
+  if (!run && view === 'menu' && !game) {
+    load();
+    home();
+  } else if (run) {
+    const disk = decodeSave(event.newValue);
+    if (JSON.stringify(disk[mode] ?? null) !== JSON.stringify(lastWritten)) {
+      saveConflict = true;
+      reportSave();
+    }
+  }
+});
+home();
