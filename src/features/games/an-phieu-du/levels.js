@@ -201,7 +201,7 @@ export const LEVELS = [
   {
     id: 'mui-hai-au',
     name: 'Mũi Hải Âu',
-    subtitle: 'Trạm Đèn Mùa Nước',
+    subtitle: 'Hải đăng giữa triều dâng',
     art: 'mui-hai-au',
     palette: { sky: '#ffc68f', hill: '#5e6d92', ground: '#3c405c', accent: '#ffe28e' },
     intro: [
