@@ -1,6 +1,6 @@
 import { LEVELS, GEAR, ENDING } from '../features/games/an-phieu-du/levels.js';
 import { createGame } from '../features/games/an-phieu-du/engine.js?v=75849cb477e6';
-import { createRenderer } from '../features/games/an-phieu-du/render.js?v=62f3d8efab18';
+import { createRenderer } from '../features/games/an-phieu-du/render.js?v=b31bc709360c';
 import { createAudio } from '../features/games/an-phieu-du/audio.js';
 import { SLOT_KEY, startRun, decodeSave, mergeSave, getStory, advanceStory, finishObjective, stageStatus } from '../features/games/an-phieu-du/progress.js?v=9a553ecb527a';
 
@@ -80,9 +80,10 @@ let requestedArt;
 let visibleArt = scene.querySelector('.apd-art');
 let dialogue = null;
 const portraitPositions = new Map([
-  ['An', [0, 0]], ['Linh', [1, 0]], ['Bà Năm', [2, 0]],
-  ['Hạ', [0, 1]], ['Duy', [1, 1]], ['Kha', [2, 1]],
-  ['Lời nhắn của Linh', [1, 0]], ['Tin của Linh', [1, 0]],
+  ['Bà Năm', [2, 0]], ['Hạ', [0, 1]], ['Duy', [1, 1]], ['Kha', [2, 1]],
+]);
+const coverPortraits = new Map([
+  ['An', 'an'], ['Linh', 'linh'], ['Lời nhắn của Linh', 'linh'], ['Tin của Linh', 'linh'],
 ]);
 const portraitFrame = get('portrait');
 let portraitReady = false;
@@ -203,8 +204,11 @@ function panel(next, title, copy, actions, passage = null) {
   dialogue = passage;
   const speaker = passage?.lines[passage.index].speaker;
   const portrait = portraitPositions.get(speaker);
-  scene.toggleAttribute('data-portrait', Boolean(portrait));
-  portraitFrame.hidden = !portrait || !portraitReady;
+  const coverCharacter = coverPortraits.get(speaker);
+  scene.toggleAttribute('data-portrait', Boolean(portrait || coverCharacter));
+  if (coverCharacter) portraitFrame.dataset.titlePortrait = coverCharacter;
+  else delete portraitFrame.dataset.titlePortrait;
+  portraitFrame.hidden = !(coverCharacter || (portrait && portraitReady));
   if (portrait) {
     portraitFrame.style.setProperty('--portrait-x', (-100 * portrait[0]) + '%');
     portraitFrame.style.setProperty('--portrait-y', (-100 * portrait[1]) + '%');

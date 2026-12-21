@@ -250,6 +250,12 @@
   height: 200%;
   max-width: none;
 }
+/* Share the cover likeness between the HUD and dialogue portraits. */
+.apd-portrait[data-title-portrait], .apd-vitals::before {
+  background: url("/assets/images/games/an-phieu-du/title-screen.webp") 75% 26% / 560% auto no-repeat #243a4b;
+}
+.apd-portrait[data-title-portrait="linh"] { background-position: 96% 37%; }
+.apd-portrait[data-title-portrait] img { display: none; }
 .apd-scene[data-portrait] .apd-speaker { left: calc(var(--portrait-size) + 48px); }
 .apd-line-count { color: #5c4c34; font-size: .76rem; font-variant-numeric: tabular-nums; }
 .apd-story-tools button, .apd-scene[data-view="story"] .apd-actions button:not(.apd-primary) {
@@ -410,7 +416,6 @@ html:has(.apd-body) { scroll-padding-top: 0; background: #0b1e23; }
   width: 34px;
   border: 1px solid #b79c65;
   border-radius: 50%;
-  background: url("/assets/images/games/an-phieu-du/an.webp") 51% 3% / 240% auto no-repeat #243a4b;
 }
 .apd-hud { flex-direction: column; gap: 3px; }
 .apd-vitals, .apd-signal, .apd-damage, .apd-boss { border-radius: 6px 18px 18px 6px; padding: 4px 10px; }

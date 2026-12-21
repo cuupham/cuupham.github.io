@@ -344,6 +344,28 @@ function launcher(ctx, equipment, hit) {
   ctx.drawImage(equipment, cell, cell, cell, cell, -9, -25, 35, 35);
 }
 
+function hookLine(ctx, handX, handY, rope) {
+  const angle = Math.atan2(rope.y - handY, rope.x - handX);
+  const dx = Math.cos(angle);
+  const dy = Math.sin(angle);
+  const scale = Math.min(1, Math.hypot(rope.x - handX, rope.y - handY) / 36);
+  const tipX = handX + (dx * 24 - dy * 4) * scale;
+  const tipY = handY + (dy * 24 + dx * 4) * scale;
+  const line = [[tipX, tipY], [rope.x, rope.y]];
+  stroke(ctx, '#583e37', 5, line);
+  stroke(ctx, '#ffe5a0', 2, line);
+
+  ctx.save();
+  ctx.translate(handX, handY);
+  ctx.rotate(angle);
+  ctx.scale(scale, scale);
+  stroke(ctx, '#312b32', 7, [[-10, 0], [18, 0]]);
+  stroke(ctx, '#bd7940', 4, [[-9, 0], [18, 0]]);
+  stroke(ctx, '#4b382c', 5, [[17, 0], [22, -4], [27, -3], [29, 1], [24, 4]]);
+  stroke(ctx, '#f4c46e', 2.5, [[17, 0], [22, -4], [27, -3], [29, 1], [24, 4]]);
+  ctx.restore();
+}
+
 function actor(ctx, hero, image, sheet, actions, blades, moving, equipment, floor, hurtAge) {
   const { x, y, face, gear, action, rope } = hero;
   const run = action === 'run';
