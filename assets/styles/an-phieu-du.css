@@ -688,3 +688,16 @@ html:has(.apd-body) { scroll-padding-top: 0; background: #0b1e23; }
   .apd-scene[data-main-menu] .apd-overlay { padding-bottom: 16px; }
   .apd-scene[data-main-menu] .apd-copy { font-size: .84rem; }
 }
+
+/* The scenic insert occupies the upper half of the illustration. */
+.apd-scene .apd-cutaway {
+  position: absolute;
+  inset: 2% 0 auto;
+  margin-inline: auto;
+  width: min(89%, 560px);
+  height: 49%;
+  object-fit: contain;
+  pointer-events: none;
+  filter: drop-shadow(0 6px 10px #13242180);
+}
+.apd-scene:has(.apd-cutaway:not([hidden])) > .apd-art { filter: brightness(.73); }
