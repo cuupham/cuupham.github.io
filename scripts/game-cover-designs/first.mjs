@@ -10,29 +10,6 @@ function clueCard(x, y, angle, ink, paper, art) {
   return `<g transform="translate(${x} ${y}) rotate(${angle})"><rect x="5" y="9" width="143" height="182" rx="18" fill="#201831" opacity=".38"/><rect width="143" height="182" rx="18" fill="${paper}" stroke="${ink}" stroke-width="3"/><path d="M15 16h112M16 163h111" stroke="${ink}" stroke-width="1.4" opacity=".36"/>${art}</g>`;
 }
 
-const pips = {
-  1: [[.5, .5]],
-  2: [[.33, .3], [.67, .7]],
-  3: [[.28, .29], [.5, .5], [.72, .71]],
-  4: [[.29, .28], [.71, .28], [.29, .72], [.71, .72]],
-  5: [[.28, .27], [.72, .27], [.5, .5], [.28, .73], [.72, .73]],
-  6: [[.28, .27], [.72, .27], [.28, .5], [.72, .5], [.28, .73], [.72, .73]],
-};
-function die(x, y, scale, angle, colors, numbers) {
-  const [left, right, top, pip] = colors;
-  const dots = (n, matrix) => pips[n].map(([u, v]) => `<circle cx="${u * 100}" cy="${v * 100}" r="7" fill="${pip}"/>`).join('');
-  return `<g transform="translate(${x} ${y}) rotate(${angle}) scale(${scale})">
-    <path d="M0 40 74 4 148 40v71l-74 44-74-44Z" fill="#1e152a" opacity=".54" transform="translate(3 7)"/>
-    <path d="M4 37 74 4l70 33-70 40Z" fill="${top}" stroke="#5e4050" stroke-width="3.2" stroke-linejoin="round"/>
-    <path d="M4 37 74 77v73L4 109Z" fill="${left}" stroke="#5e4050" stroke-width="3.2" stroke-linejoin="round"/>
-    <path d="m74 77 70-40v72l-70 41Z" fill="${right}" stroke="#5e4050" stroke-width="3.2" stroke-linejoin="round"/>
-    <g transform="matrix(.7 -.33 .7 .4 4 37)">${dots(numbers[0])}</g>
-    <g transform="matrix(.7 .4 0 .72 4 37)">${dots(numbers[1])}</g>
-    <g transform="matrix(.7 -.4 0 .72 74 77)">${dots(numbers[2])}</g>
-    <path d="M12 37 74 9l60 28M9 44v61l59 36" fill="none" stroke="#fff4ce" stroke-opacity=".53" stroke-width="2.3" stroke-linecap="round"/>
-  </g>`;
-}
-
 const landscapeArt = `<path fill="#bce2c7" d="M0 0h300v225H0z"/><circle cx="220" cy="49" r="29" fill="#f4be70"/>
   <path d="m0 125 73-81 39 44 42-57 82 100 64-50v144H0Z" fill="#789eae"/><path d="m56 63 17-19 34 38-25-10-13 1zm75-1 23-31 45 54-28-13-14 3z" fill="#d8e9dd"/>
   <path d="M0 135q62-41 123-6t107-8 70 7v97H0Z" fill="#6fa78a"/><path d="M0 154q81-22 126 0t174-9v80H0Z" fill="#557e73"/>
@@ -158,20 +135,6 @@ export default {
       <circle cx="307" cy="205" r="34" fill="#e2eacf" fill-opacity=".33" stroke="#886055" stroke-width="8"/>
       <circle cx="307" cy="205" r="33" fill="none" stroke="#fce0a1" stroke-width="4"/>
       ${star(107, 93, 10)}${star(381, 99, 8)}${star(539, 227, 7)}${star(199, 281, 4, '#f7aa83')}`,
-  },
-  'lac-xi-ngau': {
-    palette: ['#b16676', '#3c294f', '#773b65', '#3b2449', '#ffa878'],
-    art: `
-      <path d="M96 199q33-48 168-75 148-25 260 16 56 24 40 74-34 64-245 84-208 14-223-45-5-28 0-54Z" fill="#432541" opacity=".76"/>
-      <path d="M78 194c10-49 90-78 219-83 145-5 224 20 255 61 28 51-69 103-232 110-134 5-244-36-242-88Z" fill="#673656" stroke="#bf766e" stroke-width="4"/>
-      <path d="M88 196c24-44 115-73 229-74 104-1 208 27 223 63-8 52-113 85-233 84-117 0-220-27-219-73Z" fill="#7d4669" stroke="#e19b7f" stroke-width="1.8" stroke-dasharray="4 6"/>
-      <path d="M95 232q36 36 138 48m198-16q71-21 100-51" fill="none" stroke="#ffa48b" stroke-opacity=".49" stroke-width="3"/>
-      <ellipse cx="302" cy="218" rx="201" ry="51" fill="#442745" opacity=".75"/>
-      ${die(323, 104, 1.03, 13, ['#bf6b76', '#ab5b6e', '#fed29b', '#5d364e'], [6, 2, 4])}
-      ${die(148, 110, .91, -16, ['#cfa4a4', '#ae778e', '#fbe6c7', '#65435e'], [2, 1, 5])}
-      ${die(228, 70, 1.3, -3, ['#cf9276', '#ab6e6c', '#fff1ce', '#754761'], [5, 4, 3])}
-      <path d="m110 154 44-17m-39 7 22-19m305-28 38 31m-25-38 27 16" fill="none" stroke="#f6aa88" stroke-width="2.2" stroke-linecap="round" opacity=".84"/>
-      ${star(200, 77, 10)}${star(485, 79, 13, '#ffcd8f')}${star(505, 231, 8)}${star(139, 231, 7)}`,
   },
   'xoay-hinh': {
     palette: ['#adcc9e', '#436b77', '#719c84', '#375666', '#ffe097'],

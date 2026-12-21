@@ -7,15 +7,6 @@ const star = (x,y,s,fill='#ffe49d') =>
 const coin = (cx,cy,r,accent) =>
   `<circle cx="${cx+2}" cy="${cy+4}" r="${r}" fill="#101b2a" opacity=".55"/><circle cx="${cx}" cy="${cy}" r="${r}" fill="${accent}" stroke="#e9fff4" stroke-opacity=".35" stroke-width="2"/><ellipse cx="${cx-r*.26}" cy="${cy-r*.3}" rx="${r*.36}" ry="${r*.22}" fill="#fff" opacity=".23"/>`;
 
-function tube(x, y, balls) {
-  return `<g transform="translate(${x} ${y})">
-    <path d="M-27 0v145a27 27 0 0 0 54 0V0Z" fill="#c6ffef" fill-opacity=".14" stroke="#bdf5e9" stroke-width="3.5"/>
-    <path d="M-19 15v119m36-10v22c0 17-10 20-16 21" fill="none" stroke="#fff" stroke-opacity=".44" stroke-width="3.6" stroke-linecap="round"/>
-    ${balls.map((color,i)=>coin(0,143-i*40,18,color)).join('')}
-    <ellipse rx="29" ry="7" fill="#9dfeef" fill-opacity=".19" stroke="#c2ebed" stroke-width="2.5"/>
-  </g>`;
-}
-
 function tile(face, label, x, y, width, height, {fg='#fff2d8', font=32, stroke='#fff2d8', radius=10} = {}) {
   return `<g transform="translate(${x} ${y})"><rect y="5" width="${width}" height="${height}" rx="${radius}" fill="#111b2f" opacity=".55"/><rect width="${width}" height="${height}" rx="${radius}" fill="${face}" stroke="${stroke}" stroke-opacity=".45" stroke-width="1.5"/><path d="M9 8h${width-18}" stroke="#fff" stroke-opacity=".2" stroke-width="2" stroke-linecap="round"/>${label===''?'':cap(width/2,height*.67,label,fg,font)}</g>`;
 }
@@ -72,43 +63,6 @@ const covers = {
       </g>
       <g fill="none" stroke="#fceab2" opacity=".78" stroke-width="3" stroke-linecap="round"><path d="M421 120h22v22m-22 79h22v-22M217 120h-22v22m22 79h-22v-22"/><path d="M319 38v24m0 222v24M188 169h24m215 0h24"/></g>
       ${star(146,112,15,'#e8a8a4')}${star(494,235,14)}${star(480,94,9)}
-    `,
-  },
-  'oan-tu-ti': {
-    palette: ['#438389','#173853','#b86d73','#693759','#fbd09a'],
-    art: `
-      <defs>${gradient('hand-peach','#ffd7aa','#ca785f')}${gradient('hand-amber','#ffe4a0','#d78a56')}${gradient('hand-pink','#ffe1c1','#d98296')}</defs>
-      <path d="M101 225q133-171 218-141t221 143M113 273q125 19 215 21t200-21" fill="none" stroke="#d3ffc5" stroke-opacity=".2" stroke-width="2.5" stroke-dasharray="5 10"/>
-      <ellipse cx="323" cy="285" rx="217" ry="24" fill="#1f1a36" opacity=".56"/>
-      <g filter="url(#shadow)">
-        <rect x="109" y="110" width="132" height="146" rx="22" transform="rotate(-12 175 183)" fill="#42647d" stroke="#a0dcdc" stroke-width="3"/>
-        <rect x="399" y="110" width="132" height="146" rx="22" transform="rotate(12 465 183)" fill="#8c5675" stroke="#e9abb7" stroke-width="3"/>
-        <rect x="253" y="72" width="134" height="174" rx="24" fill="#b26759" stroke="#ffcf96" stroke-width="3"/>
-      </g>
-      <g stroke="#603a44" stroke-width="4" stroke-linejoin="round">
-        <path d="M144 219v-32c-8-16-6-24 1-39 3-7 11-10 18-7 4-8 13-11 20-7 6-5 13-4 17 2 9-1 16 5 16 12v29c0 13-8 21-17 28v14z" fill="url(#hand-peach)"/>
-        <path d="M304 221v-29l-14-25c-3-7 0-13 5-14l9 3-13-40c-2-7 1-12 6-14 6-1 11 4 13 9l15 32 8-36c2-7 7-11 13-9s8 8 7 14l-3 51c10 1 13 7 12 18l-10 18v22z" fill="url(#hand-amber)"/>
-        <path d="M446 225v-24l-21-33c-3-6 1-12 7-12 4 0 8 4 14 9l-2-46c1-5 5-8 9-6 4 1 6 5 7 9l1 32 4-45c1-7 5-10 11-9 4 1 6 6 6 11l-2 44 9-36c1-5 6-8 11-7 4 2 6 6 5 12l-7 35 11-19c2-5 8-5 12-2 3 3 3 7 1 13l-11 38c-2 9-9 13-13 19v18z" fill="url(#hand-pink)"/>
-      </g>
-      <path d="M152 154v18m21-26v19m18-19v20m17-22v18m-44 20q13-7 28 2m124-16q13 1 20 16m116-7q17-8 33 1" stroke="#965248" stroke-width="3" fill="none" stroke-linecap="round"/>
-      ${star(119,75,11,'#acffe4')}${star(409,51,11)}${star(524,88,14,'#ffcadd')}${star(317,279,10)}
-    `,
-  },
-  'xep-mau': {
-    palette: ['#956595','#422846','#a77074','#543759','#f6db9e'],
-    art: `
-      <g stroke="#a7e9df" opacity=".22" fill="none"><path d="M105 208v-96h48v96m19-55h55v57m221-72v72m31-73h42v73" stroke-width="4"/><path d="M118 114v80m383-53v60M93 220h449M124 240h393" stroke-width="2"/><circle cx="496" cy="108" r="16"/><circle cx="138" cy="78" r="8"/></g>
-      <ellipse cx="330" cy="284" rx="217" ry="22" fill="#152b4a" opacity=".55"/>
-      <rect x="119" y="274" width="413" height="16" rx="8" fill="#447981" stroke="#bbede0" stroke-width="2"/>
-      <g filter="url(#shadow)">
-        ${tube(164,106,['#ed8992','#ed8992','#efb277'])}
-        ${tube(265,106,['#8bd68b','#8bd68b','#8bd68b'])}
-        ${tube(366,106,['#87bbf6','#87bbf6'])}
-        ${tube(466,106,['#e6a171'])}
-      </g>
-      <path d="M361 63q37-28 89 5l13 13m-11-1 13 3V70" fill="none" stroke="#f9d784" stroke-width="3" stroke-dasharray="5 6" stroke-linecap="round"/>
-      <g filter="url(#shadow)">${coin(382,56,17,'#87c1f4')}</g>
-      ${star(221,77,13,'#d6f8b8')}${star(530,163,11)}${star(105,262,8)}
     `,
   },
   'tinh-nhanh': {

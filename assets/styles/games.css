@@ -152,9 +152,7 @@
 .nhay-vuot .hud,
 .nho-so-hud,
 .noi-ba .hud,
-.oan-tu-ti-hud,
 .xep-bong-hud,
-.xep-mau .hud,
 .xoay-hinh-hud {
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
@@ -186,7 +184,6 @@
 @media (min-width: 30rem) {
   .dao-vang-hud,
   .doan-nghe-hud,
-  .lac-xi-ngau-hud,
   .tron-tim-hud {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
@@ -443,7 +440,6 @@
   color: var(--arcade);
 }
 
-.oan-tu-ti-choices,
 .tinh-nhanh-pad {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -476,7 +472,6 @@
 .noi-chu-hint:disabled,
 .thap-ha-noi-game .game-actions button:disabled { opacity: .55; cursor: default; }
 
-.lac-xi-ngau-actions .button:disabled,
 .nem-bong-ro-controls button:is(:disabled, [aria-disabled="true"]) {
   opacity: .55;
   cursor: default;
@@ -499,8 +494,7 @@
   outline-offset: -3px;
 }
 
-.doan-mau-choices button:focus-visible,
-.xep-mau-tube:focus-visible {
+.doan-mau-choices button:focus-visible {
   outline: 2px solid var(--cover-letter-color);
   outline-offset: 2px;
 }
