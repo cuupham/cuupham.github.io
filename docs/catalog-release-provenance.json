@@ -123,14 +123,6 @@
       "games/doan-nghe.html"
     ]
   },
-  "lac-xi-ngau": {
-    "commit": "8b80a31cd72115a09966759b99720340bc69a7c2",
-    "releasedAt": "2026-12-03T05:37:32+00:00",
-    "paths": [
-      "lac-xi-ngau.html",
-      "games/lac-xi-ngau.html"
-    ]
-  },
   "xoay-hinh": {
     "commit": "107272268b9169ce020189b5cafde58eca118c00",
     "releasedAt": "2026-12-03T05:22:32+00:00",
@@ -393,22 +385,6 @@
     "paths": [
       "nem-phi-tieu.html",
       "games/nem-phi-tieu.html"
-    ]
-  },
-  "oan-tu-ti": {
-    "commit": "e3bc9675137d51c2e433283ac9367b66423601b8",
-    "releasedAt": "2026-12-02T21:05:37+00:00",
-    "paths": [
-      "oan-tu-ti.html",
-      "games/oan-tu-ti.html"
-    ]
-  },
-  "xep-mau": {
-    "commit": "c854e905af4ebd7cc315581e5df42d87a919d5e6",
-    "releasedAt": "2026-12-02T20:58:42+00:00",
-    "paths": [
-      "xep-mau.html",
-      "games/xep-mau.html"
     ]
   },
   "tinh-nhanh": {

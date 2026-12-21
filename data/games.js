@@ -90,20 +90,6 @@ export const GAMES = [
     `,
   },
   {
-    id: "lac-xi-ngau",
-    releasedAt: "2026-12-03T05:37:32+00:00",
-    title: "Lắc xí ngầu",
-    description: "Đoán tổng điểm của ba viên xí ngầu là Tài hay Xỉu trong 10 lượt.",
-    category: "arcade_classic",
-    legacyCategory: "May rủi",
-    href: "/games/lac-xi-ngau.html",
-    cover: `
-      <span class="lac-xi-ngau-cover">
-        <i class="lac-xi-ngau-die" data-face="2"></i><i class="lac-xi-ngau-die" data-face="5"></i><i class="lac-xi-ngau-die" data-face="4"></i>
-      </span>
-    `,
-  },
-  {
     id: "xoay-hinh",
     releasedAt: "2026-12-03T05:22:32+00:00",
     title: "Xoay hình",
@@ -566,34 +552,6 @@ export const GAMES = [
     cover: `
       <span class="nem-phi-tieu-cover">
         <i></i><i></i><i></i>
-      </span>
-    `,
-  },
-  {
-    id: "oan-tu-ti",
-    releasedAt: "2026-12-02T21:05:37+00:00",
-    title: "Oẳn tù tì",
-    description: "Chọn Búa, Kéo hoặc Bao trong 3 giây để đấu với máy và nối chuỗi thắng.",
-    category: "fun",
-    legacyCategory: "Phản xạ",
-    href: "/games/oan-tu-ti.html",
-    cover: `
-      <span class="oan-tu-ti-cover">
-        <i></i><i></i><i></i>
-      </span>
-    `,
-  },
-  {
-    id: "xep-mau",
-    releasedAt: "2026-12-02T20:58:42+00:00",
-    title: "Xếp màu",
-    description: "Chuyển bóng giữa các ống để gom màu với ít nước đi nhất.",
-    category: "thinking",
-    legacyCategory: "Xếp hình",
-    href: "/games/xep-mau.html",
-    cover: `
-      <span class="xep-mau-cover">
-        <i></i><i></i><i></i><i></i>
       </span>
     `,
   },

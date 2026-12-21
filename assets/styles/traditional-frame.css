@@ -18,20 +18,6 @@
 .traditional-frame-game .game-frame:has(.game-overlay[data-game-end]:not([hidden]))
   .game-toolbar [data-game-restart]:not(:focus) { visibility: hidden; }
 
-.lac-xi-ngau-game.traditional-frame-game[data-game-frame] {
-  --traditional-frame-width: calc(var(--dice-stage) + .625rem);
-  --game-frame-max: 70rem;
-}
-.traditional-frame-game .lac-xi-ngau-deck { width: 100%; }
-/* Pin action row to the console track, rather than recenter it whenever a
-   two-line verdict wraps down to a single line. */
-.traditional-frame-game .lac-xi-ngau-console { align-self: start; }
-.oan-tu-ti-game.traditional-frame-game[data-game-frame] {
-  --traditional-frame-width: 46rem;
-  --game-frame-max: 76rem;
-}
-.traditional-frame-game .oan-tu-ti-deck { grid-template-areas: "name tools" "stats stats" "arena arena"; }
-.traditional-frame-game .game-frame-intro .oan-tu-ti-guide { width: 100%; }
 .o-an-quan-game.traditional-frame-game[data-game-frame] {
   --traditional-frame-width: 44rem;
   --game-frame-max: 82rem;
@@ -66,14 +52,7 @@
   .traditional-frame-game .o-an-quan-identity .game-heading h1 { font-size: 1.5rem; }
 }
 @media (orientation: landscape) and (width >= 35rem), (width >= 56rem) {
-  .lac-xi-ngau-game.traditional-frame-game[data-game-frame] {
-    --traditional-frame-width: calc(var(--dice-stage) + 2 * (var(--dice-rail) + var(--dice-gap)) + .625rem);
-  }
-  .oan-tu-ti-game.traditional-frame-game[data-game-frame] { --traditional-frame-width: 76rem; }
-  .game.traditional-frame-game .oan-tu-ti-deck {
-    grid-template: "name name name" auto "stats arena tools" 1fr /
-      minmax(10rem, .9fr) minmax(0, 3fr) minmax(10rem, .9fr);
-  }
+
   .o-an-quan-game.traditional-frame-game[data-game-frame] { --traditional-frame-width: 100%; }
   .traditional-frame-game .o-an-quan-stage {
     --traditional-board: 46rem;
@@ -82,23 +61,6 @@
     gap: clamp(.375rem, 1vw, 1rem);
   }
   .traditional-frame-game .o-an-quan-guide .game-toolbar { grid-template-columns: repeat(2, minmax(var(--touch), 1fr)); }
-}
-@media (orientation: landscape) and (35rem <= width < 56rem) and (height > 31rem) {
-  .game.lac-xi-ngau-game.traditional-frame-game { --dice-rail: 7.5rem; --dice-stage: 44rem; }
-  .traditional-frame-game .lac-xi-ngau-deck {
-    grid-template: "name name name" auto "stats board tools" 1fr /
-      var(--dice-rail) minmax(0, 1fr) var(--dice-rail);
-  }
-  .traditional-frame-game .lac-xi-ngau-deck .lac-xi-ngau-hud,
-  .traditional-frame-game .lac-xi-ngau-tools .game-toolbar { grid-template-columns: minmax(0, 1fr); }
-  .traditional-frame-game .lac-xi-ngau-hud .stat-chip + .stat-chip { border-inline-start: 0; border-block-start: 1px solid var(--line); }
-  .game.traditional-frame-game .oan-tu-ti-deck {
-    grid-template: "name name name" auto "stats arena tools" 1fr /
-      minmax(8.75rem, 1fr) minmax(0, 3fr) minmax(8.75rem, 1fr);
-  }
-  .traditional-frame-game .oan-tu-ti-deck .oan-tu-ti-hud { grid-template-columns: minmax(0, 1fr); }
-  .traditional-frame-game .oan-tu-ti-hud .stat-chip + .stat-chip { border-inline-start: 0; border-block-start: 1px solid var(--line); }
-  .traditional-frame-game .oan-tu-ti-deck .game-toolbar { grid-template-columns: repeat(2, minmax(var(--touch), 1fr)); }
 }
 @media (orientation: landscape) and (35rem <= width < 74rem) {
   .traditional-frame-game .o-an-quan-stage {
@@ -120,33 +82,7 @@
   .o-an-quan-game.traditional-frame-game .game-frame .game-heading h1 { font-size: 1.375rem; }
 }
 @media (orientation: landscape) and (width >= 35rem) and (height <= 31rem) {
-  .traditional-frame-game .lac-xi-ngau-area { --dice-console-height: 8.75rem; }
-  .traditional-frame-game .lac-xi-ngau-hud .stat-chip { padding-block: .25rem; }
-  .traditional-frame-game .lac-xi-ngau-verdict { min-height: 4.5em; padding: .375rem; }
-  .traditional-frame-game .lac-xi-ngau-area [data-game-end] .overlay-panel {
-    grid-template-columns: repeat(3, minmax(var(--touch), 1fr));
-    align-items: stretch;
-    padding-block: .125rem;
-  }
-  .traditional-frame-game .lac-xi-ngau-area [data-game-end] .lac-xi-ngau-status { grid-column: 1 / -1; }
-  .traditional-frame-game .lac-xi-ngau-area [data-game-end] #start {
-    --game-cta-width: var(--touch);
-    grid-area: 2 / 1;
-    width: 100%;
-    padding-inline: .25rem;
-    font-size: .8125rem;
-  }
-  .traditional-frame-game .lac-xi-ngau-area [data-game-end] .game-end-links:not([hidden]) { display: contents; }
-  .traditional-frame-game .lac-xi-ngau-area [data-game-end] .game-end-links > a:first-child { grid-area: 2 / 2; }
-  .traditional-frame-game .lac-xi-ngau-area [data-game-end] .game-end-links > a:last-child { grid-area: 2 / 3; }
-  .traditional-frame-game .lac-xi-ngau-area [data-game-end] .game-end-links > a {
-    width: 100%;
-    min-width: var(--touch);
-    font-size: .75rem;
-    white-space: normal;
-    text-align: center;
-  }
-  .game.traditional-frame-game .oan-tu-ti-deck { grid-template-areas: "name stats tools" "arena arena arena"; }
+
   .traditional-frame-game .o-an-quan-directions > .button { min-height: var(--touch); }
   .traditional-frame-game .o-an-quan-table { gap: .3125rem; padding-inline: .375rem; }
   .traditional-frame-game .o-an-quan-board { gap: .1875rem; }
