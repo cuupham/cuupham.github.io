@@ -48,15 +48,32 @@ export function decodeSave(raw) {
   try { data = JSON.parse(raw ?? '{}'); } catch { data = null; }
   const assist = decodeRun(data?.assist);
   const standard = decodeRun(data?.standard);
-  return { ...(assist && { assist }), ...(standard && { standard }), muted: data?.muted === true };
+  const lastPlayed = data?.lastPlayed;
+  return {
+    ...(assist && { assist }),
+    ...(standard && { standard }),
+    ...((lastPlayed === 'assist' && assist || lastPlayed === 'standard' && standard) && { lastPlayed }),
+    muted: data?.muted === true,
+  };
 }
 
 export function mergeSave(raw, mode, expected, next, muted) {
   const data = decodeSave(raw);
   if (mode && JSON.stringify(data[mode] ?? null) !== JSON.stringify(expected ?? null)) return null;
-  if (mode) data[mode] = next;
+  if (mode) {
+    data[mode] = next;
+    data.lastPlayed = mode;
+  }
   if (typeof muted === 'boolean') data.muted = muted;
   return data;
+}
+
+export function resumeMode(saves, lastPlayed) {
+  const available = ['assist', 'standard'].filter(mode => saves[mode] && saves[mode].screen !== 'finished');
+  if (available.includes(lastPlayed)) return lastPlayed;
+
+  // Older saves lack recency. Prefer the furthest unfinished checkpoint.
+  return available.sort((a, b) => saves[b].chapter - saves[a].chapter || saves[b].step - saves[a].step)[0];
 }
 
 export function stageStatus(run, chapter, step) {

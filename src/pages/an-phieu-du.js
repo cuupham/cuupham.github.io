@@ -2,7 +2,7 @@ import { LEVELS, GEAR, ENDING } from '../features/games/an-phieu-du/levels.js';
 import { createGame } from '../features/games/an-phieu-du/engine.js?v=75849cb477e6';
 import { createRenderer } from '../features/games/an-phieu-du/render.js?v=b31bc709360c';
 import { createAudio } from '../features/games/an-phieu-du/audio.js';
-import { SLOT_KEY, startRun, decodeSave, mergeSave, getStory, advanceStory, finishObjective, stageStatus } from '../features/games/an-phieu-du/progress.js?v=9a553ecb527a';
+import { SLOT_KEY, startRun, decodeSave, mergeSave, getStory, advanceStory, finishObjective, stageStatus, resumeMode } from '../features/games/an-phieu-du/progress.js?v=5f3fd1970461';
 
 const get = id => document.getElementById('apd-' + id);
 const canvas = get('canvas');
@@ -64,6 +64,7 @@ frame.closest('main').addEventListener('pointerdown', event => {
 }, { capture: true });
 let storeOkay = true;
 let saves = {};
+let lastPlayed;
 let lastWritten = null;
 let saveConflict = false;
 let view = 'menu';
@@ -94,8 +95,9 @@ get('portrait-sheet').decode().then(() => {
 
 function load() {
   try {
-    const { muted: soundOff, ...slots } = decodeSave(localStorage.getItem(SLOT_KEY));
+    const { muted: soundOff, lastPlayed: recentMode, ...slots } = decodeSave(localStorage.getItem(SLOT_KEY));
     saves = slots;
+    lastPlayed = recentMode;
     muted = soundOff;
     storeOkay = true;
   } catch { storeOkay = false; }
@@ -111,7 +113,10 @@ function reportSave() {
 function save(progress = true) {
   if (progress && replaying) return;
   const slot = progress && run ? mode : null;
-  if (slot) saves[mode] = { ...run };
+  if (slot) {
+    saves[mode] = { ...run };
+    lastPlayed = slot;
+  }
   try {
     const data = mergeSave(localStorage.getItem(SLOT_KEY), slot, lastWritten, run, progress ? undefined : muted);
     if (data) {
@@ -300,24 +305,31 @@ function home() {
   reportSave();
   audio.scene('menu');
   setArt('title-screen');
-  const actions = Object.entries(saves).filter(([, item]) => item.screen !== 'finished').map(([difficulty, item]) => {
-    const resume = button('Tiếp tục · ' + labels[difficulty], () => begin(difficulty, true), true);
-    const chapter = LEVELS[item.chapter];
-    const position = document.createElement('small');
-    position.textContent = item.screen === 'ending' ? 'Đoạn kết' : chapter.name + ' · ' + (item.step + 1) + '/' + chapter.steps.length;
-    resume.append(position);
-    return resume;
-  });
+  const actions = [];
+  const recent = resumeMode(saves, lastPlayed);
+  if (recent) actions.push(resumeButton('Tiếp tục', recent, () => begin(recent, true)));
   actions.push(button('Game mới', chooseMode, !actions.length));
-  actions.push(button('Chọn màn', () => showStages(Object.keys(saves)[0] ?? mode)));
+  actions.push(button('Chọn màn', () => showStages(recent ?? lastPlayed ?? mode)));
   if (Object.values(saves).some(item => ['ending', 'finished'].includes(item.screen))) actions.push(button('Xem lại đoạn kết', ending));
   panel('menu', 'An Phiêu Du', 'Lần theo ba nút dây Linh để lại. Vượt năm vùng trước khi nước cắt lối ra Mũi Hải Âu.', actions);
   scene.dataset.mainMenu = '';
   route();
 }
+function resumeButton(label, difficulty, action) {
+  const saved = saves[difficulty];
+  const node = button(label, action, true);
+  const detail = document.createElement('small');
+  const chapter = LEVELS[saved.chapter];
+  const position = saved.screen === 'ending'
+    ? 'Đoạn kết' : (saved.step + 1) + '/' + chapter.steps.length;
+  detail.textContent = labels[difficulty] + ' · ' + chapter.name + ' · ' + position;
+  node.append(detail);
+  return node;
+}
 const stagePicker = get('stage-picker');
 const stageList = get('stage-list');
 const stageModes = get('stage-modes');
+const stageResume = get('stage-resume');
 function showStages(difficulty) {
   const selected = stageModes.querySelector('[value="' + difficulty + '"]');
   selected.checked = true;
@@ -327,6 +339,14 @@ function showStages(difficulty) {
 }
 function renderStages(difficulty) {
   const saved = saves[difficulty];
+  stageResume.replaceChildren();
+  if (saved && saved.screen !== 'finished') {
+    stageResume.append(resumeButton('Vào lại tiến độ', difficulty, () => {
+      stagePicker.close();
+      begin(difficulty, true);
+    }));
+  }
+  stageResume.hidden = !stageResume.firstElementChild;
   const stages = LEVELS.map((level, chapter) => {
     const group = document.createElement('section');
     const title = document.createElement('h3');
@@ -387,7 +407,7 @@ function begin(difficulty, resume) {
   mode = difficulty;
   lastWritten = saves[difficulty] ?? null;
   run = resume ? { ...lastWritten } : startRun();
-  if (!resume) save();
+  save();
   showRun();
   frame.scrollIntoView({ block: 'start' });
 }
@@ -732,6 +752,7 @@ window.addEventListener('storage', event => {
   if (!run && view === 'menu' && !game) {
     load();
     home();
+    if (stagePicker.open) renderStages(stageModes.querySelector(':checked').value);
   } else if (run && !replaying) {
     const disk = decodeSave(event.newValue);
     if (JSON.stringify(disk[mode] ?? null) !== JSON.stringify(lastWritten)) {
