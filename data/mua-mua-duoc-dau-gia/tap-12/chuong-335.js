@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ngoài cửa, một lượt việc thường ngày đi qua mà họ không giữ lại làm người thử miễn phí. Nghi xếp mảnh bìa chỉ chỗ đứng lên trên cùng. Ngày mai, chính khoảng ấy sẽ quyết định có thể làm việc được không, dù phải để trống nhiều chỗ hơn điều Tuân đã hy vọng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch335.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tuân dịch tấm bìa trên bàn; Hà Nghi nhìn khoảng trống cạnh hai mảnh đánh dấu chỗ đứng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch335-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

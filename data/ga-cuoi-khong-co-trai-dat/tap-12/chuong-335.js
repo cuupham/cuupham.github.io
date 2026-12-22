@@ -25,3 +25,18 @@ export const CHUONG = {
     "Tối ấy Kha cất sơ đồ người, mở trang thiết bị chưa có khối lượng. Chiếc bàn anh từng vẽ vẫn nằm trong ngăn riêng. Anh muốn nó tới một ngày nào đó, nhưng thứ đến trước phải là điều giữ những chiếc bàn, những giấc ngủ và cả quyền đổi ý tồn tại được. Anh viết đầu trang: chưa có chuyến chạy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch335.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đặt tay lên tập báo cáo trong toa; những người quanh bàn nhìn anh, cạnh người ghi danh mục đầu việc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch335-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

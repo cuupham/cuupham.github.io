@@ -24,3 +24,18 @@ export const CHUONG = {
     "Chồng chị xê vai cho hai người thấy mặt nhau. Chị nói lại lời Tần nhận đoạn kéo theo cách chị nhớ được, dừng ở chỗ anh đã nghiêng đầu để nghe câu hỏi của chồng chị. Anh nói phải, rồi đợi chị kể nốt. Ngoài tiếng họ nói, chị nghe được tiếng ngón mình cọ trên vải quần. Chị đặt bàn tay úp xuống, kể tới chỗ Tần gửi tờ đi, và lần này có người ngồi đủ gần để nghe chị dừng ở đâu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch335.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người vợ tựa vách, nhìn bàn tay mở trên đùi; chồng chị ngồi gần bên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch335-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

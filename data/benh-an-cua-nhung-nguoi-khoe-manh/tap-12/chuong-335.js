@@ -25,3 +25,18 @@ export const CHUONG = {
     "Hảo về phòng vừa lúc tiếng xe ở sân lắng xuống. Bà tìm trong ngăn mẩu ghi buổi trước về người chưa từng có chỗ trong bảng. Lần này cạnh mẩu ấy có một giờ ra khỏi chỗ làm, do chính người phải đợi giờ ấy nói."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch335.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hảo ngồi ở mép đất khô nhìn hai người chuyển sọt qua ván, còn một người giữ đầu ván.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch335-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
