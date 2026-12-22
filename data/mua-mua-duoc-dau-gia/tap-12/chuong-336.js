@@ -28,3 +28,18 @@ export const CHUONG = {
     "Khi họ rời nhà, vật mẫu đã trở về bên bàn cũ. Nó không bị hỏng, nhưng phương án ít tốn chỗ đã mất. Khoảng mà một góc kiện cần đi qua nằm lại trong trí Nghi rõ hơn cả hình bàn vừa vặn ban đầu, buộc lần xin sau phải rộng bằng một tổn thất thật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch336.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vật mẫu đã nằm yên trên bàn giữa người giữ vật liệu và Tuân; Hà Nghi đứng ngoài lối ghi lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch336-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

@@ -26,3 +26,18 @@ export const CHUONG = {
     "Rời bàn, cô mua và ăn một phần trưa ngoài sau khi hỏi giá. Tiền còn đủ để về trả khoản sáng và tính một quãng ngắn khác, chưa thành kho giấy được phục hồi. Cô đi về trước bếp trưa như đã hẹn, mang theo công thật và cả lượt chép đã mất; một việc làm xong không xóa được cái giá của vật liệu mình chưa có lúc đầu ngày."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch336.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu đọc cuốn sổ mở dưới mái chợ; người bán nhấc một củ gừng lên để đối lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch336-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

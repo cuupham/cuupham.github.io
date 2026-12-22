@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tối, An gửi lại một dòng: con muốn thấy cái bàn ba vẽ khi có lúc nói chuyện tiếp. Kha mở nắp ngăn, nhìn bốn chân bàn vẫn còn hơi lệch trong bản nháp. Anh không xóa nó vì chưa được chia chỗ, cũng không vẽ tên con lên một ô đất. Anh chép bản nhỏ gửi trong giờ cô nhận, để một mong muốn có thể ở cạnh những việc đã trả mà không giả làm điều đã được hứa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch336.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha bẻ bánh ở giữa bàn; An ngồi cạnh cuốn sách đã gấp, Lụa nhìn sang.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch336-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
