@@ -24,3 +24,18 @@ export const CHUONG = {
     "Bản cuối nằm mở trên bàn quỹ: cửa thử đã khép, lời kể còn nguyên. Kha không đặt sáu dấu đạt vào sáu cái tên. Anh ghi đủ sáu người có đường về và đã dùng được đường ấy, nhìn một mục đầu tiên mình không phải làm đẹp mới dám đem cho cả đoàn đọc."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch334.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha gạch một dòng trên bản nháp khi nghe người phụ nữ quấn khăn kể lại; sổ vận hành nằm riêng bên kia bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch334-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};
