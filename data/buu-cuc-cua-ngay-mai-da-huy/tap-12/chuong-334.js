@@ -23,3 +23,18 @@ export const CHUONG = {
     "Cha hỏi cô có muốn lấy sổ. Cô nói có, nhưng để tự kê vào đùi. Cạnh dấu gọi bỏ trống, cô viết bà chủ sân đã nghe tin, rồi đọc cho người phụ trách một lần. Ông đáp còn nghe rõ. Vân dùng ngón út giữ trang giấy, đợi qua cơn run nhỏ của đầu bút mới viết nốt tiếng cuối. Khi ngoài cổng yên hẳn, cô đã có thể khép sổ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch334.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân nhìn cha đang đặt tay trên hộp; người phụ nữ đứng sau cổng bên kia khoảng sân ngập.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch334-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

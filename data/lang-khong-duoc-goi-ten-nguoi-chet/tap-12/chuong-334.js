@@ -27,3 +27,18 @@ export const CHUONG = {
     "Thêu vuốt bên ngoài, không miết qua chỗ hình đã mất nét. Vật bọc có thật và tiền đã tiêu, tờ sạch vẫn chưa có. Cô trả phần bàn cho dì, mang chén đi rửa; một khoảng dùng trong nhà được mở lại, trong khi vệt xám bên trong vẫn là thứ phải sống cùng, không có nếp gập nào giấu thành nguyên vẹn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch334.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu sửa nếp trên giấy bọc mới, tách khỏi tờ vẽ cũ; dì Bến ngồi nhìn bên chiếc rá.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch334-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};
