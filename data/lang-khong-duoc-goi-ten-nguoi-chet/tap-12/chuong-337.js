@@ -24,3 +24,18 @@ export const CHUONG = {
     "Buổi trưa qua mà không còn khoản vay sáng treo trên bữa tối. Cô có chỗ ngủ hai đêm, có một tờ để lựa việc, còn số dư rất ít và chưa có công sau lượt đọc sáng nay. Vệt bóng trên hình không vì thế nguyên lại. Thêu ngồi uống nước, lần đầu trong ngày được để cả việc đã trả và thứ chưa cứu được nằm cùng một buổi mà không buộc chúng bù trừ cho nhau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch337.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu giơ một tờ giấy sạch về phía sáng; người bán chờ bên kia quầy giấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch337-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};

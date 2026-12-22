@@ -24,3 +24,18 @@ export const CHUONG = {
     "Bà đứng một lát trước khi tra chìa. Cháu ra phụ đỡ tấm chắn, kể người mua cuối đã quay đi lúc nó đang giao tre. Bà nhờ nó mở nửa sạp. Bữa chợ còn một đoạn, tờ hẹn vẫn ở chỗ bà với lấy bằng một tay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch337.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người cháu giữ mép tấm chắn đang hạ dở, còn bà nhấc chiếc rổ vào sâu trong sạp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch337-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
