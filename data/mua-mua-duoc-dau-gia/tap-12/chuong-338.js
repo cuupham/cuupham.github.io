@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cuối ca, lượng đã nhận được đóng theo phạm vi hiện tại và công đã làm được xác nhận. Phần không gọi tới không nằm ướt ngoài cửa, cũng không có ai bị giữ lại canh. Tuân chốt sổ với một dòng nhỏ hơn, chấp nhận nó không phải một lời hứa sẽ được viết đầy lại ngày mai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch338.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tuân chỉ phần giấy để lộ và giữ phần còn lại dưới một tờ che; Hà Nghi nhìn theo, tay cầm bút.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch338-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

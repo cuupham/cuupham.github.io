@@ -24,3 +24,18 @@ export const CHUONG = {
     "Bà chủ sân đổi thế đứng, rồi nói bà còn ở phía cổng và sẽ đợi cho hai bên nói xong câu đầu. Hạnh chỉ gọi vào một lần nữa, xác nhận chị đã dừng chân. Vân nhìn khoảng trống dưới đầu bàn mà không còn cố kiếm một lối tới tận cổng. Từ chỗ ngồi, cô hướng mặt về đúng nơi chị vừa đáp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch338.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân quay sang nói với bà An từ ghế mây; bà An giữ tờ giấy trên đùi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch338-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

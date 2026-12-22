@@ -30,3 +30,18 @@ export const CHUONG = {
     "Khoảng trống giữa hai lượt còn nguyên, nhưng lần này căn gác đã có mặt trong hồ sơ bằng điều những người bước qua cửa thực sự biết."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch338.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nghi giữ bản thuê trong tay để đối, Miên xem giấy của mình; chiếc hộp sát tường vẫn đóng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch338-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};

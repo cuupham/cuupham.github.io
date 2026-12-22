@@ -23,3 +23,18 @@ export const CHUONG = {
     "Chị gật, không trả tiền để biến quà vừa nhận thành công bắt buộc. Thêu cất bút, nhận lại túi mỏng. Cô đã dùng hết tờ mới cho việc hữu hạn mình chọn, còn hình loang ở nhà vẫn không có bản thay. Đào giữ thêm một bản có nguồn và ngày rõ, nhà vẫn chưa có giọng; trước khi ra về, Thêu đợi hai mẹ con nhìn mình rồi mới chào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch338.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu chép lên tờ giấy riêng, Đào giữ bản nguồn phía mình; Tín ngồi cạnh mẹ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch338-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

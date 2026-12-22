@@ -24,3 +24,18 @@ export const CHUONG = {
     "Ở huyện, bàn giữ bản đặt câu về cách gọi lại bên giấy xếp buổi thử. Người phụ trách đọc phần chị đã cho dùng, viết lại chỗ người nhận phải tự xưng. Mốc gọi lại vẫn theo giờ người có lời chọn trước khi rời bàn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch338.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chị khách áp điện thoại sát tai, một tay giữ túi áo khi người nhà mang chậu qua sân.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch338-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

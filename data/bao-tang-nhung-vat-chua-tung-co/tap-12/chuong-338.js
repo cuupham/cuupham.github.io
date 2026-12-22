@@ -27,3 +27,18 @@ export const CHUONG = {
     "Trước khi rời đoạn khảo sát, anh đi bộ trở về cùng Hạnh, không bước qua cửa để lấy một đoạn đường còn thiếu cho tròn. Bản nháp nằm dưới tay có chỗ bị gạch, một đường người đã đi và một chỗ chưa ai nhận. Buổi chiều chưa cho họ lối mang vật, nhưng đã cho một đường ra khỏi ý định phải nghĩ ra cách bằng mọi giá."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch338.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh ngoái nhìn trên lối ngoài; Dư đứng nép bên tường với bản nháp và bút.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch338-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};

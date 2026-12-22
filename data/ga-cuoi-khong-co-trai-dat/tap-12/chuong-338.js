@@ -23,3 +23,18 @@ export const CHUONG = {
     "Tối, anh đặt bản cạnh hình chiếc bàn. Một bản có người muốn ngồi, một bản phải giữ được đường cho người đi. Anh không xếp chúng chồng lên nhau nữa. Đề nghị ngày mai sẽ mang cả phần sàn không được dùng; chính phần chưa dành cho hàng ấy là điều anh muốn người xét nhìn thấy trước."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch338.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đứng bên ngoài cửa toa khi người giữ kho đối sổ; hai món đồ vẫn đặt nguyên bên trong.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch338-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
