@@ -27,3 +27,18 @@ export const CHUONG = {
     "Người kiểm đọc lại hết giờ, ngoài phạm vi, thiếu điều kiện an toàn hoặc người ở rút đồng ý. Ông giữ đủ bốn điều trong phần mang đi. Miên đóng tập khi người nhận đọc xong, để hai ô lịch tồn tại bằng lời nhận của từng đầu, không bằng niềm tin rằng tới nơi rồi ai cũng sẽ cố thêm một chút cho xong."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch335.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên đối chiếu hai tờ giờ; Bách cầm bút và nhìn sang trong khi người giữ lịch đặt giấy trên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch335-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

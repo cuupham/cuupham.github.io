@@ -26,3 +26,18 @@ export const CHUONG = {
     "Dư cất tờ phạm vi riêng. Trước mắt còn khoản phải thực nhận và một đoạn đường chưa bước tới. Nhưng buổi mai đã có người cho xem đúng phần cửa, người tự nhận xem đường và chủ chịu công mới. Chiếc ghế của thầy vẫn ở xưởng, không bị mang vào kế hoạch chỉ để khiến nó trông đủ người."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch335.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đứng bên cửa sổ nghe điện thoại, cạnh bàn có tờ ghi gấp và cây bút.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch335-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
