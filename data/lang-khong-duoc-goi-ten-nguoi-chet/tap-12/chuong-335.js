@@ -26,3 +26,18 @@ export const CHUONG = {
     "Bến ngồi vào ghế, chân trái giữ thế quen. Thêu dời dép khỏi lối, báo mình đi. Khi bước ra, cô đã ăn một bữa có khoản phải trả, có phần ở buổi sáng được nhận tới trước trưa; không ai đứng đằng sau với một đêm ngầm cho thêm. Sự rõ ràng ấy nặng trong túi hơn những đồng lẻ, nhưng đủ để cô biết mình phải quay về ngay cả khi chợ không đưa một lời thuê nào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch335.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dì Bến đong gạo vào bát, Thêu ngồi bên túi vải chưa mở và nhìn tay dì.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch335-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
