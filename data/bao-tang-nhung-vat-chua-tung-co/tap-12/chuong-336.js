@@ -29,3 +29,18 @@ export const CHUONG = {
     "Dư cất điện thoại sau lần xác nhận cuối. Khoản tiền đã thực vào không làm đường rộng thêm, cũng không mua quyền mở một cánh cửa. Nó làm một điều nhỏ nhưng cần: khi buổi bắt đầu, người đang đứng đây không phải trả trước bằng sự chờ đợi và hy vọng sẽ được tính công về sau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch336.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư nhìn điện thoại trong xưởng, cánh tay đặt cạnh tờ ghi và cây bút trên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch336-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

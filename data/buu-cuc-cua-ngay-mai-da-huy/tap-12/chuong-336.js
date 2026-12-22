@@ -25,3 +25,18 @@ export const CHUONG = {
     "Vân đặt ngón tay ở đầu nắp bên mình. Cha đẩy phía bản lề về giữa đùi rồi ấn bên ông đang giữ. Lần này hai tiếng cạch tới cùng nhau. Cô rút tay ra trước, đợi cha xem đã vừa ý chưa. Ông để cái hộp thẳng trên đùi, nắp quay về phía ông muốn, và cả hai bàn tay để nghỉ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch336.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân đỡ đáy chiếc hộp gỗ đã khép; cha cô cúi nhìn khi dịch chân dưới ghế.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch336-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
