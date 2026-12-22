@@ -27,3 +27,18 @@ export const CHUONG = {
     "Buổi đo kết thúc bằng tin người và dụng cụ đã ra đủ. Phần không thấy vẫn nằm sau vật liệu đang dùng. Lần này, muốn tới đó, họ phải trả lời một câu hỏi về đời sống của người giữ hàng trước khi đặt thêm một đầu thước."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch334.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi nhìn người khảo sát thu thước trên nền kho khô; đầu thước còn cách chồng vật liệu bên người phụ nữ giữ kho.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch334-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

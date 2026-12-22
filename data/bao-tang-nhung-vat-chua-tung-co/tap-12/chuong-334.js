@@ -29,3 +29,18 @@ export const CHUONG = {
     "Anh cất bút, để phần trống vẫn là phần trống. Câu hỏi đã tới người có thể tự báo công của mình, còn một chiếc xe không bị gọi ra đứng đợi để biến ý định của người khác thành chi phí của cả đội."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch334.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư nghiêng mặt lắng nghe điện thoại trên bàn, tay phải ghi thêm vào tờ giấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch334-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

@@ -24,3 +24,18 @@ export const CHUONG = {
     "Dọc mái, Thu nghe một người nhấc máy gọi lại số huyện. Ngoài bậc xe đã đi qua, lối vừa đủ cho người mang túi đi cạnh vách. Chị bước ra khi chị cùng ca vẫn ở chỗ đã chọn, chìa kêu nhẹ trong tay người nhận phía trong."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch334.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thu kéo tờ giờ bằng tay phải, tay trái đặt trên đùi; chị cùng ca cất chìa bên cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch334-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

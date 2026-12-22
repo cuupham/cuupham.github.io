@@ -28,3 +28,18 @@ export const CHUONG = {
     "Sau khi rửa bát, Miên lau vệt đậu, để em ngồi vào ánh đèn đã xin. Cô ghi mốc trả lời vào lịch của mình, không vào sổ việc của Túc. Ngoài ngõ có người gọi giao hàng, cậu không đứng dậy nhận hộ cả dãy. Căn phòng vẫn chật, sách vẫn thấp, nhưng chiếc ghế dưới đèn tối nay đã có một việc đủ nhỏ để người ngồi tự chọn lúc kết thúc."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch334.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc chỉ vào tờ giấy Miên đang cầm; cạnh hai chị em là rổ đậu và đèn bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch334-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
