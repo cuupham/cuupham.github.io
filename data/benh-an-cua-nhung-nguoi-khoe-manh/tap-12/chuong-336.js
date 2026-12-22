@@ -26,3 +26,18 @@ export const CHUONG = {
     "Hộp giấy theo người phụ trách về huyện. Hảo cầm theo mẩu cách đặt biển đã sửa. Qua bến, vệt bụi trên gấu quần anh ghìm ván còn hiện rõ khi anh bước lên xe; anh đã tới được trong một quãng người khác giữ hộ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch336.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hảo giữ cánh cửa cạnh giá báo khi người coi phòng ôm chiếc thùng cuối qua ngưỡng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch336-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

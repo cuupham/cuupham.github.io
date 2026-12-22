@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cô trở lại quầy với một khoảng giờ đã trả công mà chưa có kết quả mong muốn, hiểu rõ hơn lời hứa dừng có giá thế nào. Lần này người cần một chỗ được nhận diện đã không phải trả cái giá ấy bằng việc bước qua dây trước mọi người."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch336.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nghi nhìn đồng hồ ở cửa xưởng, Miên đọc tờ hẹn bên ngoài; cuộn dây và mô tơ còn chắn bậc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch336-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
