@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cô chưa viết câu trả lời bằng tên Túc. Trên bàn vừa khép, anh đã chọn một phạm vi để hỏi, đủ để bắt đầu mà chưa buộc ai trở thành cả con đường về của người khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch337.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên ngừng bút để đọc lại câu vừa thêm trên tờ nháp; Định ngồi đối diện lắng nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch337-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};

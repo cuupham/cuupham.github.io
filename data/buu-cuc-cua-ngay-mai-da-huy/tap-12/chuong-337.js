@@ -33,3 +33,18 @@ export const CHUONG = {
     "Cô thôi dò từng chỗ sau cạnh bàn. Đầu trong vẫn đủ gần để gọi, còn dải nền quanh chân gỗ đã mất khỏi đường cô định bước—khoảng không nhìn thấy ấy đứng giữa cô và chỗ Tần nằm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch337.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân vẫn ngồi cạnh cha đang giữ hộp gỗ trên đùi; một vệt nước loang sát chân bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch337-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

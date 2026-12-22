@@ -27,3 +27,18 @@ export const CHUONG = {
     "Anh nhìn cửa đóng lại, đường quét biến khỏi mắt nhưng còn trên giấy. Buổi khảo sát đã làm mất một lựa chọn thuận tiện trước khi có bàn tay nào phải chịu tải trong đó. Họ còn thời gian xem phần lối cho phép, và lần này anh đi theo người thật thay vì theo nét mình muốn giữ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch337.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư vẽ đường quét của cửa trên giấy, Hạnh quan sát từ bên ngoài và Liên giữ mép cánh cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch337-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

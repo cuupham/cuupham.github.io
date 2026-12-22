@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cuối buổi, bà đặt vật liệu dùng tiếp đúng nơi đã nhận. Không cần mang bàn trở về hôm nay; phần bố trí hữu hạn đã đạt trong phạm vi thử. Tuân ra khỏi nhà bằng lối chung còn nguyên, mang theo việc phải từ chối một phần hàng trước khi chỗ đã mất bị ai đó buộc lấy lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch337.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vật mẫu nằm trên bàn giữa Tuân và người giữ vật liệu; Hà Nghi đứng ghi, quanh bàn vẫn còn khoảng trống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch337-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};

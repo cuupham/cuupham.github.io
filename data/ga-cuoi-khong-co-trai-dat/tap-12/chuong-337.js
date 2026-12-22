@@ -24,3 +24,18 @@ export const CHUONG = {
     "Ở toa ăn, người đã về sớm trong lượt thử xem phần thông số được công bố. Anh hỏi nếu không thêm toa thì có phải bớt một chỗ khác không. Kha nhìn sơ đồ chín toa, lần đầu đặt trang bồn và bơm cạnh toa công vụ đang có trong đoàn. Khoảng trống bên trong nó có thể được đề nghị cho hàng; việc gì phải nhường chỗ và phần thép có nhận nổi hay không vẫn cần được trả lời trước."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch337.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha nhìn vào kho từ phía ngoài vạch vàng, trong khi người giữ kho của đoàn đối các trang giấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch337-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};
