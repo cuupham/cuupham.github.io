@@ -24,3 +24,18 @@ export const CHUONG = {
     "Vân lật sổ tới chỗ đã tách tờ của hai chủ ra khỏi tập giấy của gian. Cô không thêm câu nào của Tần. Cô viết điều người vừa hỏi đã chọn, đủ để lần sau nghe đến tờ gấp, cô nhớ chính chị đã bảo cứ giữ nguyên trong áo."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch356.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chị vợ nhìn người phụ trách chạm tay vào túi áo ngực đang giữ mẩu giấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch356-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

@@ -22,3 +22,18 @@ export const CHUONG = {
     "Bến ở lại với phần nhà mình đang dùng. Trước lúc ra cửa, Thêu hỏi dì có cần mặt bàn trong buổi này không, dời phần nghề gọn theo chỗ đã nhận rồi mới đi. Mảnh bọc của cô vẫn ở cùng vật của cô; việc giúp Đào bắt đầu bằng hai người đi hỏi thứ chưa được mua, không bằng một sự nhường khiến một tờ khác lại phải nằm trần."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch356.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào giữ tờ hỏi trước cửa nhà Bến; Thêu đứng bên nhìn tờ giấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch356-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
