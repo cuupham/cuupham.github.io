@@ -27,3 +27,18 @@ export const CHUONG = {
     "Gần trưa, Thêu cất kim mình trước khi dọn chỗ ăn. Bến giữ áo trên đùi tới lúc chắc đầu chỉ không vướng, rồi tự đặt sang bên. Ghế được trả về khoảng vừa chân bà, và buổi sáng không bị giữ trước cho một người chủ lễ mà bà chưa hề nhận làm lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch384.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bến tự luồn chỉ qua khuy áo; Thêu ngồi bên vá phần áo của mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch384-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

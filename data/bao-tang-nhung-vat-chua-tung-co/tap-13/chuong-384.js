@@ -28,3 +28,18 @@ export const CHUONG = {
     "Ở xưởng, anh cất xác nhận nguồn bên bản mình giữ. Tấn không được báo chi tiết chưa có quyền mới; anh chỉ nói hôm nay không có việc cho mình tới vật. Bữa chiều vẫn theo phần ông tự chọn. Những nơi khác nhau còn đòi việc riêng, và anh không còn định dùng một cái gật của mình làm đường tắt nối chúng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch384.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh đặt tờ giấy sang một phía; Kính và Dư ngồi nghe chị nói.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch384-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

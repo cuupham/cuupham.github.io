@@ -26,3 +26,18 @@ export const CHUONG = {
     "Bà giữ vật liệu trở về bàn khi lối đã trả. Kho vẫn chưa bơm nước thấp, nhưng từ hôm ấy bình có một thời điểm thật sự đổi người giữ. Nếu mưa tới, hai bàn tay sẽ không cùng nghĩ người kia đang chịu trách nhiệm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch384.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người vận hành chỉ đầu ống đã tách trên khay; người thay ca chờ bên bình, kỹ sư quan sát.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch384-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cậu không đáp ngay. Một lát, cậu dịch đèn để ánh sáng tới chỗ cô đang lau bàn, rồi kéo sách về phía mình. Miên nhận phần sáng được chia, không mở lại tờ đã gấp. Tối ấy chiếc áo còn một cúc lỏng, còn hai người đều được dừng ở việc mình đã nhận làm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch384.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc thử xỏ kim bên chiếc áo và cúc rời; Miên ngồi nhìn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch384-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};
