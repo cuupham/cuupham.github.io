@@ -27,3 +27,18 @@ export const CHUONG = {
     "Chiều, Túc mở sách đã bọc, vệt bìa cũ nằm yên cạnh ngón tay. Miên ngủ một lát trong khoảng nghỉ của mình. Trong bìa đoàn, việc dài chưa giảm; trên mặt bàn nhà, một cuốn sách đã bớt quăn mà không cần ai đổi tên nó thành cuốn mới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch376.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc kéo băng dính bọc sách cũ, Miên giữ một đầu giấy cho em; góc bìa cũ vẫn lộ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch376-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};
