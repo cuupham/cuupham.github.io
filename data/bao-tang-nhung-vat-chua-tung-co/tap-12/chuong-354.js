@@ -25,3 +25,18 @@ export const CHUONG = {
     "Anh đặt túi sát ghế, cách đường đi của thầy. Lần đầu sau bản đề nghị bị gạch, khoảng trống dành cho người đánh giá có một lời nhận thật. Nó mở được một buổi xem lối, còn việc đặt tay vào bộ gốm vẫn nằm ngoài tay áo những người sẽ đến."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch354.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kính nghe điện thoại và mở lại bìa đề nghị; Dư giữ bút chờ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch354-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
