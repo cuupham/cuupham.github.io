@@ -29,3 +29,18 @@ export const CHUONG = {
     "Trước bữa tối, anh cất máy để dọn bàn. Hai mốc đã tới đúng nơi, còn hệ quả chưa được trả. Dư có thể ăn khi biết chuyện ấy vẫn tiếp, không phải vì bữa ăn xóa được một dòng nào, mà vì ngày hôm nay đã kết phần mình thực được nhận làm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch388.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Liên chỉ một trong hai tờ đặt riêng; Dư cúi nghe, bìa nguồn khác vẫn đóng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch388-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

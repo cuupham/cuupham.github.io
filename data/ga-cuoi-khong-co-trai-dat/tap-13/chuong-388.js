@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tối, Lụa nhắn chị đã cất bản kiểm và không cần thêm cuộc gọi. Kha đáp đã nhận, rồi nhìn phần còn mở trong sổ: dụng cụ chưa về, nơi ở lâu dài còn đang xét. Hai việc đều có bước tiếp theo cùng người quyết thật. Anh không kéo chúng tới một kết luận đẹp hơn để đêm nay mình được ngủ dễ; anh tắt đèn sau khi biết phần nào thuộc ngày mai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch388.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lụa chỉ ảnh góc thước sứt trên màn hình, Kha nhìn theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch388-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tờ trả lời không chữa trí nhớ cho anh. Nó giúp anh nói rõ việc đang nhờ, phần đã hết và chỗ cần hỏi tiếp. Lần này câu hỏi được gửi bằng lựa chọn anh đã tự đọc lại, còn khoảng chưa có người giúp không bị lấp bằng một chữ chị sẽ của Miên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch388.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Định giữ bản trả lời dưới chặn giấy tròn; Miên trả mẩu ghi riêng về phía anh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch388-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};
