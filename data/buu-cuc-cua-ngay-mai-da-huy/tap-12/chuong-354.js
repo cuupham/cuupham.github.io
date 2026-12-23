@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cha Vân nhìn qua. Ông chờ đến khi hai bà cháu đã nói xong mới hỏi con có muốn ông giữ hộ cái sổ đang chực trượt hay không. Cô tự giữ lấy nó. Từ phía bà An, cái góc chăn cũng thôi dịch. Mỗi người còn nghe được giọng bên cạnh bằng đúng sức mình đang có."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch354.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà An giữ tờ nháp trên đùi, cô cháu cúi chỉnh nhẹ mép chăn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch354-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

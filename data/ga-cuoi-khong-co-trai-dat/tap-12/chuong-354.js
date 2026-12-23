@@ -32,3 +32,18 @@ export const CHUONG = {
     "Cô nói bình thường tới mức anh bật cười. Sau cuộc gọi, anh thấy chiếc hộp của Lụa vẫn trong hình cuối màn hình: nắp đã khép, giấy nằm ở đúng ngăn, một người được giúp mà không mất quyền giữ món đồ của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch354.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người phụ giúp mở nắp hộp; Lụa nhìn theo, Kha dừng tay trên lưng ghế.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch354-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

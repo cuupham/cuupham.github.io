@@ -25,3 +25,18 @@ export const CHUONG = {
     "Khi đi từ cột về, người lập bảng hỏi Tâm có nhớ ai trong những người vừa chạy theo xe từng đến huyện không. Anh nói anh chỉ thấy họ từ phía sau. Chị thôi nhìn xấp mẩu, gạch khỏi bản dùng chữ thường vốn đã viết cạnh dòng khách qua bến. Cả ba trở về đúng lúc người giữ giá nhận cuốn báo hẹn trả; chị tự ra bậc nhìn sau khi ghi xong. Bên kia cột đã vắng, còn trong bản chị mang vào, chỗ giờ xe muộn vẫn để rõ là chưa tới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch354.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hảo giữ hai mẩu giấy trên bệ cửa xe; Tâm nhìn theo lối người đi bộ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch354-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

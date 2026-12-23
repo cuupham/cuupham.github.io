@@ -27,3 +27,18 @@ export const CHUONG = {
     "Khi Bến đặt chén xuống, không tờ nào chắn tay bà. Thêu kéo ghế vừa khoảng mình dùng, nghe tiếng chân ghế trên nền. Một tờ trắng đang ở trong nhà, còn trắng thật, không phải lời hứa cô đã tìm lại tuổi thơ; cô có thể ăn bữa này rồi mới bắt đầu việc nó đủ sức giữ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch354.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu giữ một tờ giấy trắng bằng hai tay và nhìn người bán.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch354-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
