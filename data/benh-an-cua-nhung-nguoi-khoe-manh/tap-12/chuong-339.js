@@ -24,3 +24,18 @@ export const CHUONG = {
     "Người khách về bằng chuyến cuối của quãng ấy. Họ chưa gặp người nhắc cuốn sổ. Trên xe, họ vuốt chỗ giấy mới còn cứng và hỏi bạn đi cùng có muốn đọc lại trước khi hai người xuống xe trong chuyến về ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch339.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hảo chỉ hàng cuối trên bản đủ; người khách giữ tờ sao, còn Tâm ngồi nghe bên cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch339-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

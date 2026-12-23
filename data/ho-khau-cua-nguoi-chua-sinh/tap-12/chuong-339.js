@@ -30,3 +30,18 @@ export const CHUONG = {
     "Trước lúc đóng tập, cô nhìn ô chưa đánh dấu lần nữa: giữ nó chưa gửi mới là đầu việc hôm nay, biết vì sao nó ở đó là câu hỏi phải mang sang lượt tới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch339.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên đọc tờ kết luận, còn Bách đối một tờ khác bên bìa hồ sơ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch339-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

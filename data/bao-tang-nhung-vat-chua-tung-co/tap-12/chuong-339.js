@@ -26,3 +26,18 @@ export const CHUONG = {
     "Dư nhìn về cánh cửa đã khép, nơi một câu ngắn có thể giấu cả ca làm của người chưa được hỏi. Anh chưa có người ấy, nhưng đã bỏ lời hứa thay họ khỏi bản ghi. Buổi khảo sát kết ở đúng phần ngoài, với những kết quả đủ cụ thể để trả chủ và một chỗ trong cửa vẫn chờ đúng người tự nhận."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch339.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư gạch ô ký trên bản nháp; Hạnh và Liên ngồi nhìn theo ở bàn ngoài cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch339-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

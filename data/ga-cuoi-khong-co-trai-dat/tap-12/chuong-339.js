@@ -28,3 +28,18 @@ export const CHUONG = {
     "Kha nhận bản, không ký ở cuối. Anh đem nó về cùng tờ hiện trạng có miếng kê bị loại, để sáng đọc giá mọi người thấy họ đang trả tiền cho câu hỏi nào. Ngoài cửa toa, tấm kê nằm yên ở chỗ tách; lần này một thứ không được mang đi đã giúp anh giữ cho con đường phía trước còn có thể chọn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch339.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đứng ngoài dây ngăn; người kiểm đặt miếng kê bong mặt lên bàn riêng, người giữ kho ghi vào sổ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch339-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
