@@ -26,3 +26,18 @@ export const CHUONG = {
     "Lúc khóa gian, chị ra bến bằng lối vừa chỉ. Ở chỗ người buộc dép đã rẽ, chị ngoái về cửa; chỉ còn thấy đoạn tường dưới kính. Chị đi tiếp tới nơi ánh đèn đầu đường đủ cho người đứng mở mẩu giờ, mang cảm giác buổi hỏi vẫn bỏ lỡ người cần nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch376.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chị coi phòng chỉ bậc cạnh cửa kính cho người xách thùng; chị giữ giá đứng sát cột.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch376-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};
