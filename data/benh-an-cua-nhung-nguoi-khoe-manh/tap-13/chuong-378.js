@@ -26,3 +26,18 @@ export const CHUONG = {
     "Người xếp ca mang tờ giờ, đặt cạnh chỗ Thu nhìn được mà không phải giữ. Chị cùng ca sẽ có bậc sau xe đồ, người nhận sổ xin tự giao lại lượt đến trễ lần sau. Thu giữ quãng ngồi, xin dành đầu buổi tập nói câu cần hỏi trước khi khách bỏ lỡ chuyến."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch378.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thu ngồi với tay trái trên đùi, khách giữ tờ gấp gần ngực, người nhận sổ ngồi nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch378-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};
