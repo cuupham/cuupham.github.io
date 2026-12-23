@@ -26,3 +26,18 @@ export const CHUONG = {
     "Thu nghe lại phần giao vào cuối buổi, từ chính người đã nhận sổ. Chị hỏi lần tới điều gì còn muốn tập. Người ấy chỉ mốc đến trễ của khách. Thu ghi đúng đoạn ấy vào quãng hướng dẫn đã nhận, rồi gấp tờ của mình lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch369.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thu ngồi lắng nghe, hai chị còn giữ chìa khóa và mở sổ để đối lời giao.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch369-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};

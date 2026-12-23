@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tên anh vắng khỏi một chỗ có thể mang tiền về. Đó chưa phải đình chỉ nghề, chưa là lời xét cuối, nhưng đã làm ngày mai có ít lựa chọn hơn. Dư cất máy, lấy bản bổ sung ra bàn; anh sẽ trả nó bằng phần mình biết, không bằng lời xin được gọi trở lại trước khi nói hết."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch369.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư dịch bát cơm trên bàn, thầy Tấn lặng lẽ nhìn sang.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch369-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};

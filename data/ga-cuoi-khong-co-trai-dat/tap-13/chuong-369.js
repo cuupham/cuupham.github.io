@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tối, Kha đi ngang lần nữa, thấy tờ mới nằm dưới ánh đèn thường. Anh đọc từ chỗ người đàn ông đã đứng, lần này không tìm một câu làm mình nhẹ đi. Anh chỉ tìm xem người đang cầm túi có thể biết mình cần hỏi ai trước khi thắt nút tiếp hay không."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch369.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người giữ kho chỉ dòng trên bảng mới, Kha và hai người đứng cạnh chăm chú lắng nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch369-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};
