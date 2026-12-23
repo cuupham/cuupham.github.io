@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tối xuống, chủ chưa gọi người ra khỏi nhà. Việc thực ông đã làm là bỏ điều kiện mua kết quả và dành một khoản cho phần muốn đặt. Lần tới, người được hỏi có thể nhận việc bằng tên công của họ, thay vì nhận một lời hứa sẽ được trả nếu mọi thứ thuận."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch353.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kính gấp tờ đề nghị; Dư ngồi bên tờ ghi riêng và nhìn ông.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch353-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

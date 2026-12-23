@@ -26,3 +26,18 @@ export const CHUONG = {
     "Khi cô ra chợ, đêm nay đã có nơi nhận. Đó không còn là câu cô phải tránh nghĩ cho tới lúc tối. Cô cầm khoản riêng còn lại, đi hỏi một tờ giấy với khả năng nói không nếu giá vượt phần mình giữ, và lần này cái không ấy không làm mất bữa trưa vừa ăn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch353.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu giữ túi tiền ở cửa, nhìn dì Bến đã ngồi vững.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch353-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

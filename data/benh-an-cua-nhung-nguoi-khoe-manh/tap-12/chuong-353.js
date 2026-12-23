@@ -24,3 +24,18 @@ export const CHUONG = {
     "Chị đặt mẩu đã dùng tập lên bàn. Người tập thử nhắc từ trí nhớ câu dẫn đến chỗ giữ, rồi tự so với tờ; chị đã bỏ mất mốc đóng cửa. Buổi tập sau, chị muốn tự đọc mốc ấy từ ngoài giá trước khi vào. Trở về phòng, chị đứng bàn thấy người tập đã dời chiếc ghế khỏi tầm cánh cửa. Hai người ngồi lại một lúc, mỗi người nhìn ra một phía; lần tới, tiếng ngoài hành lang sẽ thuộc phần việc của một người đã tới nhận."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch353.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người tập đứng dậy nhìn ra ngoài giá; chị đứng bàn giữ mẩu giấy trước mặt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch353-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

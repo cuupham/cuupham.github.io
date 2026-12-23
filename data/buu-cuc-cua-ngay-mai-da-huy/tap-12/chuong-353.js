@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cô rút ngón khỏi nếp gấp. Sổ khép hẳn. Từ chỗ ngồi, cô nghe người phụ trách gọi về phía sân một lần, rồi tự nói bà đã trở vào. Ông quay mặt về phía Tần. Cô không nghe ông gọi nữa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch353.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân đặt ngón tay trên trang sổ và hướng mặt về phía tiếng gọi từ sân.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch353-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
