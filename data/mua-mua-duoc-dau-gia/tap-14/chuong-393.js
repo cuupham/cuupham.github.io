@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cô gấp bản theo nếp mới, để trang chưa đủ tiếp cận ra ngoài. Ngày mai người nhận đọc sẽ gặp giới hạn ấy trước lời đề nghị. Khoảng trống trên máy vẫn dành cho việc nó cần giữ, không dành cho nỗi sốt ruột của cô."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch393.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Duyên giơ lòng bàn tay ngăn Nghi; người xét đỡ chỉ về bệ máy trống bên kia lan can.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch393-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

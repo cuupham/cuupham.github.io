@@ -26,3 +26,18 @@ export const CHUONG = {
     "Khi ghim được đóng, Miên thôi giữ mép tờ giấy. Chưa có quyền nào rời sổ trong buổi ấy. Nhưng con đường sắp đưa nó ra đã bớt đi một chỗ có thể khiến người được trả quyền phải cúi đầu nhận mình là người mắc nợ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch393.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người kiểm gạch dòng sai trên bản nháp, Miên và người soạn cùng nhìn xuống giấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch393-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};
