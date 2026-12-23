@@ -24,3 +24,18 @@ export const CHUONG = {
     "Vân đáp đã nghe. Bà may đặt chân trần xuống phần nền sát ghế. Các ngón nằm bằng được lần đầu kể từ lúc bà ngồi. Cái bọc còn trên đùi, nút tránh khỏi chỗ xương, và bà chọn nhìn sang chỗ đứa nhỏ đang thở thay vì trông quãng đường chưa có việc gì cần bà đứng lên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch348.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà may ôm bọc sát người; bàn chân vừa rút khỏi dép đã đặt xuống nền.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch348-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

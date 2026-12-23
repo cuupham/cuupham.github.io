@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cô cất bản sau câu ấy. Cái sân vẫn làm công việc cũ khi họ rời đi. Lần đo đã lấy được thêm một phần nền khỏi khoảng trắng, và để nguyên quyền người giữ nó được nghe câu hỏi tiếp trước khi bất kỳ thứ nước nào được mời tới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch348.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người khảo sát gập chân dụng cụ trước dãy sọt; Hà Nghi đứng bên quan sát.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch348-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

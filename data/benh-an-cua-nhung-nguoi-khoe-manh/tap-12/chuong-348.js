@@ -25,3 +25,18 @@ export const CHUONG = {
     "Ở đầu giá, người thay giao chìa cho người coi phòng. Lời đang nhận ở gian nhỏ vẫn theo người mới trong phần chị được giao. Khi người cuối đi khỏi, chuông đứng im; bên cạnh máy đã có giờ và người trả cho lần tới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch348.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người mới giữ bút trên tờ giấy, nhìn người đối diện đang nói tiếp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch348-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

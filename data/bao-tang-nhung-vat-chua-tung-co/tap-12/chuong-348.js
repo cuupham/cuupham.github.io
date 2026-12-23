@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ông gật, để khăn xuống đúng chỗ chọn. Dư ngồi cạnh, không kể chi tiết nguồn riêng ngoài quyền được giữ. Phía vận hành đã có tiếng người thật; khoảng chưa nhận sau cửa vẫn còn, nhưng từ hôm nay nó không còn bị nhét hết vào tên của Liên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch348.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kính nói về phía chiếc điện thoại trên bàn; Dư ngồi bên nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch348-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
