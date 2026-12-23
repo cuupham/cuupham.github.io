@@ -21,3 +21,18 @@ export const CHUONG = {
     "Vân ngồi lùi một chút trên ghế mình cho ông khỏi phải rút tay. Chỗ để nói từ ghế vẫn còn. Chỗ ông tựa khuỷu cũng còn. Tới lúc người trong phòng hỏi cô có cần viết tên ông vào chặng đó, cô ghi điều ông đã nhận nghe và kết thúc dòng ngay ở tầm tiếng nói của ông."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch361.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân và cha nhìn người trong phòng đang nói; ông giữ tập giấy, cha giữ hộp trên đùi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch361-640.webp",
+      "width": 640,
+      "height": 361
+    }
+  ],
+  "sauDoan": 12
+};

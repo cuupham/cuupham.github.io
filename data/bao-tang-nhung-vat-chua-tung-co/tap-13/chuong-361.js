@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ngày mở chặng mới không có xe hay vật được nhấc. Nó có một câu hỏi khiến người từng nhận mẫu phải ngồi đúng chỗ người trả lời. Dư tắt máy, đi rửa chiếc bát của mình; phần khó chưa viết xong, nhưng anh đã thôi dùng lúc dừng làm đầu duy nhất của câu chuyện."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch361.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư ngồi trước những tờ nháp, dùng bút gạch một dòng và tựa tay lên trán.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch361-640.webp",
+      "width": 640,
+      "height": 361
+    }
+  ],
+  "sauDoan": 7
+};
