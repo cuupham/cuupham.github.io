@@ -25,3 +25,18 @@ export const CHUONG = {
     "Nghi nhận cả hai câu. Ca hôm nay dừng ở bốn bình theo công đã nhận, còn bốn bình rỗng không trở thành ca đêm. Bơm được giữ ngừng, người về nghỉ có công, kho vẫn giữ phần nền thấp ngoài việc."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch386.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kỹ sư ghi mốc nước cạnh vùng khô; Nghi đứng bên nhìn dấu thấp vừa lộ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch386-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};

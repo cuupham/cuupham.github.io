@@ -28,3 +28,18 @@ export const CHUONG = {
     "Chị không ở lại vô hạn để chứng minh mình có trách nhiệm. Phần đọc đã có người nhận, gói đồ theo kịp chuyến, và tên người báo đổi còn phải được ghi trước buổi sau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch386.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người tập thay chuyển bìa đọc cho chị coi phòng; chị đứng bàn cầm mẩu giờ nhìn theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch386-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};

@@ -28,3 +28,18 @@ export const CHUONG = {
     "Kha ghi giờ theo ca được phân công, cất sổ. Đường chỉ mới nằm phẳng trên gấu áo cũ không làm món áo thành mới, nhưng giữ nó khỏi bung trong lần mặc tiếp. Anh nhìn tờ thông báo nguồn, thấy hôm nay cũng có thể khép ở độ dài ấy: một phần đã được giữ chắc, đủ để ngày mai người ta hỏi tiếp bằng lựa chọn của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch386.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đưa tờ báo cho người vừa khâu áo; người ấy vuốt gấu áo trên đùi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch386-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

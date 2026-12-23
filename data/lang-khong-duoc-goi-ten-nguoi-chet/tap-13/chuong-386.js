@@ -24,3 +24,18 @@ export const CHUONG = {
     "Cô làm theo rồi ngồi một quãng, không tận dụng tiếng còn ra được để đọc thêm giấy nhà Đào cho tiện. Một buổi kiếm sống đã kết thúc đúng chỗ đã nhận, dù hàng ở quầy vẫn còn. Khi Bến gọi lấy chén, Thêu đáp bằng giọng thường, đứng dậy sau khi đã nghe rõ dì cần chén nào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch386.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu chỉ dòng trên giấy, chủ quầy tự cầm bút đánh dấu cạnh các món hàng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch386-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

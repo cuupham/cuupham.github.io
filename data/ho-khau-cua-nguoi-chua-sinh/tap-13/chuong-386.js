@@ -24,3 +24,18 @@ export const CHUONG = {
     "Nắng còn trên khoảng sân chưa dựng mái. Miên bước qua chậm, biết lời chấp thuận ngân sách đã có một phần giá hiện ra ở mặt đất. Người phải chờ thêm đã được hỏi mà chưa phải tha thứ; ngày báo lại được giữ trên giá, ở chỗ họ có thể tự đọc khi cô không còn đứng đó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch386.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người giữ hạng mục chỉnh giá thông báo; Miên đứng bên ôm áo, sân trống còn nắng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch386-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};
