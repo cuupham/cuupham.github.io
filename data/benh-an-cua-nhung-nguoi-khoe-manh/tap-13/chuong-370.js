@@ -26,3 +26,18 @@ export const CHUONG = {
     "Bên An Bờ, người cùng ca trả chìa sau một lượt đã có người nhận sổ. Thu đến trong quãng ngồi, hỏi đoạn khách tới muộn sẽ giao cho ai. Người nhận sổ kéo ghế lại và tự chỉ chỗ tờ dở nằm chờ bác sĩ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch370.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chị đứng bàn xoay tờ lịch về người nghe; một người chép giờ cạnh cửa kính, ngoài sân có xe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch370-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};

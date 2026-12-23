@@ -27,3 +27,18 @@ export const CHUONG = {
     "Kỳ rà kế để ở ba trăm tám mươi hoặc khi có nguồn thật. Những ghi riêng về lời dì ở các lần trước vẫn riêng, không sửa bản hai nơi hay ghép thành tờ cho giỗ. Thêu đứng lên cất chén sau khi dì đưa, rồi trở lại ngồi. Tối ấy họ có thêm một việc đã được giới hạn, không có một người chết nào được gọi để làm căn nhà yên hơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch370.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dì Bến đặt tay bên chén nước, Thêu chống cằm lắng nghe trong ánh đèn tối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch370-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

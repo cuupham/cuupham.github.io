@@ -27,3 +27,18 @@ export const CHUONG = {
     "Kha nhìn hết đường mới rồi nói giữ chắc hơn ở phần đã xem. Ngoài cửa toa, ánh đèn đổi sang ca đêm; trước mặt anh, con gái đeo túi lên vai mình, tự bước lùi để xem nó có vướng chiếc ghế cô chọn hay không."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch370.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đẩy tờ biên trên bàn ăn, Tín cầm đũa và người giữ kho giữ bát cơm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch370-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

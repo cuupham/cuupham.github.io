@@ -27,3 +27,18 @@ export const CHUONG = {
     "Anh rửa chiếc cốc dùng trong ngày, đặt xuống chỗ thầy đã chọn. Bộ gốm chưa về kho cuối, tay anh chưa hết sợ và mắt trái thầy vẫn mờ. Nhưng phần mình biết đã tới nơi có người hỏi dưới tên mình, cùng những chỗ còn phải chịu; chiều ấy họ dọn bữa trên chiếc bàn sạch, không cần lấy chữ xong phủ lên cả đời sống còn tiếp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch370.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Liên cầm trang bổ sung đọc thành lời, Dư ngồi đối diện lặng lẽ nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch370-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};
