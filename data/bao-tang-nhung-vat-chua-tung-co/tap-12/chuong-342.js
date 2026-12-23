@@ -27,3 +27,18 @@ export const CHUONG = {
     "Anh đem giẻ đã lau đi giặt. Nước kéo bụi thường khỏi mặt vải, không làm khoảng không nhớ trên giấy sáng ra. Một người đã đi tiếp công của mình mà không phải vẽ cho đủ bản đồ; phần có thể gửi giờ rõ hơn, phần chưa biết không bị dùng làm giá trả cho sự hợp tác ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch342.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh nói vào điện thoại; Dư ngồi nghe, bút chì đặt xuống bên tờ giấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch342-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
