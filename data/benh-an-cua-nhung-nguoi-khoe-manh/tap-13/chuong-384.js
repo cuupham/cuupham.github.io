@@ -27,3 +27,18 @@ export const CHUONG = {
     "Khay đã qua tay, câu hỏi ở cửa cũng có đường riêng. Dòng ký của Tâm không còn phải gánh một việc anh không được phép trả lời, và người học không còn đứng giữa cửa với một tờ giấy ghi quá tay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch384.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tâm chỉ dấu đặt khay trên bàn; người học đưa tay thử, Hảo ngồi quan sát.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch384-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};
