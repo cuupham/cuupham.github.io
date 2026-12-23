@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tấn tự mang chiếc khăn sạch về phía mình đã chọn. Dư nhìn tới lúc ông đặt xong rồi tiếp tục lau nền. Buổi sáng không kiếm thêm tiền, cũng không làm mắt thầy khá hơn; nó kết bằng một cái bàn được thôi dùng đúng lúc, và bữa ăn đã không phải chờ mọi thứ trong đời sửa xong."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch372.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư quỳ bên bàn ngoài đang để trống, lấy miếng kê ra khỏi chân bàn; Tấn ngồi ở bàn trong.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch372-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};
