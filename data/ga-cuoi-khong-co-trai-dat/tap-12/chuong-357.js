@@ -29,3 +29,18 @@ export const CHUONG = {
     "Tối, Kha ngồi trong toa, đọc hai biên giao cạnh nhau. Anh muốn gửi An hình cả hai món, hỏi trước cô có đang rảnh rồi mới gửi; cô đáp đang ăn, lát xem. Anh đặt máy xuống và ăn phần của mình, để niềm vui có thể chờ mà không biến thành việc của con."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch357.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha ngồi trong toa lúc tối, cầm tờ giấy đọc; hai tờ khác và bữa ăn đặt cạnh điện thoại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch357-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 23
+};

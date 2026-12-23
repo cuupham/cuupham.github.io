@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cô mang bản kiểm khô ra khỏi lối. Phần chuyển rộng đã qua được bằng một lượt ngừng và tháo thật; phần đơn tuyến bỏ đã đi sang nơi khác. Buổi chiều ấy không có thêm nước, nhưng cái giá của đường nước đã thôi nằm yên trong một cột dự toán."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch357.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tuân cầm tờ lời hỏi của khách, Hà Nghi nhìn anh lắng nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch357-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};

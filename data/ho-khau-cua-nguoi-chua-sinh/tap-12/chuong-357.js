@@ -30,3 +30,18 @@ export const CHUONG = {
     "Bách ngồi ăn nốt. Ông không thấy mình hào hiệp khi cơm đã lạnh, chỉ thấy nếu tuần tới không còn giờ thì phải báo trước khi người khác dựa vào lời mình. Phần riêng vừa nhận có giá, và chính ông cần nhớ giá ấy để nó không chảy xuống bàn của một người chưa từng đồng ý."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch357.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bách đọc tờ riêng, hộp cơm còn đóng ở bên; Định ngồi đối diện chờ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch357-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
