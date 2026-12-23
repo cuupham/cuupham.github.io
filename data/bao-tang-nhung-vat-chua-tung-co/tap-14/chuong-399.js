@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tấn nghe cửa mở, hỏi anh để túi ở đâu. Dư báo bên ngoài lối tay tới cốc rồi mới đặt xuống. Họ ăn cùng nhau, anh vẫn tiếc việc đã nhường. Nhưng anh không cần kể rằng nghề đã tha cho mình chỉ vì hôm nay anh còn làm ra một khoản công không đòi ai tin vào chữ ký phục chế của anh."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch399.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư nhìn xuống sổ dự tính, cầm bút gạch một dòng; điện thoại đặt riêng trên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch399-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

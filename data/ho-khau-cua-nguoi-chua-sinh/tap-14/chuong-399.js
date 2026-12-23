@@ -28,3 +28,18 @@ export const CHUONG = {
     "Khi cô ra cửa, anh tự kiểm đầu đón của chuyến kế trên lịch, ô chưa sắp vẫn để trắng. Chiếc ghế được đẩy về chỗ, không giữ như Miên sẽ quay lại mỗi khi còn câu hỏi. Một người khác đã chịu nghe lời nhờ của anh và nói được phần họ không nhận; Định còn cần người đại diện, nhưng lần này đường tìm người ấy không bắt đầu bằng một chữ giúp đã bị hiểu thành vô hạn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch399.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Định rót nước cho Miên; trang nháp, thẻ đường và chặn giấy đặt riêng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch399-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

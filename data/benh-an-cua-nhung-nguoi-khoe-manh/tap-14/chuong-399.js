@@ -29,3 +29,18 @@ export const CHUONG = {
     "Người nhận sổ đưa chị đầu tay áo còn vướng. Trên tờ treo ngoài, khoảng đầu xe đồ được bỏ trắng trước giờ có đủ người. Thu không điền tên mình vào khoảng trắng ấy; buổi tập thiếu một người, và tờ treo nói đúng điều đó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch399.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người xếp ca đặt ghế dưới mái, đồng nghiệp đứng ở ngoài; Thu vẫn ngồi phía trong.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch399-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};

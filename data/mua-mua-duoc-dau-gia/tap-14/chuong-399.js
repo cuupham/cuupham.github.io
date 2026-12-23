@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ra ngoài, cô nhìn túi đất trong tay cha. Họ chưa cứu thêm cây nào, nhưng đã làm cùng một việc có chỗ bắt đầu và chỗ trả lại. Cô không vẽ hàng cây lên mép giấy nữa; phần đất còn đang được hỏi, và cô muốn học cách để nó nhỏ đúng như thế."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch399.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm lấy một ít đất mặt bằng dụng cụ nhỏ, Nghi giữ túi mẫu; người giữ đất đứng quan sát.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch399-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

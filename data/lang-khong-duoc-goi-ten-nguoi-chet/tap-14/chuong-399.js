@@ -26,3 +26,18 @@ export const CHUONG = {
     "Lát sau dì đặt chén xuống, cô hỏi đã dùng xong chưa. Bà nói chưa, nhấc lên uống thêm. Tờ vừa cất không cần được lấy ra để chứng cô nhớ; lời người ngồi cạnh vẫn đến trước chữ, và tối ấy một cái chén được ở lại đúng tay cần nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch399.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu viết sửa trên tờ mới, Bến chỉ về chân trái mình dưới ánh đèn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch399-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};
