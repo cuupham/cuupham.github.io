@@ -23,3 +23,18 @@ export const CHUONG = {
     "Hạnh nhận câu và nói khi gặp bà trông phòng ở đầu lối. Vân nhìn khoảng bà An vừa cho dùng. Trong ánh mắt người mẹ, cái ghế ấy bây giờ đủ gần cửa để chị nghe gọi, đủ gần gian để hỏi lại. Chị mở được một bàn tay trên đầu gối. Bé chộp lấy ngón tay chị và thôi khóc từng tiếng một."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch399.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Mẹ bé đứng ôm con trước lối sang ghế trống; Hạnh đứng cạnh và bà may giữ bọc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch399-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};
