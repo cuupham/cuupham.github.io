@@ -21,3 +21,18 @@ export const CHUONG = {
     "Bàn trống trở lại. Chị và con đưa chén về, ăn phần còn của buổi chiều mà không đặt mắt canh cả hai chỗ một lúc. Việc giữ khác chỗ chỉ giảm một đường cùng mất, chưa cho chị một căn nhà khác; nhưng hôm nay quyền không gửi đã có hình dáng của hai việc chị tự làm, không còn chỉ là cái lắc đầu người ngoài chờ giải thích."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch349.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào đặt hai tờ giấy cạnh nhau; Tín dọn chiếc chén ra khỏi bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch349-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

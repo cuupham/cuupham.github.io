@@ -31,3 +31,18 @@ export const CHUONG = {
     "Lần đầu nói chữ tiếc không làm anh muốn sửa lựa chọn ngay; một đường có thể quay về đã tốn thứ thật, và anh thôi đòi nó phải trông như không mất gì."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch349.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha kéo ghế cho người đối diện xem bản giá trên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch349-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

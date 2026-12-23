@@ -24,3 +24,18 @@ export const CHUONG = {
     "Cha hỏi nên để tay ông trên hộp hay ở bên này. Cô bảo muốn chạm thêm một chút. Ông để tay ở đó. Một lát sau ông hỏi con vừa nói đến người thợ tên gì. Lần này cô nghe được tiếng hỏi hết câu. “Lê Tần,” cô đáp. Bố nhắc lại, và khi nắp hộp cựa dưới tay kia, ông để mặc nó kêu một tiếng rồi thôi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch349.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cha Vân hạ chiếc hộp xuống đùi; cô để bàn tay ngửa bên cạnh mà chờ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch349-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

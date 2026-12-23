@@ -25,3 +25,18 @@ export const CHUONG = {
     "Bản đặt trở lại mặt bàn có nhiều khoảng trắng hơn. Chị tính chi cầm tờ công riêng, hỏi giờ nào có thể nghe bản đọc trước khi đem sang buổi tới. Người mới nhìn mẩu mình vừa thử, nhận được ngay số cần dùng để hẹn nghe lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch349.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tâm hỏi về tờ giấy trên bàn; Hảo đứng gần khay vừa đặt xuống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch349-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

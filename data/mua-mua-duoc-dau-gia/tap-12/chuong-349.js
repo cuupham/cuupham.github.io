@@ -24,3 +24,18 @@ export const CHUONG = {
     "Trước khi ra, cô trả thước về chỗ cất. Đường nối vẫn ở trên giấy và có hai đầu dừng thấy rõ. Ngày mai họ phải quyết định chỗ trống còn được giữ hay được trả, bằng nguồn và lời nhận hiện tại, không bằng khoản công đã chìm trong những ngày trước."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch349.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi giữ thước trên bàn; người khảo sát chỉ vào khoảng trống giữa hai đầu nét chì.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch349-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

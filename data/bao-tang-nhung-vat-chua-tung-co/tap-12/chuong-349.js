@@ -26,3 +26,18 @@ export const CHUONG = {
     "Khi dọn bữa, Tấn hỏi anh lấy bát nào. Dư chỉ chiếc của mình rồi đưa phần ông hỏi, không gắn việc thầy vẫn dùng được đồ sinh hoạt với công kiểm vừa từ chối. Trong căn xưởng có tiếng nói bình thường sau một cuộc gọi nghề hụt; chiếc ghế vẫn có người ngồi, dù trên giấy một chỗ trống chưa được lấp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch349.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn đặt chén xuống khi nghe điện thoại; Dư vẫn ngồi ở bàn riêng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch349-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
