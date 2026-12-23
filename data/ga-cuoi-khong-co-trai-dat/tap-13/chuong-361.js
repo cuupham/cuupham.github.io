@@ -29,3 +29,18 @@ export const CHUONG = {
     "Anh ngồi xuống. Đầu bên kia, An luồn kim lần nữa rồi đưa chiếc quai sát máy, hỏi đường chỉ lệch ấy có dễ tuột không. Kha xin xem mặt trong trước khi đáp. Lần đầu trong ngày, anh có một câu hỏi đủ nhỏ để không phải kéo cả đoàn tàu theo sau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch361.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha nghe điện thoại cạnh túi đồ, người giữ kho đứng bên cầm tờ giấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch361-640.webp",
+      "width": 640,
+      "height": 361
+    }
+  ],
+  "sauDoan": 3
+};

@@ -27,3 +27,18 @@ export const CHUONG = {
     "Dì đặt thêm phần rau vào rổ dùng bữa trưa. Cô đưa tay giữ rổ khi bà nhờ, không gọi việc ấy là trả nợ sáng lần nữa. Nợ đã trả bằng tiền, phần ở đã được nhận tới một mốc khác. Khi Bến nhóm lửa, Thêu còn ở đó với một quãng sống có hạn, vừa đủ để ngồi xuống mà không phải giấu chuyện trưa nay mình ăn ở đâu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch361.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu viết vào tờ giấy khi người bán nhấc mép vải; gói còn buộc nằm riêng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch361-640.webp",
+      "width": 640,
+      "height": 361
+    }
+  ],
+  "sauDoan": 10
+};

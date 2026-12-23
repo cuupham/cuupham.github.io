@@ -28,3 +28,18 @@ export const CHUONG = {
     "Trong bìa đề nghị, cột năm sau vẫn trắng. Miên đem nó về khay chờ ký, để sáng mai người có quyền nhận phải thấy khoảng thiếu trước khi thấy chữ thanh toán."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch361.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người tổng hợp gạch một dòng trên bảng giấy, Miên và Bách nhìn theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch361-640.webp",
+      "width": 640,
+      "height": 361
+    }
+  ],
+  "sauDoan": 7
+};
