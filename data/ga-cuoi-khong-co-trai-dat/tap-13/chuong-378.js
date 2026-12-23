@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cuộc gọi khép khi An bảo cần dọn bàn. Kha trở lại bản tổng hợp, thấy chữ chưa chọn vẫn còn sau một ngày có quyết định thật. Anh không sửa nó nữa; có những quyết định chỉ cần đủ cho tuần tới, để người chọn được tiếp tục sống trong lúc tìm câu trả lời dài hơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch378.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đàn ông giữ bản điều kiện của gia đình; Kha cầm bút nghe và ghi lại lời anh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch378-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
