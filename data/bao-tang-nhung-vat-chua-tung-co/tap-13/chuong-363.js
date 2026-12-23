@@ -27,3 +27,18 @@ export const CHUONG = {
     "Trước tối anh thu bản nháp theo thứ tự mới. Một hạt gạo không còn trên nền, bữa đã dùng, giấy vẫn chưa in. Việc viết tiến được bằng cách đặt phần mình làm trước phần mình dừng; anh chưa biết người nhận sẽ nghĩ gì, nhưng họ sẽ không phải đi ngược một câu chuyện đã được xếp để đón mình bằng chỗ dễ chịu nhất."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch363.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư cầm bản nháp đọc cho Tấn đang ngồi nghe bên bàn riêng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch363-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

@@ -27,3 +27,18 @@ export const CHUONG = {
     "Kha trở về toa khi hành lang đang rửa. Anh đứng đợi người làm xong phần sàn trước cửa, cầm hai phương án ngang nhau. Một phương án khiến anh phải trả đồ, phương án kia khiến anh bỏ cơ hội kiếm thêm; lần này không có phương án nào được giấu đi chỉ vì anh đã muốn sống ở cuối đường ray."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch363.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tín và Kha ngồi đối bản hợp đồng cùng người bên vận chuyển.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch363-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

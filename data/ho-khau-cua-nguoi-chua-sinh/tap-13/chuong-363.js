@@ -29,3 +29,18 @@ export const CHUONG = {
     "Miên cất bản lưu. Khoản thiếu nhỏ lại không làm cô nhẹ ngay: họ vừa cứu bản đề nghị khỏi một lời sai, còn những căn phòng ở cuối đường tiền vẫn chưa được một quyết định nào mở cửa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch363.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên kéo tờ cộng khỏi máy ghim đang mở, người tổng hợp và Bách nhìn phần giấy trên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch363-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
