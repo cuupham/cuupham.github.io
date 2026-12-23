@@ -28,3 +28,18 @@ export const CHUONG = {
     "Sau bữa, Hạnh nhắn chỉ một dòng báo đã nhận đúng giới hạn bản chuyển. Miên cất máy trước khi mở sách, giữ nửa buổi mua dép ngày mai ở ngoài lịch quầy. Có những buổi người ta không cần được cứu thêm; họ cần phần giờ vừa giữ không bị gọi trở lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch366.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc đong thêm gạo cạnh nồi cơm, Miên đứng nhìn ở gian bếp nhỏ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch366-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};
