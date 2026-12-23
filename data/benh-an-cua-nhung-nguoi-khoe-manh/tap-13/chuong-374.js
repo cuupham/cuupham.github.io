@@ -26,3 +26,18 @@ export const CHUONG = {
     "Hảo ở lại nhìn người phụ trách cài bìa vào chỗ cũ. Trên bàn chỉ còn mẩu hẹn đối, viết rõ nơi đến. Bà kê ghế gần cửa sổ để người ngồi đọc mà không phải nhấc trang lên. Khoảng trống giữa hai dòng vẫn ở đó, không còn bị gọi là đã đủ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch374.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hảo giữ bìa cũ mở, chị tính chi sửa dòng dẫn nguồn và người phụ trách nhìn theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch374-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};

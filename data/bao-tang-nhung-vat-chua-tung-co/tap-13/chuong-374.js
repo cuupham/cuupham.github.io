@@ -28,3 +28,18 @@ export const CHUONG = {
     "Dư về tới xưởng trước quãng đã báo. Tấn đang ở bàn trong như ông chọn; bàn ngoài vẫn trống. Anh cất phần tiền còn lại, không ghi là khoản đã tiết kiệm cho nợ. Hôm ấy có một lối chưa mở, một buổi chưa đặt, nhưng không ai bị giữ lại trong chỗ đứng của người khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch374.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh chỉ tờ giấy trước mặt Dư; hai cốc nước và phần tiền của chị đặt trên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch374-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};

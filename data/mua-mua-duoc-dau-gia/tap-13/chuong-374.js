@@ -25,3 +25,18 @@ export const CHUONG = {
     "Khi gói mẫu được trả lại cho người làm, nó vẫn rỗng. Tuân để mô hình kiện lớn sang bên khác. Buổi thử đã cho họ một việc làm được vào ngày mai và loại một việc không làm; cả hai kết quả đều giữ trên bàn, không lấy cái nhỏ che đi cái đã bị từ chối."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch374.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Một người khiêng cầm gói thử mỏng bước lên bậc khô; Nghi, Tuân và người đo dõi theo bước chân.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch374-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

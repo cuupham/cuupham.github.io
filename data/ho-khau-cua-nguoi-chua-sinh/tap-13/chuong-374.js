@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ngoài cửa, mưa vừa ngớt, tấm thẻ đường về trong túi còn khô. Miên nhìn con phố một lúc trước khi đi, để trí nhớ bắt nhịp với lối quen. Một trang giấy tìm được chưa đưa ai ra khỏi ràng buộc. Nhưng ngày mai, khoảng chưa biết sẽ có đúng nơi để hỏi, thay vì nằm lặng trong chữ hoàn tất."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch374.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người tổng hợp đưa chiếc kẹp giấy vừa nhặt cho Miên; người kiểm ngồi phía sau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch374-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};

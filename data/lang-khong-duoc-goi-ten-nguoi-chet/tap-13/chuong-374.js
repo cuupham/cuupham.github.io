@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tới lúc rửa tay, Thêu nghe dì gọi đưa chiếc khăn gần cửa. Cô lấy đúng khăn dì chỉ. Trong căn nhà có một lời gọi được đáp bằng việc nhỏ ngay lúc ấy. Cô không buộc nó mang hộ lời của những người không gọi được, cũng không dùng buổi ngồi cùng để kết luận hai dì cháu đã hết điều khó nói."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch374.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bến duỗi chân trái, cùng Thêu nhặt rau; lá úa được để riêng trong mẹt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch374-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};
