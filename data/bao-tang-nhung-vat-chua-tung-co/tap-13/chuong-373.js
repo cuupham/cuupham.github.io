@@ -28,3 +28,18 @@ export const CHUONG = {
     "Khi về, anh báo túi đồ ở mép bàn trong rồi mới mở. Một cánh cửa thật đã có người nhận mở cho một việc hẹp; phần chưa đủ để mang vật vẫn còn. Dư không đứng trong buổi ấy, nhưng câu nguồn của anh sẽ ở đó, nguyên cả điều từng làm lẫn điều chưa thể bảo đảm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch373.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đặt túi thức ăn trên bàn trong và nói với Tấn, chiếc bàn ngoài vẫn trống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch373-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};

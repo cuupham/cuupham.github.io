@@ -20,3 +20,18 @@ export const CHUONG = {
     "Khi đứa bé dụi mặt tìm chỗ lúc nãy, mẹ nó đã ngồi đủ sâu để chỉ cần đưa cánh tay lại. Một tiếng của người phụ nữ đi được tới đúng người đang cần nghe. Vân nhận ra buổi này có những tiếng chị muốn để riêng cho con, như tiếng thở rất khẽ chị vừa cúi xuống đáp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch373.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Mẹ bé ôm con sát ngực; cha Vân giữ hai thành hộp, bà may và Vân ngồi bên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch373-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};
