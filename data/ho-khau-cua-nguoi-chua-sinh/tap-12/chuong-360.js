@@ -29,3 +29,18 @@ export const CHUONG = {
     "Miên múc canh, để bàn tay tê nghỉ ở mép bàn. Có người đã lấy nước ở căn gác, có người đã nhận thư với sự giúp đỡ mình hỏi rõ. Tối nay họ đóng cửa bằng chìa mình giữ, để phần ngày mai còn phải làm nằm đúng ở ngày mai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch360.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên múc canh, Túc giữ bát cơm bên bàn; sách nằm trên tấm lót phía sau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch360-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 23
+};

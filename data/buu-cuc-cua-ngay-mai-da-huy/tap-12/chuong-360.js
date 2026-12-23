@@ -22,3 +22,18 @@ export const CHUONG = {
     "Cô không viết hết những điều sẽ làm nếu có người ở nhà Tần. Cô để chỗ hỏi còn mở, gài bút cạnh nếp sổ. Bàn tay cha vẫn nằm trên nắp hộp hướng về cô. Cô đưa tay mình đến, vừa đủ gần để ông có thể tự chọn giữ lấy. Ông khép những ngón tay trước, rồi cô khép tay sau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch360.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân đặt tay lên tay cha trên nắp hộp gỗ; hai cha con nhìn nhau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch360-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};
