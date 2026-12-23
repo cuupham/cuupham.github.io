@@ -28,3 +28,18 @@ export const CHUONG = {
     "Chiều, bản kết quả còn chờ duyệt công khai được để đúng đầu việc. Một khoản đã ra khỏi ràng buộc theo đường đã kiểm; những năm ngân sách sau vẫn có mốc báo, phần mất mát cũ vẫn chưa được trả. Miên ăn hết bát canh trong giờ nghỉ, để niềm vui vừa đủ ở lại mà không bắt nó hứa thay cho mọi điều còn thiếu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch396.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người kiểm chỉ hai bản trạng thái đặt cạnh nhau; Miên và chị phụ trách đường xuất nhìn xuống bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch396-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

@@ -27,3 +27,18 @@ export const CHUONG = {
     "Trước khi đồng hồ qua giờ, hai người thực đọc thử từ hai ghế. Người thay cầm áo ra bậc. Chị tính chi nhấc cốc khỏi tờ đối, và ô trống lộ ra đúng chỗ cần giữ lại cho lần tới, không còn là chỗ để ai tự điền cho gọn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch396.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chị tính chi kéo tờ gia hạn khỏi cốc; người ghi dự toán chỉ ô trên bản đối, chị giữ giá nhìn theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch396-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
