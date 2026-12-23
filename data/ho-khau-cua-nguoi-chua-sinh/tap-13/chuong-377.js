@@ -25,3 +25,18 @@ export const CHUONG = {
     "Ông giữ cửa, để cô rời trước. Trên bàn, các năm đã tách ra, không năm nào tới sớm hơn nhờ mực. Ngày mai, người giữ việc bảo trì sẽ được nói phần nào của con số không thể mang đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch377.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đầu nguồn đưa bản lịch còn ô trống lên trên bản tổng; Miên và người kiểm nhìn theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch377-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};

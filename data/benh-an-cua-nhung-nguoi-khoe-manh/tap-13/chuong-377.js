@@ -26,3 +26,18 @@ export const CHUONG = {
     "Bà về cùng cháu, nghe nó kể người mua xin lấy tre trễ hơn. Bà đề nghị buộc sẵn để nó khỏi bỏ sạp lúc khách tới. Phần buổi bà đi vẫn cần nó nhận. Tờ ghi giờ đặt vé nhẹ hơn xấp vé đã trả; bà giữ cả hai, biết một tờ là tiền đã mất, tờ kia chỉ là khả năng chưa thành chuyến."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch377.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người giữ sổ chỉ dòng trong sổ vé; bà giữ túi vé cũ và chị tính chi cầm mẩu giấy đứng nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch377-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

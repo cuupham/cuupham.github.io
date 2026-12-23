@@ -28,3 +28,18 @@ export const CHUONG = {
     "Ra về, anh cầm bản có dòng gạch trong túi. Câu nguồn được giữ đã trở lại đúng độ dài của một kỳ có ngày cuối; trước mặt anh là hành lang vẫn sáng bằng phần đã được nhận, không bằng điều anh muốn tin sau ngày ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch377.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha gạch dòng trong bản làm việc; người phụ trách nguồn giữ thước trên tờ khác, Tín và người giữ kho quan sát.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch377-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};
