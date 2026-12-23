@@ -28,3 +28,18 @@ export const CHUONG = {
     "Buổi thử đã tiêu giờ cùng tiền thật để loại một vị trí, không cho bộ vật đi thêm một đoạn. Nhưng khi Dư cất máy, anh biết sự dừng hôm nay có khác: chiếc thùng được thu về trước khi lối bị lấp, và khoảng chưa đủ đã có người chịu gọi đúng tên, không còn ẩn sau chữ đội lo."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch380.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh giơ tay báo dừng; người cùng làm giữ thùng rỗng ngoài vạch, Kính đứng sau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch380-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
