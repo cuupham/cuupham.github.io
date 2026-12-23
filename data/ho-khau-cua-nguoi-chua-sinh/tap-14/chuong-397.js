@@ -28,3 +28,18 @@ export const CHUONG = {
     "Sau bữa, Túc để lại trang đã cùng đọc trong tập mình, còn ghế bên cạnh bàn lại trống. Miên biết thêm đúng hai đoạn em chọn, vẫn chưa biết tất cả điều em lo. Cô thấy khoảng trống ấy bớt giống một cửa sắp đóng: hôm nay em đã tự mở một trang, mời chị vào, rồi tự cất đi khi đọc xong."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch397.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc đẩy một trang về phía Miên; tập buộc dây vẫn đóng trên ghế cạnh cậu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch397-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};

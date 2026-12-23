@@ -25,3 +25,18 @@ export const CHUONG = {
     "Bàn tay chị có vết hằn nhẹ do cầm khung, hết siết thì nhạt đi; nó không phải giá trả cho một chuyến cứu vật chưa có. Điều chị mang khỏi khu là đường quay đã bị bỏ và một cách lùi có giới hạn. Nhờ bỏ đúng lúc, lần thử tới sẽ không phải bắt đầu bằng hai người mắc sau một chiếc thùng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch397.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh giơ tay dừng hai người đang giữ khung rỗng; Kính đứng ngoài, người giữ cửa ở vị trí riêng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch397-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
