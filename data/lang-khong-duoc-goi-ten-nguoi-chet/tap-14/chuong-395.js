@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ngoài sân còn sáng. Hai người có thể nghe tiếng người qua mà không đi theo. Một người được ở lại nhà với phần ăn đã tính, một người vẫn giữ quãng giúp ngày mai của mình; quan hệ giữa họ chiều ấy đủ gần để nói điều hụt, và đủ rộng để chiếc ghế chưa có không biến thành lỗi của bà."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch395.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bến ngồi thử áo, kéo vạt tránh đầu gối trái; Thêu ngồi cạnh quan sát.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch395-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

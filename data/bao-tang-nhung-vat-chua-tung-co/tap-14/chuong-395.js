@@ -25,3 +25,18 @@ export const CHUONG = {
     "Trong kho, bát vẫn trên tựa hiện có. Ngoài kho, một phương án không còn chỉ là hình vẽ: nó đã mắc, đã dừng và đã sửa được trên đồ thay. Khoảng cách giữa hai điều ấy được giữ lại để lần tới người tới vật biết chính xác mình còn phải kiểm gì."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch395.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người thao tác rút hai tay khỏi tấm đỡ và bát mô phỏng; Kính, người đánh giá và người ghi đứng quan sát.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch395-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

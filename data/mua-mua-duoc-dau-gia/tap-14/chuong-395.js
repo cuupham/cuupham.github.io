@@ -28,3 +28,18 @@ export const CHUONG = {
     "Ăn xong, họ tự dọn phần dùng rồi chia việc riêng. Nghi lấy lại giấy đã cất, đặt ở chỗ sáng mai sẽ đọc. Cô chọn gọi hỏi giờ cha nhận chuyện; một ngày không có vật được tháo vẫn có thể kết bằng việc không buộc người thân chờ hộ câu trả lời của trạm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch395.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nghi nói với Duyên qua hai bát thức ăn; Duyên dừng đũa nghe cô trong bữa tối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch395-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};

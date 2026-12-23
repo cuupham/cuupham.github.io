@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tới nhà, Miên kể đúng một dòng đã đổi tại nguồn, không nói thành phố đã trả xong. Túc nghe, nhấc nắp nồi cho cô thấy canh còn nóng rồi quay về sách. Cô đặt túi xuống, hiểu mình có thể vui trước một việc thật mà vẫn để nguyên chữ chưa ở bước kiểm ngày mai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch395.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người cập nhật nhìn tờ giấy gấp; người kiểm đứng cạnh, Miên trả tờ của mình xuống bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch395-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};

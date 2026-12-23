@@ -24,3 +24,18 @@ export const CHUONG = {
     "Vân đỡ đáy túi và nhìn ra nơi chị Hạnh sắp bước tới. Cuối lượt mang thư, chị còn có thể đứng cạnh một chiếc ghế để nghe câu trả lời. Bây giờ có người muốn đổi chỗ trước khi câu của họ đến nơi. Vân gọi chị khi chị vừa tới ngưỡng, hỏi đầu bên phòng hôm nay còn những ai có thể trả lời về chỗ ngồi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch395.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà An vuốt mép phong bì đã mở; cô cháu cầm tờ nháp riêng, Hạnh cúi nghe bên cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch395-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};
