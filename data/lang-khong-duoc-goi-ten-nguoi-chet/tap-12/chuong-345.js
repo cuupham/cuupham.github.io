@@ -27,3 +27,18 @@ export const CHUONG = {
     "Bến bảo cô đem chén vào. Thêu quay lại bếp, nghe tiếng vải áo được đặt xuống sau lưng, một tiếng có người đang làm thật. Cô không cần nó giống tiếng nào của mẹ để biết mình vừa trả được mặt bàn. Đêm ấy, giấy nghề nằm ngoài tầm chén, còn hai người ăn trên khoảng trống không thuộc riêng nỗi sợ mất giấy của cô."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch345.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bến để áo trên bàn, rút tay khỏi mép bọc; Thêu quay vào từ phía bếp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch345-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

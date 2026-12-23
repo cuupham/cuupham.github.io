@@ -26,3 +26,18 @@ export const CHUONG = {
     "Khi Hảo ra khỏi bến, chỗ ghế vẫn úp. Người bán khóa dây bạt vào cột và hỏi sáng mai chị đứng bên nào. Hảo đáp sẽ xuống đường sau theo giờ vừa nghe, rồi đợi sau mẻ đầu. Lần này họ cùng nhìn ra chỗ người chuyển rổ sẽ có thể rời tay khi mẻ đầu đã qua và giờ nghe bắt đầu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch345.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hảo đứng bên cột bến trò chuyện với người bán đang cuộn bạt; chiếc ghế gỗ úp bên cột.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch345-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

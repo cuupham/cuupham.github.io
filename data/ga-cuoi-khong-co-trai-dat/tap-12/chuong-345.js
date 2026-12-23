@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tối, An báo đã nhận biên kỳ phòng cùng khoản hỗ trợ. Cô không hỏi bao giờ phải rời để nhường tiền cho hàng; anh kể ca lắp và lời được dừng sau nó, rồi nghe cô nói ngăn rời trong bản bàn nên có đáy giữ giấy. Kha thêm nét đáy, nhớ hôm nay những thứ còn ở được đã được trả trước những thứ sắp lên đường."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch345.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đưa bát canh ra sát mép bàn quỹ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch345-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
