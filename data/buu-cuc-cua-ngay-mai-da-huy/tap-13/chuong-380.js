@@ -21,3 +21,18 @@ export const CHUONG = {
     "Hạnh quay mặt lại. Trước khi nhờ thêm việc gì, Vân hỏi chị có cần đứng đổi chân. Chị nói có, và chỉ chỗ mình định đặt chiếc chân tiếp theo."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch380.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh đứng ở cửa, tay buông xuống; Vân nhìn lên và giữ túi trên đùi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch380-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

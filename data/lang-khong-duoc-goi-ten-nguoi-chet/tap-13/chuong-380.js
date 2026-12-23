@@ -23,3 +23,18 @@ export const CHUONG = {
     "Thêu nhận chén đi rửa, trở lại ngồi khi dì còn muốn uống thêm nước. Kỳ rà kế để ở ba trăm chín mươi hoặc khi có nguồn thật, không gọi các nhà tới hỏi lại. Phần tên đã tiến từ câu hỏi tới bản giữ và người đọc có điều kiện; những chỗ chưa biết vẫn có tên của chúng. Trong nhà tối ấy, hai người còn ngồi với nhau bằng điều đang làm được, không dùng một tiếng của người chết để lấp khoảng yên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch380.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu ngồi nói với Bến; dì đặt ngón tay lên mép chén.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch380-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

@@ -26,3 +26,18 @@ export const CHUONG = {
     "Chị ký nhận buổi có các điều kiện ấy. Người giữ giá đặt tờ giờ sát kính, thử đọc dưới bóng của chính mình trước khi đưa chị coi phòng khóa giá."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch380.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người tập chỉ dòng giờ trên trang; người mang thùng nhìn về cửa, người giữ giá đứng sau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch380-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

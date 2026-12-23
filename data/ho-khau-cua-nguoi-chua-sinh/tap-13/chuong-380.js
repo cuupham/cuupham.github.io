@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cô cất mảnh nhắc riêng cùng giấy nhà, tách khỏi bìa công vụ. Phương án của thành phố đã có nơi nhận, bữa tối đã có người ăn cùng. Cả hai việc đều thật, không việc nào được dùng làm chữ ký cho phần ngày mai còn phải hỏi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch380.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên đặt hai bát cơm lên bàn; Túc xào rau, chồng sách bọc ở bên cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch380-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};
