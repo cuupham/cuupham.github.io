@@ -23,3 +23,18 @@ export const CHUONG = {
     "Anh nghe câu chuyện hết. Vách chưa được sửa, nhưng người trong toa vẫn có bữa và kỳ ở đã được nhận tới mốc thật. Anh nhìn bảng phân công cho ngày mai, để phần trang trí ở hàng được phép chờ; lần này, chỗ chưa làm không che giấu phần đã giữ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch397.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người giữ kho gạch dòng trong bản đối, tách mẩu riêng sang bên; Kha nhìn theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch397-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

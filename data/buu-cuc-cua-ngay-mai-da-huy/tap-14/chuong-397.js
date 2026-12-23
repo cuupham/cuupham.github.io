@@ -22,3 +22,18 @@ export const CHUONG = {
     "Vân đưa mắt tới chiếc ghế cũ bà An đã rời. Cô hỏi bà trước khi nói chỗ ấy có thể dùng. Bà nhìn từ chỗ mình qua cạnh chăn, bảo hiện bà còn muốn ngồi đây, và có thể để mẹ bé hỏi dùng ghế cũ nếu qua được tới đó. Cô cháu ngẩng lên để nhìn lối nối hai ghế. Ngoài mái, Hạnh trả lời bà trông phòng rằng chị đã về gian. Cái khoảng gọi dưới bậc được để trống."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch397.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh đứng hai chân dưới bậc; bà trông phòng giơ tay báo, người có giấy ngồi giữ tập trên đùi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch397-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

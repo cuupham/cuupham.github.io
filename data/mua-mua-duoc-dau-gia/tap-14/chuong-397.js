@@ -29,3 +29,18 @@ export const CHUONG = {
     "Ra tới cửa, ông bảo cô mang giày đi đất, đừng chỉ mang bút. Cô nhìn tờ giấy đã có cả dòng trả đất và thấy lời mời làm cùng vừa nhận được một điều kiện rất thật: khi tới nơi, cô cũng phải bước và cũng phải chịu nghe chê."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch397.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm chỉ dòng trên tờ mới, Nghi cầm bút suy nghĩ; bát ăn và tờ phác cũ đặt riêng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch397-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};
