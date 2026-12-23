@@ -28,3 +28,18 @@ export const CHUONG = {
     "Buổi chiều, Tuân xác nhận đã hiểu: nhận định sẽ giúp anh quyết định sớm, nhưng người mất một chuyến vẫn là tuyến. Nghi nhận lời ấy. Lần này, hai đội đã cùng nhận một cách nói chưa chắc, có người và thời hạn, đủ để một quyết định thật có thể dựa vào mà không giả làm bảo đảm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch367.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi thu tờ đề nghị ban đầu, bản phối hợp đã sửa nằm ở cạnh bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch367-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};

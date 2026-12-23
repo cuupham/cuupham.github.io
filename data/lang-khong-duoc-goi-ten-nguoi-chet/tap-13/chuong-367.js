@@ -24,3 +24,18 @@ export const CHUONG = {
     "Tờ còn ở người đã mua nó. Thêu chỉ biết trực tiếp cuộc hỏi chiều này, không biết những người từng ghé cửa Sản sáng hôm trước. Cô có thể nhận làm người cùng đi mà không ôm thêm một câu chuyện toàn làng, và Đào về nhà mà chưa bị đánh dấu đã góp tiếng cho một cuộc giỗ chưa có ngày."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch367.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào giữ tờ mới trước mặt Sản, Thêu đứng ở phía cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch367-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

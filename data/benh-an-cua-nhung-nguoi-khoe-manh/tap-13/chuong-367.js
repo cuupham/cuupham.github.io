@@ -26,3 +26,18 @@ export const CHUONG = {
     "Chị tính chi nghe lại phần bàn được phép dùng khi đến giờ đối. Chị đặt câu hỏi về chuyến sớm bên cạnh điều kiện điểm xuống. Trước lúc cất giấy, chị để riêng tờ công của phòng đọc vào bìa đang chờ chốt, với tên người phải tới làm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch367.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người giữ sổ chỉ một dòng giờ xe, chị tính chi giữ tờ giá, người ghi dự toán lắng nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch367-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};
