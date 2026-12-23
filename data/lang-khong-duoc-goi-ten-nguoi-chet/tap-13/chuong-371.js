@@ -25,3 +25,18 @@ export const CHUONG = {
     "Dì để cô tự rót. Thêu nghe ngoài ngõ có tiếng người đi qua, không đứng dậy xem có phải người gọi về việc Đào. Một buổi đã có chỗ kết thúc bằng tiền công và bữa ăn thật. Phần đọc còn đang bàn không bị dùng để mua buổi công ấy, cũng không được chiếm luôn lúc cô ngồi nghỉ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch371.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu đếm tiền công; chủ hàng đưa đồng cuối cạnh lọ bút và bản kê đã gạch.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch371-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};

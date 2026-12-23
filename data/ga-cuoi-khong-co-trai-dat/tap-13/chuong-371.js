@@ -28,3 +28,18 @@ export const CHUONG = {
     "Kha nhìn chiếc ghế trống đối diện sau cuộc gọi. Sáng mai anh phải khép các khoản tới hạn, nhưng tối nay không cần kéo chiếc ghế ấy sang phía người đã đồng ý. Anh để nó ở chỗ người tới sau còn có thể ngồi và hỏi một câu khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch371.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha lặng nghe người đàn ông hỏi; người phụ trách chỉ sơ đồ nơi ở, túi giặt dưới ghế.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch371-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};
