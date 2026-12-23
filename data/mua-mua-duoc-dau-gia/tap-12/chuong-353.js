@@ -26,3 +26,18 @@ export const CHUONG = {
     "Buổi chiều, cô mang hai bản có nguồn về cùng nhau. Một đầu trước kia bị dãy sọt chặn nay có số đo; phần tường vẫn khuất như cũ. Đường vòng dài hơn điều cô từng muốn, nhưng lần đầu nó có thể được xét từ nền khô tới một điểm cuối thật, không cần đi xuyên quyền của ai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch353.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người khảo sát đặt túi dụng cụ xuống gần cánh cửa mở; Hà Nghi đứng bên giữ bản giấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch353-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

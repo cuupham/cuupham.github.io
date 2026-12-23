@@ -30,3 +30,18 @@ export const CHUONG = {
     "Anh bảo đã ăn trên tàu; chị đáp phần canh để riêng không giữ qua hôm sau, ai đang đói sẽ dùng. Kha cười, nói cứ chia. Khoảng sàn trống sau bồn không cần lập tức có hàng khác, và một phần ăn không cần chờ anh để chứng minh anh đã được nhớ tới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch353.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha nhìn về chiếc bồn đã được đặt ở vùng giữ, bên toa hàng đứng yên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch353-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
