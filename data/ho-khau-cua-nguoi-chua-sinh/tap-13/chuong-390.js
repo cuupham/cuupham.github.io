@@ -25,3 +25,18 @@ export const CHUONG = {
     "Miên rửa tay rồi ngồi xuống. Túc kể đoạn sách khiến mình cười, chưa mở câu hỏi gia đình còn giữ riêng; cô nghe, không đem lịch thành phố đặt lên khoảng bàn giữa hai bát. Việc trả khoản vay tương lai đã có lịch nguồn, mốc kiểm và nơi phải trả lời. Còn trong căn nhà này, bữa cơm được giữ bằng một lời hẹn nhỏ đã làm đúng, trước những lựa chọn dài hơn mà cả hai vẫn cần tự đọc rồi mới ký."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch390.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc xoay cán muôi về phía tay Miên; hai bát cơm đã đặt trên bàn nhà.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch390-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};
