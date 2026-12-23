@@ -20,3 +20,18 @@ export const CHUONG = {
     "Bà may đưa khuỷu về sau một ít, thử xem sức tựa còn tới đâu. Bà nói lúc đầu bà vẫn hay tìm chỗ đặt bọc xuống, lâu dần mới tính được chỗ bà ngồi cùng nó. Bà ngồi yên rồi nhích bàn tay khỏi nút. Vân nhìn vệt sờn của túi mình trong ánh sáng. Cô lấy mẩu vải ra nhìn thêm một lần, cất lại vào bìa. Lúc buông sổ, cô nhớ để cả bàn tay mở ở dưới đáy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch383.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân đỡ đáy túi bằng hai tay trên đùi; bà may giữ bọc riêng và nhìn mép rách.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch383-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};
