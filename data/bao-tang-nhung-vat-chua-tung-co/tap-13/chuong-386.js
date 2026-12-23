@@ -30,3 +30,18 @@ export const CHUONG = {
     "Về xưởng, anh báo đã về rồi mới đặt túi xuống. Tấn hỏi ăn được không, anh đáp được. Ông không đòi biết chị nói gì về chuyện trách nhiệm, và anh cũng không mang một bữa chưa bàn việc về làm lời bảo chứng. Tối ấy kết bằng đồ ăn đã trả tiền, đường về đúng quãng và một cuộc gặp được phép chỉ thuộc hai người đã nhận nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch386.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư và Hạnh mỉm cười bên bữa cơm; Hạnh gắp rau, Dư cầm bát.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch386-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};
