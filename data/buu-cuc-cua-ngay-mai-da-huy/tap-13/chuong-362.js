@@ -23,3 +23,18 @@ export const CHUONG = {
     "Mẹ bé cúi xuống đứa nhỏ, bảo bà may khi cần chị sẽ gọi. Bà may dịch đầu ngón tay khỏi chỗ nút bọc làm cấn. Vân nghe bà nói cứ gọi, giọng vừa qua chỗ đầu bé tựa. Chị mẹ thử giữ yên bàn chân đang có người thấy, rồi mới kê tay để con ngủ tiếp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch362.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Mẹ bé ôm con trên ghế, bà may nhìn xuống chân chị; Vân ngồi cạnh cầm bút.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch362-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};

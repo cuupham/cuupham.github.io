@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tối ấy tờ nháp còn vết bút, chưa có hàng chữ in thẳng. Anh thấy bớt cần vẻ sạch sẽ của nó. Khi có bản để đặt công, cái phải rõ trước sẽ là người viết đã nhận phần nào và chưa trả phần nào; tiếng máy của Nam chỉ cần làm cho những chữ ấy đọc được."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch362.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư cầm bản nháp và nhìn Nam đang đo khổ giấy bên máy in.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch362-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};

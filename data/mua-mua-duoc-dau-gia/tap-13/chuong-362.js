@@ -26,3 +26,18 @@ export const CHUONG = {
     "Buổi chiều, bà chủ gian nhận tiền giữ ngắn hạn đã hẹn. Trong gian chưa có hàng của tuyến, chiếc bàn vẫn dùng được. Chỗ nhận mới bắt đầu bằng một phần người chủ giữ lại, đủ rõ để ngày mai họ có thể thất bại mà không chiếm luôn việc của bà."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch362.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà chủ gian chỉ khoảng cửa cạnh bàn đóng gói, Tuân và Hà Nghi xem bản kích thước.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch362-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};
