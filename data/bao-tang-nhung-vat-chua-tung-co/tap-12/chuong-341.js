@@ -26,3 +26,18 @@ export const CHUONG = {
     "Dư cất tờ đang hỏi vào bìa riêng, trả bàn cho cốc nước. Anh chưa có thêm một chi tiết về con đường cũ, cũng không cần giả là đã tiến gần thủ phạm để buổi chiều có kết quả. Một bản đã ở tay chủ vẫn được giữ đúng cửa gửi; người nói còn quyền quyết ai được nghe lần tiếp theo."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch341.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư áp điện thoại vào tai và mở sổ xem lại ghi chú.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch341-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

@@ -29,3 +29,18 @@ export const CHUONG = {
     "Tối đến, ông đặt mẩu công ở ngoài bìa. Tờ phác vẫn gập mặt có nét bút vào trong. Ông đã giữ được buổi khám và kịp nhận việc lại, còn quãng giữa hai lần giao vẫn thuộc người đã đứng với sợi dây."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch341.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ông Lý ôm bìa có dây thun đỏ; người lái chỉ chiếc xe đỗ phía xa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch341-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
