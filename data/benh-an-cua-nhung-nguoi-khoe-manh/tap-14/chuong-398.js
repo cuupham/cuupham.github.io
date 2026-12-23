@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tới chỗ làm, ông mở sổ tay đặt báo giờ gọi. Phía trên vạch là câu công còn chờ nguồn; phía dưới là mốc ông phải tự đối cho việc khám. Ông khóa sổ vào ngăn khô rồi ra nhận tay người đã đứng thay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch398.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đàn ông viết vào sổ tay tại đầu khám; bác sĩ chờ, người ở bàn chỉ tờ giờ nhận.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch398-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};

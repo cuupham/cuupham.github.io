@@ -29,3 +29,18 @@ export const CHUONG = {
     "Khi rời điểm hẹn, họ chưa có vườn, đã tiêu một phần tiền xem và biết một lựa chọn mình không nhận. Nghi đi hết lối vòng thay vì nhìn theo lối ngắn bị cấm. Đôi giày dính đất không chứng nhận cô đã hiểu làm vườn; chúng chỉ đưa cô về cùng cha, sau một lần cả hai được quyền nói không."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch398.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà dẫn xem chỉ lối đất hẹp vòng qua bụi cỏ; Hà Nghi cầm tờ ghi, Hà Lâm đứng cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch398-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

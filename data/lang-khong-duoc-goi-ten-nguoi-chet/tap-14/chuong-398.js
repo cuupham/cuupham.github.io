@@ -21,3 +21,18 @@ export const CHUONG = {
     "Tới lúc dọn đèn, Tín tự mang vật của mình vào phía trong. Đào giữ chỗ việc chung đã gấp, nhìn nó một lần rồi thôi. Con đã chọn vắng vì điều con chưa muốn chịu, còn mẹ vẫn muốn một lời cho cha mình; hai mong muốn cùng ở trong một nhà mà không buộc một người mất phần của mình để người kia được đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch398.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào viết cho Tín dưới ánh đèn; cậu ngồi sát vai mẹ và nhìn xuống tờ giấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch398-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};

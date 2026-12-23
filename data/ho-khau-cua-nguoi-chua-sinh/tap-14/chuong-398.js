@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cuối ca, dự thảo mang dấu dừng cùng yêu cầu sửa điều kiện, nơi nhận xét và lượt kiểm lại. Miên bàn giao đúng phần mình đã đọc, biết ngày mai vẫn có người phải làm cho dòng ấy thật sự đi được. Ô trống còn sáng trên màn hình lúc cô đứng dậy; lần này, họ giữ nó trống để hỏi đúng người, không lấp bằng một tương lai khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch398.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người thử đưa bàn phím về giữa bàn; Miên nhìn ô trống trên màn hình cùng người phụ trách.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch398-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
