@@ -27,3 +27,18 @@ export const CHUONG = {
     "Anh đặt nhắc việc trước hạn hai trăm hai mươi tám vào lịch được phân công, rồi tắt đèn bàn riêng. Ngoài cửa, đèn cảng vẫn sáng trong kỳ đã trả; ở nơi con gái tự chọn, bữa hẹn chưa có giờ đang đợi hai người ở đó cùng thấy tiện. Anh để nguyên cuộc hẹn ấy, lần đầu không thấy mình phải điền vào mọi chỗ trống mới có thể ngủ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch380.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người giữ kho đọc bản tin; Kha chỉ dòng cần giữ, Tín ngồi nghe bên cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch380-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};
