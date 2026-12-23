@@ -25,3 +25,18 @@ export const CHUONG = {
     "Đến trưa, không có giấy mới, không có tên nào được nhập vào một danh sách. Có một giới hạn ông vừa nói trực tiếp với một người, nhưng ông chưa biết họ sẽ đem lời ấy về ra sao. Ông đóng cửa khi đi ăn, cất chìa theo mình. Bàn còn chật; quyền của những người không ở đó cũng chưa vì thế mà bị ép gọn vào khoảng trống ông muốn có."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch362.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sản kéo ghế cho người khách đứng ở cửa, cuốn phả vẫn buộc trên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch362-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
