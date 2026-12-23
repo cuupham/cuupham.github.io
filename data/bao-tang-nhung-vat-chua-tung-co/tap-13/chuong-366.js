@@ -27,3 +27,18 @@ export const CHUONG = {
     "Chiều xuống, chưa có quyết định về người ghi lượt kiểm. Dư mở cửa xưởng cho thoáng rồi ngồi lại chờ thầy nghỉ xong, không gọi thúc chủ. Một vai được đề nghị đã không được nhận bằng tên thuận tiện; khoảng công có thể mất còn đau, đủ thật để anh phải tính ngày mai mà không đổi câu hôm nay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch366.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư ngồi kể lại cuộc gọi cho thầy Tấn, bản giấy đặt bên cạnh điện thoại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch366-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};

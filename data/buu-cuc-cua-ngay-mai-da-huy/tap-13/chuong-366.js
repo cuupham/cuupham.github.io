@@ -23,3 +23,18 @@ export const CHUONG = {
     "Vân lại nhìn mép ghế. Từ đó tới chiếc giày chỉ một khoảng ngắn. Một sợi vải bé đến mức lúc nãy cô tưởng nghe tiếng cọ của áo vẫn mắc ở đầu dăm. Cô giữ túi trên đùi cho tới khi nhịp thở của mình chậm lại. Chiếc giày trong tầm tay cũng phải chờ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch366.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân nhìn đường chỉ hở ở quai túi, cha giữ cuốn sổ trên nắp hộp; hai chiếc giày còn dưới nền.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch366-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

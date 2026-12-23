@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tờ mới đi qua cửa phòng vào cuối buổi. Người ghi dự toán chỉ nhờ Hảo xem giới hạn điểm và giờ, có chỗ riêng cho đầu khám xác nhận phần của mình. Tâm đặt khay xuống đúng dấu trên bàn, đợi người bước tới nghe phần anh phải giao tận tay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch366.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tâm chuyển khay giấy tận tay người nhận, Hảo theo dõi sổ chuyển.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch366-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

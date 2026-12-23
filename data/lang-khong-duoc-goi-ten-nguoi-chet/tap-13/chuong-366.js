@@ -24,3 +24,18 @@ export const CHUONG = {
     "Đào gấp tờ mới sau khi mực khô, cất tờ hỏi theo chỗ mình, không cho cô vị trí. Chị chưa nói giờ tới Sản. Thêu ra về lần nữa; trong tay người giữ đã có một tờ dành cho việc sẽ hỏi, nhưng mảnh giấy đã trả tiền không đẩy chị bước tiếp trước lúc tự muốn đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch366.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào tự viết trên tờ giấy mới có mép nhăn, Thêu ngồi bên đọc phần được cho xem.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch366-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};
