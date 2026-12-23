@@ -27,3 +27,18 @@ export const CHUONG = {
     "Anh phơi áo xong, sang hỏi thầy muốn ăn lúc nào. Ngoài kia bộ gốm chưa về nơi cuối, cửa kho chưa thành lối đã nhận; trong ngăn có một phương án bị gạch và những câu đã tự đứng tên người nói. Khoảng trống dành cho người chưa nhận vẫn còn trên giấy. Hôm nay họ giữ nó bằng cách không bắt một người đang nghỉ phải bước vào, rồi cùng dùng chiếc bàn thật cho bữa sắp tới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch350.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kính gạch một dòng trên bản nháp; Dư ngồi bên theo dõi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch350-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

@@ -27,3 +27,18 @@ export const CHUONG = {
     "Sau bữa, cậu đặt sách lên tấm lót, chừa khoảng đo được cạnh tường. Cô nhìn chỗ trống ấy mà không vội tìm tên cho nó. Ngày mai Nghi có thể chọn hỏi dịch vụ; tối nay, ở hai căn phòng khác nhau, người sống đã có thể đóng cửa mà không cần đem một người vắng mặt ra lấp phần còn thiếu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch350.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc giữ thước sát bìa; Miên chạm vào mép, cuốn sách để riêng trên tấm lót.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch350-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

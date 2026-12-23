@@ -20,3 +20,18 @@ export const CHUONG = {
     "Trưa ấy cô cất bản rà, mang bữa của mình ra ăn. Phần nền còn trống thêm mười ngày; nó đã khiến tuyến mất việc và giúp vài giả định sai dừng trước tay người thi công. Muốn nước đi tiếp, họ còn phải làm một việc khác được nhận, còn hôm nay cô để chữ giữ trống đứng đúng với điều nó đã làm được."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch350.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà giữ vật liệu chỉ vào tờ mới trước mặt Tuân; tờ cũ nằm riêng bên cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch350-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

@@ -24,3 +24,18 @@ export const CHUONG = {
     "Ra bến, chị gặp người giữ giá đang đợi xe. Hai người đối giờ lần tới, tính một quãng cần tới trước để giao. Từ mép đường vẫn thấy dòng đầu trên tờ mới qua cửa kính. Chị nhìn cho tới khi người từ phía xe đi lên và dừng đủ lâu để lấy số."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch350.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người coi phòng đưa một chìa cho chị đứng bàn và giữ chiếc còn lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch350-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

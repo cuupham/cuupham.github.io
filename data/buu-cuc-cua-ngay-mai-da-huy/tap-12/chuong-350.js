@@ -24,3 +24,18 @@ export const CHUONG = {
     "Bên kia khoảng nền bỏ trống, người phụ trách dịch vai rồi ngồi yên. Vân nhìn thấy ông. Cái túi nằm lại trên đùi cô, miệng ngăn sổ quay về phía tay còn rảnh. Cô rời mắt khỏi cổng. Bố đang nói nhỏ với cô về chỗ tay ông bị cái nắp cấn, và lần này cô nghe được ngay từ đầu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch350.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân mở sổ và hỏi; người phụ trách ngồi nghiêng về phía cô.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch350-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
