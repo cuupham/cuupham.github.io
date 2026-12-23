@@ -27,3 +27,18 @@ export const CHUONG = {
     "Hảo đứng thêm một lúc nghe bản đã sửa qua cánh cửa. Lần này bà nghe được cả khoảng ngừng giữa lời về những gì đã đối và giờ sẽ có người trả. Bà lấy bản dùng về đúng chỗ, để người coi phòng tự kẹp tờ giờ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch363.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hảo chỉ tờ đọc, người lập bảng và chị đứng bàn đối hai tờ giấy trước người nghe thử.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch363-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};
