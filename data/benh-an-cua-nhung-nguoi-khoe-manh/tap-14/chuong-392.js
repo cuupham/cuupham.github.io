@@ -28,3 +28,18 @@ export const CHUONG = {
     "Chị xếp ca cộng quãng người cùng ca thật đứng ở bậc; một việc ở sổ đã phải lùi, chị đặt lại vào đoạn còn người. Thu ra về khi bậc đã thoáng, nghe người nhận sổ tự kéo chặn giấy về phía mình, gọi người sửa ghế đọc lại giờ giao sổ buổi sau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch392.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thu ngồi tựa khuỷu trái, tay phải chỉ chặn giấy; người nhận sổ và khách giữ tờ hẹn bên kia bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch392-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

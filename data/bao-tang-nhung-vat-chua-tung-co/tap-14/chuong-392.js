@@ -25,3 +25,18 @@ export const CHUONG = {
     "Tấn gọi từ trong, hỏi anh có thể mang bát ra rửa chưa. Dư đáp được, đi tới trước khi ông nhấc chồng bát. Hai người chia việc thường, không dùng việc ấy đổi lấy lời tha thứ. Tới khi nước ngừng chảy, câu trả vẫn đã ở nơi có quyền hỏi, không còn nằm trong một bản nháp chỉ mình anh đọc."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch392.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư cúi viết lại câu vừa bỏ trên bản trả lời; tờ câu hỏi và bìa hồ sơ đặt riêng bên cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch392-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

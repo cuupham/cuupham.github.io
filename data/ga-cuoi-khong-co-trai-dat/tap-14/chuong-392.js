@@ -27,3 +27,18 @@ export const CHUONG = {
     "Kha đưa cô tới chỗ rẽ rồi quay về bến. Bản đề xuất chưa có chữ chấp nhận của An, nhưng trên đường anh không còn thấy khoảng trắng ấy như một thiếu sót cần người cha điền giúp. Tối, cô nhắn đã cất giấy và đang đọc truyện mượn. Anh đáp một câu, không gửi thêm hình gian xưởng; có những buổi tối ở gần nhau được giữ bằng việc thôi gõ cửa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch392.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An buộc lại dây chiếc túi đã vá, Kha cầm cốc giúp con bên bàn ăn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch392-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};
