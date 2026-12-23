@@ -19,3 +19,18 @@ export const CHUONG = {
     "Ông xoay một cườm tay rất chậm. Cái hộp dừng ngay trên đùi. Ông hỏi lúc nào cô cần cái kìm. Vân nói hết lượt ngồi này cô sẽ hỏi lại ông; bây giờ cô cần biết ở đâu có người có thể giữ đồ. Ông ngẫm một lát rồi nói cứ gọi cha nếu người ta hỏi kìm ở đâu. Cô nhìn ông đang dựng thẳng hai bàn tay quanh cái hộp và nói cô sẽ gọi đúng như vậy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch382.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân đặt đoạn dây cạnh kìm trong hộp cha đang giữ; Hạnh cầm sổ và bút đứng sau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch382-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

@@ -28,3 +28,18 @@ export const CHUONG = {
     "Ngày sau, chị tính chi nhận giờ xuống bà tự báo và đối cuống từ người giao. Chị ghi phần chiều về đã trao trước và đã đi; mẩu đề nghị cho những chuyến sau vẫn cần đầu giữ và giá của lượt ấy. Trên tay chị chỉ có cuống và giờ bến, đủ trả lời phần tiền đã chi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch382.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người bàn huyện trao vé cho bà; anh giữ sổ đối cuống bên cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch382-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

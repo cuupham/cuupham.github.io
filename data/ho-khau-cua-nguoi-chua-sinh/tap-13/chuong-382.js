@@ -28,3 +28,18 @@ export const CHUONG = {
     "Chiều ấy, Bách trả cô về quầy đúng giờ. Chồng hồ sơ thường ngày còn cao, một người chờ đã hỏi lại lượt của mình. Miên mở số tiếp theo, nhận rằng thời gian dành cho kiểm tra cũng phải được trả bằng một lịch có thật; chữ độc lập không tự tạo thêm người ngồi vào chiếc ghế trống."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch382.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người tổng hợp gạch một dòng ký; Miên và người thẩm tra nhìn phần sửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch382-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};
