@@ -27,3 +27,18 @@ export const CHUONG = {
     "Nghi cất phần đề nghị đã sửa. Lần này cô không xin chị chọn giữa lòng can đảm và nỗi sợ. Cô sẽ phải mang tới một lựa chọn có người làm, tiền công và mất mát đủ rõ để người đang sợ vẫn được quyền nhận hoặc từ chối."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch391.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Duyên gạch một dòng trong đề nghị của Nghi, giữ tờ trạng thái riêng bên tay kia; Nghi nhìn theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch391-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};
