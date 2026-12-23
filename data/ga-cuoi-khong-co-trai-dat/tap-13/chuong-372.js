@@ -28,3 +28,18 @@ export const CHUONG = {
     "An gửi ảnh quyển vở cũ còn vài trang trắng. Cô nói mai sẽ dùng tiếp, không phải vì ba vừa bỏ lượt xem xưởng mà vì bài hôm nay vẫn viết vừa. Kha đọc hai lần rồi cất máy, ăn bữa đã trả bằng tiền thật trong một buổi tối không ai cần hứa trước tiền công của ngày mai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch372.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha ghi mốc nhắc việc, Tín đứng chờ và chị giữ kho khép tập sổ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch372-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};

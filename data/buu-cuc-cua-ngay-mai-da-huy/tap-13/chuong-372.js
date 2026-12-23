@@ -23,3 +23,18 @@ export const CHUONG = {
     "Cô cháu nhìn khoảng trống vừa giữ được. Trong tầm tay bà còn mép chăn, tờ nháp và chỗ chống xuống. Cô đặt tay mình lên đầu gối, để cả ba nằm yên. Bà An nhích chân về lại phía có sức đỡ, rồi hỏi cháu đã ăn được món gì."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch372.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà An giữ tờ nháp trên chăn, cháu gái ngồi ngay hơn để nghe; Vân nhìn sang từ ghế bên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch372-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

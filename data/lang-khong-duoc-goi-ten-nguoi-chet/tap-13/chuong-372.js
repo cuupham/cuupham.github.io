@@ -23,3 +23,18 @@ export const CHUONG = {
     "Người qua đường đi tiếp. Sản quay vào, tự kéo ghế gần hơn thay vì đẩy bao phả. Một chỗ làm bị mất vẫn là mất. Ông giữ được giới hạn của vật hôm ấy bằng một tư thế ngồi chật và một việc chưa thể hứa, không bằng việc cho giấy các nhà nằm chồng lên nhau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch372.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sản cúi viết tờ tự nhắc cạnh bao phả còn nguyên trên lớp giấy lót; chén nước ở ghế bên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch372-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

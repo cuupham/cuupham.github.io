@@ -27,3 +27,18 @@ export const CHUONG = {
     "Trên bản làm việc, người tổng hợp đã viết đủ hai trạng thái bằng tay mình. Miên ký xác nhận phần đối chiếu được giao, để câu hỏi về trang thay đổi ở lại nơi giữ nguồn. Ngày chuyển tiền cuối cùng cũng thôi giả làm ngày một đứa trẻ được trả quyền."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch372.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người kiểm tách hai tờ giấy, Miên nhìn theo và người tổng hợp sửa dấu trên bản làm việc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch372-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

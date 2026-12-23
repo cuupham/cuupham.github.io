@@ -26,3 +26,18 @@ export const CHUONG = {
     "Chị giữ giá mở lối, thấy người đưa báo đã đẩy xe sát vách trong. Chị đứng bàn nghe tiếng chân xuống bậc, thêm giờ giao dự kiến vào tờ buổi kế. Ô người nhận sau giờ tập vẫn chờ câu trả lời, nhưng khoảng trống ấy được ghi đúng tên, không lấp bằng lời hứa chị không giữ nổi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch372.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người tập áo xanh chuyển trang chung và mẩu giờ cho chị coi phòng, hai người còn lại đứng nhìn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch372-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};
