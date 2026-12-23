@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tối, anh gọi An, chỉ kể hôm nay có người đã xin thử tình huống khác. Cô hỏi người ấy có bị giữ lại quá giờ không. Kha kể đúng phần đã nhận và phần được về, rồi hỏi giờ cô muốn dừng cuộc gọi. Anh vẫn sợ những khoảng ngắt, nhưng bắt đầu thấy một tiếng báo giữ có người chịu trách nhiệm còn chắc hơn một câu thông đã chạy vượt khỏi người nghe."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch368.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người giữ kho gấp bản ghi có chỗ sửa, Kha ngồi cạnh hỏi nhỏ; Tín giữ bản vận chuyển.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch368-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};

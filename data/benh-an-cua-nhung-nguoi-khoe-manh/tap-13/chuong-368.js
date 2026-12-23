@@ -26,3 +26,18 @@ export const CHUONG = {
     "Trước lúc khóa giá, chị coi phòng thử đứng ở ngoài nghe. Chị xin người đọc đợi cho qua một đợt tiếng bánh xe. Lúc nghe lại từ đầu câu, chị chỉ được đúng chữ mà lần trước tiếng máy đã che mất."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch368.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chị đứng bàn và chị coi phòng đứng ngoài kính thử nhìn tờ giờ từ phía xe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch368-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

@@ -25,3 +25,18 @@ export const CHUONG = {
     "Cuối buổi, cô ký phần đã nhận thông tin; Tuân ký phần hủy chuyến và công đã trả. Hai chữ ký không cùng nhận một trách nhiệm. Ngoài cửa vẫn chưa có chứng cứ mưa tại kho, nhưng kiện đã được đặt xuống, và người làm đã được về mà không phải chạy đua với điều chưa biết."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch368.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tuân đặt bản xuất xuống, Hà Nghi giữ tờ báo; hai người mang đứng cạnh kiện còn nguyên niêm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch368-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};
