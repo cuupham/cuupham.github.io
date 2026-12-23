@@ -28,3 +28,18 @@ export const CHUONG = {
     "Anh rửa tay, cảm thấy bàn tay mình còn nhớ lúc suýt đưa thước ra chặn cửa. Không vật nào được cứu bằng động tác anh đã không làm ấy. Nhưng phần đường hôm nay đã có một vật cản thật, một vị trí bị bỏ và người chịu trả lời đúng tên; buổi tới sẽ phải bắt đầu từ điều đó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch355.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh đứng trước vạch, hướng tay về người giữ cửa; Dư cầm sổ và Kính đứng bên cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch355-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

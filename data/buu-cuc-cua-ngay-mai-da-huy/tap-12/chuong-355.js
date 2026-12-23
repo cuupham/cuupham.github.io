@@ -26,3 +26,18 @@ export const CHUONG = {
     "Từ phòng có tiếng giấy được kê lại, và người có giấy nói ông còn ở đó. Vân đáp thay người phụ trách, đúng phần ông vừa nhờ. Cô để cuối câu hạ xuống, cho nó dừng ngay trong gian. Lần này không ai chờ ông nhấc vai lên để trả lời."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch355.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân giữ túi trên đùi, nhìn người phụ trách đang tựa ghế nghỉ giọng với bàn tay thả lỏng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch355-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

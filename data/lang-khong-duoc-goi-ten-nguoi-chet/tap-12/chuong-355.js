@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tối ấy Thêu cất tờ mới cùng phần nghề nhưng riêng nếp với tờ cũ. Một hình hiện tại đã có, không phải bản thay hay hàng bán; tờ sạch dự phòng vì thế không còn. Cô đi rửa chén thật bên bếp, để việc vừa vẽ kết thúc ở đúng chỗ người dùng vật đã gọi nó trở về."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch355.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu nhìn chiếc chén thật và phác nét bút chì trên tờ giấy mới; tờ cũ gấp riêng ở góc bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch355-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
