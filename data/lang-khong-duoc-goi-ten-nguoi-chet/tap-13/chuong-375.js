@@ -19,3 +19,18 @@ export const CHUONG = {
     "Cậu gật với việc đồ đạc. Chị không lấy cái gật cuối buổi làm câu trả lời cho cả tờ giấy của mình. Tờ mới được chị cất riêng; những bản đã bọc và bản nguồn không đưa ra. Lần này có một chuyến mẹ có thể đi mà con không theo, và khoảng cách nhỏ ấy vẫn còn nguyên khi đèn trong nhà được thu bớt."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch375.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào dừng thu bàn, đọc lời Tín vừa viết; cậu nhìn mẹ khi chị cầm bút hỏi lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch375-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

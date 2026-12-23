@@ -26,3 +26,18 @@ export const CHUONG = {
     "Khi ra bến, xe ông tính về ở lượt sau còn đỗ tại chỗ cũ. Ông đợi bớt người quanh cửa rồi hỏi người bán vé điểm xuống. Tờ khám nằm yên trong túi trong khi ông nhẩm quãng từ điểm ấy tới cổng trường, như nhẩm đường về phải khớp cả giờ khám lẫn giờ cháu tan."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch375.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ông Lý và người thay giữ hai đầu dây qua chồng bao, người xếp việc cầm bảng đứng gần.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch375-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};
