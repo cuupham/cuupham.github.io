@@ -26,3 +26,18 @@ export const CHUONG = {
     "Anh về xưởng với một đoạn tự trình đã được ghi và ba nguồn không nhập làm một con đường kín. Buổi ấy không giải thêm nguyên nhân hư hại, nhưng đã khiến câu tôi từng nhận làm đứng ở nơi người xem hồ sơ có thể đọc, còn những khoảng chưa biết được giữ đúng người phải trả thay vì rơi hết lên một đội."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch345.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Liên cúi nhìn tập hồ sơ đang cầm; Kính để bản báo của mình cạnh phần khảo sát.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch345-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
