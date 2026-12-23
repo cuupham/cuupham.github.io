@@ -24,3 +24,18 @@ export const CHUONG = {
     "Tới lúc khay được đẩy qua cửa, vạch dư còn nhìn thấy dưới nét gạch. Người lập bảng cất cả hai mẩu vào đúng đường dẫn, để bản sẽ dùng trên mặt bàn. Sáng mai người đọc có thể bắt đầu từ hàng đã sửa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch340.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tâm chỉ một chỗ trên bảng khi người lập bảng sửa vạch đếm; Hảo giữ bìa mở, hai mẩu giấy vẫn nằm riêng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch340-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
