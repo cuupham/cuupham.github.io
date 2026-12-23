@@ -26,3 +26,18 @@ export const CHUONG = {
     "Nghi cất chiếc hộp minh họa trả kỹ sư. Cái hộp rỗng giúp cô nhìn thấy một việc trước kia bị hai chữ cửa ra che khuất: nước tới cuối đường vẫn còn ở đó, và người nhận đất không có nghĩa vụ làm nó biến mất."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch354.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kỹ sư đưa tay về phía chiếc hộp rỗng; Hà Nghi nhìn theo, các mẩu gỗ để bên ngoài.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch354-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

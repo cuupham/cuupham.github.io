@@ -31,3 +31,18 @@ export const CHUONG = {
     "Lúc dọn bàn, cậu chừa cuốn mỏng cho chị đọc trước. Cô ngồi xuống, thả lỏng bàn tay, nghe tiếng nước từ thau được đặt đúng chỗ. Trong nhà chưa có chiếc hộp đứng vững. Nhưng tối nay có đủ lối để một người đi qua, và đủ khoảng cho người còn lại ngồi đọc mà không phải làm chứng cho ai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch354.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc cầm tấm bìa cũ; Miên nhìn xuống chiếc thau ở cạnh cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch354-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
