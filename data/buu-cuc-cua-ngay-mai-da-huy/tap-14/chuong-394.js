@@ -24,3 +24,18 @@ export const CHUONG = {
     "Hạnh ở ngoài ngưỡng ngoảnh vào. Vân giơ nhẹ bàn tay vừa rảnh, báo rằng cô nghe được chị nếu chị có việc. Bên ghế dừng, bà An nghiêng vai cho cô cháu ngồi trở lại thế cũ. Hai người còn để sát đầu gối nhau, đủ gần để khi bà muốn nói, cháu nghe mà bà chẳng cần ngẩng mặt."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch394.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà An giữ phong bì rách mép, cô cháu giữ tờ nháp riêng; Vân và cha quay về phía ngưỡng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch394-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};
