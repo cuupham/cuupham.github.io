@@ -27,3 +27,18 @@ export const CHUONG = {
     "Định ra cửa cùng người hỗ trợ, dừng lại tìm thẻ điểm đợi. Anh vừa có một người nhận giúp đúng dòng, nhưng vẫn cần ai đó đứng cạnh lúc tên con đường không gợi được lối về. Lần này anh hỏi ngay, bản xác nhận nằm yên trong túi, không phải tấm vé buộc anh chứng minh mình đã có thể đi một mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch359.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Định tự cầm tờ giấy đọc, Miên chỉ một chỗ, Bách ngồi bên nhìn theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch359-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

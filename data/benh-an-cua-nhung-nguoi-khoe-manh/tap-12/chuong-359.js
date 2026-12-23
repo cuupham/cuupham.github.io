@@ -24,3 +24,18 @@ export const CHUONG = {
     "Đến lúc ra về, chị đứng bàn mới hơi nhấc tay vì quen đỡ phần bìa khi qua cửa. Tay chị chỉ chạm túi giấy của mình. Trong phòng, người giữ bản còn ngồi, chờ người phụ trách đọc xong giờ tiếp của buổi đối đã nhận."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch359.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đàn ông viết thêm vào mẩu giấy; hai người phụ nữ nhìn theo, bìa buộc dây nằm cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch359-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
