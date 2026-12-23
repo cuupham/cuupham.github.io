@@ -29,3 +29,18 @@ export const CHUONG = {
     "Trong nồi ngâm bên chậu, lớp cơm khê dần mềm ra. Tối nay chỉ có nó phải đợi nước, còn tên những người vắng mặt không được mang ra trải thêm trên bàn ăn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch364.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc và Miên ngồi bên bữa cơm, một chiếc điện thoại nằm cạnh bát.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch364-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};

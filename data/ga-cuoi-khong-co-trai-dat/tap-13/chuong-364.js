@@ -26,3 +26,18 @@ export const CHUONG = {
     "Kha cất tờ giá thiết bị trở lại phía trước tập giấy. Nó vẫn cần được giải quyết, nhưng không còn đứng đè lên một bữa mai chưa trả. Trước khi đi, anh nhìn thấy An chuyển ghế về sát bàn bằng tay mình; anh giữ cửa cho Lụa nhờ người đưa hộp ra, để căn phòng trở lại nhịp của hai người ở đó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch364.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha ngồi ăn với Lụa và An bên bàn thấp trong phòng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch364-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};
