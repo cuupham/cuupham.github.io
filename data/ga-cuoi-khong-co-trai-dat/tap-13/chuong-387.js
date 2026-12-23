@@ -26,3 +26,18 @@ export const CHUONG = {
     "Kha rời bàn với bản thống kê không chứa đời tư từng nhà. Trên đó có người đã hỏi, người hẹn đọc lại và người chưa chọn. Những ô ấy làm con đường tới ngày cuối phức tạp hơn một hàng đồng ý, nhưng cũng làm nó thành con đường có người thật: mỗi người được bước tới bằng chân mình, trước khi Tín nhận quyền đưa tàu đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch387.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người phụ nữ đẩy phiếu trở lại; Kha và người phụ trách nơi ở lắng nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch387-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

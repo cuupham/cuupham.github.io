@@ -25,3 +25,18 @@ export const CHUONG = {
     "Miên đứng ở khoảng người ngồi đọc, thử tìm nơi hỏi mà không phải nhờ người quen trong quầy. Dòng ấy nằm ở mỗi tờ, vừa tầm mắt. Cô thấy bớt một nỗi lo, không phải vì thành phố đã trả xong, mà vì câu chưa xong giờ có địa chỉ nhận câu hỏi ngay bên cạnh."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch387.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người tổng hợp xoay bản in bị thiếu chân trang, Miên nhìn theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch387-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

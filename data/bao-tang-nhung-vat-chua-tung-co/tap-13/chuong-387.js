@@ -28,3 +28,18 @@ export const CHUONG = {
     "Ngày kết với một công chuẩn bị thực được đặt ngoài vai Dư, và một câu nguồn của anh được giữ nguyên giới hạn. Cách nhấc vẫn chưa có người nhận đủ; điều ấy không còn được đẩy sang một lời ngầm rằng anh sẽ đứng đó làm nếu mọi người tới đông rồi thiếu tay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch387.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kính giữ một tờ riêng, người đánh giá chỉ phần phạm vi trên tờ còn lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch387-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
