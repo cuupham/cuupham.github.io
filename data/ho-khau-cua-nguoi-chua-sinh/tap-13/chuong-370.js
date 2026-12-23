@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cô đặt tờ nhắc xin phụ lục vào túi đi làm, quay lại gấp khăn bếp. Ngày mai, họ còn phải tìm đường tiền đã buộc vào bao nhiêu chỗ ở; tối nay, Túc giữ cửa cho gió, rồi tự tay khép khi muốn đọc yên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch370.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc xoay quai nồi và đưa khăn cho Miên đang đứng cạnh bếp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch370-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};
