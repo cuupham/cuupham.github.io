@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tờ giờ dài hơn vẫn để trong bìa đang bàn. Trên tờ của buổi tập, chị có tên ở chỗ nghe lời và một mốc quay lại để trả. Chị cất bản của mình cùng tờ giờ phòng đọc, phải đi ngay để tìm người đã nhận phần sách."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch347.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hảo đặt tờ tập cạnh tờ công; người được mời cầm sách và nhìn sang.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch347-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

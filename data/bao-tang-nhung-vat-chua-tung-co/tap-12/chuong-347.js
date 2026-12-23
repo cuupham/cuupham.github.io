@@ -28,3 +28,18 @@ export const CHUONG = {
     "Chiều xuống, anh cất bìa và đi giặt phần áo riêng. Trang mới đã tốn một khoản in có thật, không hoàn bằng lời mình làm đúng. Nó làm một việc vừa sức: giữ chữ chưa nhận ở cạnh đúng đầu mục, để lần tay anh muốn lật nhanh cũng gặp lại giới hạn trước khi gặp một ô trắng có thể điền tên người khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch347.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nam đặt tờ in thử xuống quầy trước mặt Dư.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch347-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

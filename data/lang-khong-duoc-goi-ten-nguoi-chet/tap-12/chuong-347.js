@@ -25,3 +25,18 @@ export const CHUONG = {
     "Sản đặt tiền thừa vào chỗ riêng. Ông nhìn tờ trắng, thấy một khoảng chưa bị ai viết tên hay lời bảo đảm. Lần đầu từ khi phát hiện vệt ẩm, ông bớt muốn có ngay một người nói mọi thứ còn nguyên; ông cần giữ đúng phần vừa mua, cùng phần dừng đã trả bằng cả buổi chậm, cho tới lúc hai bàn tay biết đặt xuống đâu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch347.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sản xem mép tờ giấy trắng trước mặt người bán.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch347-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

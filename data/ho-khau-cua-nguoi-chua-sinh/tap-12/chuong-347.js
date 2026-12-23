@@ -29,3 +29,18 @@ export const CHUONG = {
     "Định đặt câu hỏi mới cạnh bản trả lời cũ, vẫn phải chờ hướng dẫn và vẫn cần người hỗ trợ đường về. Trên tờ riêng, việc chưa có người nhận không còn được giấu trong chữ đọc. Chiếc ghế bên cạnh để trống khi Miên đi, đủ rõ để anh biết lần sau muốn ai ngồi xuống thì phải hỏi đúng điều mình cần."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch347.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Định chỉ vào tờ trên cùng; Miên đứng cạnh chiếc ghế còn trống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch347-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

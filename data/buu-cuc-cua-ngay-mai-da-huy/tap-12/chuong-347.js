@@ -24,3 +24,18 @@ export const CHUONG = {
     "Anh nhìn chị, đợi tới lúc chị nói là câu về cái đinh. Chị nhắc để cả hai còn nhớ phần nào anh đã muốn hỏi từ trước. Còn lúc này chị hỏi anh muốn nói tiếp về Tần hay muốn ngồi yên. Anh đáp ngồi yên được. Lần đầu từ khi rời cánh, chị để một quãng im đi qua mà không tính nó thành thời gian mình đã bỏ khỏi tay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch347.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hai vợ chồng ngồi sát tường; chị quay sang, còn anh dùng tay kia giữ cổ tay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch347-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

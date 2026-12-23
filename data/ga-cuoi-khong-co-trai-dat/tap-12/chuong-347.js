@@ -33,3 +33,18 @@ export const CHUONG = {
     "Trong sổ tối ấy, bộ gá đúng nằm ở phần đã nhận, ca ngày mai ở phần đã hẹn, thời gian của người phụ giúp nằm ngoài phần anh có thể dùng. Những ngăn không đầy cùng lúc, và anh ngủ mà không viết thêm tên ai vào chỗ trống."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch347.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đứng ở cửa cầm tờ phản hồi; người giữ kho kéo biên ca về phía người phụ chuyển đồ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch347-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
