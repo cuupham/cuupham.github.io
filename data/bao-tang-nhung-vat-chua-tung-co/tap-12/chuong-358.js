@@ -27,3 +27,18 @@ export const CHUONG = {
     "Về xưởng, anh đặt túi trống xuống đúng chỗ, báo thầy chưa có nguồn mới cần kể. Anh rửa mặt rồi mở phần việc ngày thường. Một lời chứng còn chờ đã không được dùng để treo cả buổi trưa, và một chuyến tương lai chưa đi cũng không phải người nuôi bữa vừa qua."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch358.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh và Dư ngồi đối diện trò chuyện tại quán, mỗi người có một bát thức ăn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch358-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

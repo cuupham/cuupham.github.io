@@ -23,3 +23,18 @@ export const CHUONG = {
     "Chị đứng bàn hỏi riêng ai sẽ tự thông báo nếu phòng đọc có việc phải đóng cửa. Người coi phòng chỉ tấm kính còn có thể đọc từ ngoài và nhận phần treo tin. Người giữ giá đề nghị họ gọi nhau trước khi báo, để một người ở xa khỏi lên xe theo giờ đã mất. Chị tính chi đọc số tiền và mốc hết một lượt; mỗi người ngồi lại tới khi nghe phần giờ mình đã nhận. Người từ chỗ làm cầm bản giờ ra trước. Chị đứng bàn để cửa mở cho người giữ giá đi sau, mang lịch vừa đủ hai buổi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch358.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ba người cùng đọc tờ giấy ở phòng đọc; hai chìa khóa nằm riêng trên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch358-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

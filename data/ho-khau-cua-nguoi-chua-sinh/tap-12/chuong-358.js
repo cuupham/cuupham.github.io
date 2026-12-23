@@ -28,3 +28,18 @@ export const CHUONG = {
     "Chiều xuống, tờ hướng dẫn mới được đầu có quyền xác nhận phạm vi nghiệp vụ cho lượt này. Miên đặt nó vào bìa chờ chuyển, giữ câu chưa kiểm nơi dùng ở đầu trang. Lối vào đã được vẽ lại đúng nguồn; ngày mai còn phải xem người giữ cửa có thật sự nhận bản ấy không."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch358.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên kéo tờ giấy khỏi khay và chỉ một chỗ, Bách cùng người soạn nhìn theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch358-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

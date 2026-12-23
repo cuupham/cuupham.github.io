@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ông để tay ở đó. Sau một lát cô chạm được tới cạnh hộp bằng một ngón mà túi vẫn yên trên đùi. Từ phía người phụ trách, cô nghe ông nói nhỏ rằng ông còn ngồi được trong thế này. Câu ấy tới đúng lúc cô có thể lắng nghe hết, rồi trả lời bằng chính giọng vừa gọi tên anh."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch358.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân giữ túi trên đùi và chạm một ngón vào cạnh chiếc hộp cha đang giữ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch358-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

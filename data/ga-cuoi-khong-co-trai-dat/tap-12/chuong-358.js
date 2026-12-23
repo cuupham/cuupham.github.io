@@ -30,3 +30,18 @@ export const CHUONG = {
     "Tối, An hỏi chuyện đã đủ hai món chưa. Kha kể đủ phần giao cùng phần dừng, nghe cô im một lúc rồi hỏi ba ăn gì; anh trả lời món canh, và không dùng bữa ấy làm phần thưởng vì mình đã biết không lau một giọt nước."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch358.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người giữ kho đọc bản báo; Kha ngồi bên nhìn theo, hai tay đặt trên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch358-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};
