@@ -25,3 +25,18 @@ export const CHUONG = {
     "An nhận tin anh đã đi đường hợp lệ, chưa có câu trả lời lâu dài. Cô đáp cảm ơn vì anh không xin mở cửa công vụ hộ mình. Kha đọc xong, nhìn vệt gạch trên giấy. Con đường gần con hôm nay dài ra, nhưng ít nhất nó đã thôi đi xuyên qua quyền của một người khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch393.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha gạch nét đường trên giấy; người hướng dẫn đứng cạnh, xe hàng và cửa công vụ còn nguyên vị trí.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch393-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

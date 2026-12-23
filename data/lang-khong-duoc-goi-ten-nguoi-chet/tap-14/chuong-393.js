@@ -23,3 +23,18 @@ export const CHUONG = {
     "Ra khỏi sân, Thêu đi ngang lối cửa một lần nữa. Một người đang đưa đồ qua đúng khoảng vừa thử, không phải chịu dừng chờ cô. Cô tránh sang bên, đợi họ đi rồi theo Đào về; chỗ cho lời của một nhà vừa tìm được phải cùng tồn tại với bước chân người khác, và vẫn có thể không dùng được khi ngày thực tế tới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch393.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào ngồi bên ngưỡng giơ tay; Thêu nhìn chị, Sản đứng cạnh và người mang giỏ đi qua cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch393-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
