@@ -20,3 +20,18 @@ export const CHUONG = {
     "Vân đưa hai tay lại. Hạnh buông khi nghe cô bảo đã giữ được. Chỗ vừa đau khiến Vân không muốn đặt sức thêm vào chân. Cô ngồi cho nó bớt dội và nói với bà An cô đã nghe câu hỏi về chỗ đứng. Vấn đề ấy còn có thể trả lời trong buổi này, bằng người đã đỡ xong một lượt và đang ở trước mắt bà."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch388.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh đỡ đáy túi trên đùi Vân; Vân đã ngồi lại, tay ở thành ghế.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch388-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};
