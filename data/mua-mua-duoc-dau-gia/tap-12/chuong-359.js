@@ -26,3 +26,18 @@ export const CHUONG = {
     "Buổi chiều, Nghi nhận bản kết quả trước khi rời sân. Cô đã có thể nói nước đi được qua tuyến này. Câu ấy ngắn hơn điều cô từng muốn, nhưng cuối nó là lòng chứa đã được dọn, và không có người nào phải gánh hộ một phần không được hỏi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch359.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi trao đổi với chủ sân bên máng dẫn và vật chứa nước, kỹ sư đứng cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch359-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};

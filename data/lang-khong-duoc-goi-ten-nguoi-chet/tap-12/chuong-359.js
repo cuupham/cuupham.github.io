@@ -23,3 +23,18 @@ export const CHUONG = {
     "Tín quay lại đồ đang xếp. Đào kéo ghế sang để bàn dùng việc nhà, không giữ nó nguyên cho khách xem kết quả lâu hơn. Thêu chào rồi ra khi hai người bắt đầu công việc khác. Một bản đã có mảnh bọc riêng tại nhà, một bản nguồn vẫn ở quyền chị; việc bảo vệ hôm nay kết thúc bằng lúc người giúp đi khỏi và người giữ được dùng căn nhà của mình tiếp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch359.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào chỉnh mảnh bọc quanh tờ giấy trên bàn; Thêu đứng cạnh quan sát.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch359-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

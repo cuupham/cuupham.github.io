@@ -25,3 +25,18 @@ export const CHUONG = {
     "Bố nhìn cái hộp trên đùi, rồi đưa mắt tới người phụ trách. Ông nói ông nghe được cả hai điều. Ngoài cổng Hạnh cũng còn nghe giọng họ. Vân nhận ra mình đã thôi đợi một cái tên sẽ theo chân chị trở vào ngay trong lượt này."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch359.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân giữ sổ đã khép trên đùi; cha ôm hộp gỗ nhìn về phía sân.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch359-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

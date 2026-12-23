@@ -27,3 +27,18 @@ export const CHUONG = {
     "Chiều đó anh cất tờ ghi cuộc gọi, không thêm mũi tên vào khoảng đường chưa biết. Mục quyền dẫn cuối cùng trong lượt hỏi này đã khép bằng lời người có quyền. Bộ gốm chưa nhúc nhích, nhưng một người đã được nghe ở đúng nơi mà không phải bước ra khỏi phần mình thật sự biết."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch359.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh nói với Liên đang cầm tờ trích, Dư ngồi bên lắng nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch359-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};
