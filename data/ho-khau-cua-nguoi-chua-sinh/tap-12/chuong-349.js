@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ngoài đường, mưa rơi thành một vệt hẹp. Miên đứng nép dưới mái, để báo thức chuyến xe nằm trên màn hình thay cho số Nghi. Có một cuộc gọi đã lỡ rồi được trả, một bản nơi ở đã được kiểm, và một việc mới đang ở quyền chọn của người có căn gác. Cô không cần bấm thêm để biến ngày mai thành trách nhiệm mình đã nhận tối nay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch349.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên nghe máy trong lúc người kiểm xem bản đang dùng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch349-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
