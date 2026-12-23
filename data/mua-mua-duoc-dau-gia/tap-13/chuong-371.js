@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tối đó Tuân lật tờ hỏi giá lên, viết cho người mua rằng sẽ trả lời sau buổi xem, không nhận tiền giữ chuyến. Khoản thu chưa tới, còn khoản khảo sát đã được đặt. Nghi nhìn sự lệch ấy và lần đầu thấy khoảng trắng trên sơ đồ có một công việc cụ thể đang chờ, thay vì một lời hứa che đi nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch371.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người giữ lối chỉ bậc đá đầu nhánh; Nghi giữ bản vẽ, Tuân và người khảo sát đứng nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch371-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};

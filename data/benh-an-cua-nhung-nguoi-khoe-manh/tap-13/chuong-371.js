@@ -29,3 +29,18 @@ export const CHUONG = {
     "Ngoài bến, người khách gặp người cùng lối ở đầu hàng mua vé. Họ kể đúng chỗ chiếc xe từng được đứng nhìn, rồi nói tiếp phần chưa có buổi hỏi. Người cùng lối im một lúc, hỏi hôm nào mình xuống có còn qua kịp cửa kính không. Hai người cùng nhìn quãng đường vừa đi, không ai lấp khoảng trống bằng một lời chắc chắn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch371.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người khách áo be chỉ hàng dưới trên tờ kính; chị giữ giá đứng cạnh nhìn theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch371-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};

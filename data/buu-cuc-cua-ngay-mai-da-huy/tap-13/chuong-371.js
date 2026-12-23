@@ -22,3 +22,18 @@ export const CHUONG = {
     "Ông đặt hẳn cườm tay lên nắp hộp. Người có giấy cũng đã thôi giữ vai. Dòng Vân chừa cho lời Hạnh nằm trên trang, cách dòng đã ghi một khoảng trắng đủ rộng để cô nhìn thấy khi cuốn sổ gập lại một nửa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch371.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân ghi sổ trên túi đặt ngang đùi, người có giấy tựa lưng và người vợ nhìn sang.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch371-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};

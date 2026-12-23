@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cô trả nó về chỗ cậu chọn, không bày cách làm trước khi được hỏi. Một cái tủ vừa mở đúng phần, một chiếc hộp chưa mở: cả hai đều có người giữ cửa. Ngày mai cô sẽ đọc bản trích trong giờ đối; tối nay, tiếng kéo của Túc đi tới đâu là việc em quyết."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch371.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên chỉ tờ chỉ mục, người kiểm ghi số trang và người giữ tủ mở tập đã được phép xem.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch371-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};
