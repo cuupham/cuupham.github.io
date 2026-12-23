@@ -29,3 +29,18 @@ export const CHUONG = {
     "Khi dọn bàn, người giữ kho lấy bản cửa nhận về ngăn mình, để anh giữ bản tải. Hai người mang hai phần khác nhau, và lần đầu anh thấy yên hơn vì không ôm cả con đường trong một tay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch341.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha và người giữ kho nhìn khu giao nhận từ cửa; Kha để tay cách then cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch341-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

@@ -26,3 +26,18 @@ export const CHUONG = {
     "Thêu bước qua cửa với một đồng trả lại và một giới hạn đã trả tiền. Mùi cơm sáng còn ở phía sau; cô vừa có quyền ăn xong bữa ấy, chưa có quyền coi bữa tới là phần tự nhiên nối tiếp. Cô đi nhanh đến chợ, đủ để hỏi một việc trước khi phải chọn đường về."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch341.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dì Bến đẩy trả một đồng xu; Thêu nhìn theo, chiếc chén đã để ra mép bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch341-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

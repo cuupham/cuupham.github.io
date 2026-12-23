@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tuân quay về lượt hàng của anh. Nghi không theo anh vào chỗ làm để nói thêm. Trên đường ra, cô nhìn khoảng nền trống một lần rồi cất hai tờ riêng: phần có thể xin được việc hôm nay đã nhỏ đi, và vì thế mới có người biết mình đang nhận điều gì."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch341.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người quản khu đẩy tờ đề nghị qua bàn về phía Hà Nghi đang đứng đón.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch341-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

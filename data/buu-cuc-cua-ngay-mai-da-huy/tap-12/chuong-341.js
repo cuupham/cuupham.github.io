@@ -24,3 +24,18 @@ export const CHUONG = {
     "Ngoài cổng, bà chủ sân nói nước sắp tới chỗ bà đặt chân lúc đầu. Hạnh nghe, nói sẽ rời sau khi quay người trên phần nhìn được. Vân đặt lại tay trên chiếc túi. Những gì đang ở trên đùi cô còn nặng như cũ. Câu chị Hạnh mang đi đã bớt một việc mà cô suýt tự buộc vào mình. Khi chị gọi báo sắp đi, Vân nghe hết câu rồi mới đáp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch341.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân ngồi giữ chiếc túi vải trên đùi và ngẩng nhìn về phía cổng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch341-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

@@ -28,3 +28,18 @@ export const CHUONG = {
     "Miên nhìn nét mực nhỏ dưới ô trống. Hôm qua cô chỉ thấy một chỗ có thể chọn nhầm; hôm nay họ biết phải tách hai việc ở đâu. Câu trả lời chưa mở đường đi hết, nhưng đã ngăn nỗi sốt ruột của cô trở thành chữ đồng ý thay Nghi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch341.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên đặt vật chặn lên mép tờ giấy đang cuộn; Bách ngồi bên nhìn theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch341-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
