@@ -25,3 +25,18 @@ export const CHUONG = {
     "Dư mang khăn dùng thường ra giặt, để nháp khô trong ngăn. Trước đó anh muốn một tờ đủ đẹp để đọc liền không vấp. Bây giờ câu đầu gọi đúng tôi, còn việc mình đã dừng đứng cạnh việc mình từng nhận. Một phần khó đã được viết ra mà không cần mượn chữ xưởng làm người chịu hộ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch344.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư dừng bút trên tờ nháp và quay sang Tấn đang ngồi ở bàn bên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch344-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

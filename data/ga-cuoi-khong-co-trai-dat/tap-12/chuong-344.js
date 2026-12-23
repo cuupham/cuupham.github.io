@@ -25,3 +25,18 @@ export const CHUONG = {
     "Kha về toa, thấy chỗ Tín vừa ngồi còn hằn trên tấm đệm. Anh từng nghĩ người đồng hành là người chịu ở đến khi anh hết lo. Hôm nay Tín rời đúng giờ và để lại một câu hỏi có ích hơn cả chữ đồng ý; anh chép cấu hình thu hồi vào phần phải được giữ, rồi tự thu giấy trước bữa tối."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch344.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha kéo ghế bên bản phương án đặt trên bàn; Tín nhìn lên hỏi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch344-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
