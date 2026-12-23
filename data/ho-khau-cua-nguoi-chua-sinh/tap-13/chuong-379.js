@@ -25,3 +25,18 @@ export const CHUONG = {
     "Khi rời bàn, cô thấy những ô trắng không còn liền thành một khoảng mờ. Mỗi ô đã có câu hỏi, nơi chịu trả lời và phần việc chưa được phép gọi là xong. Ngày mai, bản ấy phải tới đúng nơi xét trước khi bất cứ năm nào được dùng để hứa với một gia đình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch379.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên và người kiểm chỉ các ô trên bảng lịch; người tổng hợp ghi sửa bằng bút.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch379-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};
