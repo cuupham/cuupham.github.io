@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ông nghe rồi nhích cốc về chỗ dễ dùng, hỏi anh có muốn ngồi ăn trước khi cất giấy không. Dư đặt tờ kết quả sang bàn khô. Hôm qua ba người đã rời được cửa bằng tay trống; hôm nay chủ nhận một kết quả không có mũi tên giả. Cái ô bị gạch được giữ trên bản, để lần đi tiếp không phải học lại bằng một người đang ôm vật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch340.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kính nhìn ô bị gạch trên sơ đồ ở bàn ngoài nhà; Hạnh và Dư ngồi đối diện nhìn theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch340-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

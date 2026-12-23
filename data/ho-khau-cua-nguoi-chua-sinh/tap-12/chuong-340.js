@@ -24,3 +24,18 @@ export const CHUONG = {
     "Ở ngõ Giếng có một bản kết quả đã tới đúng người, dưới nó còn đường xét và một ô chưa được gửi; trong phòng nhỏ này có khoảng trống vừa một chiếc hộp chưa mua. Không khoảng nào cần được lấp bằng tên một người chưa có mặt."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch340.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc nhấc cuốn sách khỏi chiếc hộp nhựa thấp; Miên đứng bên quầy nhìn theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch340-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

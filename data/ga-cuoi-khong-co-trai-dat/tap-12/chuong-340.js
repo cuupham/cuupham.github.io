@@ -24,3 +24,18 @@ export const CHUONG = {
     "Tắt máy, anh nhìn chín toa đứng yên và trang lịch mới có một cuộc hẹn kiểm. Sáu người đã có thể đi thử rồi trở lại, một miếng kê đã được để ngoài hàng, tiền ăn vẫn ở đúng nơi. Con đường chưa mở thêm cổng nào trong hôm ấy; nó có thêm một điều kiện mà anh không định bỏ qua để tới nhanh hơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch340.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha ngồi chờ trong khi người giữ quỹ tách một xấp tiền khỏi phần còn lại trên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch340-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

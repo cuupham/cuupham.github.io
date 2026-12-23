@@ -19,3 +19,18 @@ export const CHUONG = {
     "Buổi trưa tới, cô dọn giấy khỏi chỗ ăn của mình. Sau kho có một phần nền thật đang không bị đặt đồ, trong nhà có một bàn làm được việc nhờ tuyến nhận ít hàng hơn. Cô đã có thể gọi tên cả điều làm được lẫn cái giá của nó, trước khi xin nước đi thêm một đoạn chưa ai nhận."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch340.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi ngồi một mình trước hai tờ giấy, chừa một dải bàn trống giữa hai mép.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch340-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
