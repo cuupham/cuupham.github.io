@@ -27,3 +27,18 @@ export const CHUONG = {
     "Thêu đưa phần nghề về chỗ đã được dùng, để lối và mặt bàn cho dì. Một bản câu của Đào đã có thêm nơi giữ, còn hình của cô mang phần mất không chép trả được. Hai việc cùng có thật mà chẳng cứu thay nhau. Khi ngồi xuống uống nước, cô để vệt nhòe ở phía giấy và chén ấm ở phía tay, chưa bắt người còn ngồi trước mặt phải làm người giữ được tất cả."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch340.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu xem tờ hình nhàu còn vệt loang dưới đèn; dì Bến ngồi đối diện, chiếc chén để xa tờ giấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch340-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

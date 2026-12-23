@@ -24,3 +24,18 @@ export const CHUONG = {
     "Vân đáp từ chỗ ghế. Bà An kéo tờ nháp về giữa đùi. Chỗ ngón tay cháu vừa đỡ để lại một nếp hơi vểnh. Bà vuốt nó xuống cho bằng, nghe ngoài kia Hạnh nói chuyện với bà chủ sân về chỗ đặt chân khi rời cổng. Trong đầu bà câu hỏi vừa được nghe còn nguyên trật tự từng tiếng. Bà khép giấy lại, để lần sau mình có thể mở đúng tờ ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch340.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà An ngồi hướng về cổng để hỏi; cô cháu ngồi bên đỡ một góc tờ nháp trên đùi bà.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch340-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
