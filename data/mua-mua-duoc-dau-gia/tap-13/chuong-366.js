@@ -27,3 +27,18 @@ export const CHUONG = {
     "Nghi ra về với khoảng ca nước còn trống được giữ rõ. Cô chưa có thêm sức máy hay một người có thể ở hai đầu. Nhưng khi báo tới, sẽ có một người được trả công để nhận nó, còn Duyên không phải rời việc của chị để cứu một dòng phân công sai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch366.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tuân chỉ khoảng giờ trên bản phân việc, Hà Nghi ngồi nhìn sang.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch366-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};

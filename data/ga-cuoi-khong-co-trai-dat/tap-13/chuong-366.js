@@ -27,3 +27,18 @@ export const CHUONG = {
     "Kha ngồi cùng Tín trước cửa toa, nhìn đèn cảng đổi ca. Anh từng nghĩ một con đường chỉ cần sáng là còn dùng được. Bây giờ nó còn có những bàn tay nhận ở cuối; anh lấy máy, hỏi đầu cảng đã nhận yêu cầu chưa rồi cất đi sau câu xác nhận đã nhận để xử lý, không nghe thành câu kho đã mở."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch366.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người giữ kho chỉ đường xám đã tắt trên bản đồ; Kha và Tín theo dõi hai bản tuyến.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch366-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
