@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cô nhìn phần bậc bên trong còn chưa bị kết tội bởi mép vữa ngoài. Câu hỏi mới không còn là tìm người ký cho lối cũ. Họ phải chọn một cách mang có thật, đủ nhỏ để người giữ lối còn sống bằng công việc của ông, rồi mới hỏi phần sửa ấy có đáng làm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch372.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người khảo sát đưa que tới mép bậc bong vữa; Nghi ghi vị trí, Tuân và người giữ lối nhìn xuống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch372-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
