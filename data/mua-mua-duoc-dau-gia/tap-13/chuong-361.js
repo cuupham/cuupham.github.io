@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tuân cầm phiếu chưa nhận về trả. Nghi ở lại kết phần công tìm chỗ của ngày, rồi rời kho khi lối vẫn trống. Việc đầu tiên của chiến dịch đã có hậu quả: hôm nay họ không nhận thêm thứ sẽ phải cứu bằng một lời hứa chưa có người làm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch361.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi đặt hai tờ giấy cạnh nhau, Tuân cầm phiếu và nhìn cô bên lối sân trống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch361-640.webp",
+      "width": 640,
+      "height": 361
+    }
+  ],
+  "sauDoan": 20
+};

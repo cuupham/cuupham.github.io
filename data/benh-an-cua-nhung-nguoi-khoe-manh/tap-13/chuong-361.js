@@ -28,3 +28,18 @@ export const CHUONG = {
     "Bánh xe chở đồ lăn ngoài lối. Tâm đỡ cửa cho người đẩy rồi đi về phòng. Trước khi rẽ, anh thấy người ghi bảng kê lại chân bằng một tờ bìa, cúi thấp viết hết mốc xem lại dưới hàng giờ đã trả, còn ô cạnh số tiền vẫn trống."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch361.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ba người đối chiếu tờ giấy bên bảng có những ô trống; một người cầm phấn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch361-640.webp",
+      "width": 640,
+      "height": 361
+    }
+  ],
+  "sauDoan": 6
+};
