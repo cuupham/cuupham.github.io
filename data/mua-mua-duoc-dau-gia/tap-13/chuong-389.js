@@ -25,3 +25,18 @@ export const CHUONG = {
     "Bản ngày mai còn chưa viết hết. Nhưng tối nay người làm đã nhận công, thiết bị mới đã rời phần mượn, nước không nằm chờ trong bình ở đất người khác. Nghi có thể để câu cảm ơn ở sau những việc ấy, nhỏ và đủ nghe."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch389.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tuân bắt tay người vận hành trên vùng khô; tờ công gấp đặt riêng trên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch389-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
