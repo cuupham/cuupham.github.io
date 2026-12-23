@@ -27,3 +27,18 @@ export const CHUONG = {
     "Anh đặt việc đối trước ngày hai trăm bốn mươi vào lịch phân công, rồi mở trang riêng cho câu hỏi mặt bằng xưởng. Phía trên, anh viết nhu cầu đi bộ tới nơi An tự chọn. Cổng còn hoạt động thêm một quãng hữu hạn; lần này điều anh chuẩn bị không phải cách kéo nó sáng mãi, mà là chỗ đặt bàn khi không còn cần đưa con lên một toa để ở gần mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch390.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đứng trước bảng lịch đủ trang được chiếu đèn bên đường ray lúc tối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch390-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

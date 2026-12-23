@@ -21,3 +21,18 @@ export const CHUONG = {
     "Tuân thu bản của tuyến, bà tiếp tục cắt bọc trên bàn. Nghi gấp phần mình, bước tránh lối bà đang dùng rồi đi ra. Một phần nước đã rời đi bằng công có trả; mùa mưa vẫn không thuộc về một người nào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch390.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nghi viết trên hai phần trang cạnh nhau, Tuân đứng nhìn; bà giữ vật liệu cắt bọc ở bàn khô phía sau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch390-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

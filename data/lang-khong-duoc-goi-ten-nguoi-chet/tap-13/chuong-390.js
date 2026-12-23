@@ -25,3 +25,18 @@ export const CHUONG = {
     "Ăn ở đã nhận tới trước bếp sáng mười bốn. Thêu nhắc mốc ấy, để kỳ rà lịch sử tiếp ở bốn trăm hoặc nguồn thật. Bước trước ngày giỗ khép được phần giao của một nhà bằng hai người giữ và một người đọc có giới hạn; ngày chung còn phải làm ra bằng thời gian, chỗ ngồi và những người chưa ai được quyền gọi thay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch390.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sản đặt bút xuống, đợi Đào đọc tờ giấy; Thêu đứng cạnh không chạm vào bản.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch390-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
