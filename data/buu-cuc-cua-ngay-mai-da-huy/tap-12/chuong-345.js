@@ -24,3 +24,18 @@ export const CHUONG = {
     "Bà thôi nhìn trước khi tự tin đến thế. Dải nút trên bọc áo cọ vào ống tay bà. Bà đặt một ngón lên đó, vuốt vải cho khỏi vướng rồi xoay mắt về phía mẹ bé. Bên ấy có đủ chỗ để chị quay khuỷu tay từ lúc họ vừa đổi thế. Bà im để đứa bé ngủ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch345.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà may nhìn góc tập giấy trên ghế trống qua mép bàn; người phụ trách ngồi ở chỗ bị khuất.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch345-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

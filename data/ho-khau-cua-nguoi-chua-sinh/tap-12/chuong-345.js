@@ -28,3 +28,18 @@ export const CHUONG = {
     "Miên ra khỏi quầy khi trời vừa dịu. Câu hỏi từ ô trống đã có câu trả lời và một lượt kiểm tại nơi dùng. Nghi chưa có kết quả đổi nơi ở chính thức, giờ mất trước đây vẫn chưa được bù, nhưng chị không phải nộp thêm tương lai của mình để được xét căn gác đang ngủ. Miên đứng ở bến xe, đặt báo thức cho trạm xuống, cho phép một việc đã kiểm xong ở lại phía sau lưng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch345.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người trực đặt hai tập hồ sơ cùng màu cách nhau trên bàn; Miên chống tay nhìn hai tập giấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch345-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
