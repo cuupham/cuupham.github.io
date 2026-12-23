@@ -30,3 +30,18 @@ export const CHUONG = {
     "Dọn xong, anh cất bản nhận khoản mới cạnh mốc trước, giữ hồ sơ chi khám tách riêng. Lòng bàn tay còn nhớ lần bát trượt, nhưng anh không đem nó thành dấu báo nghề mình đã hết đường. Phần có thể làm hôm ấy đã làm: đưa tiền thật, nhận giới hạn thật và trở lại bàn sau khi không có đồ vỡ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch389.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đặt khoản tiền riêng trước mặt thầy Tấn; ông nhìn anh, bìa ghi nợ nằm bên tay Dư.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch389-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

@@ -26,3 +26,18 @@ export const CHUONG = {
     "Trên đường về toa, anh nhắn An rằng ngày mai có thể có thông báo, khi được phép phát anh gửi đúng bản. Cô đáp đang đọc, sẽ xem sau giờ học. Anh đặt máy xuống; một ngày cuối sắp có tên, nhưng chưa được quyền lấy mất buổi tối bình thường của con."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch389.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha và Tín nhìn người chủ trì thu bìa dự thảo; chiếc dấu vẫn đặt riêng trên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch389-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

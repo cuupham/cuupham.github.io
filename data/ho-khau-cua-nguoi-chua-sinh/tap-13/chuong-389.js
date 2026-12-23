@@ -24,3 +24,18 @@ export const CHUONG = {
     "Cuối ca, bộ bàn giao có xác nhận hai đầu tiền, bản trạng thái từ nơi giữ nghĩa vụ và lịch kiểm cập nhật kế tiếp. Miên buộc dây bìa, cảm thấy nhẹ vì lần này biết chính xác điều chưa được làm. Khoản tiền đã qua được một chặng thật; người chưa sinh ở dòng bảo đảm vẫn phải được trả lại quyền bằng phần việc tiếp theo, không bằng cảm giác đã đủ của người ngồi giữ bảng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch389.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên đặt thước xuống cạnh hai tờ đối; người kiểm ghi biên bản, dấu xong còn nguyên bên hộp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch389-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};
