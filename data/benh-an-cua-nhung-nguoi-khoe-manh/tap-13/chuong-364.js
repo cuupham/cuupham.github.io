@@ -26,3 +26,18 @@ export const CHUONG = {
     "Người xếp ca đặt tay lên tên mình. Người cùng ca mang ghế tới cạnh cửa đúng lúc có tiếng hỏi từ ngoài, xin người khách đợi ở khoảng bằng. Thu đứng bên trong đủ lâu để nghe người giữ máy tự nhận số gọi lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch364.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thu và hai chị cùng ca đối tờ giờ với bác sĩ tại bàn khám.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch364-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

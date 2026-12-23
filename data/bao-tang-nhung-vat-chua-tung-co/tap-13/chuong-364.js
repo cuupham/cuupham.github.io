@@ -27,3 +27,18 @@ export const CHUONG = {
     "Anh đặt đoạn đó vào bản mới, bỏ chữ họ khỏi câu quyết định làm. Chỗ trống sau một đại từ ngắn làm dòng dài ra, phải dùng tên người và động từ cụ thể. Lần này trang giấy bớt gọn mà người đứng trong nó có chỗ riêng; anh cất bản để ngày mai trả phần của chính mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch364.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh chỉ dòng trên bản nháp đặt giữa hai người, Dư cầm bút lắng nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch364-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

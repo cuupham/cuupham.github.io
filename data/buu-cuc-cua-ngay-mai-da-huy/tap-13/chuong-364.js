@@ -22,3 +22,18 @@ export const CHUONG = {
     "Bà An nghe được. Bà đặt lòng bàn tay trở lại trên nháp rồi tự tìm thế đặt chân ít kéo hơn. Cái ghế dừng bà vừa nói tới vẫn cần tìm. Còn cái ghế đang đỡ bà cho bà đủ thời gian để tự nói bà muốn tìm nó theo cách nào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch364.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà An chỉ khoảng nền bên ghế, cô cháu lắng nghe; Vân ngồi phía bên kia, hai chiếc giày còn dưới nền.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch364-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

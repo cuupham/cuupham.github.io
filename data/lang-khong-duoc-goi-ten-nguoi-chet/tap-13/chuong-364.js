@@ -27,3 +27,18 @@ export const CHUONG = {
     "Dì bật một tiếng cười ngắn, không vui hẳn. Bà cũng đã có lúc coi cái ghế trống ở nơi khác như vật đang chờ mình trở lại. Hai người ngồi im một quãng rồi mới nấu bữa tối đã được góp. Không lời tha nào được trao vì đã biết dừng một câu; nhưng khi Thêu đưa rau tới, Bến nhận bằng tay mình, và câu hỏi muốn nghe đến đâu đã có một câu trả lời đủ dùng cho buổi tối ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch364.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu và dì Bến nhặt rau ở bàn bếp, chiếc rổ nằm giữa hai người.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch364-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};
