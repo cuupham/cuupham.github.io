@@ -26,3 +26,18 @@ export const CHUONG = {
     "Trong gian, chị giữ giá đặt tờ lịch về chỗ cũ. Chị tính chi mở bản đối buổi đầu, kẹp mẩu vào mép. Số tiền một chuyến đã có đúng chỗ để hỏi tiếp; quãng đứng ở bến còn thiếu người và nguồn, không ai trong hai chị tự ghi tên mình vào đó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch395.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người giữ sổ khoanh ô trống; chị tính chi giữ mẩu giá, chị giữ giá nhìn theo dưới mái bến.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch395-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};
