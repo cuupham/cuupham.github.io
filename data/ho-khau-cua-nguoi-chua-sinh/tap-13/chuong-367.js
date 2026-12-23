@@ -27,3 +27,18 @@ export const CHUONG = {
     "Chiều ấy, cột năm sau còn thiếu. Bên cạnh nó xuất hiện đường dẫn tới câu hỏi phải được trả lời bằng văn bản, thay cho một dấu cộng mà chưa người nào được quyền đặt."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch367.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên chỉ dòng điều kiện trên phụ lục, Bách và người giữ phương án ngồi đối giấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch367-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};
