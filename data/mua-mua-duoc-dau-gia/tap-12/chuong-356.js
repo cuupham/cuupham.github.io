@@ -25,3 +25,18 @@ export const CHUONG = {
     "Nghi ở lại ngoài cửa tới lúc bà bắt đầu công việc tiếp. Vật mới nằm sát mép, không giành chỗ tay bà. Cô thấy nhẹ đi vì một phần bản vẽ đã đứng được trên nền thật, rồi tự giữ niềm nhẹ ấy ở đúng chỗ: phần nước vẫn chưa tới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch356.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi dừng ngoài cửa nhìn bà giữ vật liệu trở lại bên bàn làm việc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch356-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

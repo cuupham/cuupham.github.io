@@ -24,3 +24,18 @@ export const CHUONG = {
     "Người trực sau hỏi có thể ghi một giờ ghế qua cho cả tuần không. Chị cùng ca chỉ quãng xe đồ trên tờ hôm nay; lần tới chị sẽ tự hỏi người giữ sân trước khi nhận bậc. Thu thấy chị giữ tờ lại để còn giao cho người trực sau. Chị cùng ca để ghế sát vách cho người trực sau, rồi mở nốt chai nước giúp Thu. Lúc nước chảy xuống, Thu nhìn thấy sổ giao đã ở cạnh máy, trang vừa viết còn nằm mở dưới tay người nhận."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch356.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thu ngồi trong phòng nhìn người cùng ca đang đứng ở cửa; người chờ vẫn ngồi yên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch356-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
