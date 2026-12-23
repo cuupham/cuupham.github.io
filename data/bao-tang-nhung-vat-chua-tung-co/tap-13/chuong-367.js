@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tối đó anh so lại mục bổ sung một lần, giữ nguyên phần đã gửi trước, không đổi chữ biết thành chỉ nghe loáng thoáng. Thầy đã cho anh một đoạn có giới hạn để dẫn; nó không phải lối thoát khỏi câu hỏi mà là cách anh phải trả được câu khó ấy bằng tên và nguồn đúng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch367.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thầy Tấn tự uống nước, Dư ngồi đối diện và để bản giấy sang một bên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch367-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};

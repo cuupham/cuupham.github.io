@@ -23,3 +23,18 @@ export const CHUONG = {
     "Vân nhìn phần quai xẹp bên cạnh. Một ngón tay có thể đưa nó về gần, hai ngón có thể làm hai mép hở áp vào nhau. Cô để nguyên chúng. Lúc người trong phòng hỏi vừa nghe tiếng gì, cô nói đủ để ông biết túi còn ở ghế và cô vẫn gọi được từ đó. Khi ông đáp, cô để tay mình nghỉ dưới đáy, tìm chỗ khuỷu tựa được lâu hơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch367.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân kê đáy túi trên đùi, hé ngăn trong kiểm tra phong bì; cha giữ hộp và sổ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch367-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

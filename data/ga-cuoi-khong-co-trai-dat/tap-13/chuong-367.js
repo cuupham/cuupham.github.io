@@ -27,3 +27,18 @@ export const CHUONG = {
     "Kha giữ mép giấy cho tới khi cô bảo thôi. Ngoài hành lang, người giúp hỏi còn hộp nào cần nhấc; Lụa nói hết rồi, cảm ơn và để người ấy về đúng giờ. Không có thêm món đồ nào được trả trong ngày, nhưng căn phòng đã có một khoảng tối do hai người ở đó cùng chọn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch367.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An thử đặt lại đèn bàn chưa cắm, Kha giữ sơ đồ giấy và Lụa nhìn từ giường.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch367-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};
