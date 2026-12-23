@@ -23,3 +23,18 @@ export const CHUONG = {
     "Ra khỏi cửa, cô không mang theo tên cần báo, dù tên ấy đã hiện trong điều cô vừa được nhìn. Đào vẫn giữ câu hỏi trong nhà và có quyền không bước tiếp. Lần đầu trong buổi sáng, Thêu thấy việc mình làm được cho chị chỉ là ra về với hai tay trống, để một quyết định chưa thành lời nhận khỏi bị khách đi nhanh hơn người đang muốn nghĩ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch365.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào giữ tờ hỏi trên bàn, Thêu ngồi đọc; Tín dời đồ bên cạnh mẹ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch365-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

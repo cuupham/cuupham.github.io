@@ -26,3 +26,18 @@ export const CHUONG = {
     "“Chị nghe được đoạn chị muốn nghe,” Thu nói. Hai chị em đi tới chỗ có thể ngồi đợi xe. Thu để tay trái yên trên vạt áo đã kéo phẳng, còn tờ giờ của lần tới nằm nguyên trong túi chị."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch365.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thu ngồi giữ tờ giờ, người cùng ca đứng ở cửa đọc lời bàn giao, người xếp ca ngồi cạnh máy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch365-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};

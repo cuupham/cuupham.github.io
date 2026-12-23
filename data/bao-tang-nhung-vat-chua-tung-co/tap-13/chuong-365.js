@@ -27,3 +27,18 @@ export const CHUONG = {
     "Bản gửi hôm nay không khép hết mọi mục. Nhưng nơi nhận đã có thứ tự anh chọn nhận trước khi nói mình dừng, và một câu anh không thể lấy lại bằng cách đổi thành chuyện của cả nhóm. Dư rửa tay rồi ngồi xuống phần ghế của mình; chỗ còn phải trả đã hiện tên, không còn được giấu trong khoảng trắng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch365.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Liên xem bản tự trình, Dư ngồi đối diện giữ phần giấy của mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch365-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};

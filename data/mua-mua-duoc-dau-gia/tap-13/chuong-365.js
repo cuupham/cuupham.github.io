@@ -26,3 +26,18 @@ export const CHUONG = {
     "Chiều ấy, Nghi đứng trước sáu chỗ kiện đã rời đi. Không có tiếng nước để đánh dấu kết quả. Chỉ có nền không bị lấp lại, người mang đã về hết ca và một lô hàng ở nơi có người nhận. Phần chuẩn bị đầu tiên của chiến dịch đã làm xong trước khi cần đến một cuộc chạy vội."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch365.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hộp đã đặt ở điểm chờ; một người mang xoa tay, người kia ngồi nghỉ, Tuân và Hà Nghi đứng ngoài lối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch365-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};
