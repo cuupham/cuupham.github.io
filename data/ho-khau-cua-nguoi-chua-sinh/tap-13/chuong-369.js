@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ở điểm công bố, người giữ bảng nhận xác nhận bản thực dùng đã khớp, cất sổ giao ca cạnh đầu nhận câu hỏi. Phần thiếu đã ra sáng mà chưa được trả. Đó là thứ phải mang tới cuộc bàn nguồn tiếp theo, cùng tên người chịu trả lời, không cùng một suất tương lai vừa đổi chỗ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch369.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên nhìn người đến hỏi, người đầu nguồn chỉ ô trống trên bảng sau kính, người kiểm cầm bản đối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch369-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};

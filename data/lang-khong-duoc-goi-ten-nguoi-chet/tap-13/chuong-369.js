@@ -22,3 +22,18 @@ export const CHUONG = {
     "Ra tới sân, cô nghe đồ vật trong nhà chạm nhau như lúc mới tới. Mẹ con vẫn không gọi được theo cô. Cuộc thử đã làm lộ một cách không làm được và một điều kiện có thể giữ nếu được chấp nhận sau này; nó không biến dấu tay thành tiếng, nhưng đã trả cho họ quyền đòi người đọc đứng lại trước khi quá muộn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch369.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào giơ bàn tay ra hiệu dừng, Thêu đứng nhìn thấy rõ; Tín đứng cạnh ghế vừa dời.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch369-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};
