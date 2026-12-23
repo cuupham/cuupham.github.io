@@ -30,3 +30,18 @@ export const CHUONG = {
     "Chị không biện hộ, chỉ giữ mốc đã trả vào phần việc thật. Chỗ trống trong khay đủ cho một tờ mới; chị lấy tờ xếp lượt khám tiếp, kiểm xem giờ đứng máy và giờ trả việc đã có từng người đọc lại chưa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch381.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người xếp ca chỉ mốc trên bảng và kẻ chỗ ngắt; Thu và chị tính chi ngồi nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch381-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

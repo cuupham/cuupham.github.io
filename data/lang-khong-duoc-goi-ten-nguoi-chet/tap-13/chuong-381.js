@@ -27,3 +27,18 @@ export const CHUONG = {
     "Sau bữa, Thêu rửa chén mình, thấy một vệt mực nhỏ bên ngón tay. Cô chà bằng nước, vệt nhạt dần nhưng chưa hết. Ngày có việc đã qua một nửa, còn buổi chiều được trả lại cho cô; cô chọn nghỉ tay trước khi nghĩ tới tên đang nằm trong bản giữ của người khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch381.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu chỉ khoảng trống sát mép tờ đã chép, người thuê ngồi nhìn; bút còn đặt trên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch381-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

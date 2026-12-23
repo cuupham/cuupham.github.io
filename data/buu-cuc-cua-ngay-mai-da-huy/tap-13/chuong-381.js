@@ -22,3 +22,18 @@ export const CHUONG = {
     "Ông nhìn hai tay cô. Cô mở tay cho ông thấy mẩu vải. Dưới gối, chiếc túi vẫn nằm yên, còn mẩu vải từ đáy ấy nằm hẳn về phía bên này của lòng tay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch381.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân giữ túi trên đùi; Hạnh ngồi thấp nhìn mép rách, mẩu vải rời nằm trên váy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch381-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
