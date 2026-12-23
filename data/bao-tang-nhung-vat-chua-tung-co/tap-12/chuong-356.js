@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ngoài kia chỗ đứng bị bỏ chưa có chỗ thay. Trong ngày này phần lao động để tìm ra nó đã được trả đủ và tiền dư đã trở lại người ứng. Dư rửa bát, để tiếng nước kết phần tối; anh không phải đem một lối đi thuận về mới được ăn bằng công mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch356.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đưa phong bì cho Kính, hai tờ giấy chi để riêng trên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch356-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

@@ -30,3 +30,18 @@ export const CHUONG = {
     "Tối, Kha nghe An kể tới hết. Trong phòng cô, Lụa nhờ người giúp đặt lại hộp đúng chỗ rồi chào. Anh thôi nhìn đồng hồ để tính xem một ngày chờ đã mất bao nhiêu, nghe con gái nói nốt chuyện của một ngày không dành cho chuyến tàu mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch356.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đứng cạnh cửa toa hàng đã đóng, chăm chú đọc tờ giấy gấp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch356-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
