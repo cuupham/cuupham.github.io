@@ -23,3 +23,18 @@ export const CHUONG = {
     "Tới lúc nghỉ tay, Đào chạm nhẹ vai con cho cậu biết mình đứng dậy. Tín buông vải, ngẩng lên kịp thấy. Đó là một lần gọi được bằng cách họ đang có; nó không trả lại tiếng, nhưng hôm ấy không ai phải nhận một nhiệm vụ để được mẹ nhìn mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch382.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tín đọc mẩu giấy, Đào ngồi đợi; tấm vải còn đặt bên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch382-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

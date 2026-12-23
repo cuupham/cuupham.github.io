@@ -28,3 +28,18 @@ export const CHUONG = {
     "Ra cửa, anh thấy tờ giá đã được cất vào ngăn chị chọn. Không một chiếc hộp nào đi qua cổng hôm ấy, không khoản nợ cũ nào tự xóa. Nhưng trong danh mục chờ của anh đã bớt một việc tưởng là của mình: đem dụng cụ về cho Lụa. Việc còn lại có tên người quyết định, và người ấy vừa ăn xong bữa trưa mà không phải nhận thêm lời hứa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch382.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đưa bút cho Lụa; bàn tay còn lại của chị đặt trên khăn, tờ giá nằm giữa bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch382-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

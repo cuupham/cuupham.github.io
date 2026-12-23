@@ -25,3 +25,18 @@ export const CHUONG = {
     "Nghi đi khỏi kho cùng Tuân, để giá và ống chưa lắp trong trách nhiệm người cung cấp. Họ đã bỏ được cách phải bước xuống nước, đổi bằng chỗ hàng mất thật. Phần trống trên báo giá còn giữ họ lại trước khi bất cứ ai quay tay bơm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch382.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà giữ vật liệu chỉ vệt nước ở chân bàn; kỹ sư giữ đầu ống trên vùng khô, Nghi và người vận hành nhìn theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch382-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
