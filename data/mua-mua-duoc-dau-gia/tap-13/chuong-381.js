@@ -25,3 +25,18 @@ export const CHUONG = {
     "Nghi rời kho khi bà bắt đầu cắt một miếng mới. Cô không đứng chờ để gọi đó là bằng chứng chiến dịch thành công. Ngày mai họ sẽ mua một câu trả lời khác; hôm nay, một phần thời gian mất đã thật sự được trả."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch381.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà giữ vật liệu mở mép cuộn khô trên bàn; Nghi nhìn theo, Tuân giữ một tờ riêng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch381-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
