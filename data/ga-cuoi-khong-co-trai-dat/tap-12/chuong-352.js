@@ -31,3 +31,18 @@ export const CHUONG = {
     "Ngoài cửa, bồn nằm im trong ánh sáng khác. Vệt phản vẫn có thể xuất hiện khi người ta đổi góc đèn, còn dấu được giữ nguyên đủ để sáng mai có người khác tới đọc, không phải tin riêng mắt anh."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch352.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha cầm đèn đã hạ xuống; Tín nói với anh ở lối đi bên đoàn toa đứng yên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch352-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

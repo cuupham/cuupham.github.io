@@ -26,3 +26,18 @@ export const CHUONG = {
     "Không có tiền đi vào tay anh trong ngày. Nhưng buổi chưa diễn ra đã thôi bị giữ bằng sự nể nang của những người từng đi cùng nhau. Nó có thể được đặt, hoặc không; mỗi người còn nguyên quyền dùng giờ của mình trước câu trả lời cuối."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch352.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh nghe điện thoại, tập phiếu vừa buộc dây còn nằm trước mặt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch352-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

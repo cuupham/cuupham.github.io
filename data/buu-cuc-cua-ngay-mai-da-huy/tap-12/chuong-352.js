@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cha hỏi người ở cổng vừa nói là đã gặp Tần ở đâu. Cô đáp rồi nhìn bố quay đầu về chỗ người phụ trách. Ông thử nói lại thành tiếng, như xác định đúng nơi ông vừa được chỉ. Cái chỗ sửa xe vẫn còn đó trong câu của ông, và lần này nó chỉ tới nơi Tần từng làm việc."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch352.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân đặt tay trên quai túi, ngoảnh về phía sân; người phụ trách cũng nhìn theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch352-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
