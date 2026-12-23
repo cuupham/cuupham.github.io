@@ -19,3 +19,18 @@ export const CHUONG = {
     "Hạnh ngồi thử một lượt từ phía bà An chỉ, rồi đứng ra theo hướng đã chừa. Bà trông phòng thử lại cả bốn chân sau khi chị đứng. Vân nhìn chiếc ghế từ nơi cô giữ túi, gần đến mức thấy được góc mặt ghế vừa nhận sức. Lần này, cô đặt hai bàn tay dưới đáy túi và tự nghe người vừa ngồi nói việc nào đã làm xong."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch386.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà trông phòng ép nhẹ mặt ghế trên nền trong; Hạnh đứng tay rảnh dưới bậc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch386-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
