@@ -25,3 +25,18 @@ export const CHUONG = {
     "Nghi ngồi một lát ở bậc ngoài phần lối chung. Cô không có cơn mưa để chứng minh mình can đảm, chỉ có người làm được trả và hàng chưa đưa vào một đoạn chưa kiểm. Cô chấp nhận kết quả vừa đủ khó ấy, rồi đứng dậy chuẩn bị cuộc hỏi về kỳ giữ hết vào ngày mai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch369.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tuân đưa tờ ngày hết giữ cho bà chủ gian xem, Nghi lắng nghe bên các kiện còn niêm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch369-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

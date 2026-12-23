@@ -20,3 +20,18 @@ export const CHUONG = {
     "Mẹ bé hỏi cô có muốn nhìn đứa nhỏ vừa ngủ lại không. Vân nghiêng mặt. Má bé tựa lên vạt áo đã được kéo cho phẳng. Chị mẹ thôi nhìn xuống chân; sức của chị nằm ở ghế, đứa bé nằm trong tay. Vân nhìn tới lúc thấy một nhịp thở đi hết qua chỗ vải mỏng, rồi ngồi thẳng lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch369.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Mẹ bé ôm con đã yên, bà may và Vân nhìn sang; hai chiếc giày của Vân vẫn ở dưới ghế.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch369-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};
