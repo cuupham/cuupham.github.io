@@ -27,3 +27,18 @@ export const CHUONG = {
     "Khoảng làm việc trong nhà vẫn hẹp. Một người đã phải về với tờ chưa được nhận, một ghế đã dời hai lần, còn bản riêng không có thêm người xem. Sản đóng cửa lúc đi ăn, biết giữ đúng phần giao hôm nay khiến việc ngày mai khó hơn một chút; ông chưa có quyền làm nó dễ bằng tên của Đào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch383.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sản đứng ở cửa, khách ngồi ghế ngoài ngưỡng và vẫn giữ tờ giấy của mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch383-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

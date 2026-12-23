@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tới lúc dọn bàn, ông mới đem bìa về chỗ khô, đặt tờ bác sĩ trên cùng để lần sau mở ra gặp ngay. Mẩu giờ gọi lại vẫn ở túi ngoài. Ông nhớ đường đi vừa thử đủ để nói với quầy nếu cần đổi lượt; còn buổi sau, ông sẽ hỏi giờ giao và người đón trước khi nhận một mốc mới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch383.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cháu chỉ phần cơm được đậy; ông Lý nhìn sang, người đón cháu đứng phía sau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch383-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};

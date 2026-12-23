@@ -25,3 +25,18 @@ export const CHUONG = {
     "Người tổng hợp mời cô chờ uống nước. Miên nói phải về theo đường còn sáng, nhận cốc mang tới bàn thay vì nán lại hết ca anh. Khi đi, cô thấy anh đặt danh sách người nhận lên trên mẫu thư. Lần sau, việc sửa sẽ bắt đầu ở nơi tờ giấy đã tới, không dừng ở chỗ người viết vừa bấm lưu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch383.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên giơ tay báo dừng; người kiểm đối hai trang lịch, người tổng hợp nhìn theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch383-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

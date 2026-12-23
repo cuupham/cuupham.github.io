@@ -30,3 +30,18 @@ export const CHUONG = {
     "Khi tới giờ nghỉ của Lụa, anh đứng dậy dù còn muốn ngồi. An tiễn tới cửa, nhắc lần sau báo trước nếu ca của ba đổi. Kha đi dọc hành lang đang sáng trong kỳ đã trả, thử tưởng tượng một khoảng đường khác mà mình chưa được quyền dùng. Lần này ở cuối khoảng đường ấy, con có thể mở cửa hoặc hẹn anh hôm khác; chính điều đó khiến anh muốn tìm nó cho đúng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch383.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lụa và Kha mỉm cười nhìn An trong bữa tối, thìa của An đặt cạnh bát.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch383-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};
