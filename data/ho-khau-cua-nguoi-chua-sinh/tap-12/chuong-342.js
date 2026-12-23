@@ -28,3 +28,18 @@ export const CHUONG = {
     "Hai việc đều cần người nhận tin, nhưng không phải vì thế mà cùng có tên cô ở cuối. Định vẫn đang hỏi để chọn; Nghi vẫn đang chờ đường xét. Miên đi qua ngã rẽ quen, mở mảnh lịch ca xem lại trước khi bước tiếp, để sự cẩn thận dành cho mình có mặt cùng sự cẩn thận cô vừa dành cho anh."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch342.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Định đặt tay trên tờ câu hỏi khi nói với người hướng dẫn; Miên ngồi ngoài mép bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch342-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

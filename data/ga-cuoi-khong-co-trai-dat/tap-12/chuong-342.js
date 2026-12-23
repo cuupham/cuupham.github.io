@@ -27,3 +27,18 @@ export const CHUONG = {
     "Nhưng sáng nay mong muốn ấy có thể nằm trong một ngăn rời, không biến thành nhiệm vụ An phải làm xong. Anh uống hết cốc rồi mang bản hiện trạng tới ca đánh giá, tay không cầm theo bất cứ lời nhận chỗ nào từ con gái."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch342.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An cuộn nhẹ góc tờ giấy và đưa lên cạnh thiết bị liên lạc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch342-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
