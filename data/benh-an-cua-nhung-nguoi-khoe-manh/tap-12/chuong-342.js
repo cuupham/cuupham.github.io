@@ -28,3 +28,18 @@ export const CHUONG = {
     "Ngoài sân, người giữ dây vừa trở tay. Anh bước xuống đỡ đầu chùng theo tiếng gọi. Lần trước anh đã hụt công đi khám; buổi này người bên cạnh đứng hộ một quãng ngắn và anh còn kịp nhận lại trước lần kéo."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch342.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đàn ông đứng giữ mẩu giấy nhỏ; người phụ trách kéo bản nháp lớn về phía mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch342-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

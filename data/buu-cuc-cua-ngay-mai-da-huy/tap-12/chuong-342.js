@@ -28,3 +28,18 @@ export const CHUONG = {
     "Vân khép sổ. Từ lúc Hạnh nói tên tới lúc tiếng chị rời khỏi cổng, cô đã có một giọng quen để hướng ra ngoài; bây giờ người bên cạnh vẫn đang thở đều. Cô nhích ghế bằng cách ngồi sâu hơn trên chính mặt ghế đó, nhìn bàn tay cha, đợi cái nắp thôi cựa dưới tay ông."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch342.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà chủ sân chỉ chỗ nước sát cổng; Hạnh nhìn xuống chiếc lá ở mép nền ướt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch342-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

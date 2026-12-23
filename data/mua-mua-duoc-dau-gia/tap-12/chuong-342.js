@@ -26,3 +26,18 @@ export const CHUONG = {
     "Khi gói cuối được đặt xuống, bà tự kéo ghế vào bàn. Ngày mai một phần công việc sẽ ngừng và được trả đúng tên. Còn hôm nay, chỗ ấy vẫn làm được một lượt nhỏ hơn, trước mắt những người vừa phải học cách hẹn nhau bằng thời gian của người khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch342.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà giữ vật liệu kéo ghế cạnh hai gói chưa buộc; Hà Nghi và Tuân đứng chờ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch342-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

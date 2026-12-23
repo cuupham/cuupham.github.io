@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cô ra về lúc chân còn muốn đứng thêm cạnh bàn. Có một phần công thật trong túi, còn lời có thể chưa thành việc. Cô đã gập được giấy quanh những vật khác nhau mà không ép chúng cùng cỡ; đến lượt buổi chiều của mình, cô cũng chưa buộc chặt nó bằng một câu người khác nói lúc dọn hàng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch342.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu nới dải giấy ở góc gói hàng; người chủ đứng bên kia bàn nhìn theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch342-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
