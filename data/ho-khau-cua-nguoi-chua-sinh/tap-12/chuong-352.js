@@ -31,3 +31,18 @@ export const CHUONG = {
     "Định gấp tờ lời nhờ, để nó trong ngăn chưa gửi. Lần đầu, chỗ trống tên người giúp không giống một bằng chứng rằng anh bị bỏ lại. Nó giống khoảng phải chừa để một người khác được tự nói mình nhận đến đâu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch352.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Định giữ tờ giấy trên bàn và nhìn Miên; chiếc túi riêng còn khép.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch352-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

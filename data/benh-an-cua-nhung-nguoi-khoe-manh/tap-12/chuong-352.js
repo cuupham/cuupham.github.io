@@ -25,3 +25,18 @@ export const CHUONG = {
     "Ở phòng đọc, tới lúc mở lượt trả, người đứng bàn đưa bản chỉ đường đã dời cho chị coi phòng. Họ treo nó đủ thấp để người đứng ngoài tự đọc. Trước khi đi, người giữ giá thử rút tay khỏi mép tờ; cả hai dòng vẫn hiện trong kính."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch352.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chị đứng bàn nghe máy và nhìn mẩu ghi, bút đã đặt xuống bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch352-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
