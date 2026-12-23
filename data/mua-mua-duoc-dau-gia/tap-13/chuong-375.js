@@ -26,3 +26,18 @@ export const CHUONG = {
     "Chiều ấy cô trở về gian giữ mười hai hộp, nghe bà chủ gian nói bàn của bà hôm nay vẫn giao đủ việc. Nghi không xin đặt thêm một gói lên đó. Một việc đã tới nơi bằng lối vừa mua, còn ca ngày mai có người thật để đón điều chưa biết; cô để cả hai kết quả nhỏ ấy đứng bằng đúng kích thước của chúng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch375.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tuân chỉ phần công còn phải trả cho bà xem; Nghi ngồi bên lắng nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch375-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

@@ -20,3 +20,18 @@ export const CHUONG = {
     "Cha Vân nhìn ra chỗ tiếng đế vừa gõ. Ông bảo cô lúc nãy nghe người về ông tưởng đó là từ quầy. Vân nói chị Hạnh về từ đoạn đã thử tới, và đang đứng phía ngoài. Ông hỏi chị có chỗ dựa được bao lâu. Cô chuyển câu hỏi ấy ra, rồi nghe Hạnh tự trả lời rằng chị muốn nghỉ cả hai chân trước khi đặt thêm một bước."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch375.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh đứng nghỉ ngoài cổng với vệt đất trên đế; Vân và cha ngồi phía trong nghe chị.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch375-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};
