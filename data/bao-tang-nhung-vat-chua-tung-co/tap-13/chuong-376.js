@@ -28,3 +28,18 @@ export const CHUONG = {
     "Chiếc khăn cuối được Tấn để phẳng thay vì gấp tiếp. Ông chọn kết ở đó; Dư nhận phần cất sau khi ông chỉ chỗ. Ngày mai anh sẽ đi gấp hộp vì đã nhận một việc thường. Sáng nay kết bằng góc bàn được trả lại cho đúng người, cùng một lời nhắc không còn được coi là chuyện nhỏ chỉ vì chưa có đồ vỡ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch376.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn trải lại mép khăn; Dư đã nhấc bìa giấy ra, ngồi nhìn thầy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch376-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

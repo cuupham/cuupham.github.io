@@ -24,3 +24,18 @@ export const CHUONG = {
     "Cuối buổi, đầu Đông chưa có kết lượng tại kho. Nghi giữ bản nhận định nguyên mức chưa chắc, giao lại ca trạm đúng cho Duyên rồi về. Trời còn đủ sáng để nhìn các ranh trên nền; cô đi hết đoạn được nhận, nhớ chỗ phải dừng trước khi có tiếng mưa khiến người ta muốn bước nhanh hơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch376.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà giữ vật liệu cầm mép cuộn bọc đang mở; Nghi và Tuân đứng nghe bên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch376-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

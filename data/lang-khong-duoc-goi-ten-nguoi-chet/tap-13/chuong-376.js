@@ -22,3 +22,18 @@ export const CHUONG = {
     "Bữa trưa được nấu rồi ăn ở nhà theo phần đã góp. Khi đứng dậy, cô nhắc dì mình sang Đào, không nhờ giữ việc khác. Bến tiếp tục thu bàn, nhận lời chào chứ không nhận lời bảo đảm sẽ có một kết quả tốt. Mốc sáng mồng bảy đã được giải bằng tiền thực; cô đi khỏi cửa với một mốc mới có giới hạn, không với một lời hứa nuôi kéo dài theo ngày giỗ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch376.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu và Bến tách phần tiền góp ăn ở với phần tiền đường trên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch376-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

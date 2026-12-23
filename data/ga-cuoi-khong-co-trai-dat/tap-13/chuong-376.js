@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tín chỉ hỏi ngày mai có ghi đúng đầu giữ lối chưa. Kha đáp rồi, kéo ghế khỏi khoảng người mang bát đang đi qua. Lần này anh thấy chỗ trống trước khi có người phải xin nhường, và để nó đủ rộng cho một người anh chưa biết sẽ tới lúc nào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch376.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nhân viên đẩy xe rỗng theo lối trống; Kha, Tín và người giữ kho đứng bên quan sát.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch376-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

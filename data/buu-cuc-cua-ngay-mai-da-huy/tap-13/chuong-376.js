@@ -21,3 +21,18 @@ export const CHUONG = {
     "Cha cô hỏi phải chừa tay về phía nào. Vân nói phía ông đang ngồi cứ giữ nguyên, rồi hỏi ông muốn cô nói nhỏ tên anh thêm một lần không. Ông đáp ông vừa nói được, còn nghe được. Ông mở bàn tay đặt lên thành hộp. Hai cha con ngồi cùng nhìn xuống một lúc. Bên kia cái bàn, người phụ trách có thể giữ mặt về phía Tần mà vẫn nghe họ gọi khi cần."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch376.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân đỡ đáy túi, cha đặt tay lên chiếc hộp đóng kín; hai người cùng nhìn xuống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch376-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};
