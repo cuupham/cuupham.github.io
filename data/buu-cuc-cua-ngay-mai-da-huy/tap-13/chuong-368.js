@@ -23,3 +23,18 @@ export const CHUONG = {
     "Cô nhìn cuốn sổ sẽ phải cất khi cần hai tay nâng túi. Nó đã về được tới đúng chỗ cô có thể mở mà đáy vẫn ở trên đùi. Cô mở ra và ghi lần chuyển vừa xong. Chỗ cần hai bàn tay còn đó. Chỗ cha đã dừng cũng ở ngay trước mắt, từ đầu nắp tới nơi cô có thể tự kéo phần còn lại về mình. Cô khép sổ khi cha nói tay ông nghỉ được rồi, rồi để cho ông tự quyết có muốn xoay chiếc hộp thêm lần nào nữa không."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch368.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cuốn sổ đã nằm ngang trên túi của Vân; cha đặt tay lên mặt nắp hộp trống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch368-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};

@@ -22,3 +22,18 @@ export const CHUONG = {
     "Thêu rời ghế khi chị nhấc tờ cất. Cô đã nhận một khả năng đọc hữu hạn, chưa có giờ làm hay buổi lễ, và đã nói ra phần tiền khiến mình ngượng. Đào trả bàn cho việc nhà. Một việc có thể xảy ra đang có hình hơn, song muốn thành thật nó vẫn phải chừa đường cho hai người nói không."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch368.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào nhấc giấy khỏi khoảng đồ của Tín, Thêu ngồi phía bên lắng nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch368-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

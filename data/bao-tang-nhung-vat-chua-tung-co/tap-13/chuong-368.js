@@ -27,3 +27,18 @@ export const CHUONG = {
     "Đêm xuống, tay anh mỏi vừa đủ muốn đặt bút nghỉ. Anh để mục bổ sung đã so ở ngăn, không ép viết tiếp vì vừa có một buổi công thuận. Hôm nay đã có một chỗ lẫn phải đếm lại, phần việc được nhận và tiền thật về; ngày mai còn câu khó, nhưng bữa này không còn phải ứng từ một vai độc lập anh đã từ chối."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch368.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư buộc bó giấy đã đếm lại, Nam đứng bên nhìn số giấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch368-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};
