@@ -32,3 +32,18 @@ export const CHUONG = {
     "Kha ngồi nhìn bàn tay con, không chỉ chỗ phải đặt. Ngoài cửa toa là đường về vừa được giữ nguyên, phía máy là nơi An đang tự thu xếp để sống; anh để cả hai còn rộng, và bắt đầu nghe câu chuyện của cô."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch360.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha cúi buộc dây giày cạnh toa trống; người giữ kho đặt tay lên mép cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch360-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

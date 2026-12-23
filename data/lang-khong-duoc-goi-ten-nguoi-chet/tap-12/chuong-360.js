@@ -25,3 +25,18 @@ export const CHUONG = {
     "Kỳ xem riêng tiếp theo để ở ba trăm bảy mươi hoặc khi có nguồn thật, không gọi ai tới. Thêu cất giấy khỏi bàn, đưa chén về chỗ dùng rồi ngồi lại với dì. Bước giữ bản qua nước kết thúc ở những vật và quyền đang có; tối ấy cô không cần mở thêm một tờ nào để còn được ngồi cùng người vừa uống xong chén nước."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch360.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu bày hai tờ hình chén, một tờ loang cũ và một tờ mới; dì Bến ngồi xem.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch360-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
