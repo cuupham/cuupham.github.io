@@ -24,3 +24,18 @@ export const CHUONG = {
     "Họ ngồi như vậy, đến khi người vợ có thể kể thêm chị từng tưởng lúc bỏ tay sẽ nghe tiếng cánh đập. Chị đã nghe một tiếng nhỏ hơn. Anh đáp mình nghe tiếng chân của chính mình trước. Hai người giữ cả hai tiếng trong câu chuyện vừa kể, rồi cùng ngừng, bàn tay ở thấp và mặt quay về nhau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch343.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người chồng tự đặt khuỷu tay lên đùi; chị vợ giữ vạt áo của mình và nhìn sang.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch343-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

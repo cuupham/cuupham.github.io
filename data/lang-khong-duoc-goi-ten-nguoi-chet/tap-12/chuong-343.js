@@ -27,3 +27,18 @@ export const CHUONG = {
     "Thêu cất tiền riêng. Nhà đã nhận cô qua hai đêm, không nhận luôn nỗi sợ của cô thành việc phải canh giấy. Cô bước ra hiên nhìn trời, chưa biết buổi chiều mang công hay chỉ mang một lần hỏi; lần này bếp trưa đã có phần cô bằng tiền đã làm xong."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch343.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu nới miệng túi vải khi nói với dì Bến; bát gạo còn ở một bên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch343-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

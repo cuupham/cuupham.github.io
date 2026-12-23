@@ -27,3 +27,18 @@ export const CHUONG = {
     "Dư mang túi về khi chưa tối, bàn tay mỏi từ khăn chứ không từ một lần chạm bộ thật tưởng tượng. Anh có một khoản công thực cho sinh hoạt và một đoạn lời được dẫn thêm đúng nơi. Hai thứ nằm trong cùng buổi chiều mà không trở thành giá của nhau; người đã kể chuyện vẫn được giữ nguyên ngày không nhận mang."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch343.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư nhấc mép chồng khăn để gỡ dây, Hạnh ngồi cạnh đọc tin trên điện thoại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch343-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

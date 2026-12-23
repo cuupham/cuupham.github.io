@@ -28,3 +28,18 @@ export const CHUONG = {
     "Chiều ấy, Nghi đặt bản điểm mới cạnh ranh cũ. Chỗ lõm có nguồn để chỉ, mép khuất có chỗ dừng rõ. Bàn của bà vẫn ở trong kho, nền cũ vẫn trống; giữa hai điều ấy, cô đã thôi vẽ con đường ngắn nhất chỉ vì mình muốn nó tồn tại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch343.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người khảo sát đặt thước sát mép nền khô; Hà Nghi ngồi bên nhìn theo, bút dừng trên sổ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch343-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
