@@ -24,3 +24,18 @@ export const CHUONG = {
     "Bà chủ sân lùi lại nửa bước về phía mình. Hạnh hỏi bà còn chịu đứng được không. Bà nói bà có thể ở thêm nếu họ cần gọi một người. Hạnh nhìn phần nền vừa dùng để đổi chỗ nghe. Chị đặt bàn chân trở về điểm ban đầu và gọi vào cho Vân biết mình còn một lúc. Bên trong, Vân đáp đã nghe rồi. Cái tên vừa qua cổng ở lại với chị trong quãng họ cùng im."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch339.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngoài cổng dưới mưa, Hạnh đứng nghe bà chủ sân kể lại; cả hai vẫn ở hai bên ngưỡng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch339-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};
