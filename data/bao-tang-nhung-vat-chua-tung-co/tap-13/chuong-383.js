@@ -29,3 +29,18 @@ export const CHUONG = {
     "Dư nhận, không kể cho Kính như tin có thể giúp ông tìm người kiểm rẻ hơn. Tấn đã tự gửi một câu về tương lai nghề của mình, với quyền không biến nó thành lời nhận việc. Đến bữa tối, ông gọi anh đặt thêm bát; câu hỏi còn chờ đúng nơi, không phải nằm lại trong miệng người học trò chờ có lúc thuận mới được nói."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch383.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn tự cầm máy nói chuyện; Dư ngồi bên nghe, tờ hỏi nằm gần máy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch383-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
