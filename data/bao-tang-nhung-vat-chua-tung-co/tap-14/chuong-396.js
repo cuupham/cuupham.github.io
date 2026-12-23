@@ -25,3 +25,18 @@ export const CHUONG = {
     "Ra ngoài, Kính gửi câu hỏi mới kèm các khoảng đã đo, nói rõ gờ ngăn còn nguyên và đáy chưa nhìn. Lần này người nhận tính không phải tưởng tượng một cánh cửa từ tên gọi kho. Ông có thể chỉ chính chỗ đường đi bị gãy, để người nghề trả lời có nhận giải được hay phải dừng ở đó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch396.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người phụ trách giữ cửa kính mở; Kính đứng lùi, người đánh giá và người ghi nhìn ba món gốm còn trên giá.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch396-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

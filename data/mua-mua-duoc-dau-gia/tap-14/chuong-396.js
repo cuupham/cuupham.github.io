@@ -30,3 +30,18 @@ export const CHUONG = {
     "Cuộc gọi kết đúng quãng. Nghi giữ một lời nhận tới bàn, chưa có lời nhận cầm cuốc. Cô mở cửa sổ cho gian phòng bớt hơi nóng rồi đi chuẩn bị phần ăn ngày mai; mong muốn vừa được nói ra còn nhỏ, nhưng đã có hai người được quyền làm nó đổi khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch396.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nghi cầm điện thoại áp tai, mỉm cười khi nói với cha trong gian phòng yên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch396-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

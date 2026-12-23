@@ -25,3 +25,18 @@ export const CHUONG = {
     "Chiếc ghế được để trong nhà, chưa dành sẵn cho ai ngày mai. Mưa đã lấy đi một chỗ dùng được trong buổi thử, không lấy quyền của người đã thử. Khi khép cửa bớt gió, Sản giữ việc cần hỏi lại ở đúng phần chưa xong, không đẩy nó vào một bản có tên để biến quyết định của mình thành chữ của người khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch396.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sản chỉ vệt nước bên ngưỡng; Thêu đứng ngoài nhìn, ghế đã lùi vào nhà.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch396-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};
