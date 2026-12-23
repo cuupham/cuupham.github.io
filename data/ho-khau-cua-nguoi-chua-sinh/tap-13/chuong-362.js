@@ -29,3 +29,18 @@ export const CHUONG = {
     "Miên đọc lại dòng vừa ghi, để chị sửa một chữ rồi mới cất máy. Cô chuyển tập đã kiểm vào khay gửi, chừa tờ riêng đúng chỗ; một phần đời Hạnh không được mang đi, và điều đó không làm phần tiền đã chi bớt cần được trả lời."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch362.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên giữ hai bản giấy, Bách và người kiểm thứ hai cúi nhìn phần được che trên một bản.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch362-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};

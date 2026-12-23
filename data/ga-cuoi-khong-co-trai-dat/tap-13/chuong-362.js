@@ -27,3 +27,18 @@ export const CHUONG = {
     "Kha đem chiếc ghế trống trả về chỗ cũ sau khi người cuối cùng rời bàn. Anh để người giữ kho đi trước, tự mang bát tới nơi rửa. Người đàn ông quay lại lấy túi, thấy phần ăn của anh còn nguyên bèn đợi cùng; họ nói về món canh mặn, và lần này không cần phải thống nhất tương lai mới ngồi chung được một bữa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch362.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đàn ông đẩy bản ghi về phía Kha, người giữ kho cầm tờ giấy; một ghế bên bàn còn trống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch362-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

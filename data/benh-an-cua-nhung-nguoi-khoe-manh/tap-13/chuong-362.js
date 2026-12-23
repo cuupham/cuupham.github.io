@@ -28,3 +28,18 @@ export const CHUONG = {
     "Trong túi vẫn có vé cả hai chặng, tờ hẹn mới và mẩu giờ đã nhàu. Bà để tờ hẹn trong cuốn sổ của mình, mẩu giờ nằm ngoài để lần tới hỏi bến trước khi nhờ cháu xếp lại phần bán."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch362.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà cầm mẩu giờ xe dưới mái bến, người giữ sổ chỉ về phía xe đỗ ngoài sân.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch362-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};
