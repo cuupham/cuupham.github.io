@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tới cuối giờ, phong bì mới được niêm, lần này mang số thiếu ở trang đầu. Người đầu nguồn đứng nhận biên bản gửi chậm, tay còn giữ cây bút; ông chưa cứu được kỳ tới, nhưng không còn yêu cầu một đứa trẻ khác đứng vào chỗ trống để mình kịp chuyến chiều."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch368.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên ra hiệu dừng cạnh phong bì chưa niêm; Bách, người giữ phương án và người tổng hợp nhìn sang.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch368-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
