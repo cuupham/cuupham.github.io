@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tấn hỏi việc gấp hộp có trôi không. Anh kể cả góc vênh, phần mở lại và khoản công nhận đủ. Thầy nghe, không biến hộp hỏng thành lời nhắc bình năm trước. Dư cất tiền rồi dọn bữa; một việc thường đã kết bằng vật được nhận, phần lỗi để đúng chỗ và đường về không kéo dài thành một ca trực khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch379.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nam chỉ góc hộp mẫu; Dư gấp lại chiếc hộp giấy tại bàn xưởng in.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch379-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

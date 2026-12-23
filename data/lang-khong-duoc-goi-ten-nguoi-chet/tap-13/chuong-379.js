@@ -22,3 +22,18 @@ export const CHUONG = {
     "Thêu phải về trước bữa chiều của nhà mình. Đào rẽ về nhà, không nhờ cô theo vào kể lại cho Tín. Một phần việc đã có người nhận và cách dừng, còn người con được ở ngoài chuyến này. Tên chưa được gọi; lần này sự im ấy có điều kiện được giữ bằng hai bản thật và một người chịu không bắt đầu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch379.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào khoanh một phần trên tờ giấy; Thêu cúi nhìn, Sản ngồi nghe bên cuốn phả khép.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch379-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

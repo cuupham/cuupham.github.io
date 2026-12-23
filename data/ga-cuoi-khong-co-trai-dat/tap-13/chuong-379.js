@@ -27,3 +27,18 @@ export const CHUONG = {
     "Kha nhường đường. Những chiếc áo cần khô trong kỳ vừa trả không phải bằng chứng ai đã định cư vĩnh viễn; anh đứng đợi lượt, thấy ngày mai có thể được chuẩn bị bằng việc nhỏ của từng nhà mà không cần anh gom hết vào một lời hứa của đoàn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch379.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người giữ kho gạch một dòng trong bản nháp; Kha giữ riêng tờ trả lời nguồn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch379-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};

@@ -20,3 +20,18 @@ export const CHUONG = {
     "Tin về chiếc ghế tới bà An sau khi đã đặt xong. Bà hỏi có ai ngồi thử chưa. Hạnh nói chị mới ấn mặt, muốn ngồi thử đúng phía có thể đến từ cửa. Bà An nhờ chị nói lúc ngồi xuống có phải xoay cả hai chân không. Cô cháu kéo tay khỏi nháp để bà tự giữ. Lần này câu hỏi của bà có một chiếc ghế thật để đi tới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch379.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh ấn hai bên mặt ghế hướng về cửa; bà trông phòng quan sát lối khô còn trống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch379-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};

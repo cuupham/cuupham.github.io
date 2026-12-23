@@ -24,3 +24,18 @@ export const CHUONG = {
     "Buổi chiều, chủ lối đóng cửa sau công việc của mình mà không phải chờ người của tuyến. Tuân đứng nhìn một lát rồi đi về kho chuẩn bị kỳ đất ngày mai. Họ đã trả được một phần mất có thật và thu hẹp điều còn chưa biết; không một ai phải nói nước đã lên cao nhất ở đâu để hai việc ấy thành công việc đã làm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch379.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà giữ vật liệu xem dải bọc có vệt ẩm; Nghi và Tuân nhìn, cuộn lớn vẫn trên kệ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch379-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};
