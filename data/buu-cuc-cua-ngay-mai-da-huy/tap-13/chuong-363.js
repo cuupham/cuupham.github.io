@@ -24,3 +24,18 @@ export const CHUONG = {
     "Vân cúi đầu nhìn lại. Lúc trước cô chỉ thấy hai chiếc giày cách mình hai khoảng khác nhau. Bây giờ có một cái ở gần, lòng giày vẫn trống. Cô giữ chân như cũ, đặt sổ lên trên túi, rồi hỏi Hạnh chị còn nghe ở chỗ vừa đứng không. Chị đáp còn, và cô nghe phần chữ ấy đi hết tới ghế trong khi cả hai chân cô vẫn được nghỉ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch363.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân cúi lấy chiếc giày gần ghế, cha giữ cuốn sổ trên chiếc hộp đặt ở đùi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch363-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

@@ -27,3 +27,18 @@ export const CHUONG = {
     "Về tới cửa, Bến hỏi có phải ngoài chợ đang sắm lễ. Thêu nói cô vừa thấy những món có trên quầy, tờ mình chép chưa đặt mua, người thuê chưa cho cô ngày nào. Dì nghe rồi tiếp tục nhặt rau. Cô ngồi xuống cùng bà, để khoản công chiều ở riêng; một lời được trả tiền viết đã có chỗ dừng, không theo chân cô về biến căn bếp thành nơi phải sửa soạn cho người khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch363.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu cầm bút trên tờ hỏi giá, chủ quầy chỉ vào rổ gạo cạnh chiếc cân.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch363-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

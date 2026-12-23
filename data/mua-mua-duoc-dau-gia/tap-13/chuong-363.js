@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tới chiều, góc quay lại có người đi qua bình thường. Phương án nguyên kiện kết ở đó, không còn treo như một khả năng chỉ cần thêm sức. Sáu kiện vẫn trong kho cũ, nhưng ngày mai họ sẽ hỏi một cách giữ hàng khác, bằng tiền đã phải chọn bỏ một việc khác để dành."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch363.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kiện mẫu rỗng nằm ở góc hẹp, Tuân cầm bản kích thước nói với hai người mang và Hà Nghi đứng bên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch363-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
