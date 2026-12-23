@@ -23,3 +23,18 @@ export const CHUONG = {
     "Ăn tối, Thêu nói Sản đã nghe đúng việc dì chưa nhận tới, không giữ ghế hay việc nào cho bà. Bến gật, không xin đổi vì nghĩ mưa có thể làm người khác vắng. Một tin đã tới nơi cần tới, một điều kiện mới còn ở người giữ; buổi tối đủ sáng cho bữa cơm mà không cần mở bản tên của ai dưới đèn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch397.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu đứng ở ngưỡng khô báo chuyện mưa cho Đào; Tín đứng bên mẹ nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch397-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

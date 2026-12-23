@@ -28,3 +28,18 @@ export const CHUONG = {
     "Lúc bà về, mấy món phải cân nằm nguyên một bên phản. Bà gỡ tạp dề khỏi móc, tìm đồng đã kẹt trong nếp để gom lại khoản lần tới. Trong túi giấy còn tờ bác sĩ và giờ gọi bà đã tự chọn; cháu nhấc rổ cho bà hong chỗ phản ẩm, kể khách quen giận bỏ đi, bà bảo để mai cân rồi bán, kéo ghế ngồi nghỉ trước khi hai bà cháu cùng đóng cửa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch397.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà đếm tiền lẻ trên phản, tìm đồng còn trong nếp tạp dề; cháu đứng cạnh nhìn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch397-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
