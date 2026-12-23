@@ -26,3 +26,18 @@ export const CHUONG = {
     "Khi cô thu bản tự rà, bà chủ gian đang giao một gói từ bàn không bán. Tuân đi trả bản kỳ mới cho từng người giữ chỗ, không nhờ cô ký gom. Nghi đứng chờ lối thông rồi bước ra; phần chuẩn bị đã có nơi đứng, và việc còn thiếu cũng có tên đủ rõ để bắt đầu tiếp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch370.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tuân ký tờ nguồn, bà chủ gian đọc bản nhận; Hà Nghi giữ túi bên các kiện còn niêm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch370-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

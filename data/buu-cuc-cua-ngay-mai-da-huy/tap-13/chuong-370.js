@@ -24,3 +24,18 @@ export const CHUONG = {
     "Vân không kéo quai lên. Cô đưa hai bàn tay lại dưới đáy, tìm một chỗ cho khuỷu có thể tựa mà không chạm cạnh ghế. Tới khi cái túi nằm bằng, cô ngừng dò chỗ khác. Từ chỗ ngồi của mình, bà An nói cứ để đó. Vân nghe trọn từng tiếng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch370.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà An giữ tờ nháp trên chăn, cháu gái cúi lắng nghe; Vân để sổ trên túi và nhìn sang.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch370-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};
