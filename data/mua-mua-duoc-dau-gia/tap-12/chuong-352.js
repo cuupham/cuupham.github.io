@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cô nhận lại bản. Chiếc sọt đầu tiên vẫn thuộc tay người giữ sân, còn khoảng vừa lộ chưa thuộc về họ. Nhưng câu hỏi đã đi tới đúng chỗ ông có thể cân nhắc mất gì, thay vì phải từ chối một lợi ích được người khác tính sẵn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch352.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chủ sân giữ chiếc sọt rỗng; Hà Nghi và kỹ sư đứng nhìn từ ngoài dãy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch352-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

@@ -27,3 +27,18 @@ export const CHUONG = {
     "Trên đường về, cô nghĩ tới khoảng trống đã giữ được ở giữa một bản chép có tiền công. Nó không giúp cô đọc chữ mờ hơn hôm qua, không chữa giấy đã chịu nước. Nhưng người nhận tờ mới sẽ gặp một điều chưa biết ở đúng vị trí của nó, thay vì gặp nét bút cô như một lời nói dối đã được trả công cho sạch."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch352.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu chỉ vào dòng mờ trên tờ nguồn và hỏi người thuê; tờ mới nằm riêng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch352-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
