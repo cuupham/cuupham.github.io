@@ -23,3 +23,18 @@ export const CHUONG = {
     "Bước xuống, Kha thử mở bàn tay đã nắm từ lúc chờ cuộc gọi. Không ai bị kẹt trong toa, không khóa nào đã bị che. Hôm ấy họ mất cách chở gọn nhất trước khi có người phải gánh hậu quả của nó; anh mang bản chia lượt về, để khoảng trống cho bàn tay người nằm nguyên giữa những thứ muốn đưa đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch343.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trong toa trống, người đánh giá đưa tay về khoảng dự kiến đặt hàng; Kha đứng bên quan sát.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch343-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

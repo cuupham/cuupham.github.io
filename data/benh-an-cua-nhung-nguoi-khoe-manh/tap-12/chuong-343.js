@@ -26,3 +26,18 @@ export const CHUONG = {
     "Hôm ấy gian nhỏ trả về việc đọc. Người tính chi mang tờ hai phần công qua bên kia đường, đứng tránh một người đội nón, lo tờ ghi giờ bị mưa rồi nhét nó vào trong áo trước khi chạy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch343.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chị coi phòng ngồi ở đầu giá sách, ngoái nhìn về phía bàn trả sách.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch343-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

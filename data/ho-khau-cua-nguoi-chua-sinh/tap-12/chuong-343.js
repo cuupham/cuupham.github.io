@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cô nhấc chén nước nguội, thấy mình chưa uống từ lúc tới. Đường riêng đã được nhận bằng căn cứ có thật, không bằng một chữ ký lấy thêm của Nghi. Hôm nay họ trả lời được câu mẫu có bắt buộc nối tương lai không; ngày mai vẫn phải kiểm xem câu trả lời ấy có tới được bàn đang dùng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch343.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người phụ trách chỉ ngăn hồ sơ dùng chung, Miên đứng bên lắng nghe, không lấy giấy ra.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch343-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
