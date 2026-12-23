@@ -18,3 +18,18 @@ export const CHUONG = {
     "“Có cần cháu giữ cho bà không?” cô gái hỏi. Bà An giao một cạnh mỏng để cô vuốt xuống ngay trên gối mình. Cô nắn cho vải mềm qua hai ngón, nhận ra có thể giữ ấm chân bà và vẫn chừa một khoảng nhìn được nền. Bà An thả tay. Nếp chăn nằm đúng chỗ bà sẽ mở nếu bà muốn xem người ta đặt chiếc ghế ở đâu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch384.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà An giữ góc chăn, cháu gái chỉ khoảng nền; Hạnh nghiêng người nhìn từ cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch384-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
