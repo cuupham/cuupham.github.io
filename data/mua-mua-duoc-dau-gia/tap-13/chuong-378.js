@@ -24,3 +24,18 @@ export const CHUONG = {
     "Nghi giúp dọn đúng phần khô được phép rồi thôi. Cô không còn thấy đứng ngoài là hoàn toàn bất lực; hôm nay họ giữ được một thiết kế khỏi bị đổi vội giữa nước, và giữ được lời người mất buổi làm khỏi biến mất trong câu chuyện về những thứ đã cứu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch378.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tuân đặt hai tờ giấy riêng cạnh nhau, bà giữ vật liệu và Nghi ngồi nghe ở phần khô.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch378-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

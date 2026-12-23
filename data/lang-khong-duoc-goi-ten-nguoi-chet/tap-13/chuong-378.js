@@ -22,3 +22,18 @@ export const CHUONG = {
     "Đào nhìn tay mình đã rảnh một ít rồi lại mở tờ. Chị còn muốn bàn bước sau, không vì đã cho giữ mà phải vội đứng lên. Sản đặt bút xuống nghe. Buổi chiều có thêm một bản được nhận giữ thật, và cũng có một giới hạn còn nguyên: chữ nằm ở đó chưa thành lời được phép cất lên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch378.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sản chép trên tờ riêng, Đào vẫn giữ bản gốc; Thêu đứng cạnh và cuốn phả vẫn khép.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch378-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

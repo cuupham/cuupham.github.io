@@ -22,3 +22,18 @@ export const CHUONG = {
     "Cha cô xoay hộp một chút để cuốn sổ còn ngang. Vân đưa cả hai tay trở về đáy túi. Chiếc giày đã ở chân. Cô bớt được một việc phải cúi xuống làm, và biết rõ hơn việc nào chưa thể bắt cái gót chịu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch378.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân đã xỏ một giày, chân còn lại mang tất; chiếc giày xa nằm trên nền, cha giữ sổ trên hộp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch378-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};

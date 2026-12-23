@@ -27,3 +27,18 @@ export const CHUONG = {
     "Chị chúc anh làm đúng giờ, không hỏi tiền có đủ trả nợ không. Anh thấy dễ thở với một câu chỉ thuộc việc ngày mai. Sau lưng họ, lượt thử đã có người nhận và tiền thực để giữ một quãng cửa; đường mang gốm vẫn phải đợi phần vật chưa đủ, không thể mua xong bằng buổi ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch378.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh chỉ một dòng trong đề nghị lượt thử; Dư và hai người cùng bàn nhìn theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch378-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

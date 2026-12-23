@@ -25,3 +25,18 @@ export const CHUONG = {
     "Ngày ấy phương án mất một khoản lớn trên bảng. Miên ăn chậm, nghĩ tới người giữ hạng mục đã kéo tờ giấy về. Thành phố chưa trả được món vay, nhưng ít nhất chưa bắt một nơi đang dùng phải đổi phần an toàn lấy lời hứa rằng ngày sau sẽ được trả lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch378.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người giữ hạng mục chỉ hai phần trong hồ sơ; Miên, người kiểm và người đầu nguồn nhìn theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch378-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
