@@ -26,3 +26,18 @@ export const CHUONG = {
     "Một tiếng gọi từ gian bên làm cô ngẩng lên. Cô đáp, bước tới, thấy Bến chỉ vật cần đưa. Nguồn tiếng ở ngay trước mắt, người gọi nhận đã gọi; cô đưa đúng vật, rồi hai người trở lại việc mình. Không phải tiếng gọi nào cũng phải đi qua nỗi sợ về mẹ mới tới được bàn tay đang chìa ra."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch389.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu đặt tay lên thành ghế, chờ dì Bến chỉ chỗ cần dời để chân nghỉ dễ hơn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch389-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};

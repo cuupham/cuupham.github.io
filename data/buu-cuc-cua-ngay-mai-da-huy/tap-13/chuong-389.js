@@ -21,3 +21,18 @@ export const CHUONG = {
     "Hạnh đứng lại gần cửa, tựa sức xuống cả hai chân. Người có giấy gọi từ phía phòng, nghe chị đáp sau khi chị quay ra đúng hướng. Một lần mang một vật nhẹ đã khép. Phần thư nằm nguyên trong túi, và chỗ mọi người vừa thử để trả lại một vật cũng đã có người tận tay nhận."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch389.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh giữ cuốn sổ nằm ngang trên tay, đứng đối diện bà An; cô cháu ngồi bên trên ghế thấp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch389-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};
