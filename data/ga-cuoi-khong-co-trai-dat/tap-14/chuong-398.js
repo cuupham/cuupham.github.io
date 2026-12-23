@@ -23,3 +23,18 @@ export const CHUONG = {
     "Người ấy ngồi xuống, lần đầu bỏ chiếc túi khỏi vai. Kha không thấy thế nghĩa là đã hết lo; chỉ là người trước mặt có thể dùng cả hai tay để đọc. Buổi đối khép với một số việc còn mở, nhưng mỗi việc có nơi nhận và hạn thật. Khi cất bảng, anh không tìm cách biến hàng chưa chọn thành một hàng đồng ý cho mình ngủ dễ. Anh ghi cuộc hẹn tiếp của gia đình vào phần đã phân công và để chiếc ghế lại cho người trực sau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch398.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đàn ông ngồi đọc tờ chữ lớn bằng hai tay, túi đặt cạnh ghế; Kha chờ đối tiếp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch398-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};

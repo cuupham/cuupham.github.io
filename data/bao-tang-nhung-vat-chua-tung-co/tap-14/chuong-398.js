@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tối ấy, các trang nằm trong những bìa khác nhau. Ông đã có cách chỉ từng đối tượng cho công sắp đặt, có một lượt bát được nhận tính tới khoảng thực và một câu hỏi về điểm đứng đã ra nơi có quyền. Ông chưa có quyền nói cả sáu đã sẵn sàng đi; chính sự phân biệt ấy giúp người nhận việc biết ngày mai phải mang dụng cụ nào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch398.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kính đặt hai trang cạnh nhau; người đánh giá chỉ dấu trên bản nguồn, người ghi viết riêng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch398-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

@@ -22,3 +22,18 @@ export const CHUONG = {
     "Vân tưởng người mẹ sẽ đếm xem có mấy bước. Chị ấy chỉ đặt cằm gần đầu con và thử ngay lúc còn ngồi xem khuỷu có hạ được như cô gái vừa chỉ. Bé thôi gồng cổ. Chị nói với cô cháu rằng khoảng để tay ấy vừa với chị, rồi đặt cả sức lưng về ghế để giữ được nó tới lúc cần."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch398.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh cúi đưa dép về dưới ghế bà may; mẹ bé vẫn ngồi ôm con ở phía sau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch398-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
