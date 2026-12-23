@@ -26,3 +26,18 @@ export const CHUONG = {
     "Chị tính chi xem chỗ chân ghế chạm vạch cửa rồi lắc đầu. Sáng mai người nhận sẽ tự kê ghế, để lúc đến họ biết mình bắt đầu từ việc nào. Lúc tan buổi, người giữ giá sang bến hỏi giờ chiếc xe đi qua đoạn làm muộn, quay lại với một giờ lệch hẳn khỏi tờ mới. Chị đứng bàn viết giờ ấy lên mẩu đem đi bàn chi; trước giờ khóa cửa, chị treo tờ có đúng một buổi đủ người."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch351.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chị đứng bàn đặt mẩu giấy lên mặt ghế; hai chị còn lại đứng bên cửa sổ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch351-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

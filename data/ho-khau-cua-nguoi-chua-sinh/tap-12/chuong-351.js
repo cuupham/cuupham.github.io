@@ -31,3 +31,18 @@ export const CHUONG = {
     "Nghi mang nước lên, để bình cạnh bếp nhỏ. Trước khi ngủ, chị ghi một câu sau bản hướng dẫn: hỏi người giữ đồng hồ về dòng tiền của căn gác. Lần này chị biết chính xác mình muốn làm tiếp điều gì, và phần nào chưa nhờ ai làm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch351.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nghi giữ bình bên vòi chung; chủ xưởng nhấc tờ thu khỏi vệt nước.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch351-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

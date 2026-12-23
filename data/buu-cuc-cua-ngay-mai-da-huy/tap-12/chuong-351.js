@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cha đặt tay xuống cạnh phẳng. Vân nhìn giây phút ông thử nó, lần đầu với mấy đầu ngón, lần sau với cả lòng bàn tay. Cái hộp đã xoay xong. Vết nắp để lại sâu hơn cô tưởng. Họ ngồi nhìn màu da trở lại từ hai bên vết lõm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch351.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân nhìn xuống bàn tay cha đặt trên gờ nắp chiếc hộp đang nằm trên đùi ông.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch351-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

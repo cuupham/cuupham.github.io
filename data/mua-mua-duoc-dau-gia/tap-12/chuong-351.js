@@ -26,3 +26,18 @@ export const CHUONG = {
     "Chiều xuống, câu hỏi đã có một người đủ chuyên môn chịu trách nhiệm trả lời, và một giới hạn rõ hơn. Nghi cất bản nền trống dưới bản đất nhận. Lần này, điều đứng trên cùng không phải đường cô muốn nước đi, mà là nơi người khác có thể phải sống cùng nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch351.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi kéo ghế ngồi vào bàn; kỹ sư nhìn cô, bản giấy còn khép.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch351-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
