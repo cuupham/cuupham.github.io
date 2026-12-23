@@ -26,3 +26,18 @@ export const CHUONG = {
     "Trời tối khi chị trở lên. Ba đêm đầu không được bù bằng ba dòng chứng kiến giả. Còn cánh cửa có thật đã được chị đòi ghi đúng, để những đêm sau không tiếp tục bị bỏ lại ở phía trên một địa chỉ thiếu đường lên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch346.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nghi nghe điện thoại, một tay giữ tờ dự thảo trên ghế gỗ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch346-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

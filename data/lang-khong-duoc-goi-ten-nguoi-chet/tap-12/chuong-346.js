@@ -25,3 +25,18 @@ export const CHUONG = {
     "Thêu nhìn ông hạ tay hẳn xuống cạnh người trước khi bước khỏi bàn. Đó là điều cô đã trực tiếp thấy, khác lời báo hôm qua. Cô ra cửa khi nếp mở vẫn chưa được khép, để lại một cuộc xem dừng đúng chỗ mắc và một người giữ phải sống tiếp với phần chưa biết ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch346.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu giơ tay ngăn; Sản hạ nếp bao xuống trên mặt bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch346-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

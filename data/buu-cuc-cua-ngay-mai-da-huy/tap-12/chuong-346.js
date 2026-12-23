@@ -24,3 +24,18 @@ export const CHUONG = {
     "Vân thôi giữ mắt ở cạnh ghế. Cô để cái tên ở dòng đã viết từ đầu, nơi cha có thể đọc nếu ông hỏi. Còn phần ghế, cô khép cùng với câu hỏi của người đang ngồi trong phòng. Khi đặt sổ về đùi, cô nghe ông đổi chân ngay chỗ mình, chỉ một tiếng giày cọ nhẹ trên nền."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch346.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân ngồi giữ túi trên đùi và lên tiếng; Tần quay mặt về phía cô.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch346-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
