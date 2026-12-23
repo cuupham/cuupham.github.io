@@ -27,3 +27,18 @@ export const CHUONG = {
     "Sáng mồng hai bắt đầu bằng một phần được nhận khác khoản vay cũ: không thêm nợ tiền, không trừ công về sau, không nhận sẵn đêm. Thêu bước đi với cái no có giới hạn ấy. Cô còn phải kiếm sống trước trưa, nhưng không phải làm ra một món tương đương để bữa dì vừa cho được phép có thật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch351.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu giữ túi tiền, nhìn dì Bến trước hai chiếc chén còn trống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch351-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

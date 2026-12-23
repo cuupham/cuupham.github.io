@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ngày kết bằng chiếc ghế đã dời và danh sách chưa gửi. Lần tới, nếu cửa mở, anh sẽ biết mình đến để ghi phần nào. Còn hôm nay điều đã thay đổi là không một tên người quen nào bị dùng thay cho câu trả lời chưa tới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch351.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đọc tin trên điện thoại bên chiếc áo ẩm vừa phơi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch351-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
