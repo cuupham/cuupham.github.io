@@ -26,3 +26,18 @@ export const CHUONG = {
     "Đầu giờ chiều, nơi nhận chứng từ đầu tiên xác nhận lịch đối nguồn. Miên ghi điểm hẹn, để nguyên câu hỏi về nghĩa vụ chuẩn bị cạnh khoản ứng cũ. Cửa kiểm đã mở một lượt có giới hạn; lần tới, họ phải mang ra thứ tồn tại ở bên trong."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch365.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bách, Miên và người đầu mối kiểm toán đối lịch nhân lực và bản phân việc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch365-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

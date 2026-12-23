@@ -20,3 +20,18 @@ export const CHUONG = {
     "Cha hỏi người ở cổng có tới quầy chưa. Vân nói mới vừa rời tầm nghe. Cô nhìn bàn tay ông lại tìm cạnh nắp đã xoay, và đưa mắt về phía chỗ chiếc giày đang ở gần. Chuyến lời đã có người mang tới đoạn cô không còn nhìn thấy. Cô biết chỗ câu ấy rời mình, cũng như biết chiếc giày kia còn nằm nguyên ngoài tầm tay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch365.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chị vợ quay sang chồng, Vân ngồi ghi trên sổ; Hạnh đứng ở cổng phía xa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch365-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
