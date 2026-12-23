@@ -26,3 +26,18 @@ export const CHUONG = {
     "Anh ghi câu ấy cạnh hình cửa. Lượt xem kết thúc đúng giờ; anh không để hộp đồ ở lại đánh dấu. Trên đường về, tiếng chân người hướng dẫn hòa với tiếng xe phía sau vách. Lần đầu tiên trong buổi chiều, Kha nghe thấy hàng xóm tương lai trước khi nghe tiếng xưởng của mình. Anh gửi câu hỏi về đường đi và giới hạn công năng tới đúng đầu nhận, rồi mang chiếc hộp cũ về tàu: tối nay nó vẫn cần chỗ trên toa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch391.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha giữ hộp dụng cụ đóng, cùng người hướng dẫn đứng ngoài vạch giới hạn nhìn gian sàn trống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch391-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};

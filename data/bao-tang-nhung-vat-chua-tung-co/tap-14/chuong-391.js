@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ở nhà chủ, Kính nhận bản xác nhận công khảo sát tiếp cận đã vào đúng người. Ông thu tờ dự tính gọi đội khỏi bàn. Hai đề nghị đã có câu trả khác nhau, một lượt đã có người nhận và tiền thực; chưa có ai đứng chờ dưới tên một chuyến hàng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch391.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kính cúi sửa một dòng trên tờ đề nghị; điện thoại đặt im bên tay anh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch391-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

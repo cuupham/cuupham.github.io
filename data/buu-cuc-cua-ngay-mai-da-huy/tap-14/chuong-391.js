@@ -26,3 +26,18 @@ export const CHUONG = {
     "Hạnh lùi khỏi khoảng chăn theo hướng đã thử với cuốn sổ. Chị dừng khi thấy đầu dép Vân, để cô nhìn được cả hai tay chị. Sau lưng chị, bà An vẫn ngồi thẳng. Vân đặt khuỷu xuống đùi cho đáy túi có chỗ tựa và đưa tay tới miệng ngăn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch391.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cô cháu ngồi ghế thấp nhận tờ nháp bằng hai tay từ bà An; Hạnh đứng chờ bên ngoài khoảng chăn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch391-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};

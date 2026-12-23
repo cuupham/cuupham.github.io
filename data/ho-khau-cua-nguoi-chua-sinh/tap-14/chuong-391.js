@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cô trả bìa cho người phụ trách, xoa những đầu ngón tê trên mép áo. Dòng ràng buộc vẫn nằm trong sổ gốc. Lần này nó không còn nằm giữa hai tổ đều nghĩ tổ kia sẽ gọi một gia đình tới giải thích hộ mình; bên cạnh nó đã có số nhận, phạm vi xét và một câu hỏi có người phải trả lời."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch391.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên nhìn người kiểm chuyển một trang sang bìa riêng; người giao giữ danh mục đối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch391-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

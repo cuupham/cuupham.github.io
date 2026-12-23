@@ -25,3 +25,18 @@ export const CHUONG = {
     "Thêu đứng chờ chị tự thu tay khỏi việc đang làm. Một ngày đã có con số để nói, nhưng chưa có ai bị giữ chân bởi con số ấy. Lần đầu bước tới một buổi chung, cô mang đúng một đề nghị có thể bị từ chối, không mang bản tên của người khác như giấy thông hành."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch391.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu đứng tay không ngoài bậc cửa, đợi Đào vừa rời việc trong nhà quay nhìn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch391-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

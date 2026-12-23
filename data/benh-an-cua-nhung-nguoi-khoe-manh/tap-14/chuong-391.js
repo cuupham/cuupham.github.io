@@ -28,3 +28,18 @@ export const CHUONG = {
     "Lúc về ngang bến, chị thấy người ra trước đã đứng trong hàng, giữ tờ gấp ngang bụng, ngón tay kẹp đúng góc trang. Buổi sáng bị ghi mở muộn, nhưng chỗ đánh dấu vẫn ở tay người muốn đọc hết."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch391.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chị giữ giá lau mặt đồng hồ bên cửa; người giữ chìa chỉ về phía nhìn được từ ngưỡng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch391-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};
