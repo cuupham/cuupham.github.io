@@ -26,3 +26,18 @@ export const CHUONG = {
     "Chiều ấy người tính chi trả bản giá đã sửa cho bàn giữ nguồn. Chỗ ở sau dốc đã có ngày, chiều xe và người xác nhận. Hàng cho buổi sắp tới để trống giá về, đúng phần còn phải hỏi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch346.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà bán hàng gập tờ giấy trong tay; người tính chi cầm hai mẩu giá và bút chì.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch346-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

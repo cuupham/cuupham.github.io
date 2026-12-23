@@ -26,3 +26,18 @@ export const CHUONG = {
     "Bên kia ranh, những chiếc sọt vẫn nằm trong công việc của người giữ sân. Nghi chưa có lối vào, nhưng lần đầu khoảng trắng ngoài kho có một người tự nói mình đang làm gì và không nhận điều gì. Cô mang lời ấy về nguyên vẹn, không đổi nó thành tiếng nước chảy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch346.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi hé bìa giấy khi người quản đất nhìn sang; cổng sân vẫn đóng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch346-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
