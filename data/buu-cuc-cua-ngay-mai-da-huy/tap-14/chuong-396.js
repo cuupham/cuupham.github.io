@@ -23,3 +23,18 @@ export const CHUONG = {
     "Vân nhìn phần nền giữa hai ngưỡng. Một người có thể tới phía phòng và đọc chỗ mình sẽ đứng. Lời mời ngồi vẫn chưa có ở đó. Cô nói điều ấy với cha, người đang nhìn bàn chân mình. Ông hạ mắt xuống hộp và bảo nếu có một chỗ mới để ngồi, nhớ hỏi ông giữ được gì khi đến lượt."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch396.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người có giấy kê tập trên đùi, nhìn Hạnh đứng lùi ngoài bậc; bà trông phòng giữ khoảng bên cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch396-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};

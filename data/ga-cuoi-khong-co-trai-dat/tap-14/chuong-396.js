@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cuộc hẹn được giữ như cuộc hẹn chơi. Trên đường về tàu, Kha mở lịch phần mình, ghi bước đối sinh hoạt đoàn trước ngày hai trăm bốn mươi. Hai phương án nơi ở đã có đầu nhận không trả thay cho những người còn nằm bến. Nhưng tối nay, anh không cần kéo mọi câu hỏi vào căn phòng có bát canh để được nghe rằng mình đã lo đủ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch396.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lụa cười kể chuyện bên bát canh; Kha cười theo, giấy đã cất trên kệ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch396-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};
