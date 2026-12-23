@@ -30,3 +30,18 @@ export const CHUONG = {
     "Chị cất bản giấy vào túi. Một phần đổi đã có người chịu trách nhiệm và có lượt kiểm tiếp, nước vẫn chảy dưới cầu thang. Chưa ai đem một đứa trẻ chưa có mặt tới trả thay sự chậm trễ của người đang giữ sổ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch355.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nghi giữ bản giấy riêng, chủ xưởng ngồi bên sổ gốc và Miên hướng tay về phía hai người.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch355-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

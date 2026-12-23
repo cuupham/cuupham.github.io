@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cô trả lời nhận rõ rồi cất bản. Lần đầu có vật thật được chọn cho đường nước, và chính nó vừa buộc họ bỏ một chân kê tiện. Công trình bắt đầu có hình bằng những thứ được đưa ra khỏi phương án, cùng những phần công việc người khác đã quyết định mất."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch355.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tuân đặt tay lên một trong hai tờ giấy để riêng; bà giữ vật liệu nhìn xuống bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch355-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
