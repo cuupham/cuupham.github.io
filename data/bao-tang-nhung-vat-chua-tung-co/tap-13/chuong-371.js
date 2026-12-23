@@ -28,3 +28,18 @@ export const CHUONG = {
     "Anh dọn được một bữa không có giấy trên bàn. Phần đánh giá còn thiếu người nhận tới vật, nhưng đã có điều kiện để chủ đặt việc đúng cách. Còn anh đã chịu để khoảng trống mang tên mình ở lại, thay vì lấp nó bằng một vai từng từ chối."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch371.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư cúi đặt bát canh lên bàn, Tấn ngồi nhìn anh với đôi tay đã rời mép bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch371-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};
