@@ -26,3 +26,18 @@ export const CHUONG = {
     "Nghi mang phần thay đổi về bản chuẩn bị. Lần này cô vẽ cửa mở trước rồi mới để khoảng cho người. Cái giá của buổi sửa gồm cả một chuyến chưa bán được, nhưng lần đầu nó mua một điều nhìn thấy: mép rời đã được xử lý mà chủ lối vẫn dùng được cửa của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch373.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thợ thu dụng cụ cạnh mép bậc vừa sửa được chắn lại, người giữ lối nhìn qua cửa mở.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch373-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

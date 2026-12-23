@@ -26,3 +26,18 @@ export const CHUONG = {
     "Họ để ngày thử cạnh mốc hỏi người giữ sổ bến. Người giữ giá về gian trước lúc chị đứng bàn báo cất giá, lau bùn ở gấu quần, đặt mẩu giờ dưới mép quăn của tờ kính để sáng mai nhớ báo người đưa báo. Ngoài bến, vũng nước vẫn nằm đúng mép lối người ta phải rẽ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch373.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chị giữ giá giơ ô đã gập từ lề ráo, chị coi phòng nhìn xuống từ bậc cao cạnh bến.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch373-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

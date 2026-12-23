@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cậu đưa con số đã tính, không xin tiền mạng. Họ bỏ món trứng thêm khỏi dự định bữa mai để chừa khoản nhỏ, chưa hứa chiếc kệ. Điện thoại Miên sáng lên với tin Định đã gửi câu hỏi theo đầu vừa đối; cô đọc xác nhận ấy rồi cất máy. Ở một căn nhà khác, anh còn phải chờ trả lời. Trong nhà này, nồi canh vẫn kịp bữa đã chọn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch373.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Định tự viết câu hỏi cạnh bản thông báo; Miên ngồi bên chăm chú đọc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch373-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};

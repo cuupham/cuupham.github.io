@@ -22,3 +22,18 @@ export const CHUONG = {
     "Ra khỏi nhà, Thêu mới thấy mình đã ngồi khá lâu mà không cần tìm một câu làm chị yên lòng. Chị có một cách đề nghị trả bản chưa dùng, còn người được hỏi vẫn có quyền không nhận. Ngày mai phải có câu trả lời thật; chiều nay kết thúc ở việc tờ giấy đã được khoanh đúng phạm vi và cất khỏi bàn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch373.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào giữ bút trên tờ giấy của mình, Thêu ngồi đối diện lắng nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch373-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

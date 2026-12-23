@@ -27,3 +27,18 @@ export const CHUONG = {
     "Anh tắt máy trước giờ cô học. Trên bản kiểm, con số tám trăm vẫn còn đúng ở phần danh sách được hộ tống, nhưng không đứng cạnh chữ đồng ý. Kha giữ nguyên khoảng ấy, thấy lần đầu mình có thể mang một đoàn người tới cuộc họp mà không buộc họ đứng sau cùng một câu trả lời."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch373.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chị giữ kho gạch một dòng trên bản họp, Kha, Tín và người chủ trì nhìn theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch373-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};
