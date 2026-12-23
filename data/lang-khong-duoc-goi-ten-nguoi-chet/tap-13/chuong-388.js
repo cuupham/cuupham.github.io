@@ -25,3 +25,18 @@ export const CHUONG = {
     "Sản cất phần sổ đã làm xong, đứng ở ngưỡng một lúc trước khi khép cửa. Một buổi chưa thể hứa vẫn chưa thể hứa, dù đã có người sẵn lòng giúp. Ông giữ việc chưa xong bên mình, không đưa nó qua cửa nhà khác dưới hình một chiếc ghế bị lấy trước khi người đang dùng kịp nói."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch388.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sản tự ngồi thử chiếc ghế của mình tại ngưỡng khô, khuỷu tay đặt trên đùi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch388-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};

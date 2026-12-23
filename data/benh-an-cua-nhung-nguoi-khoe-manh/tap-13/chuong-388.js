@@ -26,3 +26,18 @@ export const CHUONG = {
     "Anh chỉ đặt tờ có mặt lên chỗ đối công, tay còn lại giữ nguyên túi trong có giấy khám và mẩu giờ hỏi chi. Ngày xem chi anh sẽ tự gọi; phần công hụt chưa được trả không bị đổi bằng chuyện riêng của anh."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch388.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đàn ông tự chép mốc; chị phụ trách chỉ mẩu giờ, người tính chi ngồi đợi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch388-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};
