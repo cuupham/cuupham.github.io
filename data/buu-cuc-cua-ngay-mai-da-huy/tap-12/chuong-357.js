@@ -25,3 +25,18 @@ export const CHUONG = {
     "Bố nhìn qua đầu bàn. Ông đã có phần mình hỏi. Người trong phòng dời bàn tay rảnh khỏi tập và nói góc nhìn của mình lúc này còn nguyên. Vân đặt sổ xuống đùi, để chỗ cô vừa nhìn và lời người kia vừa đáp cùng ở lại trong gian một lúc."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch357.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân nhìn cha và trả lời; ông giữ chiếc hộp trên đùi, sổ của cô đặt bên tay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch357-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

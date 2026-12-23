@@ -23,3 +23,18 @@ export const CHUONG = {
     "Cô trở về với túi vẫn không có vật liệu mới, không thêm công hay khoản tiền ai trả. Đào mang mảnh của chị đi hướng khác. Chọn cùng một loại bọc không làm hai người giữ cùng một quyền; ở quầy vừa rồi, điều khó nhất không phải nếp gập mà là để lời hỏi và vật trả về đúng bàn tay đang mở túi tiền."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch357.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào tự xem mảnh bọc trên quầy, người bán nhìn chị; Thêu đứng bên chờ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch357-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

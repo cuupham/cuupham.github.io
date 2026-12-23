@@ -24,3 +24,18 @@ export const CHUONG = {
     "Ông Lý chờ lấy một mẩu nguyên để chuyển cho người quen. Tới đầu ngõ, ông gặp người ấy đang thu dây buộc túi. Ông nói đúng chỗ có thể tự hẹn, rồi chìa mẩu ra cho họ tự cầm lấy. Người ấy ép mẩu dưới đốt ngón tay, đọc số một lượt. Ông Lý đứng đợi đến khi họ gấp xong. Họ chỉ nói hôm nào tới sẽ tự gọi trước. Ông gật đầu, bỏ mẩu của mình về đúng ngăn túi vừa sờ thấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch357.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ông Lý giữ mẩu giấy gấp trước mặt, người phụ trách ngồi bên nhìn ông.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch357-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
