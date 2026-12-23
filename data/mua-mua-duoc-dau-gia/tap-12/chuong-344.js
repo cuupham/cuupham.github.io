@@ -27,3 +27,18 @@ export const CHUONG = {
     "Họ đi ra theo lối đang dùng, để người trong kho tiếp tục công việc. Bức tường còn nguyên, câu hỏi đục đã có một lời dừng cụ thể. Thứ được đưa ra ngoài hôm ấy là lời xin gặp một người có quyền từ chối, nhẹ hơn dụng cụ và nặng hơn một nét nối trên giấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch344.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người khảo sát chỉ vào mép tờ kết quả; Hà Nghi và Tuân nhìn theo, bút nằm trên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch344-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

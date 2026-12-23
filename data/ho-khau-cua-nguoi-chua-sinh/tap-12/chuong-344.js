@@ -28,3 +28,18 @@ export const CHUONG = {
     "Ở ngõ Giếng, Nghi buộc túi cơm vào tay lái rồi lên gác lấy áo. Trên chiếu còn vết đầu nằm, không ai đến đo, chụp hoặc đòi chị ký cho giấc ngủ ấy. Chị khóa cửa, thử lại chốt một lần, đi làm với điện thoại nằm trong túi chứ không nắm giữa lòng bàn tay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch344.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nghi ngồi bên mép chiếu, đưa tay tới chiếc điện thoại cạnh gối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch344-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

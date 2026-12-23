@@ -28,3 +28,18 @@ export const CHUONG = {
     "Trước lúc khóa, chị cùng ca ký ở chỗ người thực đứng. Thu thấy hàng chữ khi quay lại lấy áo. Chỗ ký của người trực máy nằm bên cạnh, còn phần hướng dẫn vừa đủ để người đến sau biết câu nào dừng ở đâu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch344.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thu ngồi đưa tay phải lên; chị cùng ca ngừng đọc và nhìn lại từ cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch344-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

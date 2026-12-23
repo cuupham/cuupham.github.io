@@ -24,3 +24,18 @@ export const CHUONG = {
     "Người phụ trách đưa lòng bàn tay khỏi nền khi thấy hông đã giữ được trọng lượng. Vôi bám thành một dải trên đường chỉ tay. Ông không phủi ngay, đặt tay ngửa trên đùi để nó khỏi cọ áo. Vân nhìn dải vôi rồi nghe mẹ bé nói nhỏ với con ở đầu trong. Cô đẩy người sâu thêm một chút vào ghế. Từ đó cô thấy vai người phụ trách, thấy tay ông còn mở, và thôi tìm góc nhìn cũ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch344.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người phụ trách giữ tay lơ lửng trên vệt vôi; Vân vẫn ngồi ở ghế đối diện.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch344-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

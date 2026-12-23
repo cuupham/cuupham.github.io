@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tối xuống ở cửa nhà. Một cuộc nhìn đã được nhận, một lượt công đã đi qua trước khi cô hỏi tới. Thêu đặt hai điều cạnh nhau mà không bắt bên nào trả hộ bên nào; sáng mai cô sẽ tới với mắt và hai tay trống, không mang theo quyền biết trước phần chưa ai mở."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch344.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sản đứng ngoài cửa từ đường, nói với Thêu và đưa tay chỉ về phía trong.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch344-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
