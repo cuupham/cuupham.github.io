@@ -24,3 +24,18 @@ export const CHUONG = {
     "Buổi chiều ông phải dùng khoảng bàn nhỏ, quay người thêm mỗi lần lấy vật. Sự bất tiện ở lại sau khi người giúp đã đi. Tờ trắng không trả chữ, nhưng lựa chọn giữ nó dưới cả bao đã đổi việc ông làm được hôm nay: ông không còn đủ mặt bàn cho mọi việc cùng lúc, và lần này không đẩy cái chật ấy sang giấy của những nhà khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch348.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu giữ góc tờ giấy mới trong khi Sản đặt cả bao xuống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch348-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
