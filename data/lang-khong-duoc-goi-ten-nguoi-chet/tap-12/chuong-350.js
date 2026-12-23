@@ -26,3 +26,18 @@ export const CHUONG = {
     "Bến gật, đưa chén qua phần bàn trống. Thêu đỡ lấy khi còn ấm. Cô vừa khép một lần rà mà không khép phần chữ khuất; cái được mang sang tối nay là sự khác nhau giữa lời nghe và việc thấy, cùng một bữa đã trả đủ để hai người không cần đổi chúng lấy nhau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch350.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dì Bến đặt chén xuống ghế thấp; Thêu quay sang nhìn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch350-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

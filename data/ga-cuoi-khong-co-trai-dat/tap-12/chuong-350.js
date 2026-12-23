@@ -31,3 +31,18 @@ export const CHUONG = {
     "Anh mang biên chất hàng về cùng việc gia hạn sáng mai, để tiếng bánh đầu tiên thuộc về ngày đã đủ điều kiện, không thuộc tiếng vỗ tay của tối nay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch350.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha và người giữ kho chờ sau vạch; bồn vẫn nằm trên xe ngoài toa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch350-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
