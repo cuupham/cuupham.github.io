@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tối, Kha trở về toa, thấy một người đang vá gấu áo dưới đèn. Anh định báo tin, rồi hỏi người ấy có muốn nghe ngay không. Người ấy xin khâu xong đường chỉ. Anh ngồi đợi; bên ngoài là phần sáng đã có căn cứ để được giữ, còn người trước mặt anh vẫn có quyền làm xong một việc nhỏ trước khi bước tới ngày cuối của tuyến."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch385.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha và người giữ kho trao đổi nhỏ bên cửa quan sát; đèn trong toa vẫn sáng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch385-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

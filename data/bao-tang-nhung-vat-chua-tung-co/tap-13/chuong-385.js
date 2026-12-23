@@ -29,3 +29,18 @@ export const CHUONG = {
     "Ba dáng sau kính chưa thành ba món đã được nhận bàn giao. Dẫu vậy, khoảng cuối ngày đã có một việc kết: quyền hỏi bước tiếp tới đúng đầu tại nơi, với người chịu mang điều kiện ấy về. Chuyến đi không mang vật về, và lần này ông không buộc người khác làm cho nó trông như đã có."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch385.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kính ôm tập giấy nhìn ba dáng gốm sau kính đóng; người phụ trách đứng bên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch385-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

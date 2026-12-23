@@ -25,3 +25,18 @@ export const CHUONG = {
     "Ca kết buổi chuẩn bị khi mái vẫn chưa có tiếng mưa. Nghi cất bản có những khoản phải trả dù ngày mai không bơm. Phần phối hợp đã thành người thật đứng đúng chỗ; thành công của nó vẫn phải chờ nước được lấy ra mà không bắt ai vượt ranh."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch385.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tuân đi dọc lối khô trong kho, quan sát khoảng trống giữa các kệ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch385-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

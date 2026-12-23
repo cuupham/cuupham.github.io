@@ -19,3 +19,18 @@ export const CHUONG = {
     "Trước khi về, bà trông phòng hỏi bà An có muốn ghế đặt khi bà đã thu chân vào chưa. Bà An nói có, và muốn tự báo lúc xong. Từ trong chăn, bà đưa một bàn chân về phía ghế của mình. Cô cháu trông được cả gót. Hai người đã nhìn ra cùng một chỗ cần để dành cho cái ghế sắp tới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch385.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh đưa tay chỉ khoảng nền ở ngưỡng; bà trông phòng bước tới và nhìn theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch385-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

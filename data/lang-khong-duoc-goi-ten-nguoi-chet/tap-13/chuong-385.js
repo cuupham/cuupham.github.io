@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ngoài ngõ tiếng chân qua đều. Thêu không chạy ra mỗi lần nghe ai dừng. Cô còn hai đêm được nhận rõ, một mốc trước bếp phải tới trước bằng việc thật, và buổi chiều chưa hứa cho ai; từng phần ở đúng chỗ khiến ngày chưa có công vẫn có thể kết thúc mà không phải mượn một lời sẽ được đọc."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch385.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bến cầm chén nước bên bát gạo; Thêu đưa tay vừa buông chén.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch385-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

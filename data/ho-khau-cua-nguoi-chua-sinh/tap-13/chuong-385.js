@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cuối ca, các đầu giữ tiền và nghĩa vụ xác nhận đã nhận quyết định cùng lịch, chưa báo kết quả thi hành. Miên bàn giao phần mình đối, trả thước kẹp vào hộp. Ra bậc cửa, cô mua một nắm rau trong tiền chợ đã chừa; buổi sáng đã có một quyết định thật, bữa tối vẫn cần được tính bằng số tiền thật trong túi cô."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch385.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đầu ngân sách khoanh một ô lịch; Miên và người kiểm nhìn theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch385-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};
