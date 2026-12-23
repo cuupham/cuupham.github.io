@@ -31,3 +31,18 @@ export const CHUONG = {
     "Kha gửi tin ngắn cho An ở phần liên lạc được dùng, không chờ trả lời. Bữa sáng đã ăn, đêm tới đã có chỗ, bồn rỗng đang đi; lần này anh kể ba việc theo đúng thứ tự chúng được giữ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch351.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha nâng tờ giấy lên khỏi bát cháo còn bốc hơi, chăm chú đọc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch351-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
