@@ -28,3 +28,18 @@ export const CHUONG = {
     "Sau cuộc gọi, anh đi nhận bữa muộn. Người giữ quỹ ngồi gần cửa, nhường một khoảng cho anh đặt bát. Anh muốn nói đã giữ được cả thiết bị lẫn lòng con gái, rồi thôi; con không phải một món đồ anh vừa gia hạn quyền giữ, và bữa cơm trước mặt đủ cho việc anh cần làm tối nay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch365.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha nghe điện thoại ở toa, bản đề nghị thiết bị để trên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch365-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};
