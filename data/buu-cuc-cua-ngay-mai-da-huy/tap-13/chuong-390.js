@@ -20,3 +20,18 @@ export const CHUONG = {
     "Cha giữ hộp. Vân giữ đáy túi. Bà An đặt một ngón tay xuống tờ nháp, một lát sau lại nhấc lên. Chiếc ghế mới đỡ bà trong khoảng thời gian ấy. Hai người có thể mang thư tới đã biết đứng ở đâu, và từ đó họ nghe bà nói bà muốn ngồi yên thêm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch390.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân mở cuốn sổ cho cha nhìn mẩu vải; ông giữ hộp gỗ đóng trên đùi, giày trái của cô đặt cạnh ghế.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch390-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

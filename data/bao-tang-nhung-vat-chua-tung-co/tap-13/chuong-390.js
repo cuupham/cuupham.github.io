@@ -29,3 +29,18 @@ export const CHUONG = {
     "Tối xuống, Dư cất bản giữ của mình rồi rửa bát. Tên anh còn ở phần phải chịu, không ở một vai thuận tiện để đi cùng chuyến cuối. Anh trở lại ngồi khi Tấn gọi, nhận chiếc khăn thầy đưa sau khi hai người đã nhìn và hỏi đúng phần mình có thể biết; bữa tối bắt đầu trên mặt bàn đủ chỗ cho cả hai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch390.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kính cầm tập giấy bước ra sân; Dư đứng ở ngưỡng cửa nhìn theo, lối đi không có thùng đợi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch390-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

@@ -28,3 +28,18 @@ export const CHUONG = {
     "Ở mặt trong tờ lịch, chị giữ giá đã chép ngày đem công và giờ đối lại. Lịch kỳ đầu đã treo; phần đủ người mở được, hàng bến chưa nguồn vẫn để trống."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch390.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tâm cúi chép mốc lên mẩu giấy; Hảo chỉ tờ hẹn đặt riêng bên cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch390-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};
