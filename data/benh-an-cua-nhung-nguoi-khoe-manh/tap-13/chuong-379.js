@@ -26,3 +26,18 @@ export const CHUONG = {
     "Bà giữ mẩu mẫu để đưa sang nơi làm tờ. Tâm trả trang đã cầm, quay vào đặt khay cho lượt kế. Ngoài bàn so ở huyện, người khách đã tự cất mẩu của họ trước lúc câu hỏi xong, mang theo mặt giấy rõ ràng hơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch379.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tâm chỉ khoảng cách giữa hai mẩu giấy, Hảo và hai người bên bàn nhìn theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch379-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};
