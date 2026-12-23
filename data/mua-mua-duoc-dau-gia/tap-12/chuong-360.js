@@ -19,3 +19,18 @@ export const CHUONG = {
     "Cô đặt bản kết xuống cạnh bữa trưa. Chặng này đã mở được một chỗ cho nước đi bằng thương lượng và những lượt việc phải bỏ, đủ nhỏ để biết nó làm được gì. Phần chuẩn bị cho lượng nước lớn hơn còn phải được giao từ đầu, bằng người và nguồn hiện có; cô ghi mốc tự xem sau là ngày ba trăm bốn mươi sáu hoặc thay đổi thật, tách khỏi trách nhiệm các bên với đất khi hết kỳ, rồi ăn trước khi nhận bất kỳ lời hẹn tiếp nào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch360.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi ngồi trước bát cơm, đặt bản kết và sổ bên cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch360-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};

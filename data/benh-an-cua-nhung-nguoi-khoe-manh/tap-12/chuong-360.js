@@ -24,3 +24,18 @@ export const CHUONG = {
     "Người giữ giá còn muốn biết có nên đi tìm người vừa tới muộn để nói thêm về quãng nhận. Chị đứng bàn chỉ mốc trên mẩu đã trao. Hai người đọc lại tờ đang treo và giữ cho chỗ dừng nhận rõ ngay cả khi cửa gian vẫn mở. Trước lúc họ tách ra, người giữ giá chỉ chiếc xe vừa quay đầu: người đến sau giờ khi nãy đang ngồi cạnh cửa xe, cầm mẩu trong tay, chỗ giờ còn chìa ra phía sáng. Chị quay về cửa kính, buộc lại sợi dây kẹp tờ hẹn buổi đọc. Dưới ngày dự kiến, chị chừa chỗ cho giờ sẽ chốt sau khi đối các lời gửi. Tờ của hai buổi có người trực nằm bên cạnh, buổi đầu đã được chị kẻ dưới bằng một nét nhỏ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch360.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người coi phòng đưa chiếc chìa khóa cho người giữ giá, chị đứng bàn nhìn theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch360-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

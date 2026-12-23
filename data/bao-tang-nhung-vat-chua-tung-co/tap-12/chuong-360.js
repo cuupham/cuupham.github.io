@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ngoài kia sáu món vẫn ở nơi chủ giữ theo nguồn hiện có, chưa được anh kiểm lại hay chuyển đi. Chặng kho chưa nhận kết bằng một con đường có điều kiện, không bằng vật đã đến. Khi ngồi xuống cạnh thầy, Dư biết bước sau sẽ phải dùng tên mình rõ hơn; tối nay anh vẫn có thể ăn xong một bữa trước khi viết tiếp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch360.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kính dùng bút sửa tờ giấy; Dư, Hạnh và Liên ngồi bên nhìn theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch360-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};
