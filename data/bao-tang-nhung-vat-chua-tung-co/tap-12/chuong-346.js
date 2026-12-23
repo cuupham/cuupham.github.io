@@ -27,3 +27,18 @@ export const CHUONG = {
     "Dư dọn bàn cho bữa tối, chừa đúng chỗ thầy nghỉ tay. Một dòng tiền đã trả vẫn nằm yên với việc đã làm, dòng cũ chưa thống nhất vẫn không bị xóa. Hôm nay không có khoản thu để mừng, nhưng cũng không ai phải đánh đổi một yêu cầu còn đúng lấy vẻ ngoài gọn gàng của tờ giấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch346.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư thu tờ giấy của mình trong khi Kính ngồi đối diện nói chuyện.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch346-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

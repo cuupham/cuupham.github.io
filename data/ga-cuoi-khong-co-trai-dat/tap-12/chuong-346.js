@@ -33,3 +33,18 @@ export const CHUONG = {
     "Anh gỡ lịch dự kiến khỏi phần đã xác nhận, giữ nó ở ngăn chờ; nhìn tấm kê mới chưa hoàn tất, anh thấy khó chịu vì đã có tiền và công mà vẫn phải dừng. Lần này anh để sự khó chịu đi theo mình ra cửa, không để nó ở lại trong thép."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch346.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người lắp đặt đưa bu lông trở lại khay; Kha đứng ngoài vạch nhìn vào.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch346-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
