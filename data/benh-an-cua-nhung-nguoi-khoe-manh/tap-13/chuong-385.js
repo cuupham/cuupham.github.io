@@ -27,3 +27,18 @@ export const CHUONG = {
     "Người ghi dự toán lặng đi, gạch dấu ngoặc vừa định khép dòng rồi viết tên mình cạnh ngày hỏi lại. Phiên sau, chính chị phải mở tập bằng hàng bến chưa có người và tiền, không thể trình một bảng sạch để khỏi giải thích."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch385.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người ghi dự toán cúi ghi vào bảng còn ô trống, ghế bên cạnh đã vắng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch385-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};
