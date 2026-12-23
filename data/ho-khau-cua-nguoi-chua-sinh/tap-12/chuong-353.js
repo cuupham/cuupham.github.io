@@ -29,3 +29,18 @@ export const CHUONG = {
     "Miên kiểm lại dòng tổng bằng người thứ hai. Cô thấy ngại khi nhìn dấu sửa do chính mình yêu cầu, rồi để nó nguyên. Chỗ sai đã được chặn trước khi ra cửa đáng tin hơn một bảng sạch không ai còn biết số tiền đã đi qua tay nào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch353.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên đưa tay ra hiệu dừng; người đồng nghiệp đã hạ bút trước tờ nháp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch353-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
