@@ -28,3 +28,18 @@ export const CHUONG = {
     "Trước cửa, cô dừng để người của Đông đi qua với việc của họ. Không ai chuyển ca cho cô hay xin cô cảm ơn. Cô đã tới hỏi họ muốn giữ gì; lần đầu trong buổi, cô thôi nhìn phần họ giữ như vật cản trên đường tới một kết thúc đẹp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch394.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An Kha để hai tờ giấy cách nhau trên bàn; Nghi nhìn xuống khoảng trống giữa chúng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch394-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

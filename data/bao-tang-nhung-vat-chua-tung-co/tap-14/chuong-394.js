@@ -26,3 +26,18 @@ export const CHUONG = {
     "Đến bữa, ông chọn cốc cũ ở bàn trong. Ông chưa đi được một bước nghề mới trong ngày ấy, nhưng lời hỏi đã ra khỏi ý muốn nói với học trò. Có một người ngoài xưởng sẽ phải trả rõ mình có nhận được hay không; Tấn không cần bắt Dư đóng vai người thầy còn thiếu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch394.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn giơ tay ngắt lời, giữ bút cạnh trang đã soạn; Dư ngồi đối diện nghe thầy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch394-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};

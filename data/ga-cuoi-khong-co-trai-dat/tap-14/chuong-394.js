@@ -25,3 +25,18 @@ export const CHUONG = {
     "An ghé sau giờ học vì đã hẹn với Lụa. Cô mang một chuyện buồn cười từ bài đọc, ngồi ở ghế được chừa; không ai đưa cô bản ca còn thiếu để ký. Kha nghe hai người cười, biết khoảng trống trên phương án vẫn phải có đầu công vụ trả lời. Anh về tàu trước giờ nghỉ của họ, đem câu hỏi ấy theo đúng nơi nhận, để tiếng cười được ở lại mà không biến thành nguồn lao động."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch394.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lụa ngồi cạnh kệ thấp có cốc và giấy, nói với người ghi; Kha đứng ở cửa nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch394-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

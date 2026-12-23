@@ -27,3 +27,18 @@ export const CHUONG = {
     "Bữa cơm còn ấm. Ông biết tối nay mình đã có người đón cháu và có nơi gọi lại nếu giờ xe vênh, dù đoạn công thêm đã để lại ở kho. Ông để bìa chỗ khô, kéo phần cơm đã đậy ra giữa bàn, gọi cháu tới ăn cùng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch394.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ông Lý kéo phần cơm đậy nắp vào giữa bàn, cháu cười bước tới; bìa đỏ và mẩu công đặt bên mép bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch394-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};
