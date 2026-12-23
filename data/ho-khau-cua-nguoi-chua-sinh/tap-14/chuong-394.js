@@ -27,3 +27,18 @@ export const CHUONG = {
     "Đến tối, Định báo đã cất thẻ ở túi ngoài, xác nhận chuyến sau vẫn phải sắp người. Miên đặt điện thoại xuống cạnh lịch, nhìn ô mình nhận đúng một lượt đọc. Khoảng trắng bên cạnh vẫn khó nhìn; cô để nó trắng. Định đã tự mang câu hỏi tới nơi trả lời, còn việc cần một người giúp vẫn ở đó, có giới hạn rõ hơn và chưa được chữa lành bằng lòng can đảm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch394.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Định giữ thẻ và kiểm giấy trong túi của mình; Miên ngồi cạnh, người dẫn đường đứng đợi ở cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch394-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

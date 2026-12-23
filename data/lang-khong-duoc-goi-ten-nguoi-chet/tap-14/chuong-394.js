@@ -24,3 +24,18 @@ export const CHUONG = {
     "Bến cất tiền sau khi đếm, không có nợ sáng còn treo. Thêu giữ ít tiền đường, không đủ hứa ngày sau mười sáu, chưa có việc nối. Cô đặt tờ sạch ở nơi khô của đồ nghề rồi ngồi nghỉ, thấy hai việc cùng có giới hạn: một bữa đã thực sự trả và một tờ giấy từ giờ có thể dùng, nhưng chưa có chữ nào được quyền xuất hiện chỉ vì cô đã mua chỗ cho nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch394.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu đặt bút xuống, chỉ một dòng trên tờ giấy; chủ quầy nhìn theo, các bó đồ vẫn buộc kín.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch394-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};
