@@ -26,3 +26,18 @@ export const CHUONG = {
     "Nghi thu bản mà không xin. Đường nước đã có một lần thất bại đủ nhỏ để giữ trong chỗ chuẩn bị, và đủ thật để buộc họ dừng. Cô về khi người chủ sân trở lại phần việc còn giữ, không để thất bại mua thêm buổi tối của ông."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch358.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi cầm tờ ghi và nói với bà giữ vật liệu; chủ sân ngồi bên nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch358-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};

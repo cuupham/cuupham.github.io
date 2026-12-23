@@ -24,3 +24,18 @@ export const CHUONG = {
     "Buổi chiều trôi chậm trong diện tích nhỏ còn dùng. Sản ngồi vào đó, lấy phần việc hiện tại của mình, xoay người cẩn thận để không chạm bao. Ông chưa có một kho mới để mời mọi giấy về. Điều giữ được hôm nay là không mở rộng quyền giữ khi chính bàn tay đang có còn phải dừng trước một mép chưa rời."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch358.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sản đối thoại với người khách, bao giấy vẫn nằm nguyên trên lớp lót ở bàn bên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch358-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};
