@@ -27,3 +27,18 @@ export const CHUONG = {
     "Chiều kết bằng đoạn xác nhận nguồn đã gửi trở lại. Một lượt xem có thật đã trả tiền và trả bản, đồng thời làm lộ ra phần chưa thể chọn cách mang. Dư đóng máy để chuẩn bị quãng công ngày mai; đáy bình vẫn ở ngoài điều anh biết, không còn ở ngoài danh sách việc chủ phải hỏi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch377.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư cầm đoạn dẫn nguồn, đối với bản cũ trước mặt; bìa riêng và điện thoại nằm bên cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch377-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
