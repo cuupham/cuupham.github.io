@@ -26,3 +26,18 @@ export const CHUONG = {
     "Lúc kết công, hai hộp đã có người nhận và một thời hạn giữ thật. Nghi rời gian sau khi nghe bà chủ tính tiếp việc của mình. Chiến dịch vừa chuyển được một phần hàng trước mưa, bằng cách đổi cách mang và trả giá cho sự đổi ấy, chứ không đổi tên một chỗ chưa đi qua."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch364.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đại diện chủ hàng đặt tay lên gói trong kiện đã mở, Tuân cầm bản kê; Hà Nghi và hai người đóng hàng đứng nhìn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch364-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
