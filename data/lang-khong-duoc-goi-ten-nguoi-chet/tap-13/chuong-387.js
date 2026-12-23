@@ -24,3 +24,18 @@ export const CHUONG = {
     "Ra ngõ, Thêu gặp Tín đang đứng gần cửa. Cô chào, cậu nhìn lên đáp bằng một cái nghiêng đầu, không có tiếng. Cô không đọc nó thành lời đồng thuận với tên ông ngoại. Buổi chiều đã bỏ được một phần văn chưa ai cần, và cái tên trên giấy còn nguyên chỗ hẹp mà người con gái đã chọn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch387.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào tự gạch một nét trên tờ giấy; Thêu ngồi yên nhìn chị viết.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch387-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};

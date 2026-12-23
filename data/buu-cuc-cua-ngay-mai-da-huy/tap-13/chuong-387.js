@@ -21,3 +21,18 @@ export const CHUONG = {
     "Bà nói muốn ở đây tới lúc sức lắng xuống. Cô cháu đặt tờ nháp vào bàn tay bà, đợi ngón tay bà khép lại mới buông. Bà An nhìn mặt cô. Ở chỗ ngồi mới, bà có thể tự gọi cháu và Vân mà chẳng cần ai nhấc phần giấy bà vừa nhận lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch387.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà An đã ngồi trên ghế mới, cháu gái đưa lại tờ nháp vào tay bà.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch387-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};

@@ -25,3 +25,18 @@ export const CHUONG = {
     "Nghi ở lại tới lúc bơm được đặt ngừng. Họ đã lấy ra lượng đã hứa trong khoang đã nhận, giữ dấu hạ có giờ và không có người bước xuống. Phần nước còn lại buộc cô kết một việc thành công trước khi nó biến thành lời hứa không có điểm dừng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch387.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tuân đặt thùng hàng rỗng trên kệ, ngoảnh nhìn lối khô còn trống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch387-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};
