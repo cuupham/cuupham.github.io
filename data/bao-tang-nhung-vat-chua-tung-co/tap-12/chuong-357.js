@@ -26,3 +26,18 @@ export const CHUONG = {
     "Anh về giữa tiếng xe giờ thường, không mang theo một sơ đồ được phép dùng mọi lúc. Phần đã kết là ai phải hỏi ai, ai trả công nào và ai còn quyền nói chưa nhận. Con đường chưa đưa vật qua được, nhưng nó đã thôi được giữ mở bằng sức của một bàn tay không ai tính đến."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch357.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư, Hạnh và Kính nhìn theo bản giấy người đánh giá đang đọc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch357-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
