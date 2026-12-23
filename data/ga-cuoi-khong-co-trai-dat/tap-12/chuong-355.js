@@ -29,3 +29,18 @@ export const CHUONG = {
     "Anh tắt màn hình đúng giờ, ra ăn cùng những người chưa chọn nhà. Đằng sau cửa toa, một kiện hàng được giữ nguyên giới hạn, còn phía bàn ăn, bát vừa mang qua đã được rửa sạch và úp xuống cho sáng mai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch355.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha nhìn hai kiện gỗ trên sân ga khi người đưa hàng chỉ một kiện cạnh xe đẩy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch355-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
