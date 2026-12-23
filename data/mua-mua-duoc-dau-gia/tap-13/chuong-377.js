@@ -25,3 +25,18 @@ export const CHUONG = {
     "Cô ghi cả buổi dừng vào phần cần đối. Sáu kiện đã ra ngoài từ trước giúp giảm những thứ còn nằm trong kho; chúng không làm nền thấp biến mất. Mưa đang cho họ một hiện trạng mới, còn điều duy nhất đã khép hôm ấy là quyết định không cho một người bước xuống để lấy lại thứ nhỏ hơn bước chân của họ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch377.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà giữ vật liệu chỉ mép bọc chạm vùng nước; Nghi và Tuân đứng trên lối khô, không bước xuống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch377-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};

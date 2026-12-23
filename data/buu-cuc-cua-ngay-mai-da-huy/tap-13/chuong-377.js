@@ -22,3 +22,18 @@ export const CHUONG = {
     "“Bây giờ có phải chừa tay cho người đi vào gian không?” cha cô hỏi. “Chị ấy còn ở dưới mái,” Vân nói. Ông nghe xong mới xoay nhẹ bàn tay, tìm lại chỗ thành hộp không cấn ngón."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch377.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh giữ thanh ngang cánh sắt; bà trông phòng đưa tay báo dừng, lá khô còn ở chân cánh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch377-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

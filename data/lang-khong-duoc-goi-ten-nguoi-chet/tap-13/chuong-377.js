@@ -24,3 +24,18 @@ export const CHUONG = {
     "Không ai phải chạy về gọi Tín để đủ người chứng kiến. Mẹ cậu ngồi với tờ của mình trên lòng, người đọc được chọn đứng ở khoảng có thể nhìn thẳng. Chuyến đi đã tới một cuộc nói thật, có người dành giờ và có đường mang giấy về, chưa tới một tiếng tên bật ra khỏi miệng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch377.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào giữ tờ giấy trên lòng, Sản cúi nhìn; Thêu đứng đối diện chị, cuốn phả vẫn khép.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch377-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};
