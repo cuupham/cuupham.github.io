@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cuối ca, người học phát hiện dấu bàn bị xấp giấy che. Họ dời xấp giấy, để khay lại đúng vạch, đưa tay sang phía người nhận. Lần này, khi tên anh vang ở hành lang, cả hai vẫn nghe được hết mốc giao."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch393.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tâm giữ khay sát bàn; người học chờ nhận qua chiếc ghế, Hảo nhìn người gọi ngoài cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch393-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

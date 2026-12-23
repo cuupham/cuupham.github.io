@@ -27,3 +27,18 @@ export const CHUONG = {
     "Một lúc sau, bà An hỏi cô cháu lấy lại tờ nháp cho bà nhìn. Thư nằm dưới tay bà khi tờ nháp được mở ra. Vân gài bút, gập sổ, đặt bàn tay trở về dưới đáy túi. Cô nghe bà bảo cháu rằng chỗ này đủ sáng để thấy nếp gấp, rồi nghe tiếng giấy được trải phẳng trên chăn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch393.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà An giữ phong bì trên chăn, cô cháu mở tờ nháp; Vân ôm túi và cha giữ hộp kín trên đùi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch393-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};

@@ -24,3 +24,18 @@ export const CHUONG = {
     "Đứng ở cửa, Kính thấy trong kho không đổi vị trí một món nào. Ông đã tốn tiền và mất một phương án mình tưởng dễ. Đổi lại, chiếc tấm không phải rút khỏi dưới một chiếc bình đang chòng chành. Ông mang phần việc chưa làm ra ngoài, để người có nghề tính tiếp khi tay họ còn trống."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch393.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kính mở tấm chắn; người thao tác ngồi thấp nhìn khe cạnh bình, người đánh giá và người ghi đứng phía sau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch393-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
