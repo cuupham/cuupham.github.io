@@ -28,3 +28,18 @@ export const CHUONG = {
     "Kha nhìn giờ hẹn trên máy. Anh nhắn hỏi An muốn gọi sau bữa hay ngày mai, rồi đặt máy xuống trước khi có trả lời. Trong toa chưa tháo, chiếc hộp dụng cụ cũ vẫn nằm dưới bàn. Một địa chỉ của con đã được chọn mà không cần xưởng của anh có tên trước. Lần này anh thấy thứ tự ấy đủ vững để chờ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch395.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An tự ôm cha ở ngoài cửa; Kha đặt tay lên vai con, túi đã vá vẫn bên hông cô.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch395-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};
