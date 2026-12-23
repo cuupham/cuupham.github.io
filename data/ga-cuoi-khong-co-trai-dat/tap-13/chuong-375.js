@@ -28,3 +28,18 @@ export const CHUONG = {
     "Kha đọc câu cô muốn đọc, trả máy về phía gương mặt con. Ngoài cửa phòng, tiếng người hỏi tin đi qua tới đúng bàn trực; bên trong, An gấp trang giấy vừa hoàn thành, còn nguyên buổi tối cô đã tự giữ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch375.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người giữ kho đọc tờ hướng dẫn bằng lời của mình, Kha ngồi nghe bên cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch375-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};

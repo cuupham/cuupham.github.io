@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cậu nhích chồng sách để cô đặt bát, không nhường cả mặt bàn. Miên ngồi vào khoảng vừa đủ, nghĩ một câu trả lời có giới hạn vẫn có thể được đón về nhà. Trong bìa công vụ, trang cuối đã có đường nối; ngoài bìa, những năm trả bằng tiền thật còn phải được người đang sống nhận lấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch375.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên sửa dòng ghi nháp bằng bút, nhìn người tổng hợp; người kiểm lắng nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch375-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

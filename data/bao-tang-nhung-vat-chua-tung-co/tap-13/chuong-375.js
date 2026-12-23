@@ -28,3 +28,18 @@ export const CHUONG = {
     "Trước khi ngủ, anh để điện thoại ở chỗ nghe được nhưng không ngồi đợi hết đêm. Người ghi buổi tới đã nhận việc và quyền riêng. Phần của anh kết ở câu được dẫn đúng, ở mặt bàn đã nhường, và ở một quãng ngày mai còn trống phải tự tìm cách sống."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch375.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư cất bìa giấy riêng lên kệ; Tấn đặt tay lên chiếc khăn sạch ở bàn chung.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch375-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};
