@@ -25,3 +25,18 @@ export const CHUONG = {
     "Nghi đứng ngoài ranh mới quay lại nhìn. Cô đã có một lượt vào được nhận và một điểm đo bị bỏ ngay trong lúc chuẩn bị. Hai việc cùng xảy ra mà không phủ định nhau; cái sân bắt đầu hiện ra với những phần được hỏi tới và những phần vẫn thuộc quyền người đang đứng ở đó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch347.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người giữ sân dời chiếc sọt vào trong; Hà Nghi và người khảo sát chờ ngoài ranh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch347-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
