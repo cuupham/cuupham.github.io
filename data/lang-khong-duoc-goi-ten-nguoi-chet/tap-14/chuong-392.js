@@ -22,3 +22,18 @@ export const CHUONG = {
     "Trên đường về, cô nhắc mình từ giờ phải nói giới hạn trước khi nhận việc khác. Lời giúp đã có giá bằng thời gian của chính cô, không bằng phần cơm của dì hay bàn tay giữ dấu của đứa trẻ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch392.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào giữ tờ giấy bằng lòng bàn tay khi góc bật lên; Thêu ngồi ngoài mép bàn, tay đặt trên đùi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch392-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

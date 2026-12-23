@@ -27,3 +27,18 @@ export const CHUONG = {
     "Nghi ra ngoài khi khoảng sáng cô muốn giữ đã qua. Cô còn nguyên nỗi nóng ruột, nhưng không còn lấy nó làm lý do đặt chị vào hai chỗ. Đường tới một phần máy ít hơn bắt đầu bằng việc chấp nhận hôm nay chậm hơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch392.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nghi ký bản đề nghị; Duyên và người thay ca giữ hai tờ riêng trước mặt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch392-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

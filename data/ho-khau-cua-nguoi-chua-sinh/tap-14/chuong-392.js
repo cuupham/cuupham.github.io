@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cô vẫn sợ. Nhưng tối ấy, lần đầu sau nhiều lượt chuẩn bị, cô không dùng một việc chăm sóc để tìm đường ngồi vào cuộc hỏi của em. Tiếng chảo được rửa trong bếp, rồi tiếng lật sách trở lại; lời hẹn ăn cùng vẫn làm được ngay khi câu trả lời về gia đình chưa ai được phép chọn thay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch392.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên chỉ một chỗ trên tờ Túc tự giữ; cậu cầm bút suy nghĩ, quyển sổ riêng vẫn đóng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch392-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};
