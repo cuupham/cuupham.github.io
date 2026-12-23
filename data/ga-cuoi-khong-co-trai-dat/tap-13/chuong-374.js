@@ -28,3 +28,18 @@ export const CHUONG = {
     "Kha về toa, thấy chiếc hộp dụng cụ cũ của mình còn khép lệch. Anh lấy khay đã dùng để đặt đồ khỏi lẫn, sửa xong việc nhỏ theo ca rồi đóng lại. Có những thứ anh vẫn muốn mang về thật nhanh; hôm nay anh đã trả tờ giấy cho người sở hữu mong muốn ấy, cùng nguyên quyền quyết định lúc nào hỏi tiếp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch374.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lụa cầm tờ hỏi, Kha giữ mép bản nguồn; chiếc cốc chặn góc giấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch374-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};
