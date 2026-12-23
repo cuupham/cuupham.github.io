@@ -28,3 +28,18 @@ export const CHUONG = {
     "Dư nhận, để mặt bàn ngoài sạch thêm một tối. Công sửa đã được trả và bàn có thể dùng lại trong phần vừa kiểm, nhưng chỗ thầy chọn không bị kéo theo chiến thắng nhỏ của anh. Tiền bớt đi là tiền thật; đổi lại, ngày mai có thêm một mặt đặt không cần che tiếng chân chạm nền."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch382.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người thợ chỉ mối chân bàn ngoài; Dư đứng bên, Tấn ngồi tại bàn trong.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch382-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
