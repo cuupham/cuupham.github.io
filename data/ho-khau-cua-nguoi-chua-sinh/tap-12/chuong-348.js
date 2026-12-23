@@ -29,3 +29,18 @@ export const CHUONG = {
     "Nghi gấp giấy vào ngăn khô, không đặt dưới chiếu như lần cất một thứ cần giấu. Chị kéo rèm, để tiếng sửa quạt trở lại ở phía dưới. Tờ giấy đã tìm đúng cửa bên; việc còn lại không đòi người sống sau cánh cửa ấy phải thức canh cho nó đi tiếp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch348.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nghi nghe điện thoại ở căn gác, hộp cơm rỗng đặt bên cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch348-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

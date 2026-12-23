@@ -31,3 +31,18 @@ export const CHUONG = {
     "Khi bên quản khóa toa, người kiểm cuối bước ra không phải xoay vai lách tránh bất cứ thứ gì, và anh để hình ảnh ấy theo mình về bữa tối."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch348.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người kiểm đặt tay lên khóa chằng trong toa trống; Kha đứng phía sau quan sát.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch348-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
