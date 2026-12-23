@@ -25,3 +25,18 @@ export const CHUONG = {
     "Lúc ra cửa, mưa đã ngừng. Người lau nhà đẩy nước khỏi bậc bằng cây gạt cán ngắn; Miên chờ lối khô rồi bước xuống. Trong bìa, năm đầu đã có số dư và mốc thật để đem xét. Những năm còn lại vẫn cần quyết định của đúng người, không được tới sớm nhờ một màu mực chung."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch381.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên để người tổng hợp giữ bảng; người kiểm đọc trang đối, chiếc kẹp nằm dưới sàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch381-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

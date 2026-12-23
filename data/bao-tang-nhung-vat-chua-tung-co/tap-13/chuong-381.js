@@ -29,3 +29,18 @@ export const CHUONG = {
     "Dư đặt bìa lên chỗ khô ngoài bàn khăn. Hôm nay anh đã bỏ một điều kiện có lợi cho mình và cho một đích nhận cụ thể được hỏi tới. Việc đó chưa kết trách nhiệm, nhưng đường để phần bất lợi đi tiếp đã không còn phải chờ bộ gốm đặt xuống thay anh trước."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch381.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư ký vào tờ yêu cầu, Liên xem hai trang riêng; bìa tài liệu khác vẫn đóng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch381-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};

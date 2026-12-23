@@ -27,3 +27,18 @@ export const CHUONG = {
     "Chiều, anh sửa tờ nhắc việc, đặt kết quả cần nhận trước ô lịch cổng. Lần đầu hai ô ấy không đứng cạnh nhau như những việc có thể làm tùy thứ tự. Anh không làm cho ngày cuối xa hơn; anh đã chỉ ra điều phải đứng vững trước khi một ngày cuối được viết xuống."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch381.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha giữ tờ có hai đường màu; người quản nguồn chỉ bản đối, người giữ kho nhìn theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch381-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
