@@ -25,3 +25,18 @@ export const CHUONG = {
     "Anh cất máy, cúi lấy hộp dụng cụ dưới bàn toa. Nắp hộp vẫn cong, một góc phải đỡ bằng tay khi mở; hôm nay anh không coi nó là dấu đời mình chưa kịp thay mới. Chiếc hộp sẽ theo anh qua một đường vòng hợp lệ, tới một bàn vừa đủ làm việc. Trước đó, ngày mai anh có một chiếc túi cần cầm cho con."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch399.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đặt tiền trên bàn, người phụ trách đưa biên nhận và tờ điều kiện; gian phía sau vẫn trống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch399-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};
