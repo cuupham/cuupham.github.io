@@ -25,3 +25,18 @@ export const CHUONG = {
     "Kha cất máy, trở vào toa kiểm phần mình được giao. Ngoài ô kính, đèn cổng còn sáng đúng chức năng chưa kết thúc. Anh không đếm ánh sáng ấy như số lần được gặp con. Những dòng chưa khép trên bảng vẫn còn người giữ; chiếc chìa trong túi sẽ chờ tới khi tay anh rời tàu đúng cách."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch410.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha chỉ dòng còn thiếu; người trực ghi sửa trên bảng riêng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch410-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

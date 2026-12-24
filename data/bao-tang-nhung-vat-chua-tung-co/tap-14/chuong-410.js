@@ -26,3 +26,18 @@ export const CHUONG = {
     "Đêm xuống, chiếc bát ở trong hộp tại kho chủ, hai người ở lại xưởng với một bữa ăn dọn xong. Một vật đã có chỗ nằm được nhận và người chịu giữ tới bước sau. Những món chưa tới đó vẫn còn nguyên việc của chúng; Dư mở bìa câu hỏi của mình, bắt đầu trả đoạn còn thiếu trước khi gọi tên bất cứ điều gì là kết thúc."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch410.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bát nằm trên mặt đỡ trong hộp mở; người thao tác giữ phần kê ở ngoài, đợi người đánh giá đối lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch410-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

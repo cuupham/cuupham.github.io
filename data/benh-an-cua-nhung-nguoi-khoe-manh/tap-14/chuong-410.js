@@ -28,3 +28,18 @@ export const CHUONG = {
     "Khách đặt ghế sát chân trụ, nhìn được chỗ bán vé. Người coi phòng quay về khi họ hỏi được giờ xe; trong gian còn một người ngồi giờ trả, chỗ chuyến muộn chờ đối tới, ghế ngoài trụ chờ chuyến cuối."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch410.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khách ngồi trên ghế xếp cạnh túi, kể đoạn tự tìm đường; chị giữ giá nghiêng người lắng nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch410-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

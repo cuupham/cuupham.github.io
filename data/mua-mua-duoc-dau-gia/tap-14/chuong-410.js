@@ -28,3 +28,18 @@ export const CHUONG = {
     "Lúc đi, Nghi nhìn hai dấu đất lần cuối. Chúng chưa thành vườn, nhưng không còn là hình vẽ giúp cô quên những trang phải chịu trách nhiệm. Cây thật còn cần được chọn và trồng; buổi này kết ở một nơi hai người đã thuê, đã làm và vẫn muốn trở lại cùng nhau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch410.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm giữ bản giá, Nghi đối sổ tiền; hai khoảnh đất vẫn chưa có cây.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch410-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};
