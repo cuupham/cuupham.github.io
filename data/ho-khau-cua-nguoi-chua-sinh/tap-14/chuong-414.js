@@ -29,3 +29,18 @@ export const CHUONG = {
     "Tối, Miên nhận tin anh đã có người nhận chuyến về. Anh không viết mình ổn cả rồi, chỉ viết phần đã thu xếp và phần chưa có. Cô đáp đã hiểu, rồi quay lại bữa cơm của mình. Trong nhà Định, chiếc cốc thứ hai được rửa úp xuống; người uống cùng đã về, lời từ chối hữu ích của chị còn nằm trên bàn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch414.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Định chép câu hỏi vào sổ riêng, người được mời chỉ tờ giấy chưa ký giữa hai cốc trà.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch414-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};
