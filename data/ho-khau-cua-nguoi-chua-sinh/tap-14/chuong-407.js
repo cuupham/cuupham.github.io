@@ -26,3 +26,18 @@ export const CHUONG = {
     "Miên ra về, nghe điện thoại báo tin của Túc: cậu đã có giờ hỏi riêng. Cô xem xong lịch của mình mới đáp sẽ chờ ngoài trong khoảng đã thu xếp. Trên bàn quầy, tờ hướng dẫn bớt một điều kiện; trong lịch cô, một lời nhận cũng có điểm bắt đầu và kết thúc."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch407.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bách ký nhận lịch đã giảm số lượt; Miên quan sát, người sắp lịch đối hai tờ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch407-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

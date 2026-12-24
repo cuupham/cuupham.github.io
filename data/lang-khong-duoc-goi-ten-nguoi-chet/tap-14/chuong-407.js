@@ -23,3 +23,18 @@ export const CHUONG = {
     "Trước lúc cất bút, Tín viết mình mừng mẹ về. Chị nhìn câu, đặt bàn tay mở trên bàn. Cậu để tay mình lên đó một quãng rồi rút đi lấy vật đang cần; câu đầu không có giọng vẫn đã tới người được gọi, còn bữa tối cần hai người nhìn nhau để làm tiếp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch407.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào để bàn tay mở trên bàn, Tín đặt tay mình lên đó và nhìn mẹ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch407-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};

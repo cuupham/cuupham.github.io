@@ -25,3 +25,18 @@ export const CHUONG = {
     "Ra bến, Kha chạm tay lên vỏ toa từ phía lối được phép. Anh nhớ lần nhìn biên an toàn tụt xuống sau mỗi lượt ghép, nhớ mình đã muốn dùng sự liều lĩnh bù vào thép. Bây giờ món khó nhất lại là để một bộ phận nằm nguyên, chấp nhận nó còn thuộc nghĩa vụ chưa xong. Anh gấp bản ít hàng vào túi, đi tới cuộc hẹn với người còn cần chiếc tàu giữ nguồn qua đêm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch407.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đặt một tay lên vỏ toa còn người ngồi bên trong, tay kia giữ bản gấp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch407-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

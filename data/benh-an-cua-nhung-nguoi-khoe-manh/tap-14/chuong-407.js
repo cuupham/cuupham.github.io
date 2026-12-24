@@ -28,3 +28,18 @@ export const CHUONG = {
     "Sau đó ông kéo chiếc ghế bên cạnh cho cháu, hỏi hôm nay ở trường nó làm xong việc gì. Ông ăn phần cơm để lại, còn cháu ngồi kể, buổi khám khép lại bằng chỗ ngồi dành cho cháu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch407.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ông Lý tự viết mốc ngày trên tờ nhỏ; cháu đứng bên nhìn, bìa giấy đóng cạnh mâm cơm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch407-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

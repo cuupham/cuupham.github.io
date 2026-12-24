@@ -24,3 +24,18 @@ export const CHUONG = {
     "Hạnh hỏi có cần chị cầm hộp đi chỗ khác nếu người tiếp theo qua gần chân ghế. Cha nhìn lối giữa, nói xin gọi ông nhìn trước. Chị nhận, rồi rời khoảng giữa hai ghế để chân ông có chỗ duỗi. Ông hạ cả bàn tay xuống hai đầu gối. Hộp còn dưới tầm mắt ông, khép và yên. Khi bà An ho khẽ, ông nhìn sang, rồi quay về bảo Vân bà vừa ho, chưa gọi ai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch407.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cha Vân đặt hai bàn tay lên đầu gối; hộp gỗ đóng nằm trên nền ngoài chân, Hạnh đứng bên và Vân giữ túi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch407-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};
