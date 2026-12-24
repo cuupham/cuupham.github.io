@@ -25,3 +25,18 @@ export const CHUONG = {
     "Dư đưa bìa tới bàn trong sau khi hỏi chỗ đặt. Ba hộp ngoài kia đã thay đổi chỗ nằm của vật, nhưng không trả lại cho Tấn quyền cầm chúng. Ông mở ghi chú về mẫu cố định, đọc bằng mắt phải trước khi dùng tay dò cạnh giấy, tự sửa một chữ mình đã viết khó nhìn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch412.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bình đứng trong hộp còn mở; người đánh giá chỉ phần đỡ, người thao tác giữ miếng kê ngoài hộp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch412-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

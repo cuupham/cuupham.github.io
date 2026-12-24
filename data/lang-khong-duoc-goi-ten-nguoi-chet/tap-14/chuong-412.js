@@ -24,3 +24,18 @@ export const CHUONG = {
     "Ra ngõ, cô thấy tay mình trống như khi tới. Lời của một nhà đã có giấy giữ ngoài cơ thể, có hai chỗ đặt phải đổi bằng diện tích thật và có người vẫn được đổi ý sau chữ. Cô mang về phần biết hữu hạn ấy, để tên đã đọc ở lại với người muốn nó được gọi, không trở thành vật trong túi người từng đọc."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch412.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào đặt một tờ lên mặt kê, giữ tờ còn lại riêng; Thêu đứng nhìn với tay trống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch412-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

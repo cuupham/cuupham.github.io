@@ -25,3 +25,18 @@ export const CHUONG = {
     "Tín đi ra sau anh, khép cửa theo phần bàn giao. Ngoài bến, tiếng trò chuyện hiện rõ hơn khi máy đã im. Kha nghe người ở khu nhận hỏi nhau chiều nay ăn gì, bỗng hiểu tiếng tàu dừng cũng có thể là dấu người khác đang sống tiếp bằng phần đời họ tự giữ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch412.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha ôm hộp cá nhân và cầm giấy hẹn; Tín đứng bên nhìn cửa toa đã đóng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch412-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};
