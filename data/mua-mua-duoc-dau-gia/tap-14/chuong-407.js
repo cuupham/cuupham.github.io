@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ông gật, không bảo như vậy đã đủ cho mọi ngày. Hai người về với bản giá có hạn và một buổi của con còn nguyên kích thước. Trên lịch chăm chưa ký, chỗ trống được để cho đúng người quyết định; tên cô không còn là cách dễ nhất để lấp nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch407.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người nhận chăm chỉ về lối đất còn trống; Hà Lâm giữ tờ lịch, Nghi và chủ đất đứng bên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch407-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};

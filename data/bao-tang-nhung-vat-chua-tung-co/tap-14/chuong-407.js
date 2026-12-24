@@ -25,3 +25,18 @@ export const CHUONG = {
     "Trên đường về, ông nói với Dư mình đã sợ sẽ chỉ gấp khăn mãi. Anh nghe, không đáp rằng nay nghề đã trở lại. Thầy anh vừa có một bài học thực sự cần người biết hướng dẫn, một vật mẫu không phải cứu và một góc còn nguyên quyền chưa chạm. Tấn cầm bìa của mình, đi chậm tới chỗ nghỉ đã chọn rồi mới cùng anh về xưởng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch407.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn dùng ngón tay khảo sát vùng mẫu cố định; người hướng dẫn giải thích, Dư để hai tay trên đầu gối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch407-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};
