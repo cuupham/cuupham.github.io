@@ -22,3 +22,18 @@ export const CHUONG = {
     "Bà trông phòng ở bên kia nghe Hạnh gọi, hỏi người vợ có muốn bà nói lại lời anh ngay. Chị vợ gật. Khi nghe hết, chị nhìn chỗ chân mình vừa thu. Lần đầu từ khi đứng lên, chị bỏ cả hai tay khỏi cạnh ghế và đặt hẳn vào lòng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch404.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người vợ ngồi yên với hai tay đặt trong lòng; bà trông phòng nói lại lời, Hạnh đứng dưới mái.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch404-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};
