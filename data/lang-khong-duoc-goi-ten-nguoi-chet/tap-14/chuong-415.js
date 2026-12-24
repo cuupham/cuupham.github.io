@@ -23,3 +23,18 @@ export const CHUONG = {
     "Một ngày có chỗ giấy không mở và chỗ quan hệ chưa tha hết vẫn nuôi được một bữa đã góp. Thêu cất bút, không mượn việc có tiền để bảo mình đã đủ sống mãi. Sáng mai còn phép tính thật; tối nay cô đã về bằng phần việc có điểm cuối, không phải bằng lời hứa tiếp tục giữ giọng cho mọi người muốn gọi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch415.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu lắng nghe người chủ giữ một tờ thư chỉ mở một mặt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch415-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};
