@@ -24,3 +24,18 @@ export const CHUONG = {
     "Vân đợi Hạnh về hẳn đến ngưỡng. Chị nói người chị đã đón cáng dưới đèn. Ông phụ trách gật, mượn Vân một tiếng gọi bà may, nhờ bà nhìn giúp chỗ ông sẽ đứng lên. Ở bên ngoài, chị Tần đã đi cùng em qua chỗ ngoặt."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch416.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người mẹ ôm con trên ghế dưới mái che, Hạnh đứng bên giúp đỡ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch416-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};
