@@ -26,3 +26,18 @@ export const CHUONG = {
     "Bữa tối tới cùng người đã nhận ca. Kha chào về trước khi chị ăn xong, không để sự có mặt của mình thành điều kiện cho buổi đầu ở lại. Ngoài cửa, anh nghe Lụa hỏi người trợ giúp đưa chiếc cốc sang phía thuận tay. Chị đang chỉ cách sống trong căn phòng của mình; lần này anh không phải người trả lời hộ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch401.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lụa chỉ vị trí cốc bên bàn ăn; người trợ giúp lắng nghe, Kha đứng ở cửa chuẩn bị về.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch401-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

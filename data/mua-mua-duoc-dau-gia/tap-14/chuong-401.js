@@ -29,3 +29,18 @@ export const CHUONG = {
     "Chị trả giấy, giữ ca đang nhận. Cô không ghi tên chị vào ngày mai. Dấu khoanh bên Đông đã biến mong muốn thành vật cần quyết định; phía Tây phải tự tìm câu trả lời của mình, với một chỗ trống chưa được quyền điền."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch401.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An Kha chỉ cụm quạt được khoanh trên bản trích; Hà Nghi đứng ngoài cửa trạm nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch401-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

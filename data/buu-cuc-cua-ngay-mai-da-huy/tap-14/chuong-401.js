@@ -23,3 +23,18 @@ export const CHUONG = {
     "Mẹ bé nghe thấy chiếc ghế cũ của mình có người hỏi dùng. Chị nhìn con, dời bàn tay xuống đỡ sau lưng nó. Từ chỗ ngồi mới chị gọi Hạnh, bảo phần ghế để trở về đã thôi cần, và chị muốn nghe khi việc đem ghế đi qua ngay trước mặt mình. Hạnh quay về phía chị để nhận câu ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch401.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hai vợ chồng ngồi lại trong gian nghỉ, nhìn nhau; ghế trống vẫn ở bên trong, mái ngoài không có đồ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch401-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};
