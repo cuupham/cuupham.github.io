@@ -25,3 +25,18 @@ export const CHUONG = {
     "Tấn muốn nghe lại câu về vệt hũ, Dư chỉ đọc đoạn được gửi. Ông không thêm một kết luận từ kinh nghiệm cũ. Trên bàn ngoài, mục câu hỏi của Dư vẫn chưa được điền bằng sự tiến triển của vật; anh trở lại viết phần mình thực biết, để trống phần không có nguồn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch411.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hũ đứng yên trên mặt đỡ; người đánh giá ra hiệu dừng, người ghi và Kính nhìn từ ngoài vùng làm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch411-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};
