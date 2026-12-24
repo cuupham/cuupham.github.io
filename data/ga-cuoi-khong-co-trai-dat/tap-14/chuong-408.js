@@ -23,3 +23,18 @@ export const CHUONG = {
     "Chiều ấy anh nhìn tờ lịch cổng chỉ tới ngày hai trăm bốn mươi sáu. Lần đầu phần trắng bên dưới không giống một vực cần bắc thêm toa. Nó có kỳ dịch vụ tiếp, người nhận báo và những việc sau này vẫn phải làm. Anh cất bản xác nhận vào đúng ngăn, để tờ lịch kết thúc một chức năng mà không kết thúc bữa ăn của người ở lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch408.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lụa chỉ một dòng trên bản của mình; An đọc tờ riêng, Kha ngồi bên nghe và người phụ trách đối lời.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch408-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

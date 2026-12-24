@@ -28,3 +28,18 @@ export const CHUONG = {
     "Chị ngồi thêm một lát nghe họ trả câu thứ hai, muốn sự phối hợp ấy tự đứng được. Khi hai người biết ai sẽ có mặt, chị đứng lên, cổ tay trái giữ yên bên người; chị cùng ca đợi chị ra hết cửa mới nhấc ghế về vách."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch408.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thu ngồi trong gian nói từng bước; chị cùng ca đứng bên bậc để khách tự bước theo lựa chọn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch408-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

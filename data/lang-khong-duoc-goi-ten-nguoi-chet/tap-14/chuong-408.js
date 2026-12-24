@@ -23,3 +23,18 @@ export const CHUONG = {
     "Thêu chúc bà ngủ rồi khép phần đồ nghề. Tiền đủ ít, nợ sáng đã được nhận rõ, công tương lai vẫn trắng. Mốc mai không biến mất vì hôm nay đã đọc được một tên; lần này nó tới trong một câu được nói sớm, để bếp sáng không phải đoán người ăn còn ở hay đã đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch408.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bến đếm đồng tiền trong lòng bàn tay; Thêu đợi nghe, phần tiền riêng còn trên mặt bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch408-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
