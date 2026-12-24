@@ -24,3 +24,18 @@ export const CHUONG = {
     "Tối, Kính đặt đề nghị tính riêng cho hũ cạnh điều kiện bao gói hai món đã tới được. Ba đồ vật ở gần nhau không còn bị ông gom thành một công dễ nói. Bàn tay người làm đã có đường trở ra khỏi bình; còn với hũ, điều tốt nhất trong ngày là chúng chưa bị đưa vào một chỗ chưa biết rút."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch406.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bình đã đặt lại trên chỗ đỡ; Kính và nhóm đứng ngoài vùng vật, nghe kết quả.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch406-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};
