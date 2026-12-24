@@ -157,10 +157,15 @@
 .mine-page { padding-block-start: .375rem; }
 .do-min {
   --mine-gap: clamp(.25rem, 1vw, .75rem);
-  --mine-center: clamp(15rem, calc(100svh - 21rem), 34rem);
+  --mine-center: clamp(18.5rem, calc(100svh - 21rem), 34rem);
   --mine-scroll-height: clamp(11.5rem, calc(100svh - 27rem), 26rem);
   --game-inline-limit: var(--mine-center);
 }
+/* On narrow screens use the available width so all nine Easy cells stay visible. */
+@media (width <= 22rem) {
+  .mine-page { --gutter: .5rem; }
+}
+
 .do-min .game-breadcrumb { display: none; margin-block-end: .25rem; }
 .do-min[data-game-id] .game-heading { margin: 0; }
 .do-min .game-heading h1 { font-size: clamp(1.5rem, 4vw, 2.5rem); }
