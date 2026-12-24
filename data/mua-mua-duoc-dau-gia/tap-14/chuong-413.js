@@ -31,3 +31,18 @@ export const CHUONG = {
     "Cô rửa tay bằng phần đã dành cho việc ấy, không dùng nước chăm để xóa vội đất dưới móng. Khi quay lại lấy túi, cán cuốc đã được cất; sự dừng giữa buổi hôm nay cũng là một việc hai người làm được cùng nhau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch413.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nghi và Hà Lâm nhìn cây thấp đã trồng; cây cao còn nguyên bầu trên kê cạnh khoảnh đất trống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch413-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};

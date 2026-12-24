@@ -28,3 +28,18 @@ export const CHUONG = {
     "Về nhà, ông mở sổ bên bát úp. Dưới giờ ra kho, ông ghi đầu bàn huyện nét thật lớn. Chỗ định ghi tiền vẫn trắng, chói dưới đèn bếp. Ông lật trang ngày khám, đặt sổ đầu bàn để sáng mai mang đi theo mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch413.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đàn ông trả tờ chấm công chưa ký; người cùng ca cúi đầu bên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch413-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};
