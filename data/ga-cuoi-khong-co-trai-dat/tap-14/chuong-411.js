@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ra ngoài, Kha gặp người khâu áo quay lại lấy chiếc cốc để quên. Người ấy cười vì đã nhớ túi mà quên thứ dùng hằng ngày. Anh đứng tránh cửa cho họ đi, nhìn cái cốc được mang về bằng một bàn tay rảnh. Đoàn người đã thôi cần bước theo lưng anh; điều ấy làm ngực anh trống đi, rồi nhẹ dần."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch411.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đặt túi vá xuống nền theo lời người khâu áo, lối cửa còn trống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch411-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

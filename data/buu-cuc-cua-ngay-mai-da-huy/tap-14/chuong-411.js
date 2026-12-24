@@ -26,3 +26,18 @@ export const CHUONG = {
     "Hạnh trở sang phòng. Vân đẩy nhẹ hai chiếc giày sát lại bằng mũi chân, cho chúng khỏi chiếm chỗ của người qua. Cô nói với cha người ở cổng hỏi Tần. Ông nhắc lại tên anh rồi xoay đầu về phía người phụ trách, như để chừa cho ông ấy phần đầu tiên của câu trả lời."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch411.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh đặt hai chiếc giày cạnh nhau trên nền; Vân còn ngồi ghế, hai chân chưa xỏ giày.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch411-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};
