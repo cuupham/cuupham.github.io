@@ -27,3 +27,18 @@ export const CHUONG = {
     "Trước khi khóa cửa, anh lau phần bụi vừa sinh ra từ lượt chỉnh, trong phạm vi chủ gian cho phép. Mặt bàn khô và yên dưới lòng tay. Cái giá của buổi nhận là một lượt dọn đồ chưa làm, chứ không phải mất quyền có một nơi để về làm việc. Anh mang chìa qua đường vòng, để những mối ghép ngoài bến còn nguyên tới khi người có quyền cho phép chạm vào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch403.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha mở hộp nắp cong, lấy các dụng cụ nhỏ đặt lên bàn đã nhận; phần gian vẫn để trống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch403-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};

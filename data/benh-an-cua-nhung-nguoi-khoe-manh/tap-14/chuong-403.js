@@ -28,3 +28,18 @@ export const CHUONG = {
     "Lượt sau, người nhận đến lúc ghế đã đẩy sát vách. Tâm nhìn hai bàn tay ngoài mép khay, đọc mốc và chờ câu trở lại. Lần này anh thả tay ngay khi nghe hết, đi thẳng tới chỗ đặt bản lưu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch403.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người học và người nhận giữ hai phía khay, Tâm cầm tờ lưu theo dõi; Hảo đứng ở cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch403-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

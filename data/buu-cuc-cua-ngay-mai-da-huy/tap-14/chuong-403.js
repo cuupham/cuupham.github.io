@@ -19,3 +19,18 @@ export const CHUONG = {
     "Khi Hạnh về gian, vợ chồng đã ngồi quay về phía ngưỡng. Chị kể phần bậc đã thử. Người vợ chờ hết rồi hỏi: “Bà trông phòng từ chỗ bà có thể nghe tôi xin lượt hay không?” Hạnh bước ra đúng chỗ dưới mái để chuyển câu hỏi. Bên phòng, bà ra cạnh cửa trả lời bằng giọng của bà. Chỗ vừa có người ngồi thử bây giờ có một người ở đầu kia đang hỏi để tới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch403.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bốn chân ghế đã đặt trong phòng; Hạnh dưới bậc rời tay, bà trông phòng và người có giấy nhìn sang.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch403-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

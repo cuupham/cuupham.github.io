@@ -25,3 +25,18 @@ export const CHUONG = {
     "Đoạn nguồn đã qua đúng một cánh cửa mới bằng quyền mới. Ở trong xưởng, hai người vẫn ăn cùng bàn, và sự gần gũi không còn được dùng làm giấy phép để một người nói thay người kia. Nó khó hơn một câu thầy đã tha, nhưng còn chỗ cho cả hai ở lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch403.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn nói rõ phần cho dẫn; Dư cầm một tờ trích và bút, chờ nghe hết.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch403-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};
