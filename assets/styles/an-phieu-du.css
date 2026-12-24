@@ -578,7 +578,8 @@ html:has(.apd-body) { scroll-padding-top: 0; background: #0b1e23; }
 /* Reserve height for the top tools and a single row of touch controls. */
 @media (orientation: landscape) and (max-height: 500px) {
   .apd-page:has(.apd-frame[data-touch-capable] [data-view="play"]) {
-    --apd-landscape-scene: calc((100dvh - 134px - env(safe-area-inset-top) - env(safe-area-inset-bottom)) * 16 / 9);
+    --apd-landscape-reserved: 134px;
+    --apd-landscape-scene: calc((100dvh - var(--apd-landscape-reserved) - env(safe-area-inset-top) - env(safe-area-inset-bottom)) * 16 / 9);
   }
   .apd-frame[data-touch-capable]:has(.apd-scene[data-view="play"]),
   .apd-page:has(.apd-frame[data-touch-capable] [data-view="play"]) .apd-page-meta {
@@ -596,6 +597,15 @@ html:has(.apd-body) { scroll-padding-top: 0; background: #0b1e23; }
   }
   .apd-frame[data-touch-capable]:has(.apd-scene[data-view="play"]) + .apd-controls button { width: 44px; }
   .apd-frame[data-touch-capable]:has(.apd-scene[data-view="play"]) + .apd-controls button[data-key="attack"] { width: 50px; }
+}
+@media (orientation: landscape) and (max-height: 500px) and (max-width: 475px) {
+  .apd-page:has(.apd-frame[data-touch-capable] [data-view="play"]) { --apd-landscape-reserved: 184px; }
+  .apd-frame[data-touch-capable]:has(.apd-scene[data-view="play"]) + .apd-controls { padding-inline: 6px; }
+  .apd-frame[data-touch-capable]:has(.apd-scene[data-view="play"]) + .apd-controls .apd-skills {
+    display: grid;
+    grid-template-columns: repeat(3, 44px);
+  }
+  .apd-frame[data-touch-capable]:has(.apd-scene[data-view="play"]) + .apd-controls button[data-key="attack"] { width: 44px; }
 }
 
 .apd-page-meta { width: 100%; min-height: 44px; margin: 0 auto 10px; }
