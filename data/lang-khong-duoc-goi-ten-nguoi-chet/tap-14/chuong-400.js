@@ -24,3 +24,18 @@ export const CHUONG = {
     "Trước mắt còn bữa trưa ở nhà và quãng tới ngưỡng khi còn sáng. Kỳ rà kế dành cho bốn trăm mười hoặc nguồn thật; mốc sáng mười sáu phải giải riêng trước bếp. Thêu cất bút, để tay rảnh nhận chén khi dì đưa. Một buổi được phép gọi đang tới bằng những người có thể vẫn nói không, và sáng ấy chưa tên nào phải vang lên để chứng rằng họ đã đi được tới đây."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch400.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sản chỉ vệt ẩm bên ngưỡng, Thêu đứng ngoài nhìn; chiếc ghế vẫn ở trong.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch400-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cô nhìn nồi, nói vừa rồi. Ngoài cửa, bảng công khai còn những hàng chưa xong; trong nhà, em vẫn giữ giấy và câu trả lời của mình. Họ ngồi xuống ăn khi cả hai đã sẵn, chưa ký thay phần ngày mai, nhưng cũng không phải đợi mọi ô trống được lấp mới được về cùng một mái nhà."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch400.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên mang hai chiếc bát tới bàn; Túc ngẩng lên khỏi cuốn sách đã gấp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch400-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};
