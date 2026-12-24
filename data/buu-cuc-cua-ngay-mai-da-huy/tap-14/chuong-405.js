@@ -20,3 +20,18 @@ export const CHUONG = {
     "Hạnh quay lại báo lời đã đến. Vân đặt ngón trên bìa sổ mà không mở. Bên phòng có thêm người biết phải gọi tên ai và gọi về đâu. Bên gian, người phụ trách gọi Vân: “Cô nói lại tôi đã nhờ điều gì để tôi đỡ phải giữ giọng trong lúc chờ được không?” Cô quay vào phía ông, nhắc từng phần ông đã nhận. Ông dựa tay xuống, thôi ngẩng lên về phía cửa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch405.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh trở về ngưỡng gian nói lại lời; Vân đặt ngón tay trên bìa sổ, cha giữ hộp đóng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch405-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

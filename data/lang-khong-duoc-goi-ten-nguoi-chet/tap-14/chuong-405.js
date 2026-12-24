@@ -23,3 +23,18 @@ export const CHUONG = {
     "Bến ngồi ở trong như lúc cô đi. Thêu đứng ngoài ngưỡng báo đã về, đợi bà quay lại mới bước. Buổi được phép gọi đã có một tên vang lên; ở cuối con đường ấy vẫn là một người phải được hỏi muốn uống nước chưa, chứ không phải một người nghe được quyền hứa rằng mọi mất mát đã chấm dứt."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch405.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu cầm bản đọc một tên với giọng thường; Đào ngồi nghe, tay đặt yên trên đầu gối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch405-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

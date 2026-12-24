@@ -24,3 +24,18 @@ export const CHUONG = {
     "Người ấy chưa có kết quả cuối, cần giữ cuộc gặp đã bố trí. Kha ghi lời nhờ đúng đầu, rồi ngồi xuống chỗ còn trống. Anh muốn chiếc tàu thành một nơi làm việc sau chuyến đi; điều đầu tiên phải học là đừng tháo nó khi người khác vẫn cần nó làm tàu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch405.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha ngồi bên đèn đọc trên toa, nhìn một hành khách đang đọc sách trong toa còn người.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch405-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};

@@ -27,3 +27,18 @@ export const CHUONG = {
     "Khi Kính rời khu, cửa trở lại nhịp dùng thường. Ông nhìn một người đẩy đồ công việc riêng qua lối vừa chừa cho khung, hiểu khoản mình trả không mua một cửa luôn trống. Muốn bộ gốm qua đây, ông sẽ phải nhận lại đúng người, đúng cấu hình và đúng lượt khi vật thực sự sẵn sàng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch405.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh hỏi nhóm thử cạnh khung và tải thay đã đặt xuống; Kính quan sát từ bên lối cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch405-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};
