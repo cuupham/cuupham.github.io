@@ -26,3 +26,18 @@ export const CHUONG = {
     "Hạnh nhích sang khoảng còn lại bên ngưỡng, đủ gần để đáp nếu chị gọi. Khi người chị thôi bám khung, chị hỏi ai sẽ nói cho chị biết nếu còn phải chờ mới được tới cạnh em. Người phụ trách nói ông sẽ nói, từ chỗ này. Chị quay hẳn mặt về phía tiếng ông."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch412.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chị của Tần đứng bên khung cửa nghe người phụ trách; Vân ngồi bên, Hạnh chừa lối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch412-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};
