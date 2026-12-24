@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ông gật, không thấy lời có giới hạn ấy là lạnh nhạt. Họ ra về trong phần sinh hoạt hiện tại vẫn được giữ; lần này chiếc túi được mở để lấy một miếng vải lau kính, chẳng phải vì sợ phải đi ngay. Kha giữ lịch trống ở chỗ chuyến chưa được cấp, để một chỗ trống trên giấy không biến thành lời hứa bằng miệng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch404.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người phụ nữ nói phần lựa chọn của gia đình; người nhà xem tờ riêng, Kha ngồi bên cạnh, người phụ trách lắng nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch404-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};

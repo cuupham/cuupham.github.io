@@ -26,3 +26,18 @@ export const CHUONG = {
     "Duyên đóng phần cửa thuộc ca chị. Nghi đứng ngoài nhìn lối còn được giữ trống, rồi đi ra. Cụm quạt không còn trên dàn; cái giá của nó không biến mất cùng tiếng máy. Lần này cô có thể gọi đúng hành động đã xảy ra mà không cần mượn một tương lai làm chứng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch404.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi và Duyên đứng ngoài vùng ngăn cạnh cụm quạt đã rời dàn và đặt trên chỗ đỡ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch404-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};

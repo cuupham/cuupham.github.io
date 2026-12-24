@@ -26,3 +26,18 @@ export const CHUONG = {
     "Nam không có mặt ở các buổi thử. Tới chiều anh chỉ nhận tin phần in đã dùng đủ, không xin ảnh vật để thấy công mình lớn hơn. Tờ lệch được giữ trong phần bỏ, còn bản đi tiếp vẫn mang ô trống đúng chỗ. Một trang rõ ràng giúp tránh nhầm; chính nó không bao giờ đỡ được vật nào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch404.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kính cùng nhóm thử quan sát tải thay đặt trên chỗ đỡ độc lập; dụng cụ phụ được trả vào khay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch404-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};
