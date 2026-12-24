@@ -23,3 +23,18 @@ export const CHUONG = {
     "Đào nhìn cô một lúc lâu, sau đó chỉ đúng phần giao đọc. Buổi chung đã mất người chờ, mất vài quãng sáng, và giữ được một cái dừng trước khi phát tiếng. Thêu đứng lại trong tầm tay chị, lần này không lấy hơi trước lúc nhận dấu bắt đầu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch404.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào đưa bàn tay lên báo dừng; Thêu hạ bản xuống, Sản đứng bên cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch404-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

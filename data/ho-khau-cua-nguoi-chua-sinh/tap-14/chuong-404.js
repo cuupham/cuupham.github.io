@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cô dời bát sang phía khác. Trong nhà chật, một khoảng nhỏ phải được chừa có chủ ý; không vì chưa ai nhận nhiều việc hơn mà mọi tờ giấy được quyền tràn vào chỗ ấy. Đêm đó, Định có đường về đã hoàn tất và một câu hỏi được tách đúng, còn chiếc ghế ở nhà Miên trống cho người thực sự muốn ngồi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch404.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Định cầm thẻ đường cạnh cửa và gọi đầu nhận; Miên nhìn đồng hồ, cốc nước còn trên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch404-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

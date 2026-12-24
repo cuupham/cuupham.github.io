@@ -28,3 +28,18 @@ export const CHUONG = {
     "Ngoài cửa, người đi ngang tự đọc giờ của hai nơi từ chỗ nãy giờ không nhìn thấy. Tờ giấy phía sau kính đã thôi đứng chắn đường, còn chị giữ giá vẫn nhớ tiếng gõ ban đầu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch404.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chị giữ giá dịch mẩu thông báo trên kính; người thay cúi nhìn lại vị trí, trong gian có người đọc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch404-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};
