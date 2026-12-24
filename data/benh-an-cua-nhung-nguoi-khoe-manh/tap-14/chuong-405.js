@@ -28,3 +28,18 @@ export const CHUONG = {
     "Trở về gian, chị giữ giá gặp người cầm tờ nhỏ; họ đã tìm được cửa, đang chỉ người khác nơi nhìn giờ. Bản kỳ chi có ngày, chỗ đứng, lúc kết thúc thật; giờ xe sau vẫn ngoài hàng có người."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch405.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người chỉ lối đứng cạnh trụ, chỉ hướng dưới mái cho khách; xe đã dừng, chị giữ giá cầm tờ giấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch405-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};
