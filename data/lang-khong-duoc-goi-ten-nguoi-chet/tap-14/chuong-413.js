@@ -25,3 +25,18 @@ export const CHUONG = {
     "Ra khỏi cửa, cô không mang câu hát nào theo để chép. Nhiêu còn ở bên công việc của bà, với phần lời đã kể có người giữ và phần mặt chưa về không ai được lấy câu mới bù vào. Thêu đi về trước trưa như đã định, nghe phía sau bà bắt đầu lại đúng chỗ mình vừa bỏ dở; một câu của ngày đang sống còn được phép chậm, chẳng cần thành tiếng người cũ mới đáng có người nghe."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch413.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nhiêu ngân câu hát mới, Thêu ngồi bên lắng nghe, không ghi chép.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch413-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};

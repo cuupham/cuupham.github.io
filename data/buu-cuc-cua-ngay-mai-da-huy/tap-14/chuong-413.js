@@ -24,3 +24,18 @@ export const CHUONG = {
     "Bà trông phòng nhường phần cửa cho người cầm đèn đi vào xem lối. Người kia tiếp tục đứng ngoài. Từ trong cánh cổng, Hạnh còn thấy vệt sáng trên mặt đất nơi lúc nãy chị phải dừng. Chị quay vào, mang về một chỗ có người giữ thay vì một hướng tay chỉ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch413.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh nghe người giữ mái chỉ chiếc ghế trống; một người khác vẫn ngồi bóp tay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch413-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

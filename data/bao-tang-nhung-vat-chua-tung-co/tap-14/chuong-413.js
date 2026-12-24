@@ -25,3 +25,18 @@ export const CHUONG = {
     "Tấn nhìn anh từ bàn trong rồi trở lại tờ học. Không ai hỏi người kia đã xong chưa. Ngoài kho, một khoảng trắng đã có nguồn và những khoảng khác được gọi đúng; trong xưởng, Dư chịu để câu của mình dài hơn, vì bỏ người phải nhận trách nhiệm khỏi câu từng là cách làm nó ngắn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch413.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đánh giá nhìn vùng tiếp xúc của bình trên đệm; chủ và người ghi đứng ngoài, hai món kia sau kính.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch413-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

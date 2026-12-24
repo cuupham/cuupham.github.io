@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tắt máy, anh ăn phần bữa đã mua riêng trước khi tới ca kỹ thuật. Dưới mép hộp có một vệt nước nhỏ, anh lau bằng mảnh vải của mình. Không có tấm biển nào cần được dựng cho kịp. Xưởng sắp nhận sẽ nhỏ đến mức người bước vào có thể hỏi anh một câu bình thường mà không phải đứng dưới tên một con tàu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch413.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha nhận chứng từ từ người giao, tay chỉ hàng đã bỏ trên bản kê; Tín ngồi bên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch413-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

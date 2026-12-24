@@ -29,3 +29,18 @@ export const CHUONG = {
     "Anh sửa, để người kiểm đọc lại trước lượt gửi được phép. Buổi xét khép bằng bản có thẩm quyền và những biên nhận thi hành, chưa khép bằng kết quả cập nhật. Miên bàn giao phần đối của mình; ngoài cửa, người trực đang gọi lượt cư trú tiếp, chẳng cần hỏi đứa trẻ nào sẽ sinh ra để bảo đảm cho chiếc ghế có người ngồi hôm nay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch413.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên ghi vào tập riêng; người kiểm đối giấy và chuyển trang cho người lập, hai chồng hồ sơ tách biệt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch413-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};
