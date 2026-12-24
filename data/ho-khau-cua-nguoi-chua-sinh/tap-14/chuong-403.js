@@ -27,3 +27,18 @@ export const CHUONG = {
     "Miên trả bản đối đúng trang. Dưới tiếng máy quét đã chạy lại, cô nghe lời người thử đọc số cũ rồi tới số nối, đều đặn và chậm. Một lượt chờ được giữ trong bản đề xuất; muốn giữ nó ngoài quầy, ngày tới vẫn cần người có quyền nhận trách nhiệm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch403.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đối độc lập dùng chuột và nhìn màn hình thử; Miên giữ thẻ đường, người thử đứng phía sau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch403-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};
