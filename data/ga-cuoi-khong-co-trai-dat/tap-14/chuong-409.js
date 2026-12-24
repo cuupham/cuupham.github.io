@@ -23,3 +23,18 @@ export const CHUONG = {
     "Ngoài cửa, người phụ nữ gọi lại hỏi túi anh có lẫn miếng vải lau kính không. Anh kiểm rồi đưa, nhận một lời cảm ơn nhỏ tới mức chẳng giống buổi kết thúc nhiệm vụ nào anh từng hình dung. Tám trăm người không bước qua cùng một cánh cửa. Hôm nay một gia đình đã tới chỗ họ chọn, bằng con đường đủ rộng để mang theo cả nhu cầu chưa từng được phép bỏ lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch409.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Gia đình đọc bản bàn giao cạnh chìa khóa; Kha đứng bên với túi nhẹ, người phụ trách ghi nhận.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch409-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};

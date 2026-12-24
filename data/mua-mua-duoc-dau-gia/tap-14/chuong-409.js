@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cô lấy phần giá nước trong ngăn riêng ra. Hai trang lần này cùng có chữ ký, nhưng không trang nào thanh toán hộ trang kia. Cô ngồi xuống ăn, cho mười ngày vừa có hiệu lực bắt đầu bằng một bữa không ai phải đợi cô hứa thêm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch409.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An Kha và Hà Nghi ký phần thực hiện riêng; hai người có thẩm quyền ngồi đối diện, bản đồ đặt giữa bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch409-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

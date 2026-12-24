@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tiền vừa tới tay người thay đã theo họ ra bến; lần tới vẫn chờ họ trở lại đúng giờ. “Hôm nay tôi có mặt đến hết buổi đọc,” người giữ chìa nhắc. Chị giữ giá mở gian, xoay lịch ra sáng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch409.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người thay dừng đếm tiền và nhìn người tính chi; sổ, lịch và đồng hồ ở trên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch409-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};

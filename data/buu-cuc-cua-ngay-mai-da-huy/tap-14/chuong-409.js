@@ -18,3 +18,18 @@ export const CHUONG = {
     "Vân nhìn ra ngưỡng. Chỗ gọi trước cổng đã có hai người vừa đi tới và về được; phía ngoài có một người hỏi mà phòng chưa có ghế để mời. Cô hỏi Hạnh giờ có muốn nghỉ không. Chị trở vào, tìm đúng chỗ còn thấy người trong gian và đặt một bàn tay lên đùi: “Tôi muốn ngồi yên trước khi ai dùng lượt ấy nữa.”"
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch409.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh và bà trông phòng đứng phía trong cổng; người hỏi cầm ô vẫn đứng bên ngoài.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch409-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
