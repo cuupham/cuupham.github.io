@@ -24,3 +24,18 @@ export const CHUONG = {
     "Kính rời nơi với dụng cụ đã thu hết. Ông đã trả thêm công để nhìn một số vùng, để dừng một số vùng và để một người được nghỉ trước vật tiếp. Ba dáng sau kính có thêm tình trạng hiện tại chịu được câu hỏi ai đã thấy; con đường đưa chúng về vẫn cần những người nhận phần còn lại, chứ không cần ông kể buổi mở thành chuyến đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch408.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kính và nhóm đối bản ghi ngoài tủ kính đóng; ba dáng gốm đã đặt lại trên bệ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch408-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};
