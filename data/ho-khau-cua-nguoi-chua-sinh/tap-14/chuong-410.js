@@ -27,3 +27,18 @@ export const CHUONG = {
     "Miên nhìn chiếc bát ngâm trong nước, nghĩ tới tờ giấy Hạnh vừa mang về. Nó đã trả một quyền về đúng căn cứ, không rửa giúp ai chiếc bát tối nay. Cô đợi tay bớt khó chịu rồi đứng lên làm phần đã nhận; tiếng nước nhỏ trong bồn không cần một lời hứa lớn hơn thế."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch410.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc trao khăn lót cho Miên; hai bát canh đặt trên bàn ăn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch410-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

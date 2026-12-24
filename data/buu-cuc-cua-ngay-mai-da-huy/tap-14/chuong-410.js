@@ -22,3 +22,18 @@ export const CHUONG = {
     "Bà An giữ phong bì đã mở trong chăn và gọi hỏi Vân còn thấy mặt bà không. Vân ngẩng lên, thấy cả cô cháu đang ngồi sát bên. Cô bảo còn thấy. Bà nhích bàn tay cho cô thấy góc thư rồi để lại chỗ cũ. Ngoài gian, người vợ đã ở bên phòng, người chồng còn chỗ ngồi và đã nghe chị bảo đợi. Vân hỏi Hạnh lần tới có thể xem giúp khoảng nền cạnh chiếc giày xa từ chỗ tay rảnh này. Chị nhận hỏi lại khi cả hai đã nghỉ. Vân để túi nằm dưới mắt mình, rồi quay về phía cha khi ông gọi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch410.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân tì hai tay lên ghế, chân trái còn tất, chân phải mang giày; túi đã nằm dưới nền.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch410-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};

@@ -23,3 +23,18 @@ export const CHUONG = {
     "Rà xong, cô giúp dời một vật theo Bến chỉ rồi trả lối chân trái. Nguồn thiếu đã được giữ đúng là thiếu, bữa sáng vay đã trả, hai đêm tới đã có người nhận. Buổi trưa tiếp tục bằng những phần hữu hạn ấy; tên được gọi hôm qua không cần bị đọc lại để giữ hiệu lực cho điều người giao đã tự chọn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch410.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu nói với Bến, bà ngồi yên lắng nghe bên xấp giấy để úp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch410-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};
