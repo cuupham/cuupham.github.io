@@ -26,3 +26,18 @@ export const CHUONG = {
     "Khi đứng dậy, ông giữ bản mô tả trong bìa riêng. Lời học phục chế xúc giác vẫn còn ở phía trước, nhưng đã có một hoạt động cụ thể để hỏi và một người nhận xem điều kiện. Dư đi bên cạnh, lần này không phải người tự nghĩ bài tập để thầy mình tiếp tục hy vọng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch400.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn chỉ dòng cần sửa, người hướng dẫn cầm bút lắng nghe; Dư ngồi bên cạnh không nói thay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch400-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

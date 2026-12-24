@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cô đặt trang riêng ở ngăn khác, không kẹp dưới hồ sơ quỹ. Bên này là đất chưa thuê và công hai người đang học cách chia; bên kia là những phần phải tiếp tục chịu trách nhiệm. Ngày kết với cả hai còn mở, nhưng không trang nào được dùng để thanh toán hộ trang kia."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch400.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi cất tờ riêng vào ngăn kéo; bìa hồ sơ công việc để ở ngăn khác.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch400-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};
