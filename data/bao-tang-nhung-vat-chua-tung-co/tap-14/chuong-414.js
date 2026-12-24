@@ -25,3 +25,18 @@ export const CHUONG = {
     "Dư về xưởng với lời hẹn thường còn phải giữ. Sáu vật đã có đồ chứa ở hai nơi, còn một chuyến thật cần người nhận thật; anh cũng có việc cho ngày tới mà không cần gọi nó bằng tên nghề mình đang có nguy cơ mất. Tấn hỏi anh ăn gì. Anh trả lời món mình muốn, để câu hỏi ấy đủ nhỏ cho một bữa tối."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch414.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ba hộp đã đóng đặt trên ba mặt kê; người đánh giá, người thao tác, chủ và người ghi đứng kiểm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch414-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

@@ -24,3 +24,18 @@ export const CHUONG = {
     "Hai người ngồi lại cách nhau một khoảng dùng được. Vạt áo hôm nay đã khỏi mắc dưới ghế, lời nhận lỗi vẫn ở phần chưa được tha hết, tuổi nhỏ vẫn thiếu. Thêu có thể làm một việc vừa tay mà không bắt nó chữa mọi thứ; Bến có thể nhận vật đặt cạnh mà không buộc người đưa phải trở lại làm đứa trẻ mình từng nuôi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch414.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu ngồi cách Bến một khoảng; Bến giữ chiếc áo đã gấp trên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch414-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

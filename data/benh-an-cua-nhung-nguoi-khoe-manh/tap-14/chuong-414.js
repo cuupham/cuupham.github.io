@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tới giờ hạ sạp, cháu thử thu một bên, bà chỉ chỗ dây hay mắc. Cháu kéo hết dây qua thanh ngang, bà mới cầm đầu còn lại. Mái gập xuống, rổ tiền giữa chỗ còn sáng, ghế của bà vẫn ngay ngắn dưới mái."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch414.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà bán tre ngồi nói với cháu đang giữ sợi dây; người mua đã quay đi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch414-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

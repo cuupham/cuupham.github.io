@@ -25,3 +25,18 @@ export const CHUONG = {
     "Kha chờ tiếng gọi tên mình. Phía sau ranh, chiếc tàu vẫn còn nguyên hình dáng, nhưng đã thôi là thứ anh có thể chạm vào bất cứ lúc nào vì từng cứu nó. Lần đầu anh thấy khoảng cách vài bước ấy giữ được cả xưởng ngày mai lẫn người sẽ làm cùng mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch414.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha và Tín đứng ngoài vạch vàng, tổ chuyên trách đối giấy cạnh toa đã dừng; hộp cá nhân ở trên giá.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch414-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};
