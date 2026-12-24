@@ -24,3 +24,18 @@ export const CHUONG = {
     "Chiều ấy Dư được báo câu kết theo quyền người viết: đã tiếp cận bát trong phạm vi mới, chưa chuyển kho. Anh hỏi có cần trả nguồn cũ nào nữa không, nghe chưa thì kết quãng nói. Anh để điện thoại xuống, vui vì vật được nhìn thêm mà không nhận công mình không làm. Trong kho, chiếc bát vẫn ở nơi người chủ còn phải chịu trách nhiệm giữ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch401.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người thao tác rút tấm đỡ khỏi kệ, bát vẫn yên; người đánh giá, người ghi và Kính đứng quan sát.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch401-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

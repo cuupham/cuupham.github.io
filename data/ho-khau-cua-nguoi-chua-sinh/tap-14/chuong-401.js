@@ -27,3 +27,18 @@ export const CHUONG = {
     "Chiều ấy, nơi soạn nhận đủ ý kiến chuyển tiếp và đường báo chậm. Ô ngày có hiệu lực vẫn trắng, nhưng bên cạnh nó đã có điều kiện và đầu chịu trách nhiệm. Miên gấp bản được trả về, nghĩ tới người cầm số nhận cũ: họ chưa có lời hẹn mới, song lần này câu hỏi về chỗ họ đứng đã được mang vào bản trình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch401.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người phụ trách đưa lại một tờ cho Miên, bìa hồ sơ còn đóng trên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch401-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};

@@ -22,3 +22,18 @@ export const CHUONG = {
     "Phần nền sẫm vẫn nằm gần mái. Họ không lau thành khô bằng lời, cũng không kéo ghế vào đó để dùng hết chỗ. Một khoảng đủ đứng đã được chọn, có đường cho người đi qua và có người được phép đứng dậy; đến hết quãng nhìn đầu ấy, bản tên vẫn trong tay Sản."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch401.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào ngồi ở khoảng nền khô và đưa tay lên, Thêu nhìn rõ; Sản đứng riêng giữ bìa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch401-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

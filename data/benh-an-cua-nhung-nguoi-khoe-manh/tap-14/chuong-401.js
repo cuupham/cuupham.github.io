@@ -28,3 +28,18 @@ export const CHUONG = {
     "Giờ nghỉ, ông gọi xác nhận đầu khám, nghe người trực nhắc lại buổi đã giữ. Cài sổ vào ngăn áo, ông sờ nếp giấy trên vạch: tiền công cũ vẫn chờ, còn sáng nghỉ của ông đã có chủ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch401.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đàn ông nghe điện thoại ở hiên, đầu bút dừng trên trang sổ còn trống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch401-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
