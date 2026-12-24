@@ -28,3 +28,18 @@ export const CHUONG = {
     "Người bàn giao xếp nó ngay sau bảng cũ, giữ dấu lịch sử. Miên ký phần đã đối, cất thẻ đường vào ngăn dễ lấy. Công việc còn qua người quyết định rồi người thi hành; lần này những dòng chưa gạch đã có tên người chịu trả lời."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch411.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên cùng người giữ nghĩa vụ đối bản đính chính; người kiểm đọc giấy, máy tra còn mở.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch411-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

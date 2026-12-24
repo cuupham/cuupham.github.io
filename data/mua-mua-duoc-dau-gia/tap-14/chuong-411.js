@@ -30,3 +30,18 @@ export const CHUONG = {
     "Ông không đổi lựa chọn ấy thành cây của riêng con gái phải tự chăm. Họ nhắc lại phần sẽ cùng chịu, chia tay đúng giờ; cô trở về làm nốt việc đã giữ, mang theo một lựa chọn thật mà chưa cần gọi là khu vườn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch411.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm xem dây buộc bầu cây cao, Nghi cúi xem cây thấp hơn, người bán đứng bên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch411-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

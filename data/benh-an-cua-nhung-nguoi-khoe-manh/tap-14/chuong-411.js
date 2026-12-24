@@ -28,3 +28,18 @@ export const CHUONG = {
     "Trở ra, họ mở ghế dưới mái, quay mặt về bàn vé. Tờ cạnh sổ có giờ lượt đã làm và chỗ đợi khi xe chắn. Nghe gọi chuyến mình, họ đứng lên gấp ghế, đi về phía cửa xe mà không bám theo lưng ai nữa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch411.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người giữ sổ đưa quai ghế gập cho khách đang ngồi ở chỗ chờ, xe đã dừng ở xa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch411-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

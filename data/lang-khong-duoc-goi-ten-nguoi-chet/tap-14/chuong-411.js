@@ -24,3 +24,18 @@ export const CHUONG = {
     "Khi đứng lên, ông đẩy ghế sát chỗ vừa thử đủ lối. Cửa vẫn mở cho người có việc thật tới hỏi, nhưng không còn chiếc ghế đặt như lời gọi mọi nhà phải nhận một lượt. Ông làm xong việc cất, để những khoản chưa rõ trả vẫn mang đúng sức nặng của chúng, khỏi được nhẹ đi nhờ một tiếng tên người khác đã cho đọc."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch411.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sản dời chiếc ghế trong nhà, quay mắt kiểm lối từ cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch411-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};
