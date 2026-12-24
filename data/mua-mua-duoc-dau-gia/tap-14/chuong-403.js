@@ -26,3 +26,18 @@ export const CHUONG = {
     "Nghi thu tờ có vết gạch thường trực. Bên dưới còn khoảng thiếu người ở ngoài giờ, nhưng giờ đây nó có cách được nhìn nhận, không phải một lời hứa vô tận. Cô đem bản ấy về để xin phần Tây, biết yên ổn cần giới hạn đủ rõ cho người ta sống bên trong."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch403.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi sửa dòng trên dự thảo; An Kha cùng hai người có mặt nhìn theo, chưa ký.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch403-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

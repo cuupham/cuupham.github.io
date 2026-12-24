@@ -24,3 +24,18 @@ export const CHUONG = {
     "Đào khép phần hỏi. Chị đặt tay không lên đầu gối, nhìn thẳng Thêu. Bản đã được trao vì chị tin người cầm nó, đường trả đã chọn, nhưng tiếng tên vẫn chưa thuộc về đám người đang chờ; nó còn đợi một người có thể đưa tay lên lần nữa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch403.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sản trao tờ đã được Đào cho phép, Thêu đỡ bằng tay; Đào giữ tờ riêng trên đùi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch403-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
