@@ -28,3 +28,18 @@ export const CHUONG = {
     "Khách ngồi ghế huyện thêm một lát, mở tờ gấp sát gối, đặt mẩu chỉ trang giữa chỗ chép câu nghe được. Khoảng thiếu còn đó, nhưng có hai đầu giấy kẹp lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch412.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hảo chỉ lỗ ghim trên bản đối; khách dừng cầm bút, người bàn huyện nhìn sang.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch412-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};

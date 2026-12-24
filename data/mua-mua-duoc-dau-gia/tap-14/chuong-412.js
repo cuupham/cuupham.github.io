@@ -28,3 +28,18 @@ export const CHUONG = {
     "Trước lúc đi, Nghi chạm nhẹ vào phần bọc sạch của bầu thấp hơn. Cây thật không giống dấu đất: nó cần một người nhận việc ngay cả trong khoảng chưa trồng. Cha đứng bên cạnh, nhắc giờ ông về; cô đáp đúng phần mình có thể tới, và cả hai thôi kéo dài buổi nhận thành một cuộc khởi công vội."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch412.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hai bầu cây đặt trên vật kê ngoài hai khoảnh đất; Nghi xem bầu thấp, Hà Lâm cầm tờ mô tả.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch412-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

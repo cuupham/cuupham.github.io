@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cô cũng cười được. Tình thân không nhỏ đi khi những việc không làm nổi được nói thành tiếng. Sau bữa, hai tập giấy được cất riêng; ở giữa bàn còn một khoảng để đặt đĩa rau, không phải để giấu điều chưa ai dám hỏi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch412.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc chỉ phần muốn hỏi trong tập riêng, Miên ghi câu hỏi trên tờ khác.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch412-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};
