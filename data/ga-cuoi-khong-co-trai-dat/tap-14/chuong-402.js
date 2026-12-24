@@ -24,3 +24,18 @@ export const CHUONG = {
     "Trên đường về, người đàn ông tự mang chiếc túi nhưng không khoác lên vai nữa. Ông hỏi người nhà tối muốn ăn gì trong phần bữa đang có. Kha đi sau, nghe một cuộc bàn bạc không cần mình kết luận. Góc ngoặt đã rộng thêm bằng việc có người chịu chuyển một cái giá đúng chỗ; nó không cần gia đình thu nhỏ nhu cầu của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch402.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đàn ông chỉ giá đồ vướng ở góc ngoặt; Kha và người quản lối đứng chờ, chưa ai dịch giá.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch402-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

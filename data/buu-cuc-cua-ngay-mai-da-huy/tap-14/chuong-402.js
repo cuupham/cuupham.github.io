@@ -20,3 +20,18 @@ export const CHUONG = {
     "Vân hỏi có ai cần dùng đoạn ấy ngay. Người chồng nhìn xuống tay anh đang nghỉ. Vợ anh nhìn mái, rồi tự đẩy gấu áo lại cho phẳng trên chân. Chị nói chị đợi ghế tới đầu kia và người thử ngồi báo xong. Hạnh đứng về phía ghế vừa đặt, rút cả hai tay khỏi cạnh ghế. Từ chỗ Vân, mặt ghế trước ngưỡng và chỗ đặt chân đi ngang nó đã hiện thành hai khoảng riêng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch402.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh đứng cạnh ghế đã đặt dưới bậc, hai tay rời ghế; vợ chồng và bà trông phòng nhìn sang.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch402-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};
