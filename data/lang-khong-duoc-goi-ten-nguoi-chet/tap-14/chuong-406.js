@@ -23,3 +23,18 @@ export const CHUONG = {
     "Đặt chén xuống, Thêu nhìn tay dì đang nghỉ. Cô chưa được cho vẽ, cũng chưa muốn vẽ. Có một lần tay bà đợi cô nhận quá lâu, và cô đã có thể sửa ngay bằng việc nhận vật thật; tuổi thơ không vì thế được sửa, nhưng người đang ngồi không phải tiếp tục mỏi vì chỗ trống của cô."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch406.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu cầm chén nước bằng hai tay, nhìn Bến đang ngồi nghỉ đối diện.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch406-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

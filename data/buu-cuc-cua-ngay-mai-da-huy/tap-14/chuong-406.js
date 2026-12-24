@@ -21,3 +21,18 @@ export const CHUONG = {
     "Khi xong, cô gái trả giấy. Bà gấp vào phong bì và đặt dưới phần chăn gập trên đùi, để mép còn ló cho mình thấy. Tờ nháp vẫn riêng. Bà nói nếu có ai gọi bà thì cứ gọi về ghế này. Cô cháu nhắc lại câu ấy về phía Hạnh. Sau đó bà mới hỏi cháu có muốn đưa khuỷu xuống chăn chung với bà một lát không."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch406.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà An và cô cháu cùng giữ hai mép tờ thư đang mở; mẹ bé ngồi ở ghế phía ngưỡng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch406-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cuối ca, điều kiện tập huấn được xác nhận, phần kiểm chuẩn bị còn lại có người nhận riêng. Miên rửa hộp cơm, để ráo cạnh bồn rồi về đúng giờ. Buổi học đã đi qua một người khác mà không cần tay cô đặt trên từng dòng; trên đáy hộp, hạt cơm cuối cùng cũng được gỡ xuống, không phải để lại tới đêm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch406.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên và Bách ngồi ở bàn nghỉ với hai phần cơm, không còn giấy hướng dẫn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch406-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};

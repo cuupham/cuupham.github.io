@@ -27,3 +27,18 @@ export const CHUONG = {
     "Họ ra hành lang cùng nhau rồi rẽ ở đoạn đường được phép. Anh không theo con tới cửa vì tiện đường, cô không cần đưa anh một việc nhỏ để cuộc chia tay dễ hơn. Trong căn vừa khép, canh còn đủ cho phần bữa Lụa đã chọn. Ngày mai hồ sơ vẫn cần người đọc; tối nay không ai phải kiếm thêm một món nợ để được ngồi ăn chung."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch406.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lụa cầm thìa nhẹ, An kể chuyện quanh nồi canh; Kha lắng nghe bên bàn ăn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch406-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

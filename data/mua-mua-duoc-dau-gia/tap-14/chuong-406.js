@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cô giữ khoản ấy ở trang riêng, không gọi là tiền chắc chắn thừa. Hai chỗ dự định trồng vẫn chưa có cây, nhưng chiều nay chúng đã có một giới hạn cả hai cùng chịu được. Cha mang nửa mẫu về; cô không còn thấy túi đất nhẹ là dấu hiệu buổi hỏi đã ít giá trị."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch406.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm giữ túi mẫu còn lại; người xét nhìn một viên đất, Hà Nghi theo dõi cạnh khay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch406-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
