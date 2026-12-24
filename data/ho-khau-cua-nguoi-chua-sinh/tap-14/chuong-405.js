@@ -27,3 +27,18 @@ export const CHUONG = {
     "Túc trả lời đã đọc, tối muốn ăn món rau xào còn giòn. Miên nhìn giờ, nhận phần mua rau nếu tan ca kịp và hẹn báo lại. Trong túi cô có bản giao việc hữu hạn, trên lịch có buổi chuẩn bị mới; một quyết định đã rời khỏi chỗ chờ xét, còn bữa tối vẫn cần hai người hỏi nhau trước khi nấu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch405.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên đọc bản được giao từ đầu nhận; người ở quầy chờ cô đối chiếu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch405-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};

@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cô cất hai bản kết tháo máy ở chỗ hồ sơ chung. Trên cả hai, vật rời dàn đã có người nhận và công đã có nguồn trả. Khoảng mất còn đó, nhưng từ hôm nay nó thuộc việc đã làm, để cuộc nói chuyện tiếp theo không phải bắt đầu bằng lời hứa làm hộ nhau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch405.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nghi cùng Duyên nhìn hai bản kết riêng trên bàn, chưa có chữ ký đình chiến.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch405-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};
