@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tối, cậu mang về một cuốn mỏng và tập giấy còn nguyên trong túi. Miên hỏi muốn kê sách ở đâu, cậu chỉ chỗ khô cạnh miếng bìa. Chưa có hồ sơ gia đình được nộp; có một câu sai đã được cậu sửa trước khi nó đi xa, và một chiếc túi cậu tự mở khi muốn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch408.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc chỉ chỗ cần sửa trên tờ ghi nhận; người hướng dẫn dùng bút chỉnh lại, Miên không ở trong phòng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch408-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

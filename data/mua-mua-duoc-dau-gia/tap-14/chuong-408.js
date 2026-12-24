@@ -25,3 +25,18 @@ export const CHUONG = {
     "Cô nhận. Hai chỗ đất đã có công của cả hai, có nước mua và người nhận việc sau này, còn trống vừa đủ cho một lựa chọn chưa vội. Cô đặt dụng cụ đã trả khỏi tay, đứng cạnh cha thêm một quãng không tính vào công thuê."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch408.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm và Hà Nghi đứng cạnh hai khoảnh đất đã chuẩn bị nhưng chưa trồng cây; hai can nước ở mép đất.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch408-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

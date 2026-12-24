@@ -21,3 +21,18 @@ export const CHUONG = {
     "Bà may hạ mắt về bọc khi ông phụ trách bảo đã xong lượt nhìn. Hạnh nghe Vân nhắc lời ông từ phía ngưỡng và gật ở chỗ cô còn thấy. Vân đỡ đáy túi, đặt lưng vào ghế. Người phụ trách để mặt về phía Tần. Từ đó ông vẫn gọi được Vân mà chẳng cần quay cả vai trở ra."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch408.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân ngồi nghe người phụ trách; cha để hai tay trên gối, hộp đóng trên nền, bà may giữ bọc và Hạnh đứng ở ngưỡng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch408-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};
