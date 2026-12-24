@@ -23,3 +23,18 @@ export const CHUONG = {
     "Chiếc ghế có người trở lại. Chỗ bên nó vẫn trống, dành cho đường chân người sống đi qua, không phải chỗ vắng của dì cần được lấp. Thêu thả lỏng hai vai, nhận rằng mình có thể đã đi cả buổi chỉ để đưa bản về mà chưa có một tiếng gọi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch402.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu đưa hai tay trống ở tầm sẽ giữ bản; Đào nhìn lên, Sản đứng bên giữ bìa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch402-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

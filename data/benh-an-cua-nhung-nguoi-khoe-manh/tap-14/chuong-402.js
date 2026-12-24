@@ -28,3 +28,18 @@ export const CHUONG = {
     "Đèn bàn ở nhà thấp hơn ngọn đèn đầu khám. Chị kéo tờ qua vùng sáng, đọc được ngày ở mặt trước mà không mở sang phía huyện, rồi gấp lại ngay đường cũ và đi cất áo."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch402.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người phụ nữ ngồi dưới đèn ở nhà, gấp tờ giấy theo nếp cũ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch402-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};
