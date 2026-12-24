@@ -22,3 +22,18 @@ export const CHUONG = {
     "Người chồng ở bên mái cúi nhìn gấu quần, rồi ngẩng lên khi vợ nói đã thấy anh. Anh thôi nhấc tay ra hiệu. Hạnh hỏi anh có cần chị đứng giữ lời ở cạnh không. “Chị có thể trở vào nghe những người khác.” Anh đặt người yên ở chỗ còn thấy mặt vợ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch400.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người chồng đứng hai chân dưới mái và nhìn về vợ đang ngồi trong gian; Hạnh đứng sang bên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch400-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

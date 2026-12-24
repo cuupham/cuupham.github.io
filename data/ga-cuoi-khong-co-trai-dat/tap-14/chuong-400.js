@@ -26,3 +26,18 @@ export const CHUONG = {
     "Đường vòng về bến đi ngang khu công vụ có gian bàn anh chưa nhận thực. Kha dừng ngoài lối xe, chờ hiệu đi qua. Phía sau anh, một cánh cửa đã đóng theo tay An. Phía trước, cổng cũ còn những ngày cuối trong lịch đã ban hành. Anh đi tiếp tới phần người còn cần hộ tống, biết hôm nay đã có một nơi con tự mở cửa, và anh có thể tới đó bằng lời hẹn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch400.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An tự bước vào căn với chiếc túi vá, quay lại mời Kha đang đứng phía ngoài cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch400-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};

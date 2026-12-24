@@ -29,3 +29,18 @@ export const CHUONG = {
     "Phiên đã giữ được lịch đang dùng cùng phần chi đi kèm, nhưng khoản bến và phần đợi chuyển mẩu vẫn nằm ngoài kỳ đầu. Hôm sau, người tới gian vẫn phải thấy một người mở cửa đúng giờ và một người thật nghe khi họ cất tiếng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch400.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người ghi đối lại một dòng, chị giữ giá và người bàn huyện giữ hai tờ riêng; Hảo đứng cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch400-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};
