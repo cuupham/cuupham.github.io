@@ -25,3 +25,18 @@ export const CHUONG = {
     "Ngoài khu, ông báo Hạnh rằng ở đích cũng cần khoảng người giữ và một lượt tổ chức riêng. Chị xin đúng đoạn có quyền đọc, rồi nhận hỏi công mới nếu nguồn bao gói tới đủ. Chuyến đi cuối đang có thêm chi phí thật, nhưng chỗ cho nó tới không còn là một chữ kho trống trên trang."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch402.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người phụ trách đứng cạnh cánh cửa, Kính chỉ phần lối còn lại; Liên ghi điều cần đối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch402-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

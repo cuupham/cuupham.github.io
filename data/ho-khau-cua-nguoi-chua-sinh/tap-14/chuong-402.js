@@ -27,3 +27,18 @@ export const CHUONG = {
     "Khi bàn khô, cậu gửi câu hỏi đã sửa bằng đường của cậu và cất giấy. Chưa có ngày hẹn, chưa có hồ sơ gia đình. Miên treo khăn lên, thấy một câu đã bớt nguy hiểm vì không còn chứa lời đồng ý chưa ai nói; ngoài hiên, hai chồng sách được kê cao vừa đủ qua vệt ẩm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch402.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc và Miên chuyển từng ít sách lên tấm kê khô cạnh vệt ẩm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch402-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};
