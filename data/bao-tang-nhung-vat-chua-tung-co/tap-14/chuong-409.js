@@ -27,3 +27,18 @@ export const CHUONG = {
     "Trên đường về, Dư không gọi Kính hỏi vật tiến tới đâu. Hôm nay một chiếc bình được nhấc thêm cũng không làm ghế vừa ngồi bớt thật. Anh mang phần việc còn lại về bàn ngoài, vào bàn trong ăn cùng thầy với tên mình còn nguyên ở chỗ phải chịu, và người đang chờ anh không phải người phải xóa tên ấy giúp anh."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch409.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư chỉ câu cần sửa trong bản ghi; người ghi cầm bút, người chủ trì nhìn anh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch409-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};

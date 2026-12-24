@@ -22,3 +22,18 @@ export const CHUONG = {
     "Tên người chết không được đưa vào dòng hàng hôm ấy. Thêu đã hụt một nét khi quay mắt, mất thời gian sửa và bỏ phần công nối; đổi lại cô mang về tiền cho một khoản có thể trả, không mang về lời hứa sống được bằng buổi giỗ đã qua."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch409.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu sửa số lượng trên tờ kê, chủ quầy chỉ dòng cần đối lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch409-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

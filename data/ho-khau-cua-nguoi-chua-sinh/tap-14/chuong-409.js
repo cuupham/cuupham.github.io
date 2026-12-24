@@ -27,3 +27,18 @@ export const CHUONG = {
     "Khi cửa khép, cô kiểm phần bàn giao cho ca sau thay vì giữ tập Hạnh bên mình. Phòng mười hai đã có một kết quả theo đường mới qua đủ đầu kiểm; chiếc ghế vừa trống lại dành cho người kế tiếp, người không cần biết cô đã cứu hồ sơ đầu tiên ra sao mới được ngồi xuống."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch409.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh đối bản được cấp với giấy hẹn, Miên đứng bên; người kiểm độc lập ngồi trước máy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch409-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};
