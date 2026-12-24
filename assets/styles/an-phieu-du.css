@@ -575,15 +575,27 @@ html:has(.apd-body) { scroll-padding-top: 0; background: #0b1e23; }
   :is(.apd-frame, .apd-tools) button { transition: none; }
 }
 
-/* Keep all nine touch controls reachable on short landscape screens. */
-@media (orientation: landscape) and (min-width: 581px) and (max-height: 500px) {
-  .apd-frame[data-touch-capable]:has(.apd-scene[data-view="play"]), .apd-page:has(.apd-frame[data-touch-capable] [data-view="play"]) .apd-page-meta, .apd-frame[data-touch-capable] + .apd-controls {
-    width: min(100%, max(445px, calc((100dvh - 126px - env(safe-area-inset-bottom)) * 16 / 9)));
+/* Reserve height for the top tools and a single row of touch controls. */
+@media (orientation: landscape) and (max-height: 500px) {
+  .apd-page:has(.apd-frame[data-touch-capable] [data-view="play"]) {
+    --apd-landscape-scene: calc((100dvh - 134px - env(safe-area-inset-top) - env(safe-area-inset-bottom)) * 16 / 9);
   }
-  .apd-controls { padding-block: 5px max(5px, env(safe-area-inset-bottom)); gap: 6px; }
-  .apd-controls > div { gap: 3px; }
-  .apd-controls button { width: 44px; }
-  .apd-controls button[data-key="attack"] { width: 50px; }
+  .apd-frame[data-touch-capable]:has(.apd-scene[data-view="play"]),
+  .apd-page:has(.apd-frame[data-touch-capable] [data-view="play"]) .apd-page-meta {
+    width: min(100%, var(--apd-landscape-scene));
+    margin-inline: auto;
+  }
+  .apd-frame[data-touch-capable]:has(.apd-scene[data-view="play"]) + .apd-controls {
+    width: min(100%, max(445px, var(--apd-landscape-scene)));
+    padding-block: 5px max(5px, env(safe-area-inset-bottom));
+    gap: 6px;
+  }
+  .apd-frame[data-touch-capable]:has(.apd-scene[data-view="play"]) + .apd-controls > div {
+    display: flex;
+    gap: 3px;
+  }
+  .apd-frame[data-touch-capable]:has(.apd-scene[data-view="play"]) + .apd-controls button { width: 44px; }
+  .apd-frame[data-touch-capable]:has(.apd-scene[data-view="play"]) + .apd-controls button[data-key="attack"] { width: 50px; }
 }
 
 .apd-page-meta { width: 100%; min-height: 44px; margin: 0 auto 10px; }
