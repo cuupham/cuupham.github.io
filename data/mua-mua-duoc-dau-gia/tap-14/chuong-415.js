@@ -30,3 +30,18 @@ export const CHUONG = {
     "Nghi rời trước cha theo quãng đã nhận. Cô quay lại thấy ông đang cất khăn ăn, không lom khom làm nốt phần cô quên. Hôm nay khu vườn có người chăm, cha có lúc ngồi, và sự có mặt muộn của cô vẫn có một phần hữu ích vừa với nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch415.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nghi và Hà Lâm ngồi ăn trên ghế giữa hai cây lê mới trồng, hai can nước để riêng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch415-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

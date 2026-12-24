@@ -26,3 +26,18 @@ export const CHUONG = {
     "Hạnh sang nói với bà trông phòng. Trong lúc tiếng họ xa dần, Vân nghe đứa bé đập lòng bàn tay lên vai mẹ, lần này hai tiếng cách rất đều."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch415.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hai vợ chồng ngồi trên hai ghế dưới mái che, người vợ kể chuyện, người chồng lắng nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch415-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};

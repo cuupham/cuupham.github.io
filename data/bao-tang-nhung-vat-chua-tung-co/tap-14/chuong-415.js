@@ -24,3 +24,18 @@ export const CHUONG = {
     "Tấn gọi anh sang ăn khi cơm còn nóng. Dư đóng bìa trước khi đứng dậy, không đem nó sang chỗ cốc. Hôm nay có một con đường được nhận bằng người, tải và công; còn ở đây, anh ăn hết phần mình rồi mới trở lại chiếc bàn dành cho điều phải trả lời."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch415.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh chỉ mặt kê tải thử trong kho trống; Kính, Liên và người phụ trách cùng quan sát.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch415-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};
