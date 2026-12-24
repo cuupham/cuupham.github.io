@@ -27,3 +27,18 @@ export const CHUONG = {
     "“Khóa chạy hết đường rồi ông.” Bữa cơm cháu giữ hai tay trên bát kể. Ông gắp miếng mép đĩa, nghe cháu kể chuyện trường, và không còn nghĩ tới khoản thưởng đã mất nữa. Chiều hôm khám, cổng trường sẽ có ông đứng đợi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch415.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ông Lý nhìn tờ giấy cũ cháu đưa đặt lên bìa đỏ cạnh cặp sách.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch415-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

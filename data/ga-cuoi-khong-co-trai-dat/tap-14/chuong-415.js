@@ -26,3 +26,18 @@ export const CHUONG = {
     "Lúc tổ khép ranh, anh nhặt chiếc hộp riêng. Tấm đầu tiên đã rời tàu, còn chiếc tàu không hề đổ xuống. Điều anh mang ra khỏi ca trước nhất là đôi tay không cần giữ thứ gì đang bị ép phải rời quá sớm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch415.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha chạm mép tấm kim loại đã đặt trên giá đỡ, Tín và tổ chuyên trách đứng bên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch415-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};

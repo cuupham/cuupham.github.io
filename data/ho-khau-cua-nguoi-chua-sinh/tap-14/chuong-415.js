@@ -29,3 +29,18 @@ export const CHUONG = {
     "Ra ngoài, Túc mua hai chiếc bánh bằng phần tiền cậu chừa. Cậu đưa một chiếc, hỏi chị có muốn ăn ngay không. Miên nhận, ngồi cạnh em ở ghế chờ; hai người đã xin bằng điều có thật, và còn phải chờ người có trách nhiệm xét đúng điều ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch415.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc kiểm bản giấy trong bìa ở bàn tiếp nhận; Miên giữ bản riêng của mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch415-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};
