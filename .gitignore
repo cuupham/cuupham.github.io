@@ -43,3 +43,6 @@ ehthumbs.db
 Desktop.ini
 $RECYCLE.BIN/
 *~
+
+# Tobirift images live in private R2 (see cloudflare/tobirift-assets/)
+assets/images/
