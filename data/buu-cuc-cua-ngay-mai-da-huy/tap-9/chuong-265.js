@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch265.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch265.webp",
   "width": 1280,
   "height": 720,
   "alt": "Vân cầm chiếc giày vừa lấy; cha nhìn sang, chiếc hộp vẫn ở trên đùi ông.",
   "variants": [
     {
-      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch265-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch265-640.webp",
       "width": 640,
       "height": 360
     }

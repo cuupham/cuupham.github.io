@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch071.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch071.webp",
   "width": 1280,
   "height": 720,
   "alt": "Tối, một thợ học việc mang tới phiếu gửi đồ Vực nhờ chuyển, có dấu tầng bốn, nơi xưởng gọi là phòng hồi phục. Kha đợi ở quầy công cộng, nhìn bóng đèn trong cầu thang thay vì lắng tải qua dây dưới sàn.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch071-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch071-640.webp",
       "width": 640,
       "height": 360
     }

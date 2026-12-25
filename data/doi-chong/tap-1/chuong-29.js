@@ -51,13 +51,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/doi-chong/ch029.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/doi-chong/ch029.webp",
   "width": 1280,
   "height": 720,
   "alt": "Con Liên nhìn tờ vẽ cạnh kệ, vui vì cô vẫn giữ, rồi hỏi cửa sổ thật sao không sơn đỏ.",
   "variants": [
     {
-      "path": "assets/images/illustrations/doi-chong/ch029-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/doi-chong/ch029-640.webp",
       "width": 640,
       "height": 360
     }

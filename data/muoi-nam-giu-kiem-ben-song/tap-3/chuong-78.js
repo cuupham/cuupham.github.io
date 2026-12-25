@@ -28,13 +28,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch078.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch078.webp",
   "width": 1280,
   "height": 720,
   "alt": "Du mở sổ kho theo phạm vi đã được cho đối, Lưu và Kha chỉ vào phòng đọc.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch078-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch078-640.webp",
       "width": 640,
       "height": 360
     }

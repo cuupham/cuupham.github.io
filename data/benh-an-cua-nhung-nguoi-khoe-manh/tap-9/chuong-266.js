@@ -26,13 +26,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch266.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch266.webp",
   "width": 1280,
   "height": 720,
   "alt": "Người đứng sân dán lại mép mẩu giấy bằng một đoạn băng dính.",
   "variants": [
     {
-      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch266-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch266-640.webp",
       "width": 640,
       "height": 360
     }

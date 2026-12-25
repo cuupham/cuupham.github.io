@@ -28,13 +28,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch352.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch352.webp",
   "width": 1280,
   "height": 720,
   "alt": "Chủ sân giữ chiếc sọt rỗng; Hà Nghi và kỹ sư đứng nhìn từ ngoài dãy.",
   "variants": [
     {
-      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch352-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch352-640.webp",
       "width": 640,
       "height": 360
     }

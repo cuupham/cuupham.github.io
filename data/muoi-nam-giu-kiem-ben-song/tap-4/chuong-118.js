@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch118.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch118.webp",
   "width": 1280,
   "height": 720,
   "alt": "Người coi việc bến đem sơ đồ tới nhà thuốc hỏi bổ sung, Lưu đặt tay trái lên mép chăn chờ nghe.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch118-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch118-640.webp",
       "width": 640,
       "height": 360
     }

@@ -60,13 +60,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/do-thi-hien-dai/ch029.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/do-thi-hien-dai/ch029.webp",
   "width": 1280,
   "height": 720,
   "alt": "Xuống cầu thang, cô dừng né người hàng xóm đang xách đồ lên, nhận câu chào rồi bước ra hẻm. Trời nhiều mây nhưng chưa mưa. Cô nhìn thấy ánh chiều trên những vũng nước cũ, ngửi mùi hành phi từ căn bếp gần cửa.",
   "variants": [
     {
-      "path": "assets/images/illustrations/do-thi-hien-dai/ch029-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/do-thi-hien-dai/ch029-640.webp",
       "width": 640,
       "height": 360
     }

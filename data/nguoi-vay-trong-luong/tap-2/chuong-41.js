@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch041.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch041.webp",
   "width": 1280,
   "height": 720,
   "alt": "Kha kiểm tra mối nối trước bài thi.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch041-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch041-640.webp",
       "width": 640,
       "height": 360
     }

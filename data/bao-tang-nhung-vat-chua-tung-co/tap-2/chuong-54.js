@@ -29,13 +29,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch054.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch054.webp",
   "width": 1280,
   "height": 720,
   "alt": "Kính mở cánh tủ kính, còn Dư giữ bìa sát người nhìn sáu dáng gốm từ khoảng đã định.",
   "variants": [
     {
-      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch054-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch054-640.webp",
       "width": 640,
       "height": 360
     }

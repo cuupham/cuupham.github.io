@@ -30,13 +30,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch151.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch151.webp",
   "width": 1280,
   "height": 720,
   "alt": "Định dừng ở hai miệng ngõ, cầm thẻ đường khi tiệm kính đã bị bạt xanh che kín.",
   "variants": [
     {
-      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch151-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch151-640.webp",
       "width": 640,
       "height": 360
     }

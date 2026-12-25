@@ -29,13 +29,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch179.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch179.webp",
   "width": 1280,
   "height": 720,
   "alt": "Thêu nhìn bàn tay dì Bến đặt trên miếng vải vừa vá, cạnh tờ ghi mốc của mình.",
   "variants": [
     {
-      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch179-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch179-640.webp",
       "width": 640,
       "height": 360
     }

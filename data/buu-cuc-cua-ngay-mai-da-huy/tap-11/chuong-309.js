@@ -20,13 +20,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch309.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch309.webp",
   "width": 1280,
   "height": 720,
   "alt": "Vân để tay nghỉ trên đùi; cha giữ chiếc hộp đã đặt vững trên chân.",
   "variants": [
     {
-      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch309-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch309-640.webp",
       "width": 640,
       "height": 360
     }

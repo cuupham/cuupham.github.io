@@ -28,13 +28,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch364.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch364.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày tám trăm chín mươi ở Thu Thủy, Nghiêm nhấc nắp bát trà bằng tay trái cho hơi nóng thoát trước khi người lấy lời tới.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch364-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch364-640.webp",
       "width": 640,
       "height": 360
     }

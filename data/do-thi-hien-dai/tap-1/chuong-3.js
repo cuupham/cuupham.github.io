@@ -109,13 +109,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/do-thi-hien-dai/ch003.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/do-thi-hien-dai/ch003.webp",
   "width": 1280,
   "height": 720,
   "alt": "Mai Anh và Minh Khang ăn tối ở quán cơm đầu hẻm.",
   "variants": [
     {
-      "path": "assets/images/illustrations/do-thi-hien-dai/ch003-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/do-thi-hien-dai/ch003-640.webp",
       "width": 640,
       "height": 360
     }

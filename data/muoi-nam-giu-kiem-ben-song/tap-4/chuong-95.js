@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch095.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch095.webp",
   "width": 1280,
   "height": 720,
   "alt": "Đinh Hòe đem cuốn sổ nhỏ có vệt dầu ở góc tới trạm, nhận chữ mình trên bản sao, Lưu nghe lời khai về quyền chép.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch095-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch095-640.webp",
       "width": 640,
       "height": 360
     }

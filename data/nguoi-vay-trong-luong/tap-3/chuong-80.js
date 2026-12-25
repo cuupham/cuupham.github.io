@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch080.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch080.webp",
   "width": 1280,
   "height": 720,
   "alt": "Kế toán gửi bảng tiền xưởng lên cơ quan nhận tranh chấp. Nhiều khoản thu cước đi qua một đại lý mang dấu ba vòng, cùng mã trung chuyển đã xuất hiện ở hồ sơ neo. Kha nhìn hình quen, suýt gọi đó là chữ ký Nghiêu.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch080-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch080-640.webp",
       "width": 640,
       "height": 360
     }

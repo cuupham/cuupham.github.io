@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch270.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch270.webp",
   "width": 1280,
   "height": 720,
   "alt": "Cô nhấc quả chặn lên lau vòng bụi bên dưới. Vật ấy nặng đúng như nó vốn có, mát trong lòng bàn tay, không có giọng nói nào cất lên từ đồng. Miên đặt nó sang cạnh cửa sổ, lấy chỗ trống trên bàn bày bữa ăn. Ngoài đường có tiếng Rêu cười với bạn sau giờ học, xa hơn là còi tàu đợi cửa gió. Cô ngồi xuống khi canh còn nóng. Những người giữ nền đã làm xong phần việc của kỳ này; ngày mai vẫn có lịch để hỏi, có người được quyền nhận và có người được quyền nghỉ.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch270-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch270-640.webp",
       "width": 640,
       "height": 360
     }

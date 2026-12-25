@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch136.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch136.webp",
   "width": 1280,
   "height": 720,
   "alt": "Người coi thu chỉ cho Đỗ Vân đường kẻ đã nhạt trên trang thử.",
   "variants": [
     {
-      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch136-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch136-640.webp",
       "width": 640,
       "height": 360
     }

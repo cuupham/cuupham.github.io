@@ -33,13 +33,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch245.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch245.webp",
   "width": 1280,
   "height": 720,
   "alt": "Sáng ngày năm trăm hai mươi bốn, Lộc đã được trả công theo buổi, không theo điều khai, người đọc do ông chọn nhắc lại điều ấy trước mặt người tiếp đơn.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch245-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch245-640.webp",
       "width": 640,
       "height": 360
     }

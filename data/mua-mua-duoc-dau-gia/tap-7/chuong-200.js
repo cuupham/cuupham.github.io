@@ -30,13 +30,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch200.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch200.webp",
   "width": 1280,
   "height": 720,
   "alt": "Hà Nghi đặt chứng từ mua cạnh bản số dư, còn Tuân nghe cô phân biệt khoản đã chi với khoản đã trả nợ.",
   "variants": [
     {
-      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch200-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch200-640.webp",
       "width": 640,
       "height": 360
     }

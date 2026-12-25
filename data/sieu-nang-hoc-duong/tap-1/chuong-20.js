@@ -86,13 +86,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch020.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/sieu-nang-hoc-duong/ch020.webp",
   "width": 1280,
   "height": 720,
   "alt": "Nhịp gấp chiếc lá khô vào giữa hai tờ giấy, mép lá đã giòn gãy mất một mẩu, cậu nhặt mẩu ấy lên, không dán nó vào thân lá để giả như chưa hỏng.",
   "variants": [
     {
-      "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch020-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/sieu-nang-hoc-duong/ch020-640.webp",
       "width": 640,
       "height": 360
     }

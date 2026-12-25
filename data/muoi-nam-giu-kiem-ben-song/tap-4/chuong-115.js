@@ -26,13 +26,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch115.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch115.webp",
   "width": 1280,
   "height": 720,
   "alt": "Nghiêm nghe đọc hồi đáp từ Vạc ở quầy công, tên ông nằm trong khoản trả đường ngoài tới kho số bảy.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch115-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch115-640.webp",
       "width": 640,
       "height": 360
     }

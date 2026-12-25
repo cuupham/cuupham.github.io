@@ -34,13 +34,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch007.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch007.webp",
   "width": 1280,
   "height": 720,
   "alt": "Phạm Vân và một người dân dịch bao cát vướng rãnh, vừa đủ để nước chảy khỏi mặt dốc.",
   "variants": [
     {
-      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch007-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch007-640.webp",
       "width": 640,
       "height": 360
     }

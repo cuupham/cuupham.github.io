@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch183.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch183.webp",
   "width": 1280,
   "height": 720,
   "alt": "Đêm xuống, tiếng khóa phòng bên vang lên khiến Kha nhớ chiếc khóa Phỉ từng đem. Người sống có thể nhận ra nét tay người nhà mà vẫn cần nhờ người ngoài xác nhận. Cậu cất thư riêng dưới bìa, để bản công khai vào ngăn Hòe sẽ nhận sáng mai. Bầu trời bên cửa không đổi. Một dòng tên vừa làm con đường phía trước khó hơn, nhưng chưa phải bản án. Cậu tắt đèn đúng giờ Thoa dặn, không thử nghĩ tới tận sáng để đổi sự khó chịu ấy lấy một kết luận sớm.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch183-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch183-640.webp",
       "width": 640,
       "height": 360
     }

@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch069.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch069.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngạn nhận ra dấu đại lý trên xe bình dùng cho hai viện, xin mã lô qua quầy công khai.",
   "variants": [
     {
-      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch069-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch069-640.webp",
       "width": 640,
       "height": 360
     }

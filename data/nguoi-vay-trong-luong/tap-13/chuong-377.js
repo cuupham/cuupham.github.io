@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch377.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch377.webp",
   "width": 1280,
   "height": 720,
   "alt": "Buổi chiều, thông tin lưu giữ cho biết kiện vẫn khô trong phạm vi đã kiểm. Miên ghi đúng điều ấy vào thư, không ghi đã an toàn tới nhà. Cô kể thêm lời rủ đi chợ của Du và gói hạt còn chờ Sen chọn. Trước cửa, nắng muộn tới tận chân ghế riêng của cô. Cô ngồi thử, kéo chân khỏi vệt sáng nóng, mở cửa cho gió nhẹ đi qua. Trên Bãi Vành, chiếc ghế cũ Sen đang dùng vẫn có người giúp kê theo cách bác chọn, chưa bị bỏ vì chiếc mới đang đi.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch377-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch377-640.webp",
       "width": 640,
       "height": 360
     }

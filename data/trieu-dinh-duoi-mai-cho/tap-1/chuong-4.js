@@ -31,13 +31,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch004.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch004.webp",
   "width": 1280,
   "height": 720,
   "alt": "Đỗ Khuê cầm tờ hẹn trên bậc đá của hàng nhuộm, còn Hà Côi đứng trong thuyền nan bên chân bậc.",
   "variants": [
     {
-      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch004-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch004-640.webp",
       "width": 640,
       "height": 360
     }

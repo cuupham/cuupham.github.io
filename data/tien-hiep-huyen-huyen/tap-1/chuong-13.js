@@ -49,13 +49,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch013.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/tien-hiep-huyen-huyen/ch013.webp",
   "width": 1280,
   "height": 720,
   "alt": "Tấm chắn trước mặt phủ lớp bùn có dấu tay cào, cao thấp khác nhau, dấu thấp nhất nhỏ bằng bàn tay trẻ; Thanh Vân đặt tấm giấy mỏng sát dấu, dùng than làm hiện đường viền.",
   "variants": [
     {
-      "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch013-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/tien-hiep-huyen-huyen/ch013-640.webp",
       "width": 640,
       "height": 360
     }

@@ -30,13 +30,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch316.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch316.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày bảy trăm bốn mươi bảy, người thợ nói chỉ cho biết mục nhà, không đưa đường về nhà mình, rồi mới đặt túi lên bàn.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch316-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch316-640.webp",
       "width": 640,
       "height": 360
     }

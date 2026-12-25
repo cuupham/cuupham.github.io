@@ -56,13 +56,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/doi-chong/ch019.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/doi-chong/ch019.webp",
   "width": 1280,
   "height": 720,
   "alt": "Hân giữ cốc bằng hai tay. Cô đã chờ nhiều lần để nghe một câu gần như vậy.",
   "variants": [
     {
-      "path": "assets/images/illustrations/doi-chong/ch019-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/doi-chong/ch019-640.webp",
       "width": 640,
       "height": 360
     }

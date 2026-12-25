@@ -29,13 +29,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch292.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch292.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày sáu trăm sáu mươi mốt, mực nâu tụ thành một chấm ở mép số việc, người giữ sổ chế tác xoay đèn để bóng tay mình rời khỏi trang.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch292-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch292-640.webp",
       "width": 640,
       "height": 360
     }

@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch070.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch070.webp",
   "width": 1280,
   "height": 720,
   "alt": "Lệ đứng sau rào xem cựu học sinh thi kiểm hai vòng, tay không cầm bút dẫn.",
   "variants": [
     {
-      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch070-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch070-640.webp",
       "width": 640,
       "height": 360
     }

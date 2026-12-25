@@ -32,13 +32,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch244.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch244.webp",
   "width": 1280,
   "height": 720,
   "alt": "Sáng ngày năm trăm hai mươi mốt, mùn gỗ nằm thành một vệt sáng dưới chân bàn, Lộc quét nó vào sọt trước khi người khách tới nhận bộ cửa.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch244-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch244-640.webp",
       "width": 640,
       "height": 360
     }

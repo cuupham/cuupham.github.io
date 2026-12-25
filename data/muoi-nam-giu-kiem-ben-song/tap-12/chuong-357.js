@@ -32,13 +32,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch357.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch357.webp",
   "width": 1280,
   "height": 720,
   "alt": "Đến ngày tám trăm bốn mươi sáu, nước đã rút khỏi nền kê nhưng thợ vẫn chưa cho mở khóa, ông đứng trên phần đất vừa được kiểm lại, nhìn bộ nâng dựng ngoài vùng dưới guồng.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch357-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch357-640.webp",
       "width": 640,
       "height": 360
     }

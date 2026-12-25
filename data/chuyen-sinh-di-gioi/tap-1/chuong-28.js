@@ -105,13 +105,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch028.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/chuyen-sinh-di-gioi/ch028.webp",
   "width": 1280,
   "height": 720,
   "alt": "Người mua thử kín theo cách đã thống nhất, chọn ngẫu nhiên trong từng lô, một chiếc rịn ở chân miệng, Mai kéo sang giá loại, các món đạt được đóng dấu lò của bà, nét dấu đơn giản nhưng rõ dưới nắng.",
   "variants": [
     {
-      "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch028-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/chuyen-sinh-di-gioi/ch028-640.webp",
       "width": 640,
       "height": 360
     }

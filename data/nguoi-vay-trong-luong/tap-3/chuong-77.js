@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch077.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch077.webp",
   "width": 1280,
   "height": 720,
   "alt": "Người chấm chứng nhận Kết Neo tên Lân, từ hội một đảo khác tới. Bà đọc sổ ba điểm, hỏi vì sao tải nhỏ vẫn cần kê cao vòng đo. Kha dựng vị trí ấy bằng đồ trên bàn, không mang bộ đã thuộc từ lớp.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch077-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch077-640.webp",
       "width": 640,
       "height": 360
     }

@@ -33,13 +33,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch042.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch042.webp",
   "width": 1280,
   "height": 720,
   "alt": "Sau bữa cơm, Hà Lâm và Hà Nghi ngồi lựa hạt trên một chiếc nia nhỏ.",
   "variants": [
     {
-      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch042-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch042-640.webp",
       "width": 640,
       "height": 360
     }

@@ -27,13 +27,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch408.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch408.webp",
   "width": 1280,
   "height": 720,
   "alt": "Hà Lâm và Hà Nghi đứng cạnh hai khoảnh đất đã chuẩn bị nhưng chưa trồng cây; hai can nước ở mép đất.",
   "variants": [
     {
-      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch408-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch408-640.webp",
       "width": 640,
       "height": 360
     }

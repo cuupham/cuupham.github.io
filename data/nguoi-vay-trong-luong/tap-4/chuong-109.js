@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch109.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch109.webp",
   "width": 1280,
   "height": 720,
   "alt": "Đêm, cậu tỉnh vì tiếng cáp ngoài bến, tưởng tiếng hít thở của mình. Thoa kéo ghế ngồi trong tầm mắt, không hứa sáng mai sẽ khỏi. Kha nhìn ánh đèn trên bức tường gỗ. Cậu vẫn còn trong một chuyến khảo sát, nhưng từ giường này điều cần đo trước hết là khoảng nghỉ giữa hai hơi của chính mình.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch109-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch109-640.webp",
       "width": 640,
       "height": 360
     }

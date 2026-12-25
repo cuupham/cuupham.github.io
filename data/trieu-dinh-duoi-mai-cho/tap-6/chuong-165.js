@@ -22,13 +22,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch165.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch165.webp",
   "width": 1280,
   "height": 720,
   "alt": "Người mẹ xê chiếc chõ rỗng để con đặt bát cơm ở chỗ khuất gió.",
   "variants": [
     {
-      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch165-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch165-640.webp",
       "width": 640,
       "height": 360
     }

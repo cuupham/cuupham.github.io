@@ -72,13 +72,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/do-thi-hien-dai/ch019.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/do-thi-hien-dai/ch019.webp",
   "width": 1280,
   "height": 720,
   "alt": "Tối chủ nhật, Vy đặt điện thoại dựa vào cốc, bật đồng hồ ba mươi phút. Mai Anh ngồi bên kia bàn, cầm bản mô tả vị trí bạn đã in.",
   "variants": [
     {
-      "path": "assets/images/illustrations/do-thi-hien-dai/ch019-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/do-thi-hien-dai/ch019-640.webp",
       "width": 640,
       "height": 360
     }

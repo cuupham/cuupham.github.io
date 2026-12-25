@@ -29,13 +29,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch068.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch068.webp",
   "width": 1280,
   "height": 720,
   "alt": "Duyên lật tấm ảnh ở bàn trạm để kiểm ghi chú mặt sau, khi Hà Nghi đang chuẩn bị bản giải thích.",
   "variants": [
     {
-      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch068-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch068-640.webp",
       "width": 640,
       "height": 360
     }

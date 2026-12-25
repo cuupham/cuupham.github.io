@@ -29,13 +29,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch371.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch371.webp",
   "width": 1280,
   "height": 720,
   "alt": "Người giữ lối chỉ bậc đá đầu nhánh; Nghi giữ bản vẽ, Tuân và người khảo sát đứng nghe.",
   "variants": [
     {
-      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch371-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch371-640.webp",
       "width": 640,
       "height": 360
     }

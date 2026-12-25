@@ -60,13 +60,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch027.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/tien-hiep-huyen-huyen/ch027.webp",
   "width": 1280,
   "height": 720,
   "alt": "Tên của Hoài được tháo khỏi vành chuông, lưỡi kìm cắt sợi đồng nối tắt, nét đỏ rút lại, mặt nước hốc đệm gợn rồi chảy về tuyến đã mở.",
   "variants": [
     {
-      "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch027-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/tien-hiep-huyen-huyen/ch027-640.webp",
       "width": 640,
       "height": 360
     }

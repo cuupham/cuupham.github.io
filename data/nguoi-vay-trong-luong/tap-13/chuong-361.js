@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch361.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch361.webp",
   "width": 1280,
   "height": 720,
   "alt": "Rêu về muộn hơn chuyến thường một chút, vẫn trong giờ đã tính cho việc học. Em đặt bài sai cùng bài sửa vào một túi, không giấu tờ đầu dưới đáy hòm. Bên lề vở, em viết câu hỏi về cách nhận ra mốc trước khi tính, chừa khoảng để nghe trả lời buổi sau. Đèn nhà bên tắt trước khi em cất bút. Trên trang giấy, vết mực kẻ đẹp vẫn còn; em gấp vở sao cho cả đường sửa cũng nằm nguyên bên trong.",
   "variants": [
     {
-    "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch361-640.webp",
+    "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch361-640.webp",
     "width": 640,
     "height": 360
     }

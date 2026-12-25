@@ -25,13 +25,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch356.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch356.webp",
   "width": 1280,
   "height": 720,
   "alt": "Tối, cô xếp thư theo cách mình tìm được, để vật chặn giấy bên ngoài vì còn dùng trên bàn. Có lá của Kha cô chưa muốn đọc lại. Cô vẫn cất nó, không phải chọn giữa đem ra kể và quên đi. Ngoài kho, tờ thông báo mới đã có người đọc mặt sau, nơi ghi cách hỏi khi hết giờ. Ở nhà, nắp hộp khép kín, và cô còn đủ chỗ trên bàn cho bát nước Du vừa đặt xuống.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch356-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch356-640.webp",
       "width": 640,
       "height": 360
     }

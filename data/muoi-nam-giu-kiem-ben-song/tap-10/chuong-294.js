@@ -28,13 +28,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch294.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch294.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày sáu trăm sáu mươi tám, người ghi chặn que tính trước khi nó chạm dòng cuối, hai khoản cùng nằm dưới số lô đã khiến người đọc tưởng chúng là giá thép.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch294-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch294-640.webp",
       "width": 640,
       "height": 360
     }

@@ -99,7 +99,7 @@
   height: var(--hung-mua-field-height);
   overflow: hidden;
   background:
-    url("/assets/images/games/hung-mua/courtyard.svg?v=54a6e216bc8a") center bottom / cover no-repeat,
+    url("https://tobirift-assets.m-y-m-t.workers.dev/assets/images/games/hung-mua/courtyard.svg?v=54a6e216bc8a") center bottom / cover no-repeat,
     linear-gradient(#1b2c3c 0%, #3e5b63 78%, #142a38 78%);
 }
 
@@ -195,6 +195,6 @@
 .hung-mua-cover {
   position: absolute;
   inset: 0;
-  background: url("/assets/images/games/covers/hung-mua.svg") center / cover no-repeat;
+  background: url("https://tobirift-assets.m-y-m-t.workers.dev/assets/images/games/covers/hung-mua.svg") center / cover no-repeat;
 }
 .hung-mua-cover > i { display: none; }

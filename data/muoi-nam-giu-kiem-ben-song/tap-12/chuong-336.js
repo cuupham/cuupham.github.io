@@ -32,13 +32,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch336.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch336.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày tám trăm lẻ ba, tiếng nước rơi vào chậu làm người giữ sổ thức trước gà, vệt dột mới ở sát chân giá, giấy vẫn khô nhưng không còn chỗ dời giá.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch336-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch336-640.webp",
       "width": 640,
       "height": 360
     }

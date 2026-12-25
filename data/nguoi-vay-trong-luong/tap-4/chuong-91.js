@@ -25,13 +25,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch091.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch091.webp",
   "width": 1280,
   "height": 720,
   "alt": "Chiều, xe Du rời bến. Kha giơ bàn tay trái còn run, bàn tay kia giữ tay vịn. Trong túi cậu có tin đồng đã tới, chưa có tin neo đứng vững.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch091-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch091-640.webp",
       "width": 640,
       "height": 360
     }

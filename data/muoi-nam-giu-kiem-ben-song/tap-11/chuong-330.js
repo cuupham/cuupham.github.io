@@ -29,13 +29,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch330.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch330.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày bảy trăm tám mươi chín, mùi cơm mới tới trước tiếng người mang báo, Lưu nhờ đặt bì lên chỗ khô, đợi người chăm kê bát xong mới nghe.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch330-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch330-640.webp",
       "width": 640,
       "height": 360
     }

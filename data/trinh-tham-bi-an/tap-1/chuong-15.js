@@ -73,13 +73,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/trinh-tham-bi-an/ch015.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trinh-tham-bi-an/ch015.webp",
   "width": 1280,
   "height": 720,
   "alt": "Trên bản gốc tờ hướng dẫn, nét ký cuối mặt sau là mực viết trực tiếp. Kết quả đối chiếu theo yêu cầu giám định phù hợp với chữ ký Kiệt từ những tài liệu có nguồn xác định.",
   "variants": [
     {
-      "path": "assets/images/illustrations/trinh-tham-bi-an/ch015-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trinh-tham-bi-an/ch015-640.webp",
       "width": 640,
       "height": 360
     }

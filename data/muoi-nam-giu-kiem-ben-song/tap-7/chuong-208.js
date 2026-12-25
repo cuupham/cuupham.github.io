@@ -31,13 +31,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch208.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch208.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày bốn trăm mười bốn, mưa chạm mép ván, Lành gọi dừng, Trầm giữ đò ngoài dây, người kê cáng quay đầu theo lối trống.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch208-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch208-640.webp",
       "width": 640,
       "height": 360
     }

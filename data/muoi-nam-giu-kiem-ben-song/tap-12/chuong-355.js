@@ -31,13 +31,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch355.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch355.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày tám trăm ba mươi sáu, những nhà chưa gọi không còn đường qua mái chờ đã sụp, người coi trải danh đợt còn lại trên bàn, cạnh báo nước và số chỗ nằm.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch355-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch355-640.webp",
       "width": 640,
       "height": 360
     }

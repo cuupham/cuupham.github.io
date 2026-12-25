@@ -27,13 +27,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch039.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch039.webp",
   "width": 1280,
   "height": 720,
   "alt": "Hà Nghi đưa điện thoại lên trước phiếu kiểm, bên ngoài một dải trời sáng mở giữa hai mảng mây xám.",
   "variants": [
     {
-      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch039-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch039-640.webp",
       "width": 640,
       "height": 360
     }

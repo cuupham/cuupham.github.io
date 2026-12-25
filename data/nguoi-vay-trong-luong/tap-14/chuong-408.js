@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch408.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch408.webp",
   "width": 1280,
   "height": 720,
   "alt": "Tối ở Bãi Vành, bà mang ít thức ăn qua người hàng xóm đã giúp hỏi chỗ kho từ trước. Gió ngoài hiên bị nẹp cửa chặn bớt, trong nhà có tiếng người tìm bát. Món giữ lại ở vị trí đã thuận, bề mặt sẫm vẫn thấy nếu nhìn gần. Bà xoa tay mỏi, ngồi xuống ăn. Dưới nền có người từng muốn mua, trên cao có hai món vừa tới nhà khác; đường vận chuyển vẫn cần nguồn và người riêng, còn bữa tối của bà đã ở ngay đây.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch408-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch408-640.webp",
       "width": 640,
       "height": 360
     }

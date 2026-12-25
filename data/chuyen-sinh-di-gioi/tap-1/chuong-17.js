@@ -121,13 +121,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch017.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/chuyen-sinh-di-gioi/ch017.webp",
   "width": 1280,
   "height": 720,
   "alt": "Nước đầu tiên tới máng phụ vào giữa trưa, mang màu đất của thành bể vừa lộ, An cầm chiếc bát đưa một đứa trẻ nhìn đáy, chỉ sang nồi đậy nắp trên bếp.",
   "variants": [
     {
-      "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch017-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/chuyen-sinh-di-gioi/ch017-640.webp",
       "width": 640,
       "height": 360
     }

@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch003.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch003.webp",
   "width": 1280,
   "height": 720,
   "alt": "Lệ chuẩn bị bài thử với viên trữ nhiệt và chén đá.",
   "variants": [
     {
-      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch003-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch003-640.webp",
       "width": 640,
       "height": 360
     }

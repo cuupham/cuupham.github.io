@@ -28,13 +28,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch364.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch364.webp",
   "width": 1280,
   "height": 720,
   "alt": "Người đại diện chủ hàng đặt tay lên gói trong kiện đã mở, Tuân cầm bản kê; Hà Nghi và hai người đóng hàng đứng nhìn.",
   "variants": [
     {
-      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch364-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch364-640.webp",
       "width": 640,
       "height": 360
     }

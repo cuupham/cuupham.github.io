@@ -27,13 +27,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch414.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch414.webp",
   "width": 1280,
   "height": 720,
   "alt": "Kha và Tín đứng ngoài vạch vàng, tổ chuyên trách đối giấy cạnh toa đã dừng; hộp cá nhân ở trên giá.",
   "variants": [
     {
-      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch414-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch414-640.webp",
       "width": 640,
       "height": 360
     }

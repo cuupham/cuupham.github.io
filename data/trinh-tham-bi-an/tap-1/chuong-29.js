@@ -67,13 +67,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/trinh-tham-bi-an/ch029.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trinh-tham-bi-an/ch029.webp",
   "width": 1280,
   "height": 720,
   "alt": "Bộ nghiệm thu đặt trên bàn phòng họp sau khi các kiểm tra liên quan đã xong. Quân đọc khối lượng thực hiện, kết quả và giới hạn phạm vi. Một dòng nói kiểm toàn bộ hệ thống khiến anh dừng lại.",
   "variants": [
     {
-      "path": "assets/images/illustrations/trinh-tham-bi-an/ch029-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trinh-tham-bi-an/ch029-640.webp",
       "width": 640,
       "height": 360
     }

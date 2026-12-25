@@ -29,13 +29,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch297.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch297.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày sáu trăm bảy mươi tám, tại bàn đối lô, ba số việc được đọc trước khi mở hàng tiền, mục chế tác, chứng giao và chứng nhận đã có đường nối.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch297-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch297-640.webp",
       "width": 640,
       "height": 360
     }

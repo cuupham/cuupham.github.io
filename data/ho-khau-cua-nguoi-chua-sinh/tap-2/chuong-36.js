@@ -35,13 +35,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch036.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch036.webp",
   "width": 1280,
   "height": 720,
   "alt": "Oanh nhúng săm xe vào chậu nước, Miên đợi bên cạnh khi bọt khí nổi lên từ chỗ thủng.",
   "variants": [
     {
-      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch036-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch036-640.webp",
       "width": 640,
       "height": 360
     }

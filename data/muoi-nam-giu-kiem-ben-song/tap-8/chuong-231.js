@@ -34,13 +34,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch231.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch231.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày bốn trăm tám mươi tư, hai bản trả lời nằm cạnh bát thuốc nguội: cùng nói đập cũ, nhưng một bản đặt nó ở phía thành, bản kia ở vùng bãi thấp.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch231-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch231-640.webp",
       "width": 640,
       "height": 360
     }

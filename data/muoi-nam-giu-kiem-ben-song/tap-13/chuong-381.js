@@ -30,13 +30,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch381.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch381.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày chín trăm bốn mươi sáu, Lưu nói trước khi người ghi chuyển sang mục khác, đừng bỏ câu ấy vì cậu đang nằm.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch381-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch381-640.webp",
       "width": 640,
       "height": 360
     }

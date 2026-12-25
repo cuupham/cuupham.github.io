@@ -86,13 +86,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch014.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/sieu-nang-hoc-duong/ch014.webp",
   "width": 1280,
   "height": 720,
   "alt": "Giọng Diệu Vân trở lại bằng một tiếng thở trong chiếc loa cũ, An bỏ bút, Bách ngẩng đầu, Linh nhìn sang mẹ mình, thầy Hòa đứng dậy trước, yêu cầu mọi người giữ nguyên vị trí.",
   "variants": [
     {
-      "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch014-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/sieu-nang-hoc-duong/ch014-640.webp",
       "width": 640,
       "height": 360
     }

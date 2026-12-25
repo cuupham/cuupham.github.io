@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch214.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch214.webp",
   "width": 1280,
   "height": 720,
   "alt": "Tối, thư Sen báo neo nhà vẫn ổn qua lượt kiểm của Cẩn. Bác hỏi trong thư trước cậu có quên kể đã ăn món gì không, vì toàn thấy giấy. Kha viết về canh rễ cay và buổi khâu bìa, rồi mới nói một điểm nền đã phải bỏ. Cậu không xin lỗi bác vì chưa mang về mặt đất. Khi gấp thư, mùi canh còn bám ngón phải; tay trái run như cũ, vòng nợ nằm ở số không. Trên bàn bên cạnh, lịch chuyến mới có một khoảng trắng phải tìm tiền để điền.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch214-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch214-640.webp",
       "width": 640,
       "height": 360
     }

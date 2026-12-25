@@ -29,13 +29,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch033.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch033.webp",
   "width": 1280,
   "height": 720,
   "alt": "Duyên kéo dây khỏi mép bùn khi cọc phía bên kia nghiêng; Hà Nghi đứng trên lối cao quan sát.",
   "variants": [
     {
-      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch033-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch033-640.webp",
       "width": 640,
       "height": 360
     }

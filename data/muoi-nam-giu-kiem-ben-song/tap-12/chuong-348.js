@@ -30,13 +30,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch348.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch348.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày tám trăm hai mươi sáu, sợi dây ở đầu chiếu căng lên rồi chùng lại, đôi khiêng thứ hai dừng trước khúc quanh trong lượt tập, bao tải vẫn nằm giữa chiếu.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch348-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch348-640.webp",
       "width": 640,
       "height": 360
     }

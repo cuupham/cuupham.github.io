@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch185.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch185.webp",
   "width": 1280,
   "height": 720,
   "alt": "Tối ấy, Kha gửi Sen số tiền đã đối chiếu được, cả phần chưa biết. Cậu viết Bãi Vành không cần nhận thỏa thuận chỉ vì cháu đang ở bàn ấy. Bác có thể hỏi qua Cẩn, chọn người khác, hoặc đợi. Tờ thư gấp lại cạnh vòng đo cổ tay vẫn không thêm vạch. Cả tuần cậu chưa vận phép; mệt do ngồi và lo không được ghi thành khoản nợ đã trả thay ai. Ngoài sân, Hinh đếm tiền bánh cho bà, đếm lại khi sai. Kha nghe tiếng đếm đều, buông ý muốn làm tổng số lớn hơn để ngày hôm nay có vẻ xứng công.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch185-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch185-640.webp",
       "width": 640,
       "height": 360
     }

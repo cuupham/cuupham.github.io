@@ -33,13 +33,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch420.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch420.webp",
   "width": 1280,
   "height": 720,
   "alt": "Hôm ấy tròn mười năm từ buổi Chử Bồng đem thanh kiếm số ba mươi sáu trở lại, Phan Độ đặt bao kiếm lên bàn ngoài Thu Thủy.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch420-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch420-640.webp",
       "width": 640,
       "height": 360
     }

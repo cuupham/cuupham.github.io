@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch060.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch060.webp",
   "width": 1280,
   "height": 720,
   "alt": "Xe thư mới đưa họ qua tầng mây mỏng. Thành treo ngược hiện ra trước khi Kha hiểu mình đang nhìn gì: nhà bám dưới sườn đảo, giàn cầu quay quanh bụng đá, cửa sổ sáng về phía khoảng trời sâu. Không có người đi ngược trọng lực; mọi sàn đều treo bằng kết cấu có thể nhìn thấy.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch060-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch060-640.webp",
       "width": 640,
       "height": 360
     }

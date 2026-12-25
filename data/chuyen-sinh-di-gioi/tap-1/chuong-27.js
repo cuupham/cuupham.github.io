@@ -107,13 +107,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch027.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/chuyen-sinh-di-gioi/ch027.webp",
   "width": 1280,
   "height": 720,
   "alt": "An ở lại cất bàn, chiếc nêm Tự chèn từ sáng rơi ra, làm bát nước sót nghiêng xuống nền, ông nhặt nó bỏ túi, bảo ngày mai dùng cho chân chõng ở nhà.",
   "variants": [
     {
-      "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch027-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/chuyen-sinh-di-gioi/ch027-640.webp",
       "width": 640,
       "height": 360
     }

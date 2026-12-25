@@ -29,13 +29,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch315.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch315.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày bảy trăm bốn mươi bốn, bản căn cứ được đọc tại bến trước khi ai cộng một số mới, trên bàn người giữ đặt thước chặn cạnh hai mục được phép sao.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch315-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch315-640.webp",
       "width": 640,
       "height": 360
     }

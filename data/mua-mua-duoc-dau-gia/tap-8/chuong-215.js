@@ -28,13 +28,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch215.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch215.webp",
   "width": 1280,
   "height": 720,
   "alt": "Tuân xoay trang giấy về phía mình để ghi những chỗ cần hỏi theo tuyến, Hà Nghi dừng bút lắng nghe.",
   "variants": [
     {
-      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch215-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch215-640.webp",
       "width": 640,
       "height": 360
     }

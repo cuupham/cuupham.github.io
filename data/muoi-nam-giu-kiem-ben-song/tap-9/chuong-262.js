@@ -36,13 +36,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch262.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch262.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày năm trăm bảy mươi, đồng tiền phía Trác đè góc bản điều kiện vừa trả, Lưu cần chốt ai trả công buổi hỏi trước khi báo ngày cho Lộc.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch262-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch262-640.webp",
       "width": 640,
       "height": 360
     }

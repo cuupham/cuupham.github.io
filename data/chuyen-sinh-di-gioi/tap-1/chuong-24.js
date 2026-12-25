@@ -120,13 +120,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch024.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/chuyen-sinh-di-gioi/ch024.webp",
   "width": 1280,
   "height": 720,
   "alt": "Đến lượt thứ ba, nước tràn vào phần ruộng thấp được khoanh, những hàng cây đầu nghiêng cùng một phía, An đứng cùng người ghi đếm số hàng bị ảnh hưởng chứ không nhìn tránh.",
   "variants": [
     {
-      "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch024-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/chuyen-sinh-di-gioi/ch024-640.webp",
       "width": 640,
       "height": 360
     }

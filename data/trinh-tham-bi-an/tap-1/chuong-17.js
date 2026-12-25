@@ -66,13 +66,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/trinh-tham-bi-an/ch017.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trinh-tham-bi-an/ch017.webp",
   "width": 1280,
   "height": 720,
   "alt": "An đặt bản xác nhận giao dịch cạnh bản Đạt đã tự mở trên điện thoại. Trong ngày, anh chuyển hai mươi bốn triệu đến một đơn vị bán hàng nội thất, mười một triệu bốn đến Bảo và để lại sáu trăm nghìn.",
   "variants": [
     {
-      "path": "assets/images/illustrations/trinh-tham-bi-an/ch017-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trinh-tham-bi-an/ch017-640.webp",
       "width": 640,
       "height": 360
     }

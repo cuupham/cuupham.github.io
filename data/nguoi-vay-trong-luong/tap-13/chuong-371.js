@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch371.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch371.webp",
   "width": 1280,
   "height": 720,
   "alt": "Tối ấy Rêu làm thêm đúng một bài ngắn, kiểm cả mặt sau tờ giấy rồi cất vào túi. Em còn thời gian ngồi ăn quả chín cùng người nhà. Chiếc hộp rỗng nằm lại ở lớp, ngày mai sẽ được dùng cho nhóm khác. Trong bài của em, ô chờ đã có câu hỏi cụ thể và nơi nhận rõ. Em không còn muốn lấp nó bằng chữ chỉ để trang trông hoàn tất. Ngoài hiên, tiếng rửa bát dừng; em đứng dậy mang chiếc khăn đã hong vào trước khi sương xuống.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch371-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch371-640.webp",
       "width": 640,
       "height": 360
     }

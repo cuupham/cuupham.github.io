@@ -37,13 +37,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch271.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch271.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày năm trăm chín mươi mốt, Lưu nhận hồi đáp từ nơi quản công trình trong kinh, vệt nước mái hiên rơi đúng chỗ tên người đi thay còn bỏ trắng.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch271-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch271-640.webp",
       "width": 640,
       "height": 360
     }

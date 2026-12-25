@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch026.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch026.webp",
   "width": 1280,
   "height": 720,
   "alt": "Cô Đo cùng Lệ đối chiếu hai bộ số liệu.",
   "variants": [
     {
-      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch026-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch026-640.webp",
       "width": 640,
       "height": 360
     }

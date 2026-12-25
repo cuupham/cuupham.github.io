@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch368.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch368.webp",
   "width": 1280,
   "height": 720,
   "alt": "Trên cao, bà Sồi ăn bát canh hơi mặn, nghe người nhà trêu mình đã mua thêm muối mà vẫn quên nếm. Bà bật cười rồi chan ít nước. Ngoài sân, những dải sợi cuối cùng được đem vào trước sương. Kỳ mới có người trực thật và ngày kết thúc thật; tới gần ngày ấy họ sẽ phải hỏi tiếp bằng điều kiện khi đó. Còn đêm nay bà cất phiếu đã nhận vào hộp, gỡ nút dây quá chặt ở quai túi để sáng mai bàn tay mình không phải kéo đau.",
   "variants": [
     {
-    "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch368-640.webp",
+    "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch368-640.webp",
     "width": 640,
     "height": 360
     }

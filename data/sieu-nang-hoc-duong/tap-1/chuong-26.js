@@ -68,13 +68,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch026.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/sieu-nang-hoc-duong/ch026.webp",
   "width": 1280,
   "height": 720,
   "alt": "Mẹ đem nước ra cho mình và An, đặt thêm một cốc rỗng ở chỗ Nhịp yêu cầu để cắm chiếc bút, ngoài vòng nắng bà ngồi đủ gần để nghe, không cầm tay ai ký vào tờ lựa chọn.",
   "variants": [
     {
-      "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch026-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/sieu-nang-hoc-duong/ch026-640.webp",
       "width": 640,
       "height": 360
     }

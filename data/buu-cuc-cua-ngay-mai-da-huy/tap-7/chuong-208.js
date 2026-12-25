@@ -28,13 +28,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch208.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch208.webp",
   "width": 1280,
   "height": 720,
   "alt": "Người vợ vẫn giữ cửa lồng khi nhắc lại lời muốn gặp mẹ, còn cháu bà An ngồi cạnh bàn lắng nghe.",
   "variants": [
     {
-      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch208-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch208-640.webp",
       "width": 640,
       "height": 360
     }

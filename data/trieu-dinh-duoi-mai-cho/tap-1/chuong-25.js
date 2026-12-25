@@ -28,13 +28,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch025.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch025.webp",
   "width": 1280,
   "height": 720,
   "alt": "Hà Côi chống sào đưa thuyền nan rời bậc đá, còn Đỗ Khuê đứng trên chỗ khô cạnh hai chiếc rổ đã dời lên.",
   "variants": [
     {
-      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch025-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch025-640.webp",
       "width": 640,
       "height": 360
     }

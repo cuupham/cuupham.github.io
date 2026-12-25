@@ -31,13 +31,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch397.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch397.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày một nghìn ba mươi hai, mép giấy vay còn dính, người chủ không bóc ra, phần đọc được đã đủ cho khoản khắc phục.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch397-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch397-640.webp",
       "width": 640,
       "height": 360
     }

@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch200.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch200.webp",
   "width": 1280,
   "height": 720,
   "alt": "Hực đem hai giấy nhận tới cùng tiền công sổ còn giữ, Lưu xin đọc lần nữa, chậm hơn ở chữ lượt.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch200-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch200-640.webp",
       "width": 640,
       "height": 360
     }

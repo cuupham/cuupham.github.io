@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch084.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch084.webp",
   "width": 1280,
   "height": 720,
   "alt": "Cha Ngạn đến nhà hội xin gặp riêng con; cậu mang giấy rút bảo trợ, trở về với mùi trà nóng.",
   "variants": [
     {
-      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch084-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch084-640.webp",
       "width": 640,
       "height": 360
     }

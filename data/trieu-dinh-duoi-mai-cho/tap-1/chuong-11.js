@@ -30,13 +30,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch011.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch011.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ở bờ bên kia, người chằm lưới mở ba bó dây đay trên chiếu để kiểm tra, Đỗ Khuê ngồi bên chiếc thúng.",
   "variants": [
     {
-      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch011-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch011-640.webp",
       "width": 640,
       "height": 360
     }

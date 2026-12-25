@@ -20,13 +20,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch278.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch278.webp",
   "width": 1280,
   "height": 720,
   "alt": "Bà may ôm bọc áo sát vào bụng, còn Vân ngồi đối diện nhìn phần quai dép lộ ra.",
   "variants": [
     {
-      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch278-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch278-640.webp",
       "width": 640,
       "height": 360
     }

@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch090.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch090.webp",
   "width": 1280,
   "height": 720,
   "alt": "Miên cầm bảng học đến buổi xét đầu sau một tháng, làm được phần vệ sinh, ghi giờ và đọc lại dưới giám sát.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch090-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch090-640.webp",
       "width": 640,
       "height": 360
     }

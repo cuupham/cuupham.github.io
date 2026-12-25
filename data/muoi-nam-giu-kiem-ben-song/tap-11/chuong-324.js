@@ -30,13 +30,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch324.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch324.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày bảy trăm bảy mươi mốt, tấm đỡ được kéo khỏi giọt nước rơi từ khuỷu áo người mới tới, bên giữ sổ quân nhu mở chứng nhận theo phạm vi đã thuận.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch324-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch324-640.webp",
       "width": 640,
       "height": 360
     }

@@ -29,13 +29,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch299.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch299.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày sáu trăm tám mươi sáu, Kha kéo tờ xin đối khoản hộ vận lại gần người viết, ông chỉ được yêu cầu xem một số chuyển trong bản chứng đã cấp.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch299-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch299-640.webp",
       "width": 640,
       "height": 360
     }

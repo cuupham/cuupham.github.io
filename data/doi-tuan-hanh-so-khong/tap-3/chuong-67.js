@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch067.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/doi-tuan-hanh-so-khong/ch067.webp",
   "width": 1280,
   "height": 720,
   "alt": "Đội về trọ với vệt phấn ở gấu quần.",
   "variants": [
     {
-      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch067-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/doi-tuan-hanh-so-khong/ch067-640.webp",
       "width": 640,
       "height": 360
     }

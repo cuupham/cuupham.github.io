@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch083.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch083.webp",
   "width": 1280,
   "height": 720,
   "alt": "Tối, cô ngồi vá túi quà Nhạn gửi, đường chỉ đi qua vết sờn cũ. Kha không hỏi hai anh em đã thôi giận chưa. Cậu hỏi có cần giữ đèn lâu hơn, rồi châm thêm dầu.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch083-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch083-640.webp",
       "width": 640,
       "height": 360
     }

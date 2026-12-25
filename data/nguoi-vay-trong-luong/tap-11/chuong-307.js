@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch307.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch307.webp",
   "width": 1280,
   "height": 720,
   "alt": "Tối tới, cô mắc túi của mình lên móc, thấy quai cũ đã sờn ở phía chạm gỗ. Ngày mai cô sẽ mang ra thợ quen hỏi giá sửa, không chờ đứt mới tự trách. Trên cao, chiếc chốt mới còn chưa lên tàu; dưới này, lịch quan sát đợt sau vẫn đang xin ý kiến. Hai việc có người phụ trách khác nhau, không cần gom vào bàn cô mới được tiếp tục. Miên ngồi cạnh cửa, nghe tiếng kéo cắt vải nhà bên và chờ nước vừa đun bớt nóng để uống.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch307-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch307-640.webp",
       "width": 640,
       "height": 360
     }

@@ -66,13 +66,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch021.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/tien-hiep-huyen-huyen/ch021.webp",
   "width": 1280,
   "height": 720,
   "alt": "Bà Tống nhờ mở cửa sổ vì mùi thuốc làm buồn nôn; bà kể về chiếc cân cũ, lần này bà không dừng ở sáu cân thiếu.",
   "variants": [
     {
-      "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch021-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/tien-hiep-huyen-huyen/ch021-640.webp",
       "width": 640,
       "height": 360
     }

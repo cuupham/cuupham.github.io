@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch192.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch192.webp",
   "width": 1280,
   "height": 720,
   "alt": "Đào đặt cáng trống trước cửa, Lưu nhìn sơ đồ thấy một nét mực cũng là chỗ bắt người khác gắng quá sức.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch192-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch192-640.webp",
       "width": 640,
       "height": 360
     }

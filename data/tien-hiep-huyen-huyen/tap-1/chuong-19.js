@@ -46,13 +46,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch019.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/tien-hiep-huyen-huyen/ch019.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngô Thận kê bàn trên nền hành lang, đặt bản mục lục trước, bản sao sau, từng món nằm trong khay riêng; Hoài được đặt dưới mái hành lang, ngoài cửa mở của gian nghị sự.",
   "variants": [
     {
-      "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch019-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/tien-hiep-huyen-huyen/ch019-640.webp",
       "width": 640,
       "height": 360
     }

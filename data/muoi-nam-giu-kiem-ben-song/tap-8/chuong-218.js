@@ -32,13 +32,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch218.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch218.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày bốn trăm bốn mươi bốn, tách trà nguội để lại vòng đục trên bàn, nét mực trong tay Lưu đứt ngang ở chữ đai, tê chạy tới ngón út phải.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch218-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch218-640.webp",
       "width": 640,
       "height": 360
     }

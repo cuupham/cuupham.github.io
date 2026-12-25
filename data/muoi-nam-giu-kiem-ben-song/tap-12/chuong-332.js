@@ -31,13 +31,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch332.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch332.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày bảy trăm chín mươi lăm, người giữ nhật ghi chặn đầu bút định kéo sang chữ vận hành, trên bàn mở sổ chỉ có phần được phép đối.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch332-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch332-640.webp",
       "width": 640,
       "height": 360
     }

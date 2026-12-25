@@ -21,13 +21,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/doi-chong/ch007.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/doi-chong/ch007.webp",
   "width": 1280,
   "height": 720,
   "alt": "Hân lấy hai phong bì cũ, chia phần tiền ăn uống và tiền đi lại vào từng phong bì.",
   "variants": [
     {
-      "path": "assets/images/illustrations/doi-chong/ch007-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/doi-chong/ch007-640.webp",
       "width": 640,
       "height": 360
     }

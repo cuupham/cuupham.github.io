@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch177.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch177.webp",
   "width": 1280,
   "height": 720,
   "alt": "Hai bản thuê nằm cạnh chìa khóa chiếc đò, chủ đò ký giữ cho kho Chương rồi lại nhận chở đồ đợt khảo.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch177-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch177-640.webp",
       "width": 640,
       "height": 360
     }

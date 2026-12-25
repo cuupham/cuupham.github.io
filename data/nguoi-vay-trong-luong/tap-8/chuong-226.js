@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch226.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch226.webp",
   "width": 1280,
   "height": 720,
   "alt": "Tối, họ treo bản phân ca ngoài phòng tổ, có tên người dự phòng và giờ bàn giao. Kha nhìn từ cửa sạch, không bước vào khoảng mùi dầu mới. Người thay chuông chào cậu rồi nhận chìa khóa hộp tín hiệu. Trong sổ, lượt ngừng còn nguyên một hàng không bị gạch. Một ngày nào đó người ấy có thể đi làm việc khác; thứ ở lại phải đủ rõ cho bàn tay chưa từng nghe Miên gọi, kéo đúng chiếc chuông khi không thấy đường phía trước.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch226-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch226-640.webp",
       "width": 640,
       "height": 360
     }

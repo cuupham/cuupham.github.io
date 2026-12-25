@@ -34,13 +34,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch338.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch338.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày tám trăm lẻ sáu, thanh chống vừa nhích khỏi rãnh thì tiếng gọi dừng vang lên, người coi cửa thấy hai phu đặt đòn bẩy dưới khung guồng đang bị khóa.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch338-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch338-640.webp",
       "width": 640,
       "height": 360
     }

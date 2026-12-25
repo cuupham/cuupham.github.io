@@ -790,7 +790,7 @@ export function createPortalScene(welcome) {
   async function loadImage(name) {
     if (art[name]) return;
     const image = new Image();
-    image.src = `/assets/images/welcome/portal/${name}.webp`;
+    image.src = `https://tobirift-assets.m-y-m-t.workers.dev/assets/images/welcome/portal/${name}.webp`;
     await image.decode();
     art[name] = image;
   }

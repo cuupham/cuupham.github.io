@@ -27,13 +27,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch372.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch372.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày chín trăm mười bốn, người đối nguồn dừng ngón tay trước cột người giao, không cho viên chép kéo nét sang cột bên cạnh.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch372-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch372-640.webp",
       "width": 640,
       "height": 360
     }

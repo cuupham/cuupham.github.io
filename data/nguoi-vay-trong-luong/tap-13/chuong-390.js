@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch390.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch390.webp",
   "width": 1280,
   "height": 720,
   "alt": "Dưới mái lớp, đèn tắt sau khi người giữ phòng kiểm xong lượt cuối và nhận đủ chìa. Rêu ở nhà kẹp tờ đạt vào bìa, để bài lỗi cạnh nó, mở trang mới cho những buổi tự luyện hữu hạn. Ngoài cửa Miên, chậu nhỏ đã có lá mở; trên Bãi Vành, Sen nhìn phần hạt chưa gieo bằng sự chậm rãi của mình. Mùa học vừa qua có chỗ khép. Sáng kế, mỗi người vẫn phải chọn việc ngày ấy, nhưng không còn nợ một câu trả lời cho nhóm môn đã hoàn tất.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch390-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch390-640.webp",
       "width": 640,
       "height": 360
     }

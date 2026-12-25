@@ -22,13 +22,13 @@ export const CHUONG = {
     "Sáng mai, chiếc chìa khóa của bàn tập chỉ mở đúng một bàn có người đang chờ trông. Lệ nhìn thẻ lần nữa trước khi tắt đèn. Cô chỉ vừa đủ điều kiện bắt đầu học dưới mắt người có quyền cắt nguồn."
   ],
   "minhHoa": {
-    "path": "assets/images/illustrations/hoc-vien-muoi-den/ch071.webp",
+    "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch071.webp",
     "width": 1280,
     "height": 720,
     "alt": "Lệ chỉ nguồn, nơi nhận và mọi đường có thể chạm người trên bộ giá chưa cấp nhiệt, bỏ sót đường qua giá kê ướt.",
     "variants": [
       {
-        "path": "assets/images/illustrations/hoc-vien-muoi-den/ch071-640.webp",
+        "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch071-640.webp",
         "width": 640,
         "height": 360
       }

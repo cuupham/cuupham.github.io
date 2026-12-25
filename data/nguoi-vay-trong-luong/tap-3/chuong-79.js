@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch079.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch079.webp",
   "width": 1280,
   "height": 720,
   "alt": "Khi Vực bước ra, đai cát vẫn nằm trong kho tài sản để đối chiếu, không đeo trên người. Anh mang chiếc áo nhăn và bộ búa cũ. Kha chỉ đường quầy nhận trợ cấp tạm đã có số duyệt, chờ anh quyết định có tới.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch079-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch079-640.webp",
       "width": 640,
       "height": 360
     }

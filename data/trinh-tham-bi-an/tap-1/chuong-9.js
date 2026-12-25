@@ -70,13 +70,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/trinh-tham-bi-an/ch009.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trinh-tham-bi-an/ch009.webp",
   "width": 1280,
   "height": 720,
   "alt": "Lê Đức Tài đến khi áo mưa còn nhỏ nước xuống đôi dép. Anh dựng xe ngoài sân, lấy từ túi chống nước một xấp phiếu giao hàng.",
   "variants": [
     {
-      "path": "assets/images/illustrations/trinh-tham-bi-an/ch009-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trinh-tham-bi-an/ch009-640.webp",
       "width": 640,
       "height": 360
     }

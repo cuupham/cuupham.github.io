@@ -69,13 +69,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch009.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/chuyen-sinh-di-gioi/ch009.webp",
   "width": 1280,
   "height": 720,
   "alt": "Mẻ giao đầu tiên lên xe khi bóng mái kéo dài tới cổng, An đi cạnh mẹ kiểm lại dây chèn, khói lò sau lưng bay thẳng, chậm rãi trong trời lặng gió.",
   "variants": [
     {
-      "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch009-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/chuyen-sinh-di-gioi/ch009-640.webp",
       "width": 640,
       "height": 360
     }

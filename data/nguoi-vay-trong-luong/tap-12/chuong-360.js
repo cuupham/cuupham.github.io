@@ -25,13 +25,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch360.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch360.webp",
   "width": 1280,
   "height": 720,
   "alt": "Họ ăn lúc ngoài phố có người đang bắt đầu ca khác. Ở một bến cao, đèn xưởng còn sáng; trong kho, người trực đã bàn giao và khóa phần cửa của mình. Không phải những nơi ấy cùng giờ nghỉ thì căn nhà này mới được yên. Miên chia phần bánh để sáng, đưa đĩa cho Du cất, rồi cùng anh ngồi thêm bên bàn. Dưới mái, chậu vừa gieo chưa có gì nhìn thấy. Cô vẫn tưới đúng phần đã hỏi, để một ít nước cho ngày mai.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch360-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch360-640.webp",
       "width": 640,
       "height": 360
     }

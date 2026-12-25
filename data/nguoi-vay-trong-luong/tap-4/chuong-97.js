@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch097.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch097.webp",
   "width": 1280,
   "height": 720,
   "alt": "Đêm, Kha chép hai danh mục: thư cần chuyển và thiết bị chưa mở. Ngoài cửa, hòm thư được lau sạch để nhận phong bì mới. Chưa có thư nào tới đích, nhưng ít nhất chúng thôi bị gọi là thư không đúng đường.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch097-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch097-640.webp",
       "width": 640,
       "height": 360
     }

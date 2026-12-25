@@ -116,13 +116,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch029.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/chuyen-sinh-di-gioi/ch029.webp",
   "width": 1280,
   "height": 720,
   "alt": "Cậu nói có, nhưng muốn đặt hộp lên giá trong phòng, nơi dễ lấy xuống khi muốn kể lại, thay vì giấu tận đáy hòm, mẹ dọn chỗ giữa sổ lò và mảnh áo cha, An bọc thẻ, xếp giấy, để tờ có chữ đời cũ dưới miếng gốm phẳng chống cong.",
   "variants": [
     {
-      "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch029-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/chuyen-sinh-di-gioi/ch029-640.webp",
       "width": 640,
       "height": 360
     }

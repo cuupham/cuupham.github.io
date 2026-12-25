@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch327.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch327.webp",
   "width": 1280,
   "height": 720,
   "alt": "Miên gói hai trang lịch sử trong bìa khô, viết cho Sen rằng người hàng xóm có thể hỏi thêm theo đầu mối in cuối, còn chuyện cây thì cứ viết riêng về cô. Cô chừa một khoảng trắng cho bác trả lời, dù biết bác thường dùng cả tờ giấy khác. Chiếc chặn giấy nằm trên bàn, nặng đúng sức một vật bình thường giữ mép khỏi gió. Cô nhấc nó lên lấy thư, không có tiếng nào thức dậy bên trong, chỉ tiếng giấy sột soạt và bước Du đi rửa hai chiếc chén.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch327-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch327-640.webp",
       "width": 640,
       "height": 360
     }

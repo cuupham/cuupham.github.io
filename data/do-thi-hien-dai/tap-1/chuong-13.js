@@ -68,13 +68,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/do-thi-hien-dai/ch013.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/do-thi-hien-dai/ch013.webp",
   "width": 1280,
   "height": 720,
   "alt": "Mẹ nhận được, nhắn con nhớ giữ tiền ăn. Mai Anh chụp gửi một bữa cơm, mẹ đáp bằng ảnh đĩa cá kho, hai bức ảnh vụng về nằm cạnh nhau trong cuộc chat.",
   "variants": [
     {
-      "path": "assets/images/illustrations/do-thi-hien-dai/ch013-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/do-thi-hien-dai/ch013-640.webp",
       "width": 640,
       "height": 360
     }

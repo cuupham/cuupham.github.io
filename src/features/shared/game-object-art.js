@@ -1,6 +1,6 @@
 // Stable IDs and Vietnamese names are shared by games that draw these objects.
 // Each original SVG has the same 64 × 64 coordinate space.
-const ART_BASE = '/assets/images/games/game-objects/';
+const ART_BASE = 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/games/game-objects/';
 const names = Object.freeze({
   apple: 'quả táo',
   butterfly: 'con bướm',

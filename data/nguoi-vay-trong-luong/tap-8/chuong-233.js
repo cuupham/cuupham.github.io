@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch233.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch233.webp",
   "width": 1280,
   "height": 720,
   "alt": "Chiều, bản thông báo công khai được đưa ra bến với phần riêng đã che đúng quyền. Không có cảnh người ta lôi Nghiêu qua đám đông, cũng không phải mọi món nợ đều hết hạn cùng hôm ấy. Kha nghe người ngoài hiên đọc to địa chỉ hỏi lại vì người đứng cạnh không nhìn rõ chữ. Cậu khép tập của mình. Có một quầy từ nay phải trả lời bằng sổ người khác giữ; ở chân bến, người cần câu trả lời đã biết nên gõ cửa nào.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch233-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch233-640.webp",
       "width": 640,
       "height": 360
     }

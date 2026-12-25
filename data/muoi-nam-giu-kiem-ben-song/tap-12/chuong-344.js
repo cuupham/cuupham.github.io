@@ -32,13 +32,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch344.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch344.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày tám trăm mười tám, người nhận sửa chặn tay người ghi trước khi đầu bút hạ xuống, bảo để ông nói hết rồi hãy đọc lại.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch344-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch344-640.webp",
       "width": 640,
       "height": 360
     }

@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch355.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch355.webp",
   "width": 1280,
   "height": 720,
   "alt": "Đêm, từ phố vọng tới tiếng xe cuối, không phải chuông gọi cô đi. Du ngồi vá túi áo của mình, thỉnh thoảng hỏi mượn kéo. Miên trải bàn cho kim chỉ khỏi rơi vào khe, nhớ tay Kha từng đặt vật chặn xuống đúng chỗ ấy. Cô để ký ức ở lại mà vẫn nói với Du về buổi chợ hôm sau. Ngoài đường, ca mới có người giữ và ngày hết đã được ghi. Trong nhà, họ có thể dọn bàn khi đã xong phần việc tối nay.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch355-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch355-640.webp",
       "width": 640,
       "height": 360
     }

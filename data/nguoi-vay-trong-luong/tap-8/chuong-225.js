@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch225.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch225.webp",
   "width": 1280,
   "height": 720,
   "alt": "Cuối kỳ, hợp đồng thuê ghi đúng số máy và điều kiện kiểm, không trao quyền thu hay quyền sửa số cân. Lịch có ngày bắt đầu cùng cửa dừng nếu vật tư chưa đạt; chủ đảo mới nhận cho dựng phần chuẩn bị, chưa cho hạ. Kha cất dự toán đã duyệt bên cạnh bản lỗi cũ, không bỏ đi những trang tính hụt. Mưa ngoài hiên đã ngớt. Dưới lớp mây chưa tan, người thợ giữ nền bắt đầu nhận vật liệu cho một bậc dừng đủ tiền để đứng yên.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch225-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch225-640.webp",
       "width": 640,
       "height": 360
     }

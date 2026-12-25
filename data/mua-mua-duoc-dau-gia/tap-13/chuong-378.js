@@ -26,13 +26,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch378.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch378.webp",
   "width": 1280,
   "height": 720,
   "alt": "Tuân đặt hai tờ giấy riêng cạnh nhau, bà giữ vật liệu và Nghi ngồi nghe ở phần khô.",
   "variants": [
     {
-      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch378-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch378-640.webp",
       "width": 640,
       "height": 360
     }

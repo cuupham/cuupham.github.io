@@ -30,13 +30,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch409.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch409.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày một nghìn tám trăm mười lăm, ở bến, ván dẫn chưa có người bệnh đi qua, người lái và hai người chuyển thử chiếc đệm đúng tầm đã định.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch409-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch409-640.webp",
       "width": 640,
       "height": 360
     }

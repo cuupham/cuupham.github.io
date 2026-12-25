@@ -25,13 +25,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch091.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch091.webp",
   "width": 1280,
   "height": 720,
   "alt": "Lưu được Cẩn dìu rời mui thuyền ở Hàm Thủy, tường thành soi dưới nước, thuyền chở rơm qua trước, khói cá nướng bên phố.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch091-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch091-640.webp",
       "width": 640,
       "height": 360
     }

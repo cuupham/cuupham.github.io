@@ -22,13 +22,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch086.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch086.webp",
   "width": 1280,
   "height": 720,
   "alt": "Tiền đội nam được đếm trên bàn trạm trước khi cuộn dây ra khỏi kho, Lưu nhìn các nút tiền tháo ra.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch086-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch086-640.webp",
       "width": 640,
       "height": 360
     }

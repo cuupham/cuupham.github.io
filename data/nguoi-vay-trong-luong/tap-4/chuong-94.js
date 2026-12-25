@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch094.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch094.webp",
   "width": 1280,
   "height": 720,
   "alt": "Đến tầng mây đầu, tiếng thành bị nuốt mất. Khuyết mở bản đồ có một vùng bỏ trắng lớn. Kha nhìn cuộn dây hữu hạn cạnh chân, hiểu tên gọi đã đi xa hơn thứ người đặt tên thực sự từng đo.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch094-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch094-640.webp",
       "width": 640,
       "height": 360
     }

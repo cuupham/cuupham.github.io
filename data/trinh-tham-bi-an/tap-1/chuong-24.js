@@ -72,13 +72,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/trinh-tham-bi-an/ch024.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trinh-tham-bi-an/ch024.webp",
   "width": 1280,
   "height": 720,
   "alt": "Bảng đánh giá tài chính tới trong một buổi mưa muộn. Người mang hồ sơ đặt nó giữa bàn, yêu cầu tắt quạt vì những trang phụ lục chưa đóng hết.",
   "variants": [
     {
-      "path": "assets/images/illustrations/trinh-tham-bi-an/ch024-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trinh-tham-bi-an/ch024-640.webp",
       "width": 640,
       "height": 360
     }

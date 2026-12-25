@@ -29,13 +29,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch334.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch334.webp",
   "width": 1280,
   "height": 720,
   "alt": "Hà Nghi nhìn người khảo sát thu thước trên nền kho khô; đầu thước còn cách chồng vật liệu bên người phụ nữ giữ kho.",
   "variants": [
     {
-      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch334-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch334-640.webp",
       "width": 640,
       "height": 360
     }

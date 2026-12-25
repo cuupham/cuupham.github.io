@@ -22,13 +22,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/doi-chong/ch006.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/doi-chong/ch006.webp",
   "width": 1280,
   "height": 720,
   "alt": "Hân xới một bát cơm, cắt quả trứng luộc làm đôi rồi ngồi ăn.",
   "variants": [
     {
-      "path": "assets/images/illustrations/doi-chong/ch006-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/doi-chong/ch006-640.webp",
       "width": 640,
       "height": 360
     }

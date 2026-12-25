@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch039.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch039.webp",
   "width": 1280,
   "height": 720,
   "alt": "Giá cơ được chuẩn bị cho mẻ thử nhỏ.",
   "variants": [
     {
-      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch039-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch039-640.webp",
       "width": 640,
       "height": 360
     }

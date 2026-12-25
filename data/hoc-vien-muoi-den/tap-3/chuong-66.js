@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch066.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch066.webp",
   "width": 1280,
   "height": 720,
   "alt": "Lệ đo nền sáu vạch cho vật nhận thứ nhất, ghi rõ hai thí nghiệm tách không cộng thành một lần vận hành.",
   "variants": [
     {
-      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch066-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch066-640.webp",
       "width": 640,
       "height": 360
     }

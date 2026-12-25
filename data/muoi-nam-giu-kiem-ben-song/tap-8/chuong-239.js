@@ -34,13 +34,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch239.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch239.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày năm trăm lẻ tám, trong phòng giữ hồ sơ công trình, bản khép việc sửa được mở đúng số đã đối, Quỳnh nhận lượt đọc cuối có quyền xem phần giao vật và chỗ đặt.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch239-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch239-640.webp",
       "width": 640,
       "height": 360
     }

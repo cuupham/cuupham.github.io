@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch090.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch090.webp",
   "width": 1280,
   "height": 720,
   "alt": "Chiều, họ đứng ở cầu thấp nhìn thuyền mây của đoàn được thử dây. Kha không bước lên, gửi thư về Sen báo sẽ chờ phần nghiệm thu. Phía dưới thành là khoảng trời chưa thấy đáy.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch090-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch090-640.webp",
       "width": 640,
       "height": 360
     }

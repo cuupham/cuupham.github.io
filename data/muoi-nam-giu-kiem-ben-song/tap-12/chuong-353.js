@@ -32,13 +32,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch353.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch353.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày tám trăm ba mươi ba, tiếng người báo cắt ngang cơn mưa khi nước chạm vạch dừng, một chiếu đang ở chỗ chờ dưới, người nằm vừa xin nghỉ vì buồn nôn.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch353-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch353-640.webp",
       "width": 640,
       "height": 360
     }

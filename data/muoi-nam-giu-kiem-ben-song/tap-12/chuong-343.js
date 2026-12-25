@@ -32,13 +32,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch343.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch343.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày tám trăm mười sáu, Miên đặt chiếc bát mới xuống bàn rồi dịch nó khỏi mép tay phải của Lưu, chỉ có một bữa trước giờ về học.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch343-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch343-640.webp",
       "width": 640,
       "height": 360
     }

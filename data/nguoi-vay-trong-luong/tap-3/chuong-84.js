@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch084.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch084.webp",
   "width": 1280,
   "height": 720,
   "alt": "Cơ quan dân sự mở phiên hỏi đại lý cước. Người đại diện mang giấy ủy quyền có dấu Thượng khố, yêu cầu rút toàn bộ sơ đồ khỏi bảng công khai vì ảnh hưởng uy tín. Cẩn đưa bản chỉ có khoản thu và mã, hỏi cụ thể dòng nào sai.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch084-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch084-640.webp",
       "width": 640,
       "height": 360
     }

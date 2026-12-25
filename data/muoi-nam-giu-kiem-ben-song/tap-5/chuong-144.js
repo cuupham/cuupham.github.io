@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch144.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch144.webp",
   "width": 1280,
   "height": 720,
   "alt": "Nậu tới kho Phục trưa ngày hai trăm lẻ một, đem hai người tính hàng và bảng các khoản ứng, Liễu ngồi bên cửa.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch144-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch144-640.webp",
       "width": 640,
       "height": 360
     }

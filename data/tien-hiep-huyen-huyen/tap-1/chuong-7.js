@@ -64,13 +64,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch007.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/tien-hiep-huyen-huyen/ch007.webp",
   "width": 1280,
   "height": 720,
   "alt": "Từ dưới cửa, mảnh than cùn được đẩy ra, để lại mấy chữ trên lớp vải Thanh Vân vừa trải: Cá chết. Cha đánh. Hoài bật ra một hơi, vừa giống cười vừa giống khóc.",
   "variants": [
     {
-      "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch007-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/tien-hiep-huyen-huyen/ch007-640.webp",
       "width": 640,
       "height": 360
     }

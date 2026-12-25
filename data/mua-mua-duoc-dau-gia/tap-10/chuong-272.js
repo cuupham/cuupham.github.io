@@ -29,13 +29,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch272.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch272.webp",
   "width": 1280,
   "height": 720,
   "alt": "Người tiếp nhận chỉ vào đầu mũi tên trên tờ Hà Nghi vừa rút ra; cô nhìn xuống theo.",
   "variants": [
     {
-      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch272-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch272-640.webp",
       "width": 640,
       "height": 360
     }

@@ -32,13 +32,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch395.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch395.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày một nghìn mười sáu, lời định riêng về nghề cùng khoản khắc phục tới Thu Thủy, tiền người gửi kiếm nằm ngay ngăn dưới.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch395-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch395-640.webp",
       "width": 640,
       "height": 360
     }

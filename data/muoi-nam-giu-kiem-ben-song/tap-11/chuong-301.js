@@ -30,13 +30,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch301.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch301.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày sáu trăm chín mươi bốn, Vạn đặt bì thư cách chén nước của Lưu một bàn tay, nơi giữ sổ hộ vận đã trả lời được tra đúng số chuyển khoản phụ thu.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch301-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch301-640.webp",
       "width": 640,
       "height": 360
     }

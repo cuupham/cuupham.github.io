@@ -32,13 +32,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch413.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch413.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày hai nghìn hai trăm sáu mươi, người thợ đặt hai biên lên bàn, giữ ngón tay trên góc giấy vay còn dính.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch413-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch413-640.webp",
       "width": 640,
       "height": 360
     }

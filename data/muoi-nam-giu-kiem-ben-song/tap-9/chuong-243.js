@@ -33,13 +33,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch243.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch243.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày năm trăm mười chín, Kha đặt tờ phụ xuống trước khi người mang giấy kịp xếp nó vào sau lời bảo hộ, một đề nghị mới từ phía Tuyên: trợ phí chỗ ở cho người làm chứng.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch243-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch243-640.webp",
       "width": 640,
       "height": 360
     }

@@ -31,13 +31,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch346.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch346.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày tám trăm hai mươi hai, người phu lấy đầu ngón tay vuốt mặt ván vừa được nghiệm rồi mới mở gói tiền, phần gỗ làm đúng đã có khoản trả riêng.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch346-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch346-640.webp",
       "width": 640,
       "height": 360
     }

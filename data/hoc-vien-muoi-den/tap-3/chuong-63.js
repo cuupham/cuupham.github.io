@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch063.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch063.webp",
   "width": 1280,
   "height": 720,
   "alt": "Lệ rót nước chia hơi ấm giữa hai bát khác độ dày, bên một ấm và một đồng hồ cát.",
   "variants": [
     {
-      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch063-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch063-640.webp",
       "width": 640,
       "height": 360
     }

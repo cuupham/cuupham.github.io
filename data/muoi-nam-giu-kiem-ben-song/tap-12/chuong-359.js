@@ -33,13 +33,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch359.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch359.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày tám trăm năm mươi hai, sợi dây quanh gói bản sao nằm khô trên bàn gạch, người giữ nhật đối từng trang trước khi trao người chuyển.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch359-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch359-640.webp",
       "width": 640,
       "height": 360
     }

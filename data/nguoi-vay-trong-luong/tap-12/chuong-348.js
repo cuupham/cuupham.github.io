@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch348.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch348.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ở Mũi Dền, bà Sồi để khoảng trắng cạnh lượt hủy trong bản giờ công khai, ghi đúng không thực hiện và nơi hỏi phần tiền. Bà không thay nó bằng một nét đẹp cho bảng đủ hàng. Đêm xuống, sợi phơi được gom vào sớm. Trong kho có kiện còn chờ chủ tới nhận, người giữ kho khóa đúng cửa sau khi bàn giao ca; ngày hết trách nhiệm giữ đã có người và phương án tiếp nhận theo hợp đồng. Gió thổi qua mái, việc chưa xong có chỗ nằm, không nằm trên vai người cuối cùng đi ngủ.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch348-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch348-640.webp",
       "width": 640,
       "height": 360
     }

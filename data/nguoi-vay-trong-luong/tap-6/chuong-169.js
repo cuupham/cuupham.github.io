@@ -26,13 +26,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch169.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch169.webp",
   "width": 1280,
   "height": 720,
   "alt": "Tới giờ Kha phải về, Vừng ra đưa lại phần địa chỉ ông mang trong túi, nhờ cậu giữ vì giấy đang ướt. Cậu nhận tờ mời nhòe một góc, hỏi bà có cần người đem đồ ở nhà tới không. Bà đọc tên người hàng xóm, Thoa chuyển đúng nơi rồi gọi xe. Trên đường về chuông đã ngừng, tiếng mưa vẫn đập lên mái. Kha ôm tờ giấy trong túi khô, lần đầu thấy mong một giọng trả lời không hướng về đời Bách, mà hướng tới căn phòng chỉ cách mình vài con ngõ.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch169-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch169-640.webp",
       "width": 640,
       "height": 360
     }

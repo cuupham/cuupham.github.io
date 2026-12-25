@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch094.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch094.webp",
   "width": 1280,
   "height": 720,
   "alt": "Tự tới trạm với bản vay bọc trong áo cũ, bà bán gạo đi cùng làm chứng, Oanh đặt giấy chắn hai bên dòng cần xem.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch094-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch094-640.webp",
       "width": 640,
       "height": 360
     }

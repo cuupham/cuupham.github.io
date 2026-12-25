@@ -31,13 +31,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch352.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch352.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày tám trăm ba mươi hai, vệt nước nằm cách chân chống một khoảng bùn mới sẫm, thợ mang chốt đúng cỡ tới đập nhưng chưa mở hòm dụng cụ.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch352-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch352-640.webp",
       "width": 640,
       "height": 360
     }

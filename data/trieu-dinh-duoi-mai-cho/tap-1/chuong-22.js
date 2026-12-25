@@ -26,13 +26,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch022.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch022.webp",
   "width": 1280,
   "height": 720,
   "alt": "Người gánh hàng chạm góc bậc đá đã mòn rồi chỉ sang phiến khác sau rễ cỏ; Đỗ Nhạn đứng cạnh quan sát.",
   "variants": [
     {
-      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch022-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch022-640.webp",
       "width": 640,
       "height": 360
     }

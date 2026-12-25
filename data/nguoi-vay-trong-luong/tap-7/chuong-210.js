@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch210.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch210.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ở trạm hai cửa, ca chiều đang bàn giao. Người mới đọc sai một số, người cũ quay lại bản lưu trước khi nhận chìa. Kha đứng chờ chiếc xe qua, tay trái vẫn run trong tay áo, ngực cần nghỉ sau quãng đường. Xa hơn, mây che nơi tập bản vẽ nền đá còn để trắng. Miên gọi cậu tới ghế dưới mái đã kiểm, đặt gói cơm giữa hai người. Cậu ngồi xuống, nghe ngoài sân người thay ca đọc lại con số cho đúng. Khi mở gói cơm, cậu để chiếc vòng đồng nằm yên cạnh cổ tay, không mượn thêm một chút nhẹ nào cho buổi chiều ấy.",
   "variants": [
     {
-    "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch210-640.webp",
+    "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch210-640.webp",
     "width": 640,
     "height": 360
     }

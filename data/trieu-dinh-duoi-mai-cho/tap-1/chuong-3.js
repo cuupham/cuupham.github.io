@@ -31,13 +31,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch003.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch003.webp",
   "width": 1280,
   "height": 720,
   "alt": "Từ Hạnh chỉ vệt sẫm trên tấm vải cũ để Nhạn cắt một phần che gạo và chừa mảnh nhỏ phủ rá cá.",
   "variants": [
     {
-      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch003-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch003-640.webp",
       "width": 640,
       "height": 360
     }
