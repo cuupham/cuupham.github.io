@@ -40,11 +40,11 @@ test('the game stays at its listed canonical route and legacy alias', () => {
   assert.match(page, /Thợ mỏ vận hành tời/);
   assert.match(file('src/pages/mach-vang.js'), /'mach-vang-best'/);
   assert.doesNotMatch(page, /\/src\/pages\/dao-vang\.js/);
-  for (const image of ['mine', 'miner']) {
-    const bytes = readFileSync(new URL(`../../assets/images/games/mach-vang/${image}.webp`, import.meta.url));
-    assert.equal(bytes.subarray(0, 4).toString(), 'RIFF');
-    assert.equal(bytes.subarray(8, 12).toString(), 'WEBP');
-  }
+  // Sprites live in the private R2 bucket, served by the image Worker.
+  assert.match(file('src/features/gold-miner/renderer.js'),
+    /tobirift-assets\.m-y-m-t\.workers\.dev\/assets\/images\/games\/mach-vang\//);
+  assert.match(file('src/pages/mach-vang.js'),
+    /tobirift-assets\.m-y-m-t\.workers\.dev\/assets\/images\/games\/mach-vang\/miner\.webp/);
 });
 
 test('new records remain monotonic and separate from prior classic and dial, including restricted storage', () => {

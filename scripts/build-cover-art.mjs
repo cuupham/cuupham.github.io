@@ -1,5 +1,5 @@
 import { createHash } from 'node:crypto';
-import { mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { GAMES } from '../data/games.js';
 
 const designDir = new URL('./game-cover-designs/', import.meta.url);
@@ -61,21 +61,36 @@ function output(url, content) {
   } else writeFileSync(url, content);
 }
 
+// Covers live in the private R2 bucket; assets/images is only a local
+// staging area (gitignored) for files waiting to be uploaded.
 if (!check) mkdirSync(assetDir, { recursive: true });
+const rasterHashes = JSON.parse(readFileSync(
+  new URL('./game-cover-designs/raster-cover-hashes.json', import.meta.url), 'utf8'));
 const published = new Map();
 for (const [id, cover] of designs) {
   const asset = illustration(cover);
-  output(new URL(`${id}.svg`, assetDir), asset);
+  if (!check) output(new URL(`${id}.svg`, assetDir), asset);
   // Curated WebP overrides keep the generated SVG as a fallback/reference.
   const file = `${id}.${cover.raster ? 'webp' : 'svg'}`;
-  const bytes = cover.raster ? readFileSync(new URL(file, assetDir)) : asset;
-  if (cover.raster && (bytes.toString('ascii', 0, 4) !== 'RIFF' || bytes.toString('ascii', 8, 12) !== 'WEBP')) {
-    throw new Error(`Invalid WebP cover: ${file}`);
+  let version;
+  if (cover.raster) {
+    const local = new URL(file, assetDir);
+    if (existsSync(local)) {
+      const bytes = readFileSync(local);
+      if (bytes.toString('ascii', 0, 4) !== 'RIFF' || bytes.toString('ascii', 8, 12) !== 'WEBP') {
+        throw new Error(`Invalid WebP cover: ${file}`);
+      }
+      version = createHash('sha256').update(bytes).digest('hex').slice(0, 12);
+    } else {
+      version = rasterHashes[file];
+      if (!version) throw new Error(`Missing raster cover hash: ${file}`);
+    }
+  } else {
+    version = createHash('sha256').update(asset).digest('hex').slice(0, 12);
   }
-  published.set(id, `${file}?v=${createHash('sha256').update(bytes).digest('hex').slice(0, 12)}`);
+  published.set(id, `${file}?v=${version}`);
 }
 if (!preview) {
-  for (const file of curated.values()) readFileSync(new URL(file, assetDir));
   const css = GAMES.filter(game => designs.has(game.id)).map(({ id, href }) =>
     `:is(.game-thumb[data-cover-id="${id}"], .game-card[href="${href}"] > .game-thumb) { --game-cover-art: url("https://tobirift-assets.m-y-m-t.workers.dev/assets/images/games/covers/${published.get(id)}"); }`
   ).join('\n');
