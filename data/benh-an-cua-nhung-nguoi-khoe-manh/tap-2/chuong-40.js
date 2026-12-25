@@ -28,13 +28,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch040.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch040.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ông Lý đặt sợi thun đỏ gần chỗ hở trên hình phác, Tâm để tờ hiện trạng nằm riêng bên cạnh.",
   "variants": [
     {
-      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch040-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch040-640.webp",
       "width": 640,
       "height": 360
     }

@@ -26,13 +26,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch139.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch139.webp",
   "width": 1280,
   "height": 720,
   "alt": "Hà Nghi xóa dòng đề nghị đối tiếp mỗi ngày trước khi gửi bản kết.",
   "variants": [
     {
-      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch139-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch139-640.webp",
       "width": 640,
       "height": 360
     }

@@ -31,13 +31,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch389.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch389.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày chín trăm tám mươi ba, Vạn chưa đọc hết khoản lương thì Lưu đã nhờ dừng, trên bàn là thư mời nhận việc thống lĩnh tuyến hộ vệ.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch389-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch389-640.webp",
       "width": 640,
       "height": 360
     }

@@ -31,13 +31,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch382.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch382.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày chín trăm năm mươi, nơi xét đọc những điều phải chứng trước khi quyết, mục về chủ cũ của Kha nằm cạnh mục về bàn tiếp người.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch382-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch382-640.webp",
       "width": 640,
       "height": 360
     }

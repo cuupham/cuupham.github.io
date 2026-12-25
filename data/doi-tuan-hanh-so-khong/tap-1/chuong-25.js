@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch025.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/doi-tuan-hanh-so-khong/ch025.webp",
   "width": 1280,
   "height": 720,
   "alt": "Dực rời phòng điều phối sau lời đề nghị.",
   "variants": [
     {
-      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch025-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/doi-tuan-hanh-so-khong/ch025-640.webp",
       "width": 640,
       "height": 360
     }

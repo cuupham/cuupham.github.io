@@ -29,13 +29,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch344.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch344.webp",
   "width": 1280,
   "height": 720,
   "alt": "Sản đứng ngoài cửa từ đường, nói với Thêu và đưa tay chỉ về phía trong.",
   "variants": [
     {
-      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch344-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch344-640.webp",
       "width": 640,
       "height": 360
     }

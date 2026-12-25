@@ -32,13 +32,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch392.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch392.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày chín trăm chín mươi tám, Sồi đặt ngón tay lên chữ đủ trên giấy nhận, không cầm bút, tiền lượt đầu đã đổ ra khay sáng nay.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch392-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch392-640.webp",
       "width": 640,
       "height": 360
     }

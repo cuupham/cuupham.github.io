@@ -27,13 +27,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch389.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch389.webp",
   "width": 1280,
   "height": 720,
   "alt": "Tuân bắt tay người vận hành trên vùng khô; tờ công gấp đặt riêng trên bàn.",
   "variants": [
     {
-      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch389-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch389-640.webp",
       "width": 640,
       "height": 360
     }

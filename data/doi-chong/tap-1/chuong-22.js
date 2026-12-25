@@ -52,13 +52,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/doi-chong/ch022.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/doi-chong/ch022.webp",
   "width": 1280,
   "height": 720,
   "alt": "Trước khi ngủ, Hân cất tờ viết tay vào sổ cũ. Chỗ bị gạch còn nhìn rõ chữ chưa.",
   "variants": [
     {
-      "path": "assets/images/illustrations/doi-chong/ch022-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/doi-chong/ch022-640.webp",
       "width": 640,
       "height": 360
     }

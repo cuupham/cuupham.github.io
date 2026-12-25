@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch241.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch241.webp",
   "width": 1280,
   "height": 720,
   "alt": "Tối đó chiếc túi vẫn chưa vá xong. Miên luồn chỉ trượt hai lượt, đặt xuống để ăn. Trong lịch, cô ghi giờ thử việc tuần tới bằng mực nhạt, không xóa khoảng trống buổi mai. Quả chặn nằm ở đầu trang, không giữ cho ai khỏi đi khỏi phòng. Khi tiếng xe giặt lại khựng ngoài cửa, cô nhớ tờ báo mạch gạch, mang ra hộp nhận rồi trở về. Cô đã làm được một việc hôm nay, và không cần biến nó thành dấu mình hết buồn.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch241-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch241-640.webp",
       "width": 640,
       "height": 360
     }

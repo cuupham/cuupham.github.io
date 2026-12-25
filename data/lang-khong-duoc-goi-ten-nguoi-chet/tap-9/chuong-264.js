@@ -30,13 +30,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch264.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch264.webp",
   "width": 1280,
   "height": 720,
   "alt": "Đào vuốt chỗ gập trên mảnh vải của Tín rồi đưa lại cho con.",
   "variants": [
     {
-      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch264-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch264-640.webp",
       "width": 640,
       "height": 360
     }

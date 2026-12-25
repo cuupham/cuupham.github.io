@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch176.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch176.webp",
   "width": 1280,
   "height": 720,
   "alt": "Lưu tự đi đoạn nền khô có người sát bên, thử che lối cho một người qua bằng cán bọc.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch176-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch176-640.webp",
       "width": 640,
       "height": 360
     }

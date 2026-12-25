@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch161.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch161.webp",
   "width": 1280,
   "height": 720,
   "alt": "Lâm Ích tới bến không dẫn lính, đưa giấy cử để được mời ngồi đối chiếu về tuyến lương.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch161-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch161-640.webp",
       "width": 640,
       "height": 360
     }

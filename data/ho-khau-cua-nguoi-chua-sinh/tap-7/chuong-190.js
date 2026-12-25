@@ -30,13 +30,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch190.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch190.webp",
   "width": 1280,
   "height": 720,
   "alt": "Hạnh vặn vòi và hứng nước vào nồi rửa rau trong lượt phục vụ đầu.",
   "variants": [
     {
-      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch190-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch190-640.webp",
       "width": 640,
       "height": 360
     }

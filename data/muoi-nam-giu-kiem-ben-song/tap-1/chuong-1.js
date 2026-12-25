@@ -30,13 +30,13 @@ export const CHUONG = {
   ]};
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch001.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch001.webp",
   "width": 1280,
   "height": 720,
   "alt": "Nghiêm mở chiếu, thanh kiếm gãy mũi nằm trên thau cát.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch001-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch001-640.webp",
       "width": 640,
       "height": 360
     }

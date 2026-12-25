@@ -32,13 +32,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch257.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch257.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày năm trăm năm mươi sáu, dấu người gửi còn đỏ ở mép tờ chất vấn khi Vạn đặt nó cạnh bản đối.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch257-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch257-640.webp",
       "width": 640,
       "height": 360
     }

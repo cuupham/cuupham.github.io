@@ -26,13 +26,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch303.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch303.webp",
   "width": 1280,
   "height": 720,
   "alt": "Tâm đưa tờ sao vừa rút khỏi xấp giấy cho Hảo xem.",
   "variants": [
     {
-      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch303-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch303-640.webp",
       "width": 640,
       "height": 360
     }

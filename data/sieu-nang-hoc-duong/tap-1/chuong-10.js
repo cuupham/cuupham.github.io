@@ -88,13 +88,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch010.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/sieu-nang-hoc-duong/ch010.webp",
   "width": 1280,
   "height": 720,
   "alt": "Bản giấy can được trải dưới tấm nhựa trong, một hành lang mảnh chạy dưới dãy nhà, tách khỏi tuyến nguồn chính rồi vòng về một phòng thấp cạnh nhà thể chất, Linh cúi sát tới mức cô thủ thư phải nhắc đừng chạm mặt giấy.",
   "variants": [
     {
-      "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch010-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/sieu-nang-hoc-duong/ch010-640.webp",
       "width": 640,
       "height": 360
     }

@@ -30,13 +30,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch300.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch300.webp",
   "width": 1280,
   "height": 720,
   "alt": "Kha ngồi một mình trong toa, đeo tai nghe; chiếc hộp để mở trên bàn.",
   "variants": [
     {
-      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch300-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch300-640.webp",
       "width": 640,
       "height": 360
     }

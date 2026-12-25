@@ -27,13 +27,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch124.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch124.webp",
   "width": 1280,
   "height": 720,
   "alt": "Hà Lâm hạ mép tấm che sau khi gió làm nó quệt vào miệng rổ.",
   "variants": [
     {
-      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch124-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch124-640.webp",
       "width": 640,
       "height": 360
     }

@@ -30,13 +30,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch395.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch395.webp",
   "width": 1280,
   "height": 720,
   "alt": "Nghi nói với Duyên qua hai bát thức ăn; Duyên dừng đũa nghe cô trong bữa tối.",
   "variants": [
     {
-      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch395-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch395-640.webp",
       "width": 640,
       "height": 360
     }

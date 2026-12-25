@@ -29,13 +29,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch028.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch028.webp",
   "width": 1280,
   "height": 720,
   "alt": "Người thợ dừng dây kiểm ở mép còn nhìn thấy của máng; Kha quan sát từ phía sau rào.",
   "variants": [
     {
-      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch028-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch028-640.webp",
       "width": 640,
       "height": 360
     }

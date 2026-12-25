@@ -30,13 +30,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch384.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch384.webp",
   "width": 1280,
   "height": 720,
   "alt": "Người giữ kho tách tờ chưa thu khỏi các nhóm biên nhận, Kha nhìn theo.",
   "variants": [
     {
-      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch384-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch384-640.webp",
       "width": 640,
       "height": 360
     }

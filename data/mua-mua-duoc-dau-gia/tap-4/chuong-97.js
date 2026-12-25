@@ -31,13 +31,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch097.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch097.webp",
   "width": 1280,
   "height": 720,
   "alt": "Người nhận nhấc riêng quả bị tì ở cạnh thùng để hỏi Hà Lâm.",
   "variants": [
     {
-      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch097-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch097-640.webp",
       "width": 640,
       "height": 360
     }

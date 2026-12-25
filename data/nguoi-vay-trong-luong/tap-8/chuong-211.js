@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch211.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch211.webp",
   "width": 1280,
   "height": 720,
   "alt": "Tối, Kha viết thư cho Sen về công việc đọc bản sao, không viết quê nhà sắp có đất mới. Cậu hỏi tin neo và nhắc mình vẫn chưa đi tàu. Trước lúc gấp giấy, cậu thêm câu hỏi bác có biết ai từng sống dưới tầng mây không. Câu ấy chẳng giúp nền đá chắc hơn. Tuy vậy, sau một ngày nhìn những mái chỉ bằng đầu kim, cậu muốn nghe một người kể xem gió ở dưới ấy làm tiếng nồi cơm khác thế nào.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch211-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch211-640.webp",
       "width": 640,
       "height": 360
     }

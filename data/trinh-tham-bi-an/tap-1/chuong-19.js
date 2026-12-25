@@ -69,13 +69,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/trinh-tham-bi-an/ch019.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trinh-tham-bi-an/ch019.webp",
   "width": 1280,
   "height": 720,
   "alt": "Kiệt đưa tới một tập giấy kẹp bìa xanh, trên cùng là ảnh chụp một bản phân công do giám đốc ký đầu năm. Ông đặt nó trước mặt Hoài An, chỉ dòng giao vận hành xử lý công nợ và mua sắm phục vụ tòa nhà.",
   "variants": [
     {
-      "path": "assets/images/illustrations/trinh-tham-bi-an/ch019-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trinh-tham-bi-an/ch019-640.webp",
       "width": 640,
       "height": 360
     }

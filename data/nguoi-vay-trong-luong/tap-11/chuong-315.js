@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch315.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch315.webp",
   "width": 1280,
   "height": 720,
   "alt": "Về nhà, cô lấy chiếc áo của mình đã sửa khuy ra thử dưới đèn. Khuy mới khép vừa, phần vải quanh lỗ cũ còn một vệt nếu nhìn gần. Cô treo áo ở chỗ khô, để ngày mai mặc đi mua rau. Trên bàn, tờ giấy của hàng xóm đã được gấp theo mép mới, chiếc chặn giấy giữ bức thư Sen. Những thứ thuộc về Kha không nói thêm điều gì trong đêm. Miên vẫn mở cửa cho gió, ngồi vá nốt khăn rồi ăn phần quả còn lại trước khi nó mất ngon.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch315-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch315-640.webp",
       "width": 640,
       "height": 360
     }

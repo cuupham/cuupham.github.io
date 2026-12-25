@@ -29,13 +29,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch142.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch142.webp",
   "width": 1280,
   "height": 720,
   "alt": "Hai người giữ đầu dây ở đuôi xe; tấm bìa vừa đặt xuống chiếc ghế còn ướt.",
   "variants": [
     {
-      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch142-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch142-640.webp",
       "width": 640,
       "height": 360
     }

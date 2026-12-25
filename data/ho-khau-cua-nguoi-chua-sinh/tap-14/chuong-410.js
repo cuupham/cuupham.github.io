@@ -29,13 +29,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch410.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch410.webp",
   "width": 1280,
   "height": 720,
   "alt": "Túc trao khăn lót cho Miên; hai bát canh đặt trên bàn ăn.",
   "variants": [
     {
-      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch410-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch410-640.webp",
       "width": 640,
       "height": 360
     }

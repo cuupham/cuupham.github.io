@@ -32,13 +32,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch021.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch021.webp",
   "width": 1280,
   "height": 720,
   "alt": "Lụa mở sổ tại bàn tiếp tế để tách nhu cầu ăn khỏi danh sách người có thể nhận ca.",
   "variants": [
     {
-      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch021-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch021-640.webp",
       "width": 640,
       "height": 360
     }

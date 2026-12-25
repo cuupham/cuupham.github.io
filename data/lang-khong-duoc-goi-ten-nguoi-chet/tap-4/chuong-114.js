@@ -28,13 +28,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch114.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch114.webp",
   "width": 1280,
   "height": 720,
   "alt": "Thêu chép lại dòng vừa sửa trong khi Sản cùng đối với bản đang dùng.",
   "variants": [
     {
-      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch114-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch114-640.webp",
       "width": 640,
       "height": 360
     }

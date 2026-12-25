@@ -30,13 +30,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch406.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch406.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày một nghìn bốn trăm bảy mươi tám, chiếc ghế thấp được đưa vào phòng trước chậu nước rửa tay, Lưu muốn thử một lần chuyển chỗ có người giúp.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch406-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch406-640.webp",
       "width": 640,
       "height": 360
     }

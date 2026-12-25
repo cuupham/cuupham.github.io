@@ -28,13 +28,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch215.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch215.webp",
   "width": 1280,
   "height": 720,
   "alt": "Bách nhận bản kết quả Miên mang tới quầy và để riêng phần yêu cầu cần hỏi tiếp.",
   "variants": [
     {
-      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch215-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch215-640.webp",
       "width": 640,
       "height": 360
     }

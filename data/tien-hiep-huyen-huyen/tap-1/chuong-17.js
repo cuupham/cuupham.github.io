@@ -44,13 +44,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch017.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/tien-hiep-huyen-huyen/ch017.webp",
   "width": 1280,
   "height": 720,
   "alt": "Một đệ tử báo tìm được túi vải dầu trong hốc trên miệng van, không ngâm dưới dòng; An nhìn qua ô, ngồi thẳng đến mức Thanh Vân phải nhắc đừng rời lá đồng.",
   "variants": [
     {
-      "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch017-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/tien-hiep-huyen-huyen/ch017-640.webp",
       "width": 640,
       "height": 360
     }

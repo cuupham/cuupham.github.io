@@ -31,13 +31,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch403.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch403.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày một nghìn một trăm bốn mươi, Nứa giữ tờ lượt lại trước khi người soát đẩy cả xấp sang đò, có hai dòng nhận trùng một chỗ.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch403-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch403-640.webp",
       "width": 640,
       "height": 360
     }

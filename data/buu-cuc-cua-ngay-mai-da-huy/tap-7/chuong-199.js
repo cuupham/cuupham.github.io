@@ -27,13 +27,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch199.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch199.webp",
   "width": 1280,
   "height": 720,
   "alt": "Hạnh đứng lên sau khi đo và xem mặt dưới tấm kê; cháu bà An đợi ngoài khoảng chân chị cần cúi.",
   "variants": [
     {
-      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch199-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch199-640.webp",
       "width": 640,
       "height": 360
     }

@@ -96,7 +96,7 @@ function entity(ctx, item, x, y) {
 function loadArt(name, onReady) {
   const image = new Image();
   image.addEventListener('load', onReady, { once: true });
-  image.src = new URL(`../../../assets/images/games/mach-vang/${name}.webp`, import.meta.url).href;
+  image.src = new URL(`https://tobirift-assets.m-y-m-t.workers.dev/assets/images/games/mach-vang/${name}.webp`, import.meta.url).href;
   return image;
 }
 

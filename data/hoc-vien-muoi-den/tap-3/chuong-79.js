@@ -22,13 +22,13 @@ export const CHUONG = {
     "Đêm ấy, cậu không thắng lại trong giấc mơ. Cậu chỉ nhớ đồng hồ cát gần hết và tay mình gạch kết luận trước khi vận hành. Đó là việc đúng trong bài thi, nhưng sáng mai vẫn phải tính tiền ở lại trường bằng những con số thật."
   ],
   "minhHoa": {
-    "path": "assets/images/illustrations/hoc-vien-muoi-den/ch079.webp",
+    "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch079.webp",
     "width": 1280,
     "height": 720,
     "alt": "Huyên đổi giả định ở lượt cuối, Ngạn tính lại tốc độ cấp khi đồng hồ cát sắp hết.",
     "variants": [
       {
-        "path": "assets/images/illustrations/hoc-vien-muoi-den/ch079-640.webp",
+        "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch079-640.webp",
         "width": 640,
         "height": 360
       }

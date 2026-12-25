@@ -30,13 +30,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch203.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch203.webp",
   "width": 1280,
   "height": 720,
   "alt": "Hà Nghi xoay trang bài tập giả định lại khi người xem hỏi ô nào là giờ quan sát, ô nào là giờ nhận tin.",
   "variants": [
     {
-      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch203-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch203-640.webp",
       "width": 640,
       "height": 360
     }

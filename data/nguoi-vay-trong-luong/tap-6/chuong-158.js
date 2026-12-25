@@ -25,13 +25,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch158.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch158.webp",
   "width": 1280,
   "height": 720,
   "alt": "Tối, Kha nhờ Miên gửi thư Sen trên đường cô vốn đi, hỏi trước cô có kịp không. Trong thư cậu viết về Đan, về câu không phải thay ai, về sự xấu hổ lúc tìm phép chữa ở tờ tiền khám. Cậu không xin bác trả lời giống Ích. Sen có giọng của bác, và Kha muốn nghe đúng giọng ấy. Cậu khép thư trước khi mệt, để nồi canh nguội một chút rồi tự ăn. Ngoài sân, Dẻ đang dạy Hinh thử khuôn bằng nước sạch, một bài học đời này chưa cần được lưu vào máy để có thật.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch158-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch158-640.webp",
       "width": 640,
       "height": 360
     }

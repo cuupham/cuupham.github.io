@@ -35,13 +35,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch337.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch337.webp",
   "width": 1280,
   "height": 720,
   "alt": "Vân vẫn ngồi cạnh cha đang giữ hộp gỗ trên đùi; một vệt nước loang sát chân bàn.",
   "variants": [
     {
-      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch337-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch337-640.webp",
       "width": 640,
       "height": 360
     }

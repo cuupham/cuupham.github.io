@@ -26,13 +26,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch408.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch408.webp",
   "width": 1280,
   "height": 720,
   "alt": "Kính và nhóm đối bản ghi ngoài tủ kính đóng; ba dáng gốm đã đặt lại trên bệ.",
   "variants": [
     {
-      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch408-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch408-640.webp",
       "width": 640,
       "height": 360
     }

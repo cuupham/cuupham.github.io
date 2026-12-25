@@ -51,13 +51,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/doi-chong/ch026.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/doi-chong/ch026.webp",
   "width": 1280,
   "height": 720,
   "alt": "Con Liên đưa Hân tờ giấy vẽ căn nhà mái đỏ, Hân ngồi xuống ngang tầm nó nhận lấy.",
   "variants": [
     {
-      "path": "assets/images/illustrations/doi-chong/ch026-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/doi-chong/ch026-640.webp",
       "width": 640,
       "height": 360
     }

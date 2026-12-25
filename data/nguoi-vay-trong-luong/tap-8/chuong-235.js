@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch235.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch235.webp",
   "width": 1280,
   "height": 720,
   "alt": "Tàu về mở đúng cửa gió. Kha không ra cầu đón tiễn, để bác chào trong căn phòng đã hẹn. Khi tiếng chân xa, cậu ngồi thêm một lúc rồi ăn phần sáng Miên để sẵn. Dưới mây, sáu nhà đã có thể trở lại đảo mình qua một chiếc cầu thấp; trên cao, Sen đang về hòn đảo chưa xin hạ. Cậu cài chiếc cúc gỗ to, lần này không rơi. Ngoài cửa sổ, trời đủ sáng để đọc tiếp lá thư còn dang dở.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch235-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch235-640.webp",
       "width": 640,
       "height": 360
     }

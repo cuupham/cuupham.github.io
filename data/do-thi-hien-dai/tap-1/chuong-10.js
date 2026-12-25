@@ -60,13 +60,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/do-thi-hien-dai/ch010.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/do-thi-hien-dai/ch010.webp",
   "width": 1280,
   "height": 720,
   "alt": "Mai Anh mở ảnh biển điều kiện cũ và bản đề nghị mới, nhóm món, khung giờ và giới hạn nhìn thấy ngay, không cần tìm dòng chữ bên dưới.",
   "variants": [
     {
-      "path": "assets/images/illustrations/do-thi-hien-dai/ch010-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/do-thi-hien-dai/ch010-640.webp",
       "width": 640,
       "height": 360
     }

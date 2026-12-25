@@ -27,13 +27,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch387.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch387.webp",
   "width": 1280,
   "height": 720,
   "alt": "Người tổng hợp xoay bản in bị thiếu chân trang, Miên nhìn theo.",
   "variants": [
     {
-      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch387-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch387-640.webp",
       "width": 640,
       "height": 360
     }

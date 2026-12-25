@@ -51,13 +51,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch011.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/tien-hiep-huyen-huyen/ch011.webp",
   "width": 1280,
   "height": 720,
   "alt": "Thanh Vân đặt phiếu đổi ba mươi cân thanh đằng lên tấm ván cạnh cáng, cân dự phòng cho thấy hòm bong niêm chỉ còn hai mươi bốn cân rễ thuốc; bà Tống ôm quả cân đồng có lỗ trám chì mới vào bụng.",
   "variants": [
     {
-      "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch011-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/tien-hiep-huyen-huyen/ch011-640.webp",
       "width": 640,
       "height": 360
     }

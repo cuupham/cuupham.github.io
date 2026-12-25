@@ -72,13 +72,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/do-thi-hien-dai/ch017.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/do-thi-hien-dai/ch017.webp",
   "width": 1280,
   "height": 720,
   "alt": "Tối, Khang gọi khi cô đang xếp bát. Anh kể tới đoạn một khách bực vì mất giờ nghỉ trưa thì giọng chậm xuống. Mai Anh nghe, không nói anh đã làm đúng hết.",
   "variants": [
     {
-      "path": "assets/images/illustrations/do-thi-hien-dai/ch017-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/do-thi-hien-dai/ch017-640.webp",
       "width": 640,
       "height": 360
     }

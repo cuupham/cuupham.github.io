@@ -29,13 +29,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch131.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch131.webp",
   "width": 1280,
   "height": 720,
   "alt": "Kính tắt chiếc đèn bổ sung sau buổi quan sát, hũ vẫn nằm yên trên tựa.",
   "variants": [
     {
-      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch131-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch131-640.webp",
       "width": 640,
       "height": 360
     }

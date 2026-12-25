@@ -65,13 +65,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/trinh-tham-bi-an/ch028.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trinh-tham-bi-an/ch028.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày nghe tuyên án vụ Huy, mẹ Mai không mang chiếc túi nâu nữa. Bà để nó ở nhà, thay bằng một bìa giấy mỏng có các yêu cầu gia đình đã nộp. Cậu em ngồi cạnh, mở sẵn trang để ghi.",
   "variants": [
     {
-      "path": "assets/images/illustrations/trinh-tham-bi-an/ch028-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trinh-tham-bi-an/ch028-640.webp",
       "width": 640,
       "height": 360
     }

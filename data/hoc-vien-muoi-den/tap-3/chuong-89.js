@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch089.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch089.webp",
   "width": 1280,
   "height": 720,
   "alt": "Cơ quan cảng thông báo đã nhận hồ sơ ba đơn vị cấp nguồn; Lệ thêm đường liên hệ giữa các hồ sơ bằng nét đứt, không nối thành mệnh lệnh chưa tìm thấy.",
   "variants": [
     {
-      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch089-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch089-640.webp",
       "width": 640,
       "height": 360
     }

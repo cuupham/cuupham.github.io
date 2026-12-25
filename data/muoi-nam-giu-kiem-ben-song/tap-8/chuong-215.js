@@ -28,13 +28,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch215.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch215.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày bốn trăm ba mươi tư, bản nhận và tờ trả công sửa vỏ tới cùng lượt báo, Quỳnh ghi ba chỗ đối được trước khi dùng chữ cùng một hòm.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch215-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch215-640.webp",
       "width": 640,
       "height": 360
     }

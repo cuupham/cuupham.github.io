@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch175.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch175.webp",
   "width": 1280,
   "height": 720,
   "alt": "Tối, mưa nhẹ trên mái nhà cân. Kha giật mình một lần, báo Thoa thay vì nín cho qua. Cậu chưa bị nợ phép, hôm nay chỉ đọc. Cơ thể vẫn nhớ tiếng chuông theo cách không cần chiếc vòng xác nhận. Miên ngồi bên cửa đã được kiểm, nghe cậu nói tới lúc mệt rồi thôi. Ngoài sân, Dẻ dặn Hinh tránh chỗ ướt, một lời rất thường. Kha nhìn đứa trẻ bước sang nền khô, để buổi tối đi hết bằng những bước ấy chứ không buộc nó phải đưa thêm một kết luận về những người đã không trở về.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch175-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch175-640.webp",
       "width": 640,
       "height": 360
     }

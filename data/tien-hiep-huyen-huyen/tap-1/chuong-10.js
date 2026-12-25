@@ -60,13 +60,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch010.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/tien-hiep-huyen-huyen/ch010.webp",
   "width": 1280,
   "height": 720,
   "alt": "Thanh Vân đặt những thứ họ lấy được xuống một phiến đá phẳng: bản chép sổ xe, phiếu đổi thuốc, kim xương có chữ Đông, gói vải thấm máu; Kiêu đứng trước cổng cúi đầu nhận đã lấy viên thứ sáu.",
   "variants": [
     {
-      "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch010-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/tien-hiep-huyen-huyen/ch010-640.webp",
       "width": 640,
       "height": 360
     }

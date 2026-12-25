@@ -32,13 +32,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch015.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch015.webp",
   "width": 1280,
   "height": 720,
   "alt": "Hà Nghi vừa gửi bản cảnh báo cuối thì những hạt mưa đầu tiên gõ lên mái tôn trạm Bờ Tây.",
   "variants": [
     {
-      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch015-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch015-640.webp",
       "width": 640,
       "height": 360
     }

@@ -34,13 +34,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch051.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch051.webp",
   "width": 1280,
   "height": 720,
   "alt": "Bà bán nước giữ xấp giấy dưới chiếc đĩa khi người lấy tờ hôm trước đưa bản đã quăn tới.",
   "variants": [
     {
-      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch051-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch051-640.webp",
       "width": 640,
       "height": 360
     }

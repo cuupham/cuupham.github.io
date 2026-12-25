@@ -249,12 +249,12 @@ async function checkStoryShareImages() {
     assert.ok(Number.isInteger(biaMeta?.width) && biaMeta.width > 0 &&
       Number.isInteger(biaMeta?.height) && biaMeta.height > 0,
     `${trangChiTiet}: story cover dimensions must be positive integers`);
-    const image = statSync(join(root, bia), { throwIfNoEntry: false });
-    assert.ok(image?.isFile() && image.size > 0, `${trangChiTiet}: cover file missing or empty: ${bia}`);
+    assert.match(bia, /^https:\/\/tobirift-assets\.m-y-m-t\.workers\.dev\/assets\/images\//,
+      `${trangChiTiet}: cover must be served by the image worker: ${bia}`);
     const html = stripNonContent(readFileSync(join(root, trangChiTiet), 'utf8'));
     const { body: head } = findTag(html, (_, tag) => tag === 'head', `${trangChiTiet}: <head>`);
     for (const [property, expected] of [
-      ['og:image', `https://cuupham.github.io/${bia}`],
+      ['og:image', bia],
       ['og:image:width', String(biaMeta.width)],
       ['og:image:height', String(biaMeta.height)],
     ]) {

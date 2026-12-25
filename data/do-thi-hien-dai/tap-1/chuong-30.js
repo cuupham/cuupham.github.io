@@ -75,13 +75,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/do-thi-hien-dai/ch030.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/do-thi-hien-dai/ch030.webp",
   "width": 1280,
   "height": 720,
   "alt": "Lúc ra lấy xe, Mai Anh thấy trời hửng ở một khoảng hẹp sau dãy nhà. Cô chưa muốn về ngay, nói muốn đứng thêm vài phút dưới tán cây. Cô nghiêng lại gần, hỏi có thể hôn anh không. Khang đáp có, khẽ cười trước khi cô chạm môi.",
   "variants": [
     {
-      "path": "assets/images/illustrations/do-thi-hien-dai/ch030-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/do-thi-hien-dai/ch030-640.webp",
       "width": 640,
       "height": 360
     }

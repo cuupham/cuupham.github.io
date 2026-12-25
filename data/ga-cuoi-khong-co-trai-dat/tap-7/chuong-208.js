@@ -29,13 +29,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch208.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch208.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ra khỏi bàn hồ sơ, Lụa nói với An rằng bà vẫn muốn kiểm chỗ đặt túi, còn Kha đứng cạnh lắng nghe.",
   "variants": [
     {
-      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch208-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch208-640.webp",
       "width": 640,
       "height": 360
     }

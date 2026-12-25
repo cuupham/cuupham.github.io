@@ -27,13 +27,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch383.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch383.webp",
   "width": 1280,
   "height": 720,
   "alt": "Nghi đặt tay lên một trong tám bình có nắp; Tuân giữ bản giấy, bà giữ vật liệu đứng ở vùng khô.",
   "variants": [
     {
-      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch383-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch383-640.webp",
       "width": 640,
       "height": 360
     }

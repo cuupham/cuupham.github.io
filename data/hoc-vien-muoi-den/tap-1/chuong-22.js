@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch022.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch022.webp",
   "width": 1280,
   "height": 720,
   "alt": "Lệ quan sát phòng trữ muối từ ngoài rào an toàn.",
   "variants": [
     {
-      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch022-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch022-640.webp",
       "width": 640,
       "height": 360
     }

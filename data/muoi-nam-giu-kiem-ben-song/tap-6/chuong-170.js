@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch170.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch170.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày hai trăm năm mươi hai, hai tờ nhận về Sậy qua hai đường, bản trích Sa thuận có tờ nhận riêng ghi đúng số tờ và điều hạn chế dùng.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch170-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch170-640.webp",
       "width": 640,
       "height": 360
     }

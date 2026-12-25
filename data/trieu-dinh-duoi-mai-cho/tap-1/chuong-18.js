@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch018.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch018.webp",
   "width": 1280,
   "height": 720,
   "alt": "Thợ mộc gia cố mái chợ đã dỡ vài hàng ngói, Khuê chuyển ngói còn bà Từ Hạnh đứng sau ranh tre.",
   "variants": [
     {
-      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch018-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch018-640.webp",
       "width": 640,
       "height": 360
     }

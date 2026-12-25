@@ -69,13 +69,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/trinh-tham-bi-an/ch026.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trinh-tham-bi-an/ch026.webp",
   "width": 1280,
   "height": 720,
   "alt": "Gia đình Mai đi cùng nhau, mẹ cô mặc chiếc áo đã là từ tối. An tới theo yêu cầu tham gia làm rõ một số nội dung điều tra. Cô nhìn thấy Quân đứng ở hành lang nhưng chỉ chào, không nhắc anh phải nói gì.",
   "variants": [
     {
-      "path": "assets/images/illustrations/trinh-tham-bi-an/ch026-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trinh-tham-bi-an/ch026-640.webp",
       "width": 640,
       "height": 360
     }

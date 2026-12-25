@@ -34,13 +34,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch188.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch188.webp",
   "width": 1280,
   "height": 720,
   "alt": "Duyên đẩy ghế đối diện ra bằng chân khi thấy Hà Nghi tới quán.",
   "variants": [
     {
-      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch188-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch188-640.webp",
       "width": 640,
       "height": 360
     }

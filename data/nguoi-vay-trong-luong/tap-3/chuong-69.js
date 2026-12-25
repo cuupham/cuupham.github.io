@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch069.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch069.webp",
   "width": 1280,
   "height": 720,
   "alt": "Hạc chỉ cho Kha lớp thứ hai sau khi kiểm tay và sổ hồi phục. Ba điểm hôm nay cùng tham gia một đường phân tải đã vẽ trước. Vật nguồn một cân, hai vật nhận cố định sát sàn, tổng tải phải giữ nguyên. Người dạy ngồi ngay tay ngắt, một thợ khác đọc số độc lập.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch069-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch069-640.webp",
       "width": 640,
       "height": 360
     }

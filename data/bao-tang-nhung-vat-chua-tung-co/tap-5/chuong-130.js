@@ -29,13 +29,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch130.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch130.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ánh sáng xiên làm lộ thêm một đoạn chân hũ khi hũ nằm yên trên tựa mới.",
   "variants": [
     {
-      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch130-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch130-640.webp",
       "width": 640,
       "height": 360
     }

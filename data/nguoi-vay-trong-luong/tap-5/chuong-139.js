@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch139.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch139.webp",
   "width": 1280,
   "height": 720,
   "alt": "Đêm ấy, cậu viết thư Sen kể lần đầu vận hành lại sau tai nạn. Cậu ghi đủ tuần nghỉ, buổi khám, cấu hình, khoản nợ và thời gian trả; cuối thư mới kể mình đã sợ không còn được đứng cạnh bàn nghề. Sen đang chờ chuyến lên phù hợp, chưa tới nhà cân. Kha để lá thư mở cho mực khô, nhìn tay trái vẫn rung bóng trên tường. Không có điều gì trong lượt đạt hôm nay làm cái bóng ấy biến mất, và cậu không còn muốn giấu nó khỏi người sẽ đọc thư.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch139-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch139-640.webp",
       "width": 640,
       "height": 360
     }

@@ -21,13 +21,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/doi-chong/ch008.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/doi-chong/ch008.webp",
   "width": 1280,
   "height": 720,
   "alt": "Hân ngồi sửa thư giới thiệu, cốc nước bên cạnh từ nóng đến nguội hẳn.",
   "variants": [
     {
-      "path": "assets/images/illustrations/doi-chong/ch008-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/doi-chong/ch008-640.webp",
       "width": 640,
       "height": 360
     }

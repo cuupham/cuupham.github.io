@@ -70,13 +70,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/trinh-tham-bi-an/ch021.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trinh-tham-bi-an/ch021.webp",
   "width": 1280,
   "height": 720,
   "alt": "Cô đặt giấy lên bàn, lấy hai tờ khác. Một tờ ghi đêm mười bốn tháng mười. Tờ kia bắt đầu bằng khoản chuyển ngày mười, đi qua những việc xảy ra sau ngày Huy bị bắt. Khoảng trắng giữa chúng rộng bằng một bàn tay.",
   "variants": [
     {
-      "path": "assets/images/illustrations/trinh-tham-bi-an/ch021-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trinh-tham-bi-an/ch021-640.webp",
       "width": 640,
       "height": 360
     }

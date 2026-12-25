@@ -29,13 +29,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch372.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch372.webp",
   "width": 1280,
   "height": 720,
   "alt": "Người khảo sát đưa que tới mép bậc bong vữa; Nghi ghi vị trí, Tuân và người giữ lối nhìn xuống.",
   "variants": [
     {
-      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch372-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch372-640.webp",
       "width": 640,
       "height": 360
     }

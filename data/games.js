@@ -7,7 +7,7 @@ export const GAMES = [
     description: "Móc dây vượt năm vùng và lần theo tín hiệu để cứu Linh trước khi nước lớn.",
     category: "action_fighting",
     href: "/games/an-phieu-du.html",
-    cover: '<img class="game-thumb-img" src="/assets/images/games/an-phieu-du/cover.webp?v=2b450f1d695c" alt="" width="800" height="450" loading="lazy">',
+    cover: '<img class="game-thumb-img" src="https://tobirift-assets.m-y-m-t.workers.dev/assets/images/games/an-phieu-du/cover.webp?v=2b450f1d695c" alt="" width="800" height="450" loading="lazy">',
   },
   {
     id: "an-kiem-tran-phong",
@@ -17,7 +17,7 @@ export const GAMES = [
     description: "Đi qua ba hồi, nối đòn và chọn bí thuật đưa mảnh ấn trở về đỉnh núi.",
     category: "action_fighting",
     href: "/games/an-kiem-tran-phong.html",
-    cover: `<img class="game-thumb-img" src="/assets/images/games/covers/an-kiem-tran-phong.svg?v=f0793f981e05" alt="" width="640" height="360" loading="lazy">`,
+    cover: `<img class="game-thumb-img" src="https://tobirift-assets.m-y-m-t.workers.dev/assets/images/games/covers/an-kiem-tran-phong.svg?v=f0793f981e05" alt="" width="640" height="360" loading="lazy">`,
   },
   {
     id: "hung-mua",
@@ -56,7 +56,7 @@ export const GAMES = [
     legacyCategory: "Phản xạ",
     href: "/games/dao-vang.html",
     cover: `
-      <img class="game-thumb-img" src="/assets/images/games/dao-vang-classic/cover.svg" alt="" width="320" height="220" loading="lazy">
+      <img class="game-thumb-img" src="https://tobirift-assets.m-y-m-t.workers.dev/assets/images/games/dao-vang-classic/cover.svg" alt="" width="320" height="220" loading="lazy">
     `,
   },
   {
@@ -808,7 +808,7 @@ export const GAMES = [
     href: "/games/snake.html",
     cover: `
       <span class="cover-grid"><span class="cover-tail"></span><span class="cover-head"></span><span class="cover-food"></span></span>
-      <img class="game-thumb-img" src="/assets/images/games/snake.webp" alt="" width="1254" height="1254" loading="lazy" onerror="this.remove()">
+      <img class="game-thumb-img" src="https://tobirift-assets.m-y-m-t.workers.dev/assets/images/games/snake.webp" alt="" width="1254" height="1254" loading="lazy" onerror="this.remove()">
     `,
   },
   {
@@ -821,7 +821,7 @@ export const GAMES = [
     href: "/games/memory.html",
     cover: `
       <span class="memory-cover"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
-      <img class="game-thumb-img" src="/assets/images/games/memory.webp" alt="" width="1254" height="1254" loading="lazy" onerror="this.remove()">
+      <img class="game-thumb-img" src="https://tobirift-assets.m-y-m-t.workers.dev/assets/images/games/memory.webp" alt="" width="1254" height="1254" loading="lazy" onerror="this.remove()">
     `,
   },
   {
@@ -834,7 +834,7 @@ export const GAMES = [
     href: "/games/2048.html",
     cover: `
       <span class="tile-cover"><i>2</i><i>4</i><i>8</i><i>16</i></span>
-      <img class="game-thumb-img" src="/assets/images/games/2048.webp" alt="" width="1254" height="1254" loading="lazy" onerror="this.remove()">
+      <img class="game-thumb-img" src="https://tobirift-assets.m-y-m-t.workers.dev/assets/images/games/2048.webp" alt="" width="1254" height="1254" loading="lazy" onerror="this.remove()">
     `,
   },
   {
@@ -847,7 +847,7 @@ export const GAMES = [
     href: "/games/tetris.html",
     cover: `
       <span class="tetris-cover"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
-      <img class="game-thumb-img" src="/assets/images/games/tetris.webp" alt="" width="1254" height="1254" loading="lazy" onerror="this.remove()">
+      <img class="game-thumb-img" src="https://tobirift-assets.m-y-m-t.workers.dev/assets/images/games/tetris.webp" alt="" width="1254" height="1254" loading="lazy" onerror="this.remove()">
     `,
   },
   {
@@ -858,7 +858,7 @@ export const GAMES = [
     description: "Nối hai linh thú giống nhau qua tối đa hai góc, theo quân dồn qua chín bàn và giữ đủ lượt đổi cho chặng cuối.",
     category: "thinking",
     href: "/games/noi-linh-thu.html",
-    cover: `<img class="game-thumb-img" src="/assets/images/games/covers/noi-cap.svg?v=392a301ff256" alt="" width="640" height="360" loading="lazy">`,
+    cover: `<img class="game-thumb-img" src="https://tobirift-assets.m-y-m-t.workers.dev/assets/images/games/covers/noi-cap.svg?v=392a301ff256" alt="" width="640" height="360" loading="lazy">`,
   },
 ];
 

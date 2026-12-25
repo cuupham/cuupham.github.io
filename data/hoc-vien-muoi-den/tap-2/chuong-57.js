@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch057.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch057.webp",
   "width": 1280,
   "height": 720,
   "alt": "Lệ ngồi sau rào, giữ bút căng tay mà nhìn nhóm khác làm lại phương pháp của mình.",
   "variants": [
     {
-      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch057-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch057-640.webp",
       "width": 640,
       "height": 360
     }

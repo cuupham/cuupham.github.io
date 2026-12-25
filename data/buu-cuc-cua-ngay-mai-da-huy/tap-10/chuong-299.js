@@ -21,13 +21,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch299.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch299.webp",
   "width": 1280,
   "height": 720,
   "alt": "Cháu bà An hỏi bà muốn nghe đọc lại đoạn nào; bà vẫn giữ tờ giấy của mình.",
   "variants": [
     {
-      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch299-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch299-640.webp",
       "width": 640,
       "height": 360
     }

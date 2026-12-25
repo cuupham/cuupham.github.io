@@ -34,13 +34,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch203.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch203.webp",
   "width": 1280,
   "height": 720,
   "alt": "Mực trang tên khách chưa khô, Miên kéo sổ chăm về phía mình, đặt chén rỗng giữa nó và tờ yêu cầu tra bến.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch203-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch203-640.webp",
       "width": 640,
       "height": 360
     }

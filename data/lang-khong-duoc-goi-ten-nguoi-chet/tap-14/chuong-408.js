@@ -25,13 +25,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch408.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch408.webp",
   "width": 1280,
   "height": 720,
   "alt": "Bến đếm đồng tiền trong lòng bàn tay; Thêu đợi nghe, phần tiền riêng còn trên mặt bàn.",
   "variants": [
     {
-      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch408-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch408-640.webp",
       "width": 640,
       "height": 360
     }

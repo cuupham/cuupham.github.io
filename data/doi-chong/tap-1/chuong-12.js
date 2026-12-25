@@ -22,13 +22,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/doi-chong/ch012.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/doi-chong/ch012.webp",
   "width": 1280,
   "height": 720,
   "alt": "Khi trở vào, cô đặt hai chiếc cốc lên kệ thấp cho ráo.",
   "variants": [
     {
-      "path": "assets/images/illustrations/doi-chong/ch012-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/doi-chong/ch012-640.webp",
       "width": 640,
       "height": 360
     }

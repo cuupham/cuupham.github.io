@@ -22,13 +22,13 @@ export const CHUONG = {
     "Trước khi về phòng, cô đọc lại câu kết luận đã gạch chữ toàn bộ. Bình đạt vẫn đạt, bình ngoài sai số được thay, điều khoản giá vẫn ở ban giám sát. Đó là phạm vi dữ liệu cho phép nói, và cũng là giới hạn cô phải giữ khi bước vào kỳ kiểm ngày mai."
   ],
   "minhHoa": {
-    "path": "assets/images/illustrations/hoc-vien-muoi-den/ch076.webp",
+    "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch076.webp",
     "width": 1280,
     "height": 720,
     "alt": "Tổ kỹ thuật kiểm đầu vào các bình thi, chọn mẫu ngẫu nhiên; Lệ và Ngạn làm việc với danh sách niêm, Huyên đứng quan sát.",
     "variants": [
       {
-        "path": "assets/images/illustrations/hoc-vien-muoi-den/ch076-640.webp",
+        "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch076-640.webp",
         "width": 640,
         "height": 360
       }

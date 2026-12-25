@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch007.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch007.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngạn đưa lọ mực cho Lệ bên vòi nước.",
   "variants": [
     {
-      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch007-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch007-640.webp",
       "width": 640,
       "height": 360
     }

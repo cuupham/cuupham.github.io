@@ -29,13 +29,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch023.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch023.webp",
   "width": 1280,
   "height": 720,
   "alt": "Dải vải báo gió căng lên; Duyên giữ mọi người ngoài dây chằng, còn Hà Nghi đối chiếu ảnh ở lối cao.",
   "variants": [
     {
-      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch023-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch023-640.webp",
       "width": 640,
       "height": 360
     }

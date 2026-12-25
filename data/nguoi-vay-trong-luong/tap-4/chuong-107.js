@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch107.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch107.webp",
   "width": 1280,
   "height": 720,
   "alt": "Chiều, trời mở một khe xanh trên bến. Cậu và Miên giặt khăn, phơi trên dây hàng thấp. Đoàn nhận tin có thể khảo sát nhánh dự phòng sáng mai. Kha thu khăn trước khi mây ướt tới, cất cùng hộp chuẩn. Một ngày bình thường còn đủ chỗ cho câu chuyện mới, không cần kết thúc bằng phép.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch107-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch107-640.webp",
       "width": 640,
       "height": 360
     }

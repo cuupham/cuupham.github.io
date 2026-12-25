@@ -30,13 +30,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch073.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch073.webp",
   "width": 1280,
   "height": 720,
   "alt": "Cuối buổi, Nhạn đỡ cánh cửa khi Từ Hạnh mang bát đi rửa.",
   "variants": [
     {
-      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch073-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch073-640.webp",
       "width": 640,
       "height": 360
     }

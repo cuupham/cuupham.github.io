@@ -25,13 +25,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch065.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch065.webp",
   "width": 1280,
   "height": 720,
   "alt": "Trước chuyến đi, bộ dò được đối chiếu trên khối đá có hốc đã biết. Đầu đọc thứ hai trượt khỏi mốc. Kha muốn chọn đầu thứ nhất cho kịp xe; Rịn xin đổi bộ dự phòng rồi thử lại cả hai. Mộc từng phải chờ vì họ giữ hồ sơ, lần này chuyến thư cũng phải chờ một thiết bị nói thật.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch065-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch065-640.webp",
       "width": 640,
       "height": 360
     }

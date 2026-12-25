@@ -22,13 +22,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch150.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch150.webp",
   "width": 1280,
   "height": 720,
   "alt": "Vân đứng giữa lối nhìn về hai mái, thấy người đàn bà ôm thước chờ bên ghế kho.",
   "variants": [
     {
-      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch150-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch150-640.webp",
       "width": 640,
       "height": 360
     }

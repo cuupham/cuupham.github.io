@@ -25,13 +25,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch397.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch397.webp",
   "width": 1280,
   "height": 720,
   "alt": "Người giữ kho gạch dòng trong bản đối, tách mẩu riêng sang bên; Kha nhìn theo.",
   "variants": [
     {
-      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch397-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch397-640.webp",
       "width": 640,
       "height": 360
     }

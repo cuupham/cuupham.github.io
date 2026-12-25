@@ -37,13 +37,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch013.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch013.webp",
   "width": 1280,
   "height": 720,
   "alt": "Hà Nghi ăn cơm với cha bên nồi canh gừng, giấy tờ đã được cất lên kệ.",
   "variants": [
     {
-      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch013-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch013-640.webp",
       "width": 640,
       "height": 360
     }

@@ -35,7 +35,7 @@
 
 .cau-ca-scene {
   pointer-events: none;
-  background: url(/assets/images/games/cau-ca/pond.svg?v=b9c8bee8352d) center / 100% 100% no-repeat,
+  background: url(https://tobirift-assets.m-y-m-t.workers.dev/assets/images/games/cau-ca/pond.svg?v=b9c8bee8352d) center / 100% 100% no-repeat,
     linear-gradient(#9f8498, #efc3a4) top / 100% var(--waterline) no-repeat,
     linear-gradient(158deg, #376779, #244c68 48%, #172b49);
 }
@@ -138,15 +138,15 @@
 /* Preserve the swimming box; only the silhouette within it changes by kind. */
 .cau-ca-swimmer .cau-ca-fish {
   border-radius: 0;
-  background: url(/assets/images/games/cau-ca/common.svg) center / contain no-repeat;
+  background: url(https://tobirift-assets.m-y-m-t.workers.dev/assets/images/games/cau-ca/common.svg) center / contain no-repeat;
 }
 
 .cau-ca-swimmer .cau-ca-fish[data-kind="gold"] {
-  background-image: url(/assets/images/games/cau-ca/gold.svg);
+  background-image: url(https://tobirift-assets.m-y-m-t.workers.dev/assets/images/games/cau-ca/gold.svg);
 }
 
 .cau-ca-swimmer .cau-ca-fish[data-kind="rare"] {
-  background-image: url(/assets/images/games/cau-ca/rare.svg);
+  background-image: url(https://tobirift-assets.m-y-m-t.workers.dev/assets/images/games/cau-ca/rare.svg);
 }
 
 .cau-ca-swimmer .cau-ca-fish::before,

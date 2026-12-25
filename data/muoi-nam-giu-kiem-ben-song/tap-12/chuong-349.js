@@ -32,13 +32,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch349.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch349.webp",
   "width": 1280,
   "height": 720,
   "alt": "Buổi sáng ngày tám trăm hai mươi tám, người coi đứng trước vạch nước mới ghi trên cọc, nước cao hơn lúc tờ xin thử được viết.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch349-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch349-640.webp",
       "width": 640,
       "height": 360
     }

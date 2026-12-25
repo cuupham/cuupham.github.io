@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch259.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch259.webp",
   "width": 1280,
   "height": 720,
   "alt": "Miên rửa rau, đặt một nắm nhỏ vào bát. Mùi lá non làm cô nhớ bữa Kha từng chê canh nhạt mà vẫn ăn hết, một chuyện chẳng nằm trong tập giấy công khai nào. Cô không ghi nó cho ai. Ngoài cửa, hàng về kho đã dứt, tiếng xe xa dần. Trên bàn còn lịch đánh giá lại của Rêu và giấy nhắc xem ngân sách kỳ sau. Miên để chúng sang ngăn công việc, ngồi ăn khi canh còn ấm, trong căn phòng có tên người sống trên giấy nhận ca.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch259-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch259-640.webp",
       "width": 640,
       "height": 360
     }

@@ -12,7 +12,7 @@ Tobirift is a static GitHub Pages user site at [cuupham.github.io](https://cuuph
 | `games/` | Game catalog and individual games |
 | `data/` | Story and article registries, story metadata, and chapter modules |
 | `src/pages/`, `src/features/` | Page entry points and reusable browser modules |
-| `assets/` | Stylesheets, fonts, and images, including the favicon in `assets/images/brand/` |
+| `assets/` | Stylesheets, fonts, and images, including the favicon in `https://tobirift-assets.m-y-m-t.workers.dev/assets/images/brand/` |
 | `scripts/`, `tools/`, `docs/` | Static checks and preview server, maintenance tools, and project records |
 
 [Data policy and schema](data/README.md) apply to publication and changes under `data/`.

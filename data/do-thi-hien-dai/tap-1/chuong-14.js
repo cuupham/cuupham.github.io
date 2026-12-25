@@ -70,13 +70,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/do-thi-hien-dai/ch014.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/do-thi-hien-dai/ch014.webp",
   "width": 1280,
   "height": 720,
   "alt": "Tới quán, cô chọn chiếc bàn gần cửa sổ, gọi một bình trà nhỏ. Khang chưa tới. Cô đặt mũ bảo hiểm lên ghế bên cạnh, ngoài cửa kính trời đổ một cơn mưa mỏng.",
   "variants": [
     {
-      "path": "assets/images/illustrations/do-thi-hien-dai/ch014-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/do-thi-hien-dai/ch014-640.webp",
       "width": 640,
       "height": 360
     }

@@ -32,13 +32,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch387.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch387.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày chín trăm bảy mươi hai, Nghiêm cần xác nhận lời trình cuối về trách nhiệm mình trên bàn Thu Thủy.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch387-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch387-640.webp",
       "width": 640,
       "height": 360
     }

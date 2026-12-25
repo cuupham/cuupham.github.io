@@ -68,13 +68,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch020.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/tien-hiep-huyen-huyen/ch020.webp",
   "width": 1280,
   "height": 720,
   "alt": "An được nghiêng lên tấm vải đỡ rồi chuyển sang cáng, đầu rời buồng trước; cáng trượt qua phần ngưỡng cuối, không có tên mới khép.",
   "variants": [
     {
-      "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch020-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/tien-hiep-huyen-huyen/ch020-640.webp",
       "width": 640,
       "height": 360
     }

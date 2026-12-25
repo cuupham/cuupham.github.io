@@ -52,7 +52,7 @@ export function readingPage(article) {
   <meta property="og:url" content="${escape(legacy.href)}">
   <meta property="article:published_time" content="${escape(article.date)}">
   <link rel="canonical" href="${escape(legacy.href)}">
-  <link rel="icon" type="image/svg+xml" sizes="any" href="/assets/images/brand/favicon.svg">
+  <link rel="icon" type="image/svg+xml" sizes="any" href="https://tobirift-assets.m-y-m-t.workers.dev/assets/images/brand/favicon.svg">
   <link rel="stylesheet" href="/assets/styles/novel-fonts.css">
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/articles.css?v=20261218-editorial">

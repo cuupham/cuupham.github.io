@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch086.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch086.webp",
   "width": 1280,
   "height": 720,
   "alt": "Giữa lô có một kiện đủ cân nhưng đệm quá mỏng, dễ làm dây gập. Miên yêu cầu mở lại trước khi niêm, chấp nhận trễ giờ nâng. Người gói than đã đổi đệm theo đề nghị xưởng, đưa phiếu để kiểm.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch086-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch086-640.webp",
       "width": 640,
       "height": 360
     }

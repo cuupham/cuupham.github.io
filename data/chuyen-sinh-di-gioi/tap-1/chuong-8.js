@@ -68,13 +68,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch008.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/chuyen-sinh-di-gioi/ch008.webp",
   "width": 1280,
   "height": 720,
   "alt": "An đặt tấm thẻ cạnh bản đồ, nhìn hai kiểu chữ thuộc hai đời, lấy vải phủ thẻ lại, kéo ngọn đèn về phía góc bàn đang đông người.",
   "variants": [
     {
-      "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch008-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/chuyen-sinh-di-gioi/ch008-640.webp",
       "width": 640,
       "height": 360
     }

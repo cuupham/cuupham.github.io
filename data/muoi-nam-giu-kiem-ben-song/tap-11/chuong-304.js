@@ -29,13 +29,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch304.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch304.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày bảy trăm lẻ năm, người giữ đưa bàn tay chặn trang trước khi người chép kịp kéo bản chứng lại, góc giấy đã gập từ lâu che một nét của kỳ nhận.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch304-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch304-640.webp",
       "width": 640,
       "height": 360
     }

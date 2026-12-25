@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch098.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch098.webp",
   "width": 1280,
   "height": 720,
   "alt": "Chiều, cậu trả nợ theo lịch có nghỉ và bữa nóng. Lúc vòng về không, Kha viết rõ bàn mẫu đã sửa, nguồn cước chưa tìm. Bếp lớn vẫn treo bằng giàn cơ, nguyên vẹn trong tờ ghi việc nhỏ của cậu.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch098-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch098-640.webp",
       "width": 640,
       "height": 360
     }

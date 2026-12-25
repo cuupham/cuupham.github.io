@@ -36,13 +36,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch266.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch266.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày năm trăm bảy mươi tám, Miên đổ nước cuối trong ấm ra chén, thấy chỉ đủ một ngụm, Lưu nhìn bì thư rồi nhìn chỗ chén cô chưa có nước.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch266-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch266-640.webp",
       "width": 640,
       "height": 360
     }

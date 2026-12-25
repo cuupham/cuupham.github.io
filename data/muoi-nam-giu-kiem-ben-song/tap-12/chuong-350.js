@@ -29,13 +29,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch350.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch350.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày tám trăm ba mươi, nước vừa chạm vạch báo thì người coi cho người đưa tin lên nơi phụ trách, không chạm chìa guồng, nền đường ngoài còn khô.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch350-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch350-640.webp",
       "width": 640,
       "height": 360
     }

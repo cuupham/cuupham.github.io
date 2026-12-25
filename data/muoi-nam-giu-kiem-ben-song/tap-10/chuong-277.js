@@ -33,13 +33,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch277.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch277.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày sáu trăm mười ba, bụi vữa rơi lên tấm lót, không xuống rãnh nước, người thợ đặt đục nhỏ cạnh mặt bịt rồi chờ đọc hết giấy.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch277-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch277-640.webp",
       "width": 640,
       "height": 360
     }

@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch090.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch090.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ở Hải Đăng, Lệ nộp lại bình thử và biên nhận nguồn, giữ thẻ Kết Văn trong ngăn khô; cô đối chiếu số niêm, không mở chỉ để cảm thấy đã trở về đúng chỗ.",
   "variants": [
     {
-      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch090-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch090-640.webp",
       "width": 640,
       "height": 360
     }

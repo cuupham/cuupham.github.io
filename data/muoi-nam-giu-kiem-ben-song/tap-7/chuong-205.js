@@ -34,13 +34,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch205.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch205.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày bốn trăm lẻ sáu, hai dòng giờ xin từ bên kho đã tới, người đại diện đọc bản đối trước khi Lưu kịp hỏi số tiền còn bao nhiêu.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch205-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch205-640.webp",
       "width": 640,
       "height": 360
     }

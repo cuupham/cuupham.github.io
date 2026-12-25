@@ -27,13 +27,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch351.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch351.webp",
   "width": 1280,
   "height": 720,
   "alt": "Buổi tối, Du đem sang một ít rau đã rửa. Anh đọc sách ở đầu bàn trong lúc cô chia phần nấu, hai người đổi chỗ khi ánh đèn làm bóng tay cô che đường cắt. Tin xin giá ở bến xa nằm trong ngăn tờ tin, không chen giữa thớt và bát. Miên nếm nước, thêm chút muối rồi ngừng. Một lượt hàng vừa tay còn đang được hỏi. Bữa cơm vừa tay họ đã có thể ăn, trước khi trời nổi gió.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch351-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch351-640.webp",
       "width": 640,
       "height": 360
     }

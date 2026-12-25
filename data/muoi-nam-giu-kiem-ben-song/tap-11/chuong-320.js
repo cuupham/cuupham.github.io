@@ -28,13 +28,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch320.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch320.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày bảy trăm năm mươi chín, Vạn đặt bản cuối vào bì, đây là báo đã nhận chứ không phải tiền trả lại, lượt đối được khép cho người làm được về.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch320-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch320-640.webp",
       "width": 640,
       "height": 360
     }

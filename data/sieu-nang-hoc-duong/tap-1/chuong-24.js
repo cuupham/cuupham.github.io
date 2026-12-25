@@ -70,13 +70,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch024.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/sieu-nang-hoc-duong/ch024.webp",
   "width": 1280,
   "height": 720,
   "alt": "Trước vạch, Hạ chọn dừng một lần để nhìn lại, Diệu Vân còn ngồi trên ghế, hai bàn tay bà trên gối, bà không giơ tay ra giữ mép khung.",
   "variants": [
     {
-      "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch024-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/sieu-nang-hoc-duong/ch024-640.webp",
       "width": 640,
       "height": 360
     }

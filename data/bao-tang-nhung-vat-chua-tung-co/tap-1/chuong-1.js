@@ -33,13 +33,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch001.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch001.webp",
   "width": 1280,
   "height": 720,
   "alt": "Trong xưởng gốm, Trần Dư và thầy Lê Tấn đối chiếu đường cong của chiếc bát trên ảnh in bằng giấy can và một góc giẻ ẩm.",
   "variants": [
     {
-      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch001-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch001-640.webp",
       "width": 640,
       "height": 360
     }

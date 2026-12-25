@@ -29,13 +29,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch249.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch249.webp",
   "width": 1280,
   "height": 720,
   "alt": "Sáng ngày năm trăm ba mươi bốn, xe đã tới mà bàn bào vẫn nằm dưới mái xưởng, nước từ máng vỡ chảy qua đúng lối khiêng.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch249-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch249-640.webp",
       "width": 640,
       "height": 360
     }

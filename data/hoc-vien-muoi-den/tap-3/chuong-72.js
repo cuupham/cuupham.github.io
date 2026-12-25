@@ -22,13 +22,13 @@ export const CHUONG = {
     "Đêm ấy, cô không mơ thấy hai vòng tự nối thành một mạng lớn hơn. Sáng mai, nếu tay còn lạnh, buổi tập vẫn bắt đầu bằng kiểm tay."
   ],
   "minhHoa": {
-    "path": "assets/images/illustrations/hoc-vien-muoi-den/ch072.webp",
+    "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch072.webp",
     "width": 1280,
     "height": 720,
     "alt": "Lệ gọi tên từng nơi nhận, vẽ nhánh đầu rồi chờ lệnh trước khi khép nhánh hai; hai chỉ báo sáng cùng lúc.",
     "variants": [
       {
-        "path": "assets/images/illustrations/hoc-vien-muoi-den/ch072-640.webp",
+        "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch072-640.webp",
         "width": 640,
         "height": 360
       }

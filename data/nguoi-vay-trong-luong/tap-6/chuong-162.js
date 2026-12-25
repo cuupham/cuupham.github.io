@@ -25,13 +25,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch162.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch162.webp",
   "width": 1280,
   "height": 720,
   "alt": "Về nhà, cậu nhìn giếng vuông qua sân, nghĩ tới dòng nước Vân vẽ. Miên hỏi có muốn gửi bức tranh cho Sen không. Kha đáp chưa được phép sao rộng, và bản thân chưa biết kể thế nào. Cô ngồi xuống bên cạnh, tả một cây cầu ở quê mẹ từng đi qua, bắc ngang khe đá không mây. Hình trong đầu cậu đổi đi một chút. Đến cuối câu, cậu biết mình có thể nghe một chuyện về cầu mà không bắt nó dẫn về đúng nơi Bách từng đứng.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch162-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch162-640.webp",
       "width": 640,
       "height": 360
     }

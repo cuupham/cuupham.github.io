@@ -67,13 +67,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/do-thi-hien-dai/ch022.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/do-thi-hien-dai/ch022.webp",
   "width": 1280,
   "height": 720,
   "alt": "Vy đặt hai bát xuống bàn rồi đưa cô một tờ giấy nhỏ gấp đôi. Bên trong chỉ có câu chúc mừng viết bằng bút xanh và hình cái ghế hơi méo. 'Ghế trưởng nhóm của mày,' bạn nói. Mai Anh cười tới mức phải đặt bát xuống.",
   "variants": [
     {
-      "path": "assets/images/illustrations/do-thi-hien-dai/ch022-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/do-thi-hien-dai/ch022-640.webp",
       "width": 640,
       "height": 360
     }

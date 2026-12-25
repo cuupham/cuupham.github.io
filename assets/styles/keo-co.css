@@ -154,7 +154,7 @@
 .keo-co-cover {
   position: absolute;
   inset: 0;
-  background: url("/assets/images/games/covers/keo-co.svg") center / cover no-repeat;
+  background: url("https://tobirift-assets.m-y-m-t.workers.dev/assets/images/games/covers/keo-co.svg") center / cover no-repeat;
 }
 .keo-co-cover > i { display: none; }
 

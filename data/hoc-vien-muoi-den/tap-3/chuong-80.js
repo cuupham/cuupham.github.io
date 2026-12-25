@@ -22,13 +22,13 @@ export const CHUONG = {
     "Đêm ấy, bảng thắng ngoài sân không còn là thứ duy nhất trong phòng. Có biên nhận bàn giao nguồn, sổ ăn ghi khoản lệ phí hoàn, lịch ca chưa nộp và tờ đơn chờ chữ của Ngạn. Cậu thua một lượt công bằng, mất bảo trợ kỳ tới, và vẫn phải tự viết ô cuối cùng vào sáng mai."
   ],
   "minhHoa": {
-    "path": "assets/images/illustrations/hoc-vien-muoi-den/ch080.webp",
+    "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch080.webp",
     "width": 1280,
     "height": 720,
     "alt": "Ngạn dậy muộn sau lượt thi, hoàn thành bàn giao nguồn đúng giờ rồi nhận lại phần lệ phí không dùng.",
     "variants": [
       {
-        "path": "assets/images/illustrations/hoc-vien-muoi-den/ch080-640.webp",
+        "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch080-640.webp",
         "width": 640,
         "height": 360
       }

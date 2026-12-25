@@ -22,13 +22,13 @@ export const CHUONG = {
     "Lệ viết vào sổ rằng buổi đổi vật nhận sẽ làm ngày sau, khi ngón tay được kiểm lại. Cô không gọi việc dời lịch là thất bại. Một nơi nhận đã ấm có quyền không nhận thêm, một người dùng cũng cần biết lúc nào tấm nhãn trên tay mình phải được thay."
   ],
   "minhHoa": {
-    "path": "assets/images/illustrations/hoc-vien-muoi-den/ch075.webp",
+    "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch075.webp",
     "width": 1280,
     "height": 720,
     "alt": "Bài của Lệ có một vật nhận đã ấm từ trước, cô xin kiểm nhiệt nền trước khi cấp lượng cũ.",
     "variants": [
       {
-        "path": "assets/images/illustrations/hoc-vien-muoi-den/ch075-640.webp",
+        "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch075-640.webp",
         "width": 640,
         "height": 360
       }

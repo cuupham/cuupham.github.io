@@ -31,13 +31,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch160.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch160.webp",
   "width": 1280,
   "height": 720,
   "alt": "Hà Nghi đọc tờ kết chuyến mới trước; Tuân ngồi cạnh, tập nghĩa vụ cũ để riêng.",
   "variants": [
     {
-      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch160-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch160-640.webp",
       "width": 640,
       "height": 360
     }

@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch283.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch283.webp",
   "width": 1280,
   "height": 720,
   "alt": "Tối ấy, Miên mỏi vai nên ngâm khăn trong nước ấm. Dây gai trong túi thơm mùi khô, bàn tay cô còn nhớ lực giữ từ buổi kiểm. Cô treo túi lên chốt, để nó ở đó thay vì mở tìm một chỗ cần sửa thêm. Du mang sang nồi đậu lần này không cháy, hỏi cô muốn nghe chuyện hay ăn yên một lúc. Cô chọn ăn trước. Qua cửa, tiếng lớp chiều đã tắt, chỉ còn người quét sân kéo chổi đều; cô đưa bát cho anh, thấy cơn đói tới vừa đúng giờ.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch283-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch283-640.webp",
       "width": 640,
       "height": 360
     }

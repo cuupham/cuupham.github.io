@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch065.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch065.webp",
   "width": 1280,
   "height": 720,
   "alt": "Lớp nền Kết Văn bắt đầu bằng những đường mực giả, cán bút trường nặng hơn hôm qua.",
   "variants": [
     {
-      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch065-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch065-640.webp",
       "width": 640,
       "height": 360
     }

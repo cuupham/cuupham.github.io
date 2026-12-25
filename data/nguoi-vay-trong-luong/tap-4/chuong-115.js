@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch115.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch115.webp",
   "width": 1280,
   "height": 720,
   "alt": "Đêm, cậu hỏi Miên có giận vì chuyến khảo sát đáng lẽ chỉ cân mẫu đã thành từng này việc. Cô nói giận cái khóa bụi chưa ai kiểm, không giận bát cơm hôm nay. Cả hai ngồi yên một lúc, nghe gió ngoài bến. Có những việc cần gọi đúng nơi mình đặt giận trước khi ngủ được.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch115-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch115-640.webp",
       "width": 640,
       "height": 360
     }

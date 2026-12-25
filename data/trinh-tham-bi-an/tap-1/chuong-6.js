@@ -68,13 +68,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/trinh-tham-bi-an/ch006.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trinh-tham-bi-an/ch006.webp",
   "width": 1280,
   "height": 720,
   "alt": "Sáng 18 tháng 10, Bùi Thu Dung mang đến phòng làm việc của Hoài An một chiếc cặp nhựa trong. Phiếu đề nghị mang số tiền tám mươi sáu triệu bốn trăm nghìn đồng. Ở cuối phiếu, chữ ký người nhận được in sẵn dưới tên Sơn. Nét mực đen đều, có một đoạn đứt rất nhỏ tại chân chữ cái cuối.",
   "variants": [
     {
-      "path": "assets/images/illustrations/trinh-tham-bi-an/ch006-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trinh-tham-bi-an/ch006-640.webp",
       "width": 640,
       "height": 360
     }

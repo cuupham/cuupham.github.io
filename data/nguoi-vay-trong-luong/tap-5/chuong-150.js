@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch150.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch150.webp",
   "width": 1280,
   "height": 720,
   "alt": "Hoàng hôn, họ về nhà cân qua con ngõ từng ngập mùi đay. Mận gửi thêm thư báo đầu nối đã đặt lại, chưa sửa xong đường nước; Miên viết trả tin các khoản đúng phần đã nhận. Kha đóng cuốn sổ nợ, không xé những trang từng có vạch đỏ. Cuộc tranh giành sổ đã để lại chi phí, giận dỗi và những người bây giờ biết đòi tên ở đầu kia một khoản chuyển. Cậu đặt bút bên thư hẹn, ngồi xuống nghỉ trước khi nghĩ chuyện tiếp. Ngoài sân, chiếc chìa cũ của Dẻ vẫn nằm cạnh chìa nhà cân, không chiếc nào đã thôi thuộc về người giữ nó.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch150-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch150-640.webp",
       "width": 640,
       "height": 360
     }

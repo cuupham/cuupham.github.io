@@ -22,13 +22,13 @@ export const CHUONG = {
     "Đêm ấy, thư cha nằm trong ngăn riêng, còn phiếu bài nguồn giảm nằm trên bàn. Ngạn không chọn ngay giữa khoản tài trợ và đơn chất vấn. Cậu chỉ biết nếu muốn đứng cao bằng một dự báo không giữ đủ phần chờ, cái giá sẽ không nằm trên bảng điểm mà nằm ở nơi nhận thứ hai."
   ],
   "minhHoa": {
-    "path": "assets/images/illustrations/hoc-vien-muoi-den/ch074.webp",
+    "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch074.webp",
     "width": 1280,
     "height": 720,
     "alt": "Ngạn đạt lượt hai vòng ổn nhất lớp, muốn đăng ký kiểm tự chủ sớm, Tiết yêu cầu thêm bài nguồn giảm.",
     "variants": [
       {
-        "path": "assets/images/illustrations/hoc-vien-muoi-den/ch074-640.webp",
+        "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch074-640.webp",
         "width": 640,
         "height": 360
       }

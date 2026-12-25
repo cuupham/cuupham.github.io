@@ -104,13 +104,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/do-thi-hien-dai/ch001.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/do-thi-hien-dai/ch001.webp",
   "width": 1280,
   "height": 720,
   "alt": "Mai Anh và Minh Khang chuyển bàn khi mưa tạt vào quán.",
   "variants": [
     {
-      "path": "assets/images/illustrations/do-thi-hien-dai/ch001-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/do-thi-hien-dai/ch001-640.webp",
       "width": 640,
       "height": 360
     }

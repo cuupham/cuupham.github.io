@@ -32,13 +32,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch251.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch251.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày năm trăm bốn mươi, Lộc hỏi ai sẽ cầm tờ ấy trước khi thuận ngày hẹn, ông muốn đối dòng lề mình từng nhắc mà không giao cả sổ khách.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch251-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch251-640.webp",
       "width": 640,
       "height": 360
     }

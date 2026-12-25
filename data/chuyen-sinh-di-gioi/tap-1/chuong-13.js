@@ -69,13 +69,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch013.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/chuyen-sinh-di-gioi/ch013.webp",
   "width": 1280,
   "height": 720,
   "alt": "Đêm muộn, bà mang hộp gỗ cũ xuống, bên trong là giấy thế chấp đã được đánh dấu xóa nợ, mảnh áo của cha, bà chừa một khoảng cho chiếc bọc thẻ.",
   "variants": [
     {
-      "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch013-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/chuyen-sinh-di-gioi/ch013-640.webp",
       "width": 640,
       "height": 360
     }

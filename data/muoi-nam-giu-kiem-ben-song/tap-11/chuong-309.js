@@ -29,13 +29,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch309.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch309.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày bảy trăm hai mươi bốn, người đại diện đẩy giấy đề nghị sang giữa bàn, đúng lúc người giữ định cất bảng thu, ông tới theo quyền hỏi đã đăng ký.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch309-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch309-640.webp",
       "width": 640,
       "height": 360
     }

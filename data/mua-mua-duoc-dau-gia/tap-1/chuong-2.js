@@ -36,13 +36,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch002.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch002.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ở bậc thềm trạm gió, Duyên đưa nửa ổ bánh cho Hà Nghi trước khi hai người lên dốc.",
   "variants": [
     {
-      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch002-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch002-640.webp",
       "width": 640,
       "height": 360
     }

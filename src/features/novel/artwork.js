@@ -2,7 +2,7 @@
 export const STORY_HEADER_SIZES = 'min(86rem, calc(100vw - 2 * clamp(1rem, 4vw, 2rem)))';
 
 export function artworkSrcset(art) {
-  return [...(art.variants ?? []), art].map(({ path, width }) => `/${path} ${width}w`).join(', ');
+  return [...(art.variants ?? []), art].map(({ path, width }) => `${path} ${width}w`).join(', ');
 }
 
 // Runtime metadata SSOT: STORIES.anhDauTrang / CHUONG.minhHoa.
@@ -33,6 +33,6 @@ export function taoMinhHoa(art, { visible = false, lcp = false, sizes = '(max-wi
     fallback.setAttribute('aria-label', art.alt);
   });
   frame.append(fallback, img);
-  img.src = `/${art.path}`;
+  img.src = art.path;
   return frame;
 }

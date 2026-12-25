@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch188.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch188.webp",
   "width": 1280,
   "height": 720,
   "alt": "Tối, Hòe gửi lịch mới sau khi được Du chấp thuận. Buổi hôm sau chỉ kiểm đường chuyển công khai, phần lời giải thích của cha sẽ tới người phụ trách khác. Kha đưa bạn về phòng trọ gần hội, dừng nghỉ đúng quãng Thoa cho. Tại cửa, Du hỏi cậu ngày mai có mang tập mẫu phí không. Cậu nói có, một tập, những phần đã đánh dấu. Anh gật, mở túi tìm chìa. Câu hẹn nhỏ ấy ở lại với Kha trên xe về, nặng hơn một lời hứa sẽ cùng nhau làm sáng hết mọi chuyện.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch188-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch188-640.webp",
       "width": 640,
       "height": 360
     }

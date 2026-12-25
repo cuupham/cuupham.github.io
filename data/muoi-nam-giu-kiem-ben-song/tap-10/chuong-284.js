@@ -30,13 +30,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch284.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch284.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày sáu trăm ba mươi hai, người giữ khay đưa tay chắn trước cánh cửa vừa hé, người đại diện của Trác tới cùng hai người chép thuê muốn xem vật trước buổi đối giấy.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch284-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch284-640.webp",
       "width": 640,
       "height": 360
     }

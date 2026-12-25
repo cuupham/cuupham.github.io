@@ -32,13 +32,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch216.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch216.webp",
   "width": 1280,
   "height": 720,
   "alt": "Sáng ngày bốn trăm ba mươi tám, Hực hỏi trả phí chỗ thì có được mang hòm về không, giấy thuận không ghi nhà Thu Thủy là chủ chiếc hòm.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch216-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch216-640.webp",
       "width": 640,
       "height": 360
     }

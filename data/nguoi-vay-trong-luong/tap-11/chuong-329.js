@@ -25,13 +25,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch329.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch329.webp",
   "width": 1280,
   "height": 720,
   "alt": "Miên đóng cửa sổ khi gió tạt vào, để thư Sen dưới chiếc chặn giấy. Cô muốn lên thăm, muốn ngồi cạnh bác nhìn cái lá bị ăn mép và nghe bác chê bánh dưới này. Ý muốn ấy không đủ cho tàu chạy trong gió, nhưng cũng không cần biến thành công việc cứu ai mới đáng được thu xếp. Cô lấy tờ lịch riêng đánh dấu khoảng mình có thể đi, bằng nét bút chì còn sửa được. Ngoài hiên, cây nhỏ đã mở thêm lá, hướng tới phần sáng cuối ngày.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch329-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch329-640.webp",
       "width": 640,
       "height": 360
     }

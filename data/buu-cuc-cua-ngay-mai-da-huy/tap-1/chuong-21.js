@@ -36,13 +36,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch021.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch021.webp",
   "width": 1280,
   "height": 720,
   "alt": "Người cháu đặt túi sẫm nước cạnh ghế rồi ngồi xuống trước mặt bà An; Phạm Vân nhường chỗ cho hai bà cháu.",
   "variants": [
     {
-      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch021-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch021-640.webp",
       "width": 640,
       "height": 360
     }

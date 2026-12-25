@@ -61,13 +61,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch028.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/tien-hiep-huyen-huyen/ch028.webp",
   "width": 1280,
   "height": 720,
   "alt": "Cửa đồng được mở bằng tay quay, nét sáng dưới chân loang lên rồi vỡ thành vệt xám, dòng đen cuối đi ra máng đá, không có đứa trẻ nào bước ra.",
   "variants": [
     {
-      "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch028-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/tien-hiep-huyen-huyen/ch028-640.webp",
       "width": 640,
       "height": 360
     }

@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch202.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch202.webp",
   "width": 1280,
   "height": 720,
   "alt": "Khi Du về, Kha chỉ đưa phần bánh đã gói, không kèm lời nhờ chuyển hồ sơ. Cậu đứng ở hiên nhìn bạn chọn đường có đèn, rồi trở lại ngồi trước khi mỏi ngực. Trên bàn còn bản quy định về chỗ của người thân trong phiên công khai. Một vạch gỗ thấp chia ghế người dự và bàn người xét, không cao đến mức ngăn nhìn nhau. Kha nghĩ ngày ấy sẽ khó chính vì vẫn nhìn rõ. Cậu khép giấy, để dành câu hỏi cho người có quyền trả lời và phần im lặng cho bạn mình.",
   "variants": [
     {
-    "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch202-640.webp",
+    "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch202-640.webp",
     "width": 640,
     "height": 360
     }

@@ -18,7 +18,7 @@ rigSprite.addEventListener('load', () => {
   thigh.drawImage(rigSprite,355,172,37,32,442,144,45,39);
   draw();
 });
-rigSprite.src = new URL('../../assets/images/games/mach-vang/miner.webp', import.meta.url).href;
+rigSprite.src = new URL('https://tobirift-assets.m-y-m-t.workers.dev/assets/images/games/mach-vang/miner.webp', import.meta.url).href;
 const help = $('help');
 const numberFormat = new Intl.NumberFormat('vi-VN');
 const money = value => numberFormat.format(value) + ' đ';

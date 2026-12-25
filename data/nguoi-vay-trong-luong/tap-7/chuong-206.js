@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch206.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch206.webp",
   "width": 1280,
   "height": 720,
   "alt": "Chiều, Du mang chén đã mượn trả, bảo đã ăn cơm với cha ở chỗ trọ. Họ có lúc không nói gì, cha nhắc áo cần vá, rồi hai người lại thôi. Kha đặt chén lên giá, nhường ghế cho anh. Hồ sơ đình chỉ của Du vẫn chờ quyết định riêng, ngày mai anh nhận ca sao dân sự đã đăng ký. Anh ngồi thêm một lát trước khi đi, túi còn đường chỉ xanh. Cậu nhìn đường chỉ ấy rời qua cửa, biết không phải thứ còn nguyên nào cũng được dùng để phủ nhận điều vừa buộc phải đổi.",
   "variants": [
     {
-    "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch206-640.webp",
+    "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch206-640.webp",
     "width": 640,
     "height": 360
     }

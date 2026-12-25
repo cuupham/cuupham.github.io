@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch114.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch114.webp",
   "width": 1280,
   "height": 720,
   "alt": "Khi tỉnh, Miên đưa tấm hình ép của kim dừng, góc có chữ Nứa ký lệch. Kha nhìn lâu rồi cất cạnh thư nhà. Cước có nguồn và có nơi nhận, chẳng phải món tiền bầu trời tự đòi. Việc chứng minh ấy đã xong ở một nhánh; ngoài cửa sổ, những nhánh chưa đo còn ẩn trong mây.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch114-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch114-640.webp",
       "width": 640,
       "height": 360
     }

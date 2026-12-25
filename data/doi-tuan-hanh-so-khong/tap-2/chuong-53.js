@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch053.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/doi-tuan-hanh-so-khong/ch053.webp",
   "width": 1280,
   "height": 720,
   "alt": "Rào quan sát buổi kiểm trong trại kín.",
   "variants": [
     {
-      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch053-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/doi-tuan-hanh-so-khong/ch053-640.webp",
       "width": 640,
       "height": 360
     }

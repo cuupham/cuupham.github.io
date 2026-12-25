@@ -70,13 +70,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/trinh-tham-bi-an/ch008.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trinh-tham-bi-an/ch008.webp",
   "width": 1280,
   "height": 720,
   "alt": "Chiếc nhãn trắng chưa được bóc khi Hoài An đến phòng lưu trữ sáng 20 tháng 10. Khi người chuyên trách kiểm tra dưới mép nhãn, những nét chữ cũ hiện ra đủ đọc là 'đã đối chiếu, đóng hồ sơ'.",
   "variants": [
     {
-      "path": "assets/images/illustrations/trinh-tham-bi-an/ch008-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trinh-tham-bi-an/ch008-640.webp",
       "width": 640,
       "height": 360
     }

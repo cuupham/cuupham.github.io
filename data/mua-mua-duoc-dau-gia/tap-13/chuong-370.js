@@ -28,13 +28,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch370.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch370.webp",
   "width": 1280,
   "height": 720,
   "alt": "Tuân ký tờ nguồn, bà chủ gian đọc bản nhận; Hà Nghi giữ túi bên các kiện còn niêm.",
   "variants": [
     {
-      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch370-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch370-640.webp",
       "width": 640,
       "height": 360
     }

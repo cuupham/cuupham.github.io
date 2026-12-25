@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch229.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch229.webp",
   "width": 1280,
   "height": 720,
   "alt": "Tối, Hòe nhận đủ biên bản theo phạm vi, để những câu hỏi chưa giải quyết thành tập sau. Chưa có người nào của nhóm Hõm Chìm tự động thành cư dân dưới đá, Bãi Vành cũng chưa nhận hạ theo. Kha gấp thư cho Sen, giữ câu hỏi chuyến thăm ở cuối. Mưa đã qua nhưng cậu không biết hôm vận hành trời sẽ thế nào. Trên hòn đảo nhỏ, bếp tắt từng nhà; sáng mai người ta sẽ rời neo bằng con đường đã xem kỹ, mang cả quyền quay về theo mình.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch229-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch229-640.webp",
       "width": 640,
       "height": 360
     }

@@ -122,13 +122,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch019.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/chuyen-sinh-di-gioi/ch019.webp",
   "width": 1280,
   "height": 720,
   "alt": "Lộc đặt lên bàn một tờ chép cách kiểm vòng ngoài, Quế nhận tờ giấy bằng hai tay, hỏi có được sửa nét ký hiệu ở góc không, Lộc đưa bút cho bà ghi lý do cạnh nét sửa.",
   "variants": [
     {
-      "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch019-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/chuyen-sinh-di-gioi/ch019-640.webp",
       "width": 640,
       "height": 360
     }

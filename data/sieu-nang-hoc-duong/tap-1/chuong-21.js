@@ -68,13 +68,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch021.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/sieu-nang-hoc-duong/ch021.webp",
   "width": 1280,
   "height": 720,
   "alt": "Bàn tay ông Sơn hiện ra ở phía ngoài máy, cô y tế gọi tên ông mà không nắm ngay, ông quay đầu về tiếng gọi.",
   "variants": [
     {
-      "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch021-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/sieu-nang-hoc-duong/ch021-640.webp",
       "width": 640,
       "height": 360
     }

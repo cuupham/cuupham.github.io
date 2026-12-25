@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch099.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch099.webp",
   "width": 1280,
   "height": 720,
   "alt": "Oanh đặt sổ nhận và sổ trả công lên hai giá thấp, Lưu ngồi đúng chỗ đọc, Tự mang xác nhận giờ rời sân.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch099-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch099-640.webp",
       "width": 640,
       "height": 360
     }

@@ -28,13 +28,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch362.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch362.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày tám trăm tám mươi lăm, bàn thấp đã kê bên giường Lưu, bản tóm phía hỏi gọi cậu là người chứng việc lấy kiếm.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch362-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch362-640.webp",
       "width": 640,
       "height": 360
     }

@@ -25,13 +25,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch353.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch353.webp",
   "width": 1280,
   "height": 720,
   "alt": "Tối, em cất bài chuẩn bị cạnh giấy khóa nền, chừa phía trước một ngăn cho hồ sơ chưa có. Qua cửa, gió làm tấm khăn phơi gõ nhẹ vào gỗ. Em ra gỡ khăn, thu cả áo người nhà rồi trở vào. Chương trình dài vẫn ở phía trước với bài đầu vào riêng. Trong ngày vừa qua, em đã giữ được ca làm, học đủ buổi đã trả và ăn một bữa không vội. Em tắt đèn khi cuốn vở còn một trang trắng.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch353-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch353-640.webp",
       "width": 640,
       "height": 360
     }

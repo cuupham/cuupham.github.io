@@ -65,13 +65,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch023.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/tien-hiep-huyen-huyen/ch023.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ba ấn được đóng dưới một lệnh cho tháo đường cấp trận, ngừng sử dụng người giữ nhịp, hủy việc hoàn tất tên mới.",
   "variants": [
     {
-      "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch023-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/tien-hiep-huyen-huyen/ch023-640.webp",
       "width": 640,
       "height": 360
     }

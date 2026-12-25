@@ -20,13 +20,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/doi-chong/ch015.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/doi-chong/ch015.webp",
   "width": 1280,
   "height": 720,
   "alt": "Hân xới dư một ít cơm, hỏi Liên có ăn cùng rau luộc không.",
   "variants": [
     {
-      "path": "assets/images/illustrations/doi-chong/ch015-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/doi-chong/ch015-640.webp",
       "width": 640,
       "height": 360
     }

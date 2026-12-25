@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch093.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch093.webp",
   "width": 1280,
   "height": 720,
   "alt": "Trước tối, Miên mua một chiếc cốc men sứt để dùng trên thuyền. Họ đem cốc về, uống mừng bằng trà loãng. Ngoài cửa, mây chảy qua sàn treo; lần đầu sau nhiều ngày, cậu nhìn nó mà không đếm ngược.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch093-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch093-640.webp",
       "width": 640,
       "height": 360
     }

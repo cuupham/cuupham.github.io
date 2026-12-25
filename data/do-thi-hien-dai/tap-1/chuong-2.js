@@ -113,13 +113,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/do-thi-hien-dai/ch002.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/do-thi-hien-dai/ch002.webp",
   "width": 1280,
   "height": 720,
   "alt": "Minh Khang mở cửa quán cho Mai Anh trong cơn mưa chiều.",
   "variants": [
     {
-      "path": "assets/images/illustrations/do-thi-hien-dai/ch002-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/do-thi-hien-dai/ch002-640.webp",
       "width": 640,
       "height": 360
     }

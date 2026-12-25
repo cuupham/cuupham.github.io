@@ -33,13 +33,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch278.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch278.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày sáu trăm mười bốn, người thợ giữ bề mặt chặn tay người phụ đèn trước mép vải đang cuộn, Quỳnh trở lại hốc cùng người được mời xem vật.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch278-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch278-640.webp",
       "width": 640,
       "height": 360
     }

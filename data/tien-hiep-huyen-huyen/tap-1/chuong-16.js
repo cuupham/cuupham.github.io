@@ -45,13 +45,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch016.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/tien-hiep-huyen-huyen/ch016.webp",
   "width": 1280,
   "height": 720,
   "alt": "Trước tiên Hoài thấy vách đất, chiếc bát đặt trên giẻ, rồi một bên má lõm; hắn đặt bàn tay bên ngoài ô thăm, em đặt tay bên trong, hai lòng bàn tay không chạm nhau.",
   "variants": [
     {
-      "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch016-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/tien-hiep-huyen-huyen/ch016-640.webp",
       "width": 640,
       "height": 360
     }

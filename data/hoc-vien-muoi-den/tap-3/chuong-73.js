@@ -22,13 +22,13 @@ export const CHUONG = {
     "Sáng hôm sau, cấu hình khay cứng sẽ phải thử lại trong điều kiện đã ghi, không được coi là đã đúng mãi chỉ vì một lượt đạt. Tầm biết điều đó. Cậu ngủ với một phương pháp chậm hơn, nhưng là phương pháp người khác có thể lặp lại mà không cần chọn tờ giấy đẹp nhất. Tờ lỗi treo đầu xấp nhắc cậu điều kiện ẩm phải ghi trước lượt thử, không phải sau khi kết quả đã lệch."
   ],
   "minhHoa": {
-    "path": "assets/images/illustrations/hoc-vien-muoi-den/ch073.webp",
+    "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch073.webp",
     "width": 1280,
     "height": 720,
     "alt": "Tầm in nét hai vòng trên cùng giấy, độ ẩm làm nhánh cuối ăn mực nhanh hơn, kết quả lệch ở lần thứ ba.",
     "variants": [
       {
-        "path": "assets/images/illustrations/hoc-vien-muoi-den/ch073-640.webp",
+        "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch073-640.webp",
         "width": 640,
         "height": 360
       }

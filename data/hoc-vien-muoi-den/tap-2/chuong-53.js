@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch053.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch053.webp",
   "width": 1280,
   "height": 720,
   "alt": "Lệ gửi yêu cầu giờ sau ca để Đằm kịp dự phiên xét công bố buổi sáng.",
   "variants": [
     {
-      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch053-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch053-640.webp",
       "width": 640,
       "height": 360
     }

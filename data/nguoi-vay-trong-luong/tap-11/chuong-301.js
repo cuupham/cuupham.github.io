@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch301.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch301.webp",
   "width": 1280,
   "height": 720,
   "alt": "Chiều ấy cô kê chậu lên hai mảnh sành phẳng. Trong nhà, vệt ướt dưới đĩa cũ nhạt dần, ngoài ngõ một vệt khác vẫn ở chân tường sau khi mọi nơi đã khô. Miên không đoán hai vệt có chung nguyên nhân. Cô ghi địa điểm cần hỏi vào phiếu của cư dân rồi đặt cạnh cửa, để sáng mang tới quầy. Tờ đề nghị khảo sát còn trên kệ. Một mùa mới bắt đầu bằng chỗ nước chưa chịu rút, không bằng tiếng gọi cô trở lại ca cũ.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch301-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch301-640.webp",
       "width": 640,
       "height": 360
     }

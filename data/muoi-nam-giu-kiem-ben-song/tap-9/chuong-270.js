@@ -33,13 +33,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch270.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch270.webp",
   "width": 1280,
   "height": 720,
   "alt": "Sáng ngày năm trăm tám mươi tám, Vạn mở cửa cho mùi đậu mới nấu vào phòng, Lưu muốn ăn lúc còn nóng rồi chốt những việc phải trả.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch270-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch270-640.webp",
       "width": 640,
       "height": 360
     }

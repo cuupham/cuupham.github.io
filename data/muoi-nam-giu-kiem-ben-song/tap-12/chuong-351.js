@@ -31,13 +31,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch351.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch351.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày tám trăm ba mươi mốt, người coi bếp hỏi bốn người mới tới có đi gấp đôi được không khi đội mới đặt đòn xuống sân, mái nhận thứ hai đã có gạo, chiếu và người giữ.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch351-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch351-640.webp",
       "width": 640,
       "height": 360
     }

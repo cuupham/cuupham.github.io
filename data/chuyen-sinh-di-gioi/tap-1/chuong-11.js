@@ -67,13 +67,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch011.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/chuyen-sinh-di-gioi/ch011.webp",
   "width": 1280,
   "height": 720,
   "alt": "An thấy một miệng ống phụ bị che bằng đá phẳng, trên mặt có dấu giống đường dẫn ở giếng, dừng mũi chân trước đường đất mới đắp.",
   "variants": [
     {
-      "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch011-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/chuyen-sinh-di-gioi/ch011-640.webp",
       "width": 640,
       "height": 360
     }

@@ -34,13 +34,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch280.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch280.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày sáu trăm hai mươi, chén cháo đã vơi một nửa khi Vạn mang biên nhận vào, Lưu muốn nghe tin ngay rồi dừng tay đặt lại chỗ đỡ.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch280-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch280-640.webp",
       "width": 640,
       "height": 360
     }

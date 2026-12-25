@@ -75,13 +75,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/doi-chong/ch003.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/doi-chong/ch003.webp",
   "width": 1280,
   "height": 720,
   "alt": "Hân và Hùng chuẩn bị trao đổi công việc tại quán cà phê.",
   "variants": [
     {
-      "path": "assets/images/illustrations/doi-chong/ch003-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/doi-chong/ch003-640.webp",
       "width": 640,
       "height": 360
     }

@@ -44,13 +44,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch018.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/tien-hiep-huyen-huyen/ch018.webp",
   "width": 1280,
   "height": 720,
   "alt": "Sau gần một tuần hương, họ trở lại, mang bản vẽ ba nấm đất có đá chèn và một thanh tre gãy còn nút vải.",
   "variants": [
     {
-      "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch018-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/tien-hiep-huyen-huyen/ch018-640.webp",
       "width": 640,
       "height": 360
     }

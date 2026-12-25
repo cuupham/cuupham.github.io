@@ -30,13 +30,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch222.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch222.webp",
   "width": 1280,
   "height": 720,
   "alt": "An nhìn chiếc ghế trống và tự trả lời qua bàn liên hệ rằng cô muốn ở tiếp nhưng đổi giờ giúp Lụa.",
   "variants": [
     {
-      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch222-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch222-640.webp",
       "width": 640,
       "height": 360
     }

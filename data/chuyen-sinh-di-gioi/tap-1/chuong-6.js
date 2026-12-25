@@ -69,13 +69,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch006.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/chuyen-sinh-di-gioi/ch006.webp",
   "width": 1280,
   "height": 720,
   "alt": "An úp tấm thẻ vào lòng bàn tay, Mai đứng trên bờ mương tay cầm chiếc khăn còn ấm mùi tro, sau lưng lò gốm vừa lên khói.",
   "variants": [
     {
-      "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch006-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/chuyen-sinh-di-gioi/ch006-640.webp",
       "width": 640,
       "height": 360
     }

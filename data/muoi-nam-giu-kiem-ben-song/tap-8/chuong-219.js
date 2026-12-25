@@ -32,13 +32,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch219.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch219.webp",
   "width": 1280,
   "height": 720,
   "alt": "Sáng ngày bốn trăm bốn mươi tám, người thợ đặt hai chiếc chốt lên khăn trắng, nắp lên chậm, bên trong không có thanh thép nào.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch219-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch219-640.webp",
       "width": 640,
       "height": 360
     }

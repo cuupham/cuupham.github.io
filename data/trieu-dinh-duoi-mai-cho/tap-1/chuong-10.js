@@ -33,13 +33,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch010.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch010.webp",
   "width": 1280,
   "height": 720,
   "alt": "Người thu thuế trao tờ biên nhận cho Đỗ Nhạn ngay trên nắp hòm, khi người bán rau đứng bên cạnh.",
   "variants": [
     {
-      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch010-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch010-640.webp",
       "width": 640,
       "height": 360
     }

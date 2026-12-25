@@ -32,13 +32,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch281.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch281.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày sáu trăm hai mươi ba, Vạn đặt hai bì riêng trên bàn, Lưu muốn trả lời ngay nhưng bì báo về còn chưa đọc hết.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch281-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch281-640.webp",
       "width": 640,
       "height": 360
     }

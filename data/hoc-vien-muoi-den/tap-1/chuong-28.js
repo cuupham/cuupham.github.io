@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch028.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch028.webp",
   "width": 1280,
   "height": 720,
   "alt": "Nhóm Lệ xem bản đính chính cùng thư ký.",
   "variants": [
     {
-      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch028-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch028-640.webp",
       "width": 640,
       "height": 360
     }

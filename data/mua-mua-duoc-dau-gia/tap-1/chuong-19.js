@@ -29,13 +29,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch019.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch019.webp",
   "width": 1280,
   "height": 720,
   "alt": "Duyên đọc nhiệt bằng đầu kiểm riêng khi quạt giảm tốc; Hà Nghi đứng ngoài vạch sàn.",
   "variants": [
     {
-      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch019-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch019-640.webp",
       "width": 640,
       "height": 360
     }

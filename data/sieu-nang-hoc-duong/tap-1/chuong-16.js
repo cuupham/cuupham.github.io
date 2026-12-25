@@ -76,13 +76,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch016.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/sieu-nang-hoc-duong/ch016.webp",
   "width": 1280,
   "height": 720,
   "alt": "Một bàn tay xuất hiện từ phía khuất của cánh cửa, gầy, dính bụi phấn ở đốt ngón, ngón út co vào trước, sau đó ngón trỏ, rồi gõ xuống nền hai lần.",
   "variants": [
     {
-      "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch016-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/sieu-nang-hoc-duong/ch016-640.webp",
       "width": 640,
       "height": 360
     }

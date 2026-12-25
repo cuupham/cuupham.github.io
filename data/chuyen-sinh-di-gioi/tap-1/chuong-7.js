@@ -67,13 +67,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch007.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/chuyen-sinh-di-gioi/ch007.webp",
   "width": 1280,
   "height": 720,
   "alt": "An nhìn cổ nối trên nhánh thấp, phù văn vẫn le lói dù khóa cấp kho đã đóng, một giọt nước qua khe vữa bị kéo ngang vào rãnh.",
   "variants": [
     {
-      "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch007-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/chuyen-sinh-di-gioi/ch007-640.webp",
       "width": 640,
       "height": 360
     }

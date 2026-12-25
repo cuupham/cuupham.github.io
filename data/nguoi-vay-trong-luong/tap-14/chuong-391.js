@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch391.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch391.webp",
   "width": 1280,
   "height": 720,
   "alt": "Đèn lên, phong bì tiếp theo nằm chưa dán trên bàn. Miên viết bác đừng chờ khăn trong chuyến chưa đặt, hỏi bác muốn hai người ở đâu nếu có dịp tới. Cô đọc lại, bỏ câu đoán bác sẽ vui tới mất ngủ. Cô muốn nghe bác trả lời bằng ngày giờ của bác. Ngoài ngõ, người quét chợ gấp tấm lịch cũ vào giấy vụn; ở quầy thư, tờ mới đã được ghim cả hai mặt dưới miếng nẹp trong.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch391-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch391-640.webp",
       "width": 640,
       "height": 360
     }

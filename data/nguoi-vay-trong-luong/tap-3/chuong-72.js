@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch072.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch072.webp",
   "width": 1280,
   "height": 720,
   "alt": "Vòng hai đấu định chuẩn yêu cầu các bàn dựng phương pháp cho người khác lặp lại. Một thợ lạ nhận bản hướng dẫn, nhìn ký hiệu chốt rồi đặt nó ngược. Người coi đã giơ tay ngăn khi Kha sắp nhắc. Bản vẽ của cậu chỉ thể hiện chốt từ một phía.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch072-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch072-640.webp",
       "width": 640,
       "height": 360
     }

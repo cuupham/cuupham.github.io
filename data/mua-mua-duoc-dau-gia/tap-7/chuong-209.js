@@ -32,13 +32,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch209.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch209.webp",
   "width": 1280,
   "height": 720,
   "alt": "Hà Lâm để Hà Nghi ngồi yên bên bát cơm sau khi nghe cô báo đã trả đủ khoản nước thử.",
   "variants": [
     {
-      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch209-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch209-640.webp",
       "width": 640,
       "height": 360
     }

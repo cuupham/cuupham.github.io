@@ -28,13 +28,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch287.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch287.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày sáu trăm bốn mươi hai, tại bàn hồ sơ trong kinh, người ghi đặt biên hiện trạng còn niêm ở bên phải, bên trái là quyển sổ kiểm vật do nơi lưu giữ mang tới.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch287-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch287-640.webp",
       "width": 640,
       "height": 360
     }

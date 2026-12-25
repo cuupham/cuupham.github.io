@@ -84,13 +84,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch025.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/sieu-nang-hoc-duong/ch025.webp",
   "width": 1280,
   "height": 720,
   "alt": "Chi đi tới chiếc bàn có vết tròn, đặt tay lên mặt gỗ, nhìn miếng chèn chân, bạn ngồi trước đưa túi thước, hỏi có phải của cô không.",
   "variants": [
     {
-      "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch025-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/sieu-nang-hoc-duong/ch025-640.webp",
       "width": 640,
       "height": 360
     }

@@ -35,13 +35,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch035.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch035.webp",
   "width": 1280,
   "height": 720,
   "alt": "Oanh dùng chìa cơ mở cổng bằng một tay, tay kia vẫn xách thùng vá xe; Miên đứng chờ bên ngoài.",
   "variants": [
     {
-      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch035-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch035-640.webp",
       "width": 640,
       "height": 360
     }

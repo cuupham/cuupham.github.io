@@ -26,13 +26,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch263.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch263.webp",
   "width": 1280,
   "height": 720,
   "alt": "Về nhà, Miên thấy thư Sen nằm dưới khe cửa, giấy hơi cong vì ẩm. Bác kể Giền đã báo tiền về, còn mình vừa sửa xong quai giỏ bằng tay trái và nhờ hàng xóm buộc nút cuối. Cô bật cười ở chữ bác chê cái nút người ta buộc quá to. Rồi cô khóc một lúc, không vì có tin xấu. Cô hong phong bì trên kệ, để lá thư khô tự nhiên. Số tiền đã về đúng nơi; một lá thư cũng đã tới. Tối ấy như thế là đủ cho cô đóng cửa.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch263-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch263-640.webp",
       "width": 640,
       "height": 360
     }

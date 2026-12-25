@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch149.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch149.webp",
   "width": 1280,
   "height": 720,
   "alt": "Cử tới quầy sáng ngày hai trăm mười hai, người quầy trải bản nhận từ ngày một trăm tám mươi hai, gọi người giữ chìa cùng kiểm niêm.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch149-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch149-640.webp",
       "width": 640,
       "height": 360
     }

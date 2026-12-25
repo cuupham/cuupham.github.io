@@ -31,13 +31,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch201.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch201.webp",
   "width": 1280,
   "height": 720,
   "alt": "Hà Nghi đứng ngoài lối giao và nhìn nước chảy sau khi hai bên đã đối mốc bắt đầu cho phần mua thêm.",
   "variants": [
     {
-      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch201-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch201-640.webp",
       "width": 640,
       "height": 360
     }

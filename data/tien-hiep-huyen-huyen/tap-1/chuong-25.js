@@ -63,13 +63,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch025.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/tien-hiep-huyen-huyen/ch025.webp",
   "width": 1280,
   "height": 720,
   "alt": "Đêm linh triều trở lại, nước đen phun vào hố đã quây, người phía ngoài kéo tấm chắn bằng móc dài, đèn dầu soi sân đá rung.",
   "variants": [
     {
-      "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch025-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/tien-hiep-huyen-huyen/ch025-640.webp",
       "width": 640,
       "height": 360
     }

@@ -72,13 +72,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/do-thi-hien-dai/ch020.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/do-thi-hien-dai/ch020.webp",
   "width": 1280,
   "height": 720,
   "alt": "Mẹ đón ở đầu ngõ, mặc chiếc áo có một bên túi đã vá. Mai Anh xuống xe, đưa tay lấy túi nhưng mẹ đã cầm trước. Hai người đi cùng, vừa đi vừa nói nắng hôm nay hơn hôm qua.",
   "variants": [
     {
-      "path": "assets/images/illustrations/do-thi-hien-dai/ch020-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/do-thi-hien-dai/ch020-640.webp",
       "width": 640,
       "height": 360
     }

@@ -68,13 +68,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/trinh-tham-bi-an/ch011.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trinh-tham-bi-an/ch011.webp",
   "width": 1280,
   "height": 720,
   "alt": "Dòng công nợ được tái mở lúc mười sáu giờ mười hai phút ngày 17 tháng 10. Trên màn hình, ngày chứng từ lại là 30 tháng 9 năm 2023. Hoài An yêu cầu người quản trị hiển thị cả hai trường cùng tên cột, không cắt riêng một ô để đưa vào bản tổng hợp.",
   "variants": [
     {
-      "path": "assets/images/illustrations/trinh-tham-bi-an/ch011-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trinh-tham-bi-an/ch011-640.webp",
       "width": 640,
       "height": 360
     }

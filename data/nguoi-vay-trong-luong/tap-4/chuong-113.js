@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch113.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch113.webp",
   "width": 1280,
   "height": 720,
   "alt": "Tối, chủ trọ đem thêm đèn, hỏi bao giờ cậu lại làm phép. Kha nói chưa có ngày. Nói câu ấy trước người lạ khó hơn trước Thoa. Ông gật, đổi bóng đèn ít khói và để cậu ngồi ở chỗ bớt gió. Căn phòng vẫn có việc được làm đúng mà không cần tờ chứng nhận của cậu mở ra.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch113-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch113-640.webp",
       "width": 640,
       "height": 360
     }

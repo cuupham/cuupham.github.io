@@ -72,13 +72,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/do-thi-hien-dai/ch021.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/do-thi-hien-dai/ch021.webp",
   "width": 1280,
   "height": 720,
   "alt": "Cả hai đứng dậy đi lấy nước. Ngoài cửa kính, mưa rơi rất nhanh rồi thưa dần, mặt sân sáng lên dưới một khoảng trời chưa hết xám. Mai Anh thấy mình đói, nhớ hộp cơm mẹ gửi.",
   "variants": [
     {
-      "path": "assets/images/illustrations/do-thi-hien-dai/ch021-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/do-thi-hien-dai/ch021-640.webp",
       "width": 640,
       "height": 360
     }

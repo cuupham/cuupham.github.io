@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch341.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch341.webp",
   "width": 1280,
   "height": 720,
   "alt": "Đêm, Vối vuốt lại vải nâu trên hai bó sợi. Cậu tính ngày phơi, ngày đóng và bữa phải dậy sớm ra bến. Ở dưới nền, tờ đề nghị sửa vừa được gửi tới quầy tiếp nhận, chờ những người có nhiệm vụ xem. Hai việc đi cùng một đường thư mà không cần cùng kết thúc. Cậu tắt đèn xưởng, mang một đoạn sợi thừa về vá quai giỏ cho mẹ. Đoạn ngắn ấy chưa đủ cho món hàng nào, nhưng vừa đúng chiếc quai đã sờn.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch341-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch341-640.webp",
       "width": 640,
       "height": 360
     }

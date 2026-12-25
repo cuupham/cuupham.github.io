@@ -29,13 +29,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch339.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch339.webp",
   "width": 1280,
   "height": 720,
   "alt": "Người giữ vật liệu giữ mép một tờ giấy; Tuân đặt tờ thứ hai bên cạnh, Hà Nghi lắng nghe.",
   "variants": [
     {
-      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch339-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch339-640.webp",
       "width": 640,
       "height": 360
     }

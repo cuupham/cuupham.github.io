@@ -30,13 +30,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch334.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch334.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày tám trăm lẻ một, đế dép người thợ trượt nửa gang trên rêu, bàn tay lập tức bám dây vịn, cuộc kiểm đường dừng ngay trước guồng.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch334-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch334-640.webp",
       "width": 640,
       "height": 360
     }

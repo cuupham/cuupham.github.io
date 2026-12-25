@@ -28,13 +28,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch365.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch365.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày tám trăm chín mươi bốn, Lưu mới nhận đủ bản chung có dấu những chỗ sửa, cậu nhờ Vạn kê chúng lên bàn thấp.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch365-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch365-640.webp",
       "width": 640,
       "height": 360
     }

@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch055.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch055.webp",
   "width": 1280,
   "height": 720,
   "alt": "Đằm đặt chiếc kệ thu nhỏ lên bàn hội đồng, làm lại cách cũ để mọi người nhìn đúng độ nghiêng.",
   "variants": [
     {
-      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch055-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch055-640.webp",
       "width": 640,
       "height": 360
     }

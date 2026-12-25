@@ -68,13 +68,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch010.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/chuyen-sinh-di-gioi/ch010.webp",
   "width": 1280,
   "height": 720,
   "alt": "Lộc buộc ba dải vải vào một sợi dây, một dải ở đầu cấp, một ở cửa kho, dải cuối đặt cạnh nhánh vòng xuống đông.",
   "variants": [
     {
-      "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch010-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/chuyen-sinh-di-gioi/ch010-640.webp",
       "width": 640,
       "height": 360
     }

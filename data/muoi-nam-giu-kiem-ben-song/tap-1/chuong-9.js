@@ -27,13 +27,13 @@ export const CHUONG = {
   ]};
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch009.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch009.webp",
   "width": 1280,
   "height": 720,
   "alt": "Nghiêm và Lưu ngồi bên mép nước, thầy nhìn dòng sông kể đêm đò nghiêng.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch009-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch009-640.webp",
       "width": 640,
       "height": 360
     }

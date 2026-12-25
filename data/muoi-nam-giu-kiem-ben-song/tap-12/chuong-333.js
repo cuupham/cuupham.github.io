@@ -35,13 +35,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch333.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch333.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày bảy trăm chín mươi tám, Miên đặt túi hành ở phía Lưu nhìn thấy, kéo ghế về chỗ cửa có nắng, chỉ có một bữa trước giờ trở lại lớp.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch333-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch333-640.webp",
       "width": 640,
       "height": 360
     }

@@ -49,13 +49,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch015.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/tien-hiep-huyen-huyen/ch015.webp",
   "width": 1280,
   "height": 720,
   "alt": "Một khe nhỏ trên đồng mở thêm, chỉ thấy cổ tay gầy đưa ra ngang chiếc bình; Thanh Vân đặt hai ngón lên mạch qua khoảng hở, Hoài đặt bàn tay lành dưới cổ tay ấy, không kéo, chỉ đỡ.",
   "variants": [
     {
-      "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch015-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/tien-hiep-huyen-huyen/ch015-640.webp",
       "width": 640,
       "height": 360
     }

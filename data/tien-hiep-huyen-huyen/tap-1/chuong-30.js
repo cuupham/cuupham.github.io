@@ -57,13 +57,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch030.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/tien-hiep-huyen-huyen/ch030.webp",
   "width": 1280,
   "height": 720,
   "alt": "Sáng hôm sau, mái đã kín, Hoài nhóm bếp đợi nước sôi, An bước ra hiên đặt cuốn sổ lên bàn, hai anh em ăn cháo chậm, Bến Lau đã sáng.",
   "variants": [
     {
-      "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch030-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/tien-hiep-huyen-huyen/ch030-640.webp",
       "width": 640,
       "height": 360
     }

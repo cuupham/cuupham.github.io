@@ -25,13 +25,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch152.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch152.webp",
   "width": 1280,
   "height": 720,
   "alt": "Cuối buổi, họ tìm được số đối chiếu dẫn tới sổ lời kể, khác ngăn mục lục ban đầu. Nếp viết yêu cầu sửa bằng bút mực nâu, giữ số cũ trong ngoặc. Kha nhìn dòng “không có mây” lần nữa rồi khép tập đúng giờ. Về nhà, cậu kể Miên cả dấu mình đã đoán sai. Cô nghe trong lúc gỡ chỉ khỏi đế giày, hỏi cậu có sợ người kia thật sự chẳng giống mình không. Cậu đáp có. Cô đặt cuộn chỉ xuống, để cậu nói tiếp mà không phải bảo một dấu tròn nào đã chứng minh điều ấy. Ngoài ngõ, tiếng rao bánh buổi tối đã thưa.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch152-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch152-640.webp",
       "width": 640,
       "height": 360
     }

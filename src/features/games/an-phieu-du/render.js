@@ -4,7 +4,7 @@ import { SETS } from './engine.js?v=75849cb477e6';
 const WIDTH = 960;
 const HEIGHT = 540;
 const GROUND = 440;
-const ASSETS = '/assets/images/games/an-phieu-du/';
+const ASSETS = 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/games/an-phieu-du/';
 
 const COLORS = {
   ink: '#263948', paper: '#fff8e9', gold: '#ffcb64', shadow: '#172c3450',

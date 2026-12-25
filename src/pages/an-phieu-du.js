@@ -15,7 +15,7 @@ const audio = createAudio();
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 const showCutaway = createCutaway(get('cutaway'), reduced);
 const compactCombat = matchMedia('(max-width: 740px), (pointer: coarse) and (orientation: landscape) and (max-height: 500px)');
-const artRoot = '/assets/images/games/an-phieu-du/';
+const artRoot = 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/games/an-phieu-du/';
 const weddingArt = artRoot + 'wedding.webp';
 const bindings = {
   KeyA: 'left', ArrowLeft: 'left', KeyD: 'right', ArrowRight: 'right',

@@ -28,13 +28,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch337.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch337.webp",
   "width": 1280,
   "height": 720,
   "alt": "Vật mẫu nằm trên bàn giữa Tuân và người giữ vật liệu; Hà Nghi đứng ghi, quanh bàn vẫn còn khoảng trống.",
   "variants": [
     {
-      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch337-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch337-640.webp",
       "width": 640,
       "height": 360
     }

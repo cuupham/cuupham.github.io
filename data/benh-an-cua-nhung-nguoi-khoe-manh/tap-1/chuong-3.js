@@ -31,13 +31,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch003.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch003.webp",
   "width": 1280,
   "height": 720,
   "alt": "Sau bữa tối, Bùi Thu chép số điện thoại lên mẩu giấy gói tô canh có vết nước, còn Bùi Tâm cầm phiếu đọc cho chị.",
   "variants": [
     {
-      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch003-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch003-640.webp",
       "width": 640,
       "height": 360
     }

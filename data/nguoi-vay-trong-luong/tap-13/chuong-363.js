@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch363.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch363.webp",
   "width": 1280,
   "height": 720,
   "alt": "Tối ấy em gạch giờ cũ một nét để vẫn đọc được, viết giờ bù bên cạnh. Tờ thông báo được kẹp vào bìa vở vì còn liên quan tới một tuần sau. Ngày học không còn thẳng hàng như khi mới nhận lịch, nhưng từng chỗ thay đã có người nhận, có quyền nghỉ và có lối hỏi. Em làm nốt bài trong khoảng định sẵn, cất phần còn khó để buổi hướng dẫn. Từ phòng bên, người nhà gọi em lấy cơm, và em đứng dậy lúc cơm còn nóng.",
   "variants": [
     {
-    "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch363-640.webp",
+    "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch363-640.webp",
     "width": 640,
     "height": 360
     }

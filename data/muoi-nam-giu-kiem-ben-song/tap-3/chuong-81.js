@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch081.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch081.webp",
   "width": 1280,
   "height": 720,
   "alt": "Miên cầm hai chiếc kim ở sạp chợ đưa lên ngang mắt so lỗ xâu, Lưu ngồi ghế mượn, tay kê trong khăn.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch081-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch081-640.webp",
       "width": 640,
       "height": 360
     }

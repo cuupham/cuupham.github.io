@@ -88,13 +88,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch023.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/sieu-nang-hoc-duong/ch023.webp",
   "width": 1280,
   "height": 720,
   "alt": "Chiều ấy Duy tự gõ lên mép bàn ba tiếng rồi hai tiếng, âm nhỏ khô phát ra từ đốt ngón tay đang ở trước mặt, Linh sững lại rồi bảo lần sau gọi tên em cũng được.",
   "variants": [
     {
-      "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch023-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/sieu-nang-hoc-duong/ch023-640.webp",
       "width": 640,
       "height": 360
     }

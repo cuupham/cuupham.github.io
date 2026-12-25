@@ -22,13 +22,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch075.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch075.webp",
   "width": 1280,
   "height": 720,
   "alt": "Lần này cậu giữ một cân qua ba điểm trong hai hơi, cách xa tối đa hai thước. Hai đầu nhận theo phần đã đo, tổng khớp nguồn trong sai số. Kha trả toàn bộ trước, chờ chặn cơ nhận tải rồi mới cho tháo dây.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch075-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch075-640.webp",
       "width": 640,
       "height": 360
     }

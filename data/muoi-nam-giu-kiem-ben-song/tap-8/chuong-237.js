@@ -34,13 +34,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch237.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch237.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày năm trăm lẻ hai, nét vẽ đầu cá chỉ chiếm một góc tờ sửa, nhỏ hơn vết tay dầu ở lề, Kha ngồi trước bản đối được phép mở, cần biết kiện dài có thật thuộc Trấn Lưu.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch237-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch237-640.webp",
       "width": 640,
       "height": 360
     }

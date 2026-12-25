@@ -27,13 +27,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch375.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch375.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày chín trăm hai mươi bốn, Bà Sồi tới điểm đọc tại Vạc với bản hỏi cũ, sau lời Cao Lẫm nhận ký ở bàn.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch375-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch375-640.webp",
       "width": 640,
       "height": 360
     }

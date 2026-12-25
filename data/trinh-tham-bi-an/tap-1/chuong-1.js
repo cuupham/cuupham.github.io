@@ -91,13 +91,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/trinh-tham-bi-an/ch001.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trinh-tham-bi-an/ch001.webp",
   "width": 1280,
   "height": 720,
   "alt": "Sân sau tòa nhà văn phòng sau cơn mưa sáng.",
   "variants": [
     {
-      "path": "assets/images/illustrations/trinh-tham-bi-an/ch001-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trinh-tham-bi-an/ch001-640.webp",
       "width": 640,
       "height": 360
     }

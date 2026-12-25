@@ -61,7 +61,7 @@ if (!story) {
       document.querySelector(`meta[property="${property}"]`)?.remove();
     }
     if (story.bia) {
-      metadata['og:image'] = new URL(`/${story.bia}`, canonical.href).href;
+      metadata['og:image'] = new URL(story.bia, canonical.href).href;
       if (story.biaMeta?.width) metadata['og:image:width'] = story.biaMeta.width;
       if (story.biaMeta?.height) metadata['og:image:height'] = story.biaMeta.height;
     }

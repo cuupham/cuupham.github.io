@@ -72,7 +72,7 @@
   display: block;
   width: 100%;
   height: auto;
-  background: url(/assets/images/games/hung-sao/sky.svg?v=01679b967954) center / 100% 100% no-repeat,
+  background: url(https://tobirift-assets.m-y-m-t.workers.dev/assets/images/games/hung-sao/sky.svg?v=01679b967954) center / 100% 100% no-repeat,
     linear-gradient(#11172f, #3c3b61);
 }
 

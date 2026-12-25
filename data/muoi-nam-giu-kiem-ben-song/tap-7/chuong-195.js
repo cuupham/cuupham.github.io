@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch195.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch195.webp",
   "width": 1280,
   "height": 720,
   "alt": "Mưa ngớt để lại vệt bùn dưới mái hẹp, Lành thử đế dép thấy trượt, Đào đòi thử tải lại sau khi rải trấu.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch195-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch195-640.webp",
       "width": 640,
       "height": 360
     }

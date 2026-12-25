@@ -65,13 +65,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/do-thi-hien-dai/ch028.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/do-thi-hien-dai/ch028.webp",
   "width": 1280,
   "height": 720,
   "alt": "Tối, mẹ gọi hình ảnh sau khi đã dọn. Căn bếp hiện lên không mới hoàn toàn, phần tường vừa làm sáng hơn bên cạnh, mẹ đưa máy ra phía nồi canh, lớp hơi làm hình mờ đi.",
   "variants": [
     {
-      "path": "assets/images/illustrations/do-thi-hien-dai/ch028-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/do-thi-hien-dai/ch028-640.webp",
       "width": 640,
       "height": 360
     }

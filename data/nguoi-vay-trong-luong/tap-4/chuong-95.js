@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch095.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch095.webp",
   "width": 1280,
   "height": 720,
   "alt": "Chiều, họ chọn được mặt đá liền để đóng mốc mới bằng dụng cụ cơ học. Sầm cho lưu ảnh ép và số vị trí ở cả bến lẫn thuyền. Kha không dùng phép hôm ấy.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch095-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch095-640.webp",
       "width": 640,
       "height": 360
     }

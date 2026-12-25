@@ -35,13 +35,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch242.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch242.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày năm trăm mười sáu, Miên đặt cuốn sách lên chiếc khăn khô, cách nồi canh một cánh tay, phải trả nó trước buổi học chiều để người sau mượn.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch242-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch242-640.webp",
       "width": 640,
       "height": 360
     }

@@ -27,13 +27,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch217.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch217.webp",
   "width": 1280,
   "height": 720,
   "alt": "An cất tờ giờ học vào bìa và nói với Kha qua bàn liên hệ rằng cô sợ lần đầu ba đi mà mình không đi theo.",
   "variants": [
     {
-      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch217-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch217-640.webp",
       "width": 640,
       "height": 360
     }

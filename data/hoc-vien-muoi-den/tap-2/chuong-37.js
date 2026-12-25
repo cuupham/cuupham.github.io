@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch037.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch037.webp",
   "width": 1280,
   "height": 720,
   "alt": "Lệ cùng mẹ bên bữa cơm quê nhà.",
   "variants": [
     {
-      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch037-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch037-640.webp",
       "width": 640,
       "height": 360
     }

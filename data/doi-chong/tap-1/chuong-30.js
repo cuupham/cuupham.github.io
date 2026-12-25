@@ -54,13 +54,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/doi-chong/ch030.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/doi-chong/ch030.webp",
   "width": 1280,
   "height": 720,
   "alt": "Hân ngồi dậy, mở hai cánh cửa sổ trước khi đi đun nước, ánh sáng lọt dưới rèm thành vệt mỏng trên nền.",
   "variants": [
     {
-      "path": "assets/images/illustrations/doi-chong/ch030-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/doi-chong/ch030-640.webp",
       "width": 640,
       "height": 360
     }

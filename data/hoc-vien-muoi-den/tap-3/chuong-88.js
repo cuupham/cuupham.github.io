@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch088.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch088.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngạn nộp đơn học phí, nhận số hẹn xét sau hai tuần; cậu đọc quyết định đến dòng cuối, tự đặt lịch nhắc trước ngày hết hoãn.",
   "variants": [
     {
-      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch088-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch088-640.webp",
       "width": 640,
       "height": 360
     }

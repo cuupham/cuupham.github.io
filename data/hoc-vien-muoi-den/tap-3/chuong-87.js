@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch087.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch087.webp",
   "width": 1280,
   "height": 720,
   "alt": "Buổi tái lập sau giải mời nhóm không dự thi dùng bản phương pháp cuối; Lệ đứng sau rào, chỉ được trả lời bằng chỗ đã viết trên tài liệu.",
   "variants": [
     {
-      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch087-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch087-640.webp",
       "width": 640,
       "height": 360
     }

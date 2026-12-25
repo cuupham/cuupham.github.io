@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch410.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch410.webp",
   "width": 1280,
   "height": 720,
   "alt": "Buổi tối, Du về nhà mình lấy cuốn sách anh muốn đọc, hẹn một bữa khác rồi chào ở cửa. Miên cất bát, ngồi xuống viết vài dòng kể bác món bột đã vừa hơn. Kha có mặt trong ký ức lúc cô nhìn đường chỉ trên túi, không có tiếng nói nào vang từ chiếc máy hay phong thư. Cô dừng khi mỏi, thắp đèn vừa đủ, để trang mai viết tiếp. Ngoài cửa, gió làm mép rèm nhúc nhích; cô đưa tay giữ, rồi tự chọn mở thêm một chút.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch410-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch410-640.webp",
       "width": 640,
       "height": 360
     }

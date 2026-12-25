@@ -124,13 +124,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch020.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/chuyen-sinh-di-gioi/ch020.webp",
   "width": 1280,
   "height": 720,
   "alt": "An lấy thẻ khỏi vải, Nghi đặt nó cạnh hình phác, không chạm vào mặt chữ, độ rộng và góc bo gần giống, hàng ký tự sao lại cũng khớp một phần tên công ty.",
   "variants": [
     {
-      "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch020-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/chuyen-sinh-di-gioi/ch020-640.webp",
       "width": 640,
       "height": 360
     }

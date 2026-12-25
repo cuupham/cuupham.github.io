@@ -33,13 +33,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch413.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch413.webp",
   "width": 1280,
   "height": 720,
   "alt": "Nghi và Hà Lâm nhìn cây thấp đã trồng; cây cao còn nguyên bầu trên kê cạnh khoảnh đất trống.",
   "variants": [
     {
-      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch413-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch413-640.webp",
       "width": 640,
       "height": 360
     }

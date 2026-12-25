@@ -27,13 +27,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch221.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch221.webp",
   "width": 1280,
   "height": 720,
   "alt": "Hà Nghi nói An Kha cứ hỏi trực tiếp và chỉ báo cô phần cần biết sau khi người trả lời nhận.",
   "variants": [
     {
-      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch221-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch221-640.webp",
       "width": 640,
       "height": 360
     }

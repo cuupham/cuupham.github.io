@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch092.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch092.webp",
   "width": 1280,
   "height": 720,
   "alt": "Kho ghi đủ dự phòng sáu đêm, nhưng đó là dung lượng lúc nạp năm ngày trước; sinh viên chỉ ghi và so thời gian, kết quả còn khoảng bốn đêm.",
   "variants": [
     {
-      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch092-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch092-640.webp",
       "width": 640,
       "height": 360
     }

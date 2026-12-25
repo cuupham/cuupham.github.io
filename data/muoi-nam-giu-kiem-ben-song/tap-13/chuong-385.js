@@ -34,13 +34,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch385.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch385.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày chín trăm sáu mươi hai, Miên đặt gói bánh lên bàn phía phải rồi ngồi xuống chỗ Lưu nhìn rõ mặt.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch385-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch385-640.webp",
       "width": 640,
       "height": 360
     }

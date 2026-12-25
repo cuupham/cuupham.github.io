@@ -67,13 +67,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/do-thi-hien-dai/ch018.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/do-thi-hien-dai/ch018.webp",
   "width": 1280,
   "height": 720,
   "alt": "Sáng chủ nhật, Khang và Mai Anh đi dọc con đường có hàng cây gần chỗ gửi xe. Mai Anh nhìn những chiếc lá còn ướt, cô đưa tay tìm tay Khang, anh nắm lấy, họ đi thêm một đoạn trước lúc chia đường.",
   "variants": [
     {
-      "path": "assets/images/illustrations/do-thi-hien-dai/ch018-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/do-thi-hien-dai/ch018-640.webp",
       "width": 640,
       "height": 360
     }

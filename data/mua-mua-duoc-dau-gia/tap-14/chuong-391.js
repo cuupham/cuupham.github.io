@@ -29,13 +29,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch391.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch391.webp",
   "width": 1280,
   "height": 720,
   "alt": "Duyên gạch một dòng trong đề nghị của Nghi, giữ tờ trạng thái riêng bên tay kia; Nghi nhìn theo.",
   "variants": [
     {
-      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch391-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch391-640.webp",
       "width": 640,
       "height": 360
     }

@@ -251,7 +251,7 @@
 }
 /* Share the cover likeness between the HUD and dialogue portraits. */
 .apd-portrait[data-title-portrait], .apd-vitals::before {
-  background: url("/assets/images/games/an-phieu-du/title-screen.webp") 75% 26% / 560% auto no-repeat #243a4b;
+  background: url("https://tobirift-assets.m-y-m-t.workers.dev/assets/images/games/an-phieu-du/title-screen.webp") 75% 26% / 560% auto no-repeat #243a4b;
 }
 .apd-portrait[data-title-portrait="linh"] { background-position: 96% 37%; }
 .apd-portrait[data-title-portrait] img { display: none; }
@@ -368,7 +368,7 @@
 .apd-gear-icon {
   width: 37px;
   height: 37px;
-  background: url("/assets/images/games/an-phieu-du/gear-icons.webp") 0 0 / 200% 200% no-repeat;
+  background: url("https://tobirift-assets.m-y-m-t.workers.dev/assets/images/games/an-phieu-du/gear-icons.webp") 0 0 / 200% 200% no-repeat;
 }
 .apd-gear-icon[data-gear="shield"] { background-position: 100% 0; }
 .apd-gear-icon[data-gear="katana"] { background-position: 0 100%; }

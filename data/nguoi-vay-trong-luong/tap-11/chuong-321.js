@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch321.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch321.webp",
   "width": 1280,
   "height": 720,
   "alt": "Tối, cô mở thư Sen đọc lại hình chiếc lá nhờ người khác vẽ. Bác viết chồi mới hơi nghiêng về phía sáng, không phải phía bác kê ghế. Miên xoay chậu cây của mình một chút rồi thôi, sợ vì muốn nó đẹp mà đổi quá nhiều trong một ngày. Ngoài ngõ có tiếng người kéo cửa quầy. Cô đặt giỏ đã trả vào chỗ trống trong trí nhớ, lấy bát cho bữa cơm một người và để tờ tin đường ở ngăn chung. Chưa có ngày mở nào cần cô giữ hộ.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch321-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch321-640.webp",
       "width": 640,
       "height": 360
     }

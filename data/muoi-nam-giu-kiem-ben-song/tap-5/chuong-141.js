@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch141.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch141.webp",
   "width": 1280,
   "height": 720,
   "alt": "Uyển nghe ba hồi búa ở lò bên kia ngõ, người thợ đứng tên lò cầm tờ đặt giống tờ bà đã trả.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch141-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch141-640.webp",
       "width": 640,
       "height": 360
     }

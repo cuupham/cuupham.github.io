@@ -31,13 +31,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch397.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch397.webp",
   "width": 1280,
   "height": 720,
   "alt": "Hà Lâm chỉ dòng trên tờ mới, Nghi cầm bút suy nghĩ; bát ăn và tờ phác cũ đặt riêng.",
   "variants": [
     {
-      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch397-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch397-640.webp",
       "width": 640,
       "height": 360
     }

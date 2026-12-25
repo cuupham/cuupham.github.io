@@ -34,13 +34,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch224.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch224.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày bốn trăm sáu mươi hai, Tống Lộc đặt ngón tay lên dòng công của mình rồi rút về khi người giữ nhắc chưa kê tờ lót, bụi gỗ còn trắng ở kẽ móng.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch224-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch224-640.webp",
       "width": 640,
       "height": 360
     }

@@ -66,13 +66,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/do-thi-hien-dai/ch024.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/do-thi-hien-dai/ch024.webp",
   "width": 1280,
   "height": 720,
   "alt": "Cô gọi mẹ trước khi chuyển. Hai người rà khoản kỳ này đã thống nhất, mẹ mở sổ ở đầu dây bên kia. Mai Anh nghe tiếng lật giấy, không vội nói cứ để con lo.",
   "variants": [
     {
-      "path": "assets/images/illustrations/do-thi-hien-dai/ch024-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/do-thi-hien-dai/ch024-640.webp",
       "width": 640,
       "height": 360
     }

@@ -26,13 +26,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch063.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch063.webp",
   "width": 1280,
   "height": 720,
   "alt": "Buổi hướng dẫn đặt sáu quả cân ngoài sân. Có quả bị rỗng, có quả nặng thêm vì bùn ở đáy, một quả đúng tải nhưng khắc sai tên đơn vị. Cẩn bắt người dự ghi thứ tự kiểm trước khi sờ. Kha nhìn dấu hội trên quả thứ hai, lần này không cho nó đứng đầu danh sách tin được.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch063-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch063-640.webp",
       "width": 640,
       "height": 360
     }

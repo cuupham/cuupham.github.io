@@ -92,13 +92,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/doi-chong/ch002.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/doi-chong/ch002.webp",
   "width": 1280,
   "height": 720,
   "alt": "Hân ngồi bên chiếc điện thoại úp trong phòng trọ chiều.",
   "variants": [
     {
-      "path": "assets/images/illustrations/doi-chong/ch002-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/doi-chong/ch002-640.webp",
       "width": 640,
       "height": 360
     }

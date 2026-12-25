@@ -11,7 +11,7 @@ for (const s of STORIES.filter(s=>s.trangChiTiet && s.biaMeta)) {
   .replace(/(<meta name="description" content=")[^"]*/,`$1${escape(s.tomTat)}`)
   .replace(/(<meta property="og:title" content=")[^"]*/,`$1${escape(s.tieuDe)} — Tobirift`)
   .replace(/(<meta property="og:description" content=")[^"]*/,`$1${escape(s.tomTat)}`)
-  .replace(/(<meta property="og:image" content=")[^"]*/,`$1https://cuupham.github.io/${s.bia}`)
+  .replace(/(<meta property="og:image" content=")[^"]*/,`$1${s.bia}`)
   .replace(/(<meta property="og:image:width" content=")[^"]*/,`$1${s.biaMeta.width}`)
   .replace(/(<meta property="og:image:height" content=")[^"]*/,`$1${s.biaMeta.height}`)
   .replace(/(<meta property="og:url" content=")[^"]*/,`$1${url}`)

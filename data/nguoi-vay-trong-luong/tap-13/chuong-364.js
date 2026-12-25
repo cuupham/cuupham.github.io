@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch364.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch364.webp",
   "width": 1280,
   "height": 720,
   "alt": "Đêm ở Mũi Dền có gió khô, sợi trên giàn chạm nhau thành tiếng rất nhẹ. Bà Sồi cất bản góp ý vào hộp, để ngoài tờ nhắc những việc cần trước hạn. Vối mang lô nhỏ của nhà vào chỗ đã chọn, chuyến thường vẫn phải hỏi điều kiện khi đặt. Không ai trong sân nói bến sẽ ở nguyên như thế mãi. Nhưng sáng mai họ còn thức dậy trên cao theo lựa chọn hiện tại, có một đường hỏi rõ và đủ thời gian xem điều họ sẽ nhận cho kỳ sau.",
   "variants": [
     {
-    "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch364-640.webp",
+    "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch364-640.webp",
     "width": 640,
     "height": 360
     }

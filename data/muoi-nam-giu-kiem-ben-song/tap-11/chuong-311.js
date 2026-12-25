@@ -30,13 +30,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch311.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch311.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày bảy trăm ba mươi hai, người thợ giữ mép túi trong lòng, chưa đặt lên bàn, nhờ người ghi đọc giấy thu ở đây rồi trả lại.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch311-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch311-640.webp",
       "width": 640,
       "height": 360
     }

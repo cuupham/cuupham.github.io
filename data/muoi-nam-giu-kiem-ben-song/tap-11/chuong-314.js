@@ -28,13 +28,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch314.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch314.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày bảy trăm bốn mươi mốt, người giữ lật hết bó lưu rồi đặt hai bàn tay trống lên bàn, không có tờ đối mang số dẫn đang tìm.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch314-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch314-640.webp",
       "width": 640,
       "height": 360
     }

@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch064.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch064.webp",
   "width": 1280,
   "height": 720,
   "alt": "Tầm đặt tờ điều lệ giữa bàn cơm, chờ mọi người ăn hết rồi mới chỉ dòng cần hỏi.",
   "variants": [
     {
-      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch064-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch064-640.webp",
       "width": 640,
       "height": 360
     }

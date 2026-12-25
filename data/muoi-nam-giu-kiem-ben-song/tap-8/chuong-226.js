@@ -35,13 +35,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch226.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch226.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày bốn trăm sáu mươi tám, người mua lại khoản phải thu đặt giấy quyết tiền cạnh khuôn gỗ Lộc đang dùng, muốn đối toàn sổ trước khi ứng.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch226-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch226-640.webp",
       "width": 640,
       "height": 360
     }

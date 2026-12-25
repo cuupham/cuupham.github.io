@@ -53,13 +53,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/doi-chong/ch016.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/doi-chong/ch016.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngoài chợ, Liên đứng lựa từng quả cà chua, bỏ lại những quả mềm.",
   "variants": [
     {
-      "path": "assets/images/illustrations/doi-chong/ch016-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/doi-chong/ch016-640.webp",
       "width": 640,
       "height": 360
     }

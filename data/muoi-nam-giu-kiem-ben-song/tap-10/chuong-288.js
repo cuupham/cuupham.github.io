@@ -29,13 +29,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch288.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch288.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày sáu trăm bốn mươi lăm, Kha kéo tờ dự nhận ra khỏi tay người mang trước khi dấu được lấy tới, ông được hỏi xác nhận đường giấy từ kinh.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch288-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch288-640.webp",
       "width": 640,
       "height": 360
     }

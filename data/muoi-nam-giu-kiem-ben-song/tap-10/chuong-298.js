@@ -27,13 +27,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch298.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch298.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày sáu trăm tám mươi hai, bì trả lời có hai dấu nhận, đóng ở hai phần giấy khác nhau, Vạn đặt chúng theo thứ tự đã hỏi từ đầu.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch298-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch298-640.webp",
       "width": 640,
       "height": 360
     }

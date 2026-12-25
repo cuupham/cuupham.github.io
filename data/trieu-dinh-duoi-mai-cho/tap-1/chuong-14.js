@@ -26,13 +26,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch014.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch014.webp",
   "width": 1280,
   "height": 720,
   "alt": "Đỗ Vân kéo ghế sát bàn xem mặt sau của trang sổ, một tay giữ ống đựng giấy khỏi lăn vào nghiên mực.",
   "variants": [
     {
-      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch014-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch014-640.webp",
       "width": 640,
       "height": 360
     }

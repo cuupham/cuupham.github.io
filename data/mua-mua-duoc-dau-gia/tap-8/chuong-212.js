@@ -29,13 +29,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch212.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch212.webp",
   "width": 1280,
   "height": 720,
   "alt": "Sau cuộc hẹn với quỹ, Hà Nghi gọi cho Duyên và kể về lời mời đọc phần điều kiện kỹ thuật.",
   "variants": [
     {
-      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch212-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch212-640.webp",
       "width": 640,
       "height": 360
     }

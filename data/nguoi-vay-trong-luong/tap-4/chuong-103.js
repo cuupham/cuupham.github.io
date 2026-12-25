@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch103.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch103.webp",
   "width": 1280,
   "height": 720,
   "alt": "Chiều, Kha mang phần cát của mình quanh mái. Củ trả phần của ông ở đường khác, y sĩ theo lịch riêng. Qua cửa, Miên đang viết bảng tín hiệu bằng cả hình lẫn chữ. Công việc nhóm bắt đầu bằng việc ai cũng có quyền làm cả nhóm phải ngừng.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch103-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch103-640.webp",
       "width": 640,
       "height": 360
     }

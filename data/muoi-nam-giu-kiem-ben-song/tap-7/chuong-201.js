@@ -35,13 +35,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch201.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch201.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày ba trăm chín mươi chín, bên kho gửi số đòi đầu tiên, Lưu vừa muốn trả cho hết tiếng hỏi vừa tìm một chữ sai để đẩy cả hóa đơn đi.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch201-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch201-640.webp",
       "width": 640,
       "height": 360
     }

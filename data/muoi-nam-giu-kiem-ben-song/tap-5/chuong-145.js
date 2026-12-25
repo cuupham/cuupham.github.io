@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch145.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch145.webp",
   "width": 1280,
   "height": 720,
   "alt": "Viên coi thương kiện Dụ tới kho cùng người chép và giấy phân việc đã đóng dấu, Liễu lần đầu hỏi được người có quyền trả lời.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch145-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch145-640.webp",
       "width": 640,
       "height": 360
     }

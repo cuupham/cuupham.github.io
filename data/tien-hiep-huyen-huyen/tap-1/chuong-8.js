@@ -56,13 +56,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch008.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/tien-hiep-huyen-huyen/ch008.webp",
   "width": 1280,
   "height": 720,
   "alt": "Trên mái có một rãnh nhỏ, vừa đủ cho sợi dây thừng chạy qua, rãnh dẫn từ khe đài khảo hạch đến một lỗ thông cạnh vách, bên trong vẫn còn những sợi gai mục, có ròng rọc, một bánh còn quay được.",
   "variants": [
     {
-      "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch008-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/tien-hiep-huyen-huyen/ch008-640.webp",
       "width": 640,
       "height": 360
     }

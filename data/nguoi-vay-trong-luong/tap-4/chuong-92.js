@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch092.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch092.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ở bến, Sầm cho xem thiết bị hạ tầng mây. Miên bắt thử đường kéo người lên khi tay người ấy không còn giữ được móc. Kha phụ kéo hình nhân qua lan can, thư nhà cất trong áo.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch092-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch092-640.webp",
       "width": 640,
       "height": 360
     }

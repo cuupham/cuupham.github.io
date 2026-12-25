@@ -54,13 +54,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/doi-chong/ch023.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/doi-chong/ch023.webp",
   "width": 1280,
   "height": 720,
   "alt": "Cô tựa lưng vài phút rồi bắt đầu bảng kiểm. Mỗi dòng gồm câu đã viết, đoạn nguồn, việc cần giữ khi rút ngắn.",
   "variants": [
     {
-      "path": "assets/images/illustrations/doi-chong/ch023-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/doi-chong/ch023-640.webp",
       "width": 640,
       "height": 360
     }

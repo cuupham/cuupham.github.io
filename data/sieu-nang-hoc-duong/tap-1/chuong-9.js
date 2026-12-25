@@ -93,13 +93,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch009.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/sieu-nang-hoc-duong/ch009.webp",
   "width": 1280,
   "height": 720,
   "alt": "Khánh Linh giơ tấm bìa đỏ chữ DỪNG ngang ngực, thử quay trái rồi quay phải, An đứng cách ba bước gật đầu khi đọc được rõ.",
   "variants": [
     {
-      "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch009-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/sieu-nang-hoc-duong/ch009-640.webp",
       "width": 640,
       "height": 360
     }

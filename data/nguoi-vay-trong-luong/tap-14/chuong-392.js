@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch392.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch392.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ba hôm sau, điều kiện cho chuyến phù hợp được bên có quyền xác nhận lại. Kiện đi với giấy nhận và công bốc hai đầu đã đặt, tới đúng nơi người mua cho phép. Tin xác nhận về sau một lượt liên lạc, tiền hàng chỉ tới theo hạn thanh toán riêng. Vối ngồi đếm rồi cất biên nhận giữ kiện cùng phiếu giao. Lô còn lại vẫn trên kệ. Anh chưa đặt nó vào một chuyến tưởng tượng để làm sổ tháng trông khá hơn.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch392-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch392-640.webp",
       "width": 640,
       "height": 360
     }

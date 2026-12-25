@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch105.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch105.webp",
   "width": 1280,
   "height": 720,
   "alt": "Lúc ra ngoài, Kha thấy trời qua mây như miệng giếng. Mặt đất trong ký ức Bách từng ở dưới chân; ở đây mọi nền chắc đều có đường tải phải lần theo. Cậu đặt một mẫu mạt đồng đã được phép lấy vào hộp, đủ nhỏ cầm trong tay, nhưng lần đầu mang số nhánh có thể nối tới một bến thật.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch105-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch105-640.webp",
       "width": 640,
       "height": 360
     }

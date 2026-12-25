@@ -32,13 +32,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch246.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch246.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày năm trăm hai mươi sáu, Hực để vỏ quýt trên đĩa nhỏ, không đặt lên tập lời khai mới, Lưu muốn khép khoản công buổi hỏi trước khi đặt thêm bản sao.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch246-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch246-640.webp",
       "width": 640,
       "height": 360
     }

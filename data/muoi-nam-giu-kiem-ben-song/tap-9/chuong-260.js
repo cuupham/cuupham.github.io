@@ -31,13 +31,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch260.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch260.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày năm trăm sáu mươi lăm, cháo đậu có lớp màng mỏng khi Miên nhấc nắp, Lưu muốn ăn trước giờ đọc thay vì để bát nguội cạnh thư.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch260-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch260-640.webp",
       "width": 640,
       "height": 360
     }

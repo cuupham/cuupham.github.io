@@ -25,13 +25,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch159.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch159.webp",
   "width": 1280,
   "height": 720,
   "alt": "Trên xe về, Kha giữ bản dự toán chứ không có câu trả lời. Cậu đã tìm được tiếng của người đến trước, giờ còn phải cùng những người đang sống trả giá giữ nó. Máy không ăn, nhưng mái không tự kín và người canh không sống bằng lời quý trọng. Cậu ghi hẹn trả lời hội ở đầu trang, để nỗi buồn đừng khiến mình chỉ nhớ ngày được nghe. Trong thư gửi Sen hôm ấy, cậu hỏi bác còn giữ tờ thử sai đầu tiên không, rồi tự đáp trong lòng rằng muốn giữ cũng phải có một chỗ khô cho nó.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch159-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch159-640.webp",
       "width": 640,
       "height": 360
     }

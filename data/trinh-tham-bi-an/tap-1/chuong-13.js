@@ -71,13 +71,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/trinh-tham-bi-an/ch013.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trinh-tham-bi-an/ch013.webp",
   "width": 1280,
   "height": 720,
   "alt": "Cổng phụ nhìn ra con hẻm hẹp, mỗi khi xe tải lùi vào phải có người đứng chặn đầu bên kia. Hoài An đến lúc chưa đông người, cùng bảo vệ đối chiếu sơ đồ camera với mặt sân. Cô đặt một thước đánh dấu ở vị trí người đi bộ bắt đầu khuất.",
   "variants": [
     {
-      "path": "assets/images/illustrations/trinh-tham-bi-an/ch013-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trinh-tham-bi-an/ch013-640.webp",
       "width": 640,
       "height": 360
     }

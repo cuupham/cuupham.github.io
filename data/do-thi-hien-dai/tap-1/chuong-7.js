@@ -68,13 +68,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/do-thi-hien-dai/ch007.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/do-thi-hien-dai/ch007.webp",
   "width": 1280,
   "height": 720,
   "alt": "Chị Hà đặt trang ngân sách ở giữa bàn, Mai Anh đưa bảng phân bổ giờ, Huy xoay cây bút, cuộc họp chỉ có ba người, không màn hình lớn.",
   "variants": [
     {
-      "path": "assets/images/illustrations/do-thi-hien-dai/ch007-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/do-thi-hien-dai/ch007-640.webp",
       "width": 640,
       "height": 360
     }

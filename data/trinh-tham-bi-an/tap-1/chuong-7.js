@@ -68,13 +68,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/trinh-tham-bi-an/ch007.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trinh-tham-bi-an/ch007.webp",
   "width": 1280,
   "height": 720,
   "alt": "Liên lấy từ đáy hộp một tờ giấy gấp tư. Mép giấy ngả vàng ở chỗ thường chạm tay. Tiêu đề ghi thanh toán phần việc sửa bơm, số tiền mười bốn triệu bốn trăm nghìn đồng. Sơn ký tại ô người nhận.",
   "variants": [
     {
-      "path": "assets/images/illustrations/trinh-tham-bi-an/ch007-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trinh-tham-bi-an/ch007-640.webp",
       "width": 640,
       "height": 360
     }

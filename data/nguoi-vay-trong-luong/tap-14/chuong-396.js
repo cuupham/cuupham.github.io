@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch396.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch396.webp",
   "width": 1280,
   "height": 720,
   "alt": "Khi chuyến thực đi, mái nhà thấp lùi xa qua khoảng thoáng có thể nhìn. Miên không nhìn thấy hết mọi thứ, chỉ một mép vải buộc hàng đang nằm yên trong phạm vi đã nhận. Du hỏi cô có muốn uống nước không. Cô nhận, cất giấy vào túi khô. Phía trước là Bãi Vành còn ở trên cao, bác Sen đã biết họ đang đi; phía sau, chậu cây có người nhận việc hữu hạn. Chiếc túi từng ở lại một đêm nay nằm gọn dưới chân cô.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch396-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch396-640.webp",
       "width": 640,
       "height": 360
     }

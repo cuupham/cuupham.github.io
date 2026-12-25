@@ -20,13 +20,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/doi-chong/ch011.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/doi-chong/ch011.webp",
   "width": 1280,
   "height": 720,
   "alt": "Sáng thứ Tư, Hân mở thư của Vân, thấy ngay một câu bị gạch đỏ ở phần hướng dẫn vệ sinh.",
   "variants": [
     {
-      "path": "assets/images/illustrations/doi-chong/ch011-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/doi-chong/ch011-640.webp",
       "width": 640,
       "height": 360
     }

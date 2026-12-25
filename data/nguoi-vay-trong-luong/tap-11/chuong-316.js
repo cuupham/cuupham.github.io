@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch316.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch316.webp",
   "width": 1280,
   "height": 720,
   "alt": "Tối, Du mang cuốn sách chợ cũ tới, hai người đọc mỗi người một đoạn bằng mắt. Có tiếng nước rơi ở mái bên cạnh; Miên ra khép cửa sổ khi gió đổi rồi trở vào. Tờ lịch diễn tập ở quầy chưa làm đêm ấy an toàn hơn mọi đêm khác, nhưng đã có người chịu trách nhiệm cho những bước được phép làm. Cô đặt chân lên ghế thấp, nhìn đường chỉ mới trên tay áo, thấy nó chạm vừa cổ tay khi lật trang tiếp.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch316-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch316-640.webp",
       "width": 640,
       "height": 360
     }

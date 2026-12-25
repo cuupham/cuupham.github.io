@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch047.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch047.webp",
   "width": 1280,
   "height": 720,
   "alt": "Lệ kiểm chỉ báo tại bàn nhận nhà bệnh.",
   "variants": [
     {
-      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch047-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch047-640.webp",
       "width": 640,
       "height": 360
     }

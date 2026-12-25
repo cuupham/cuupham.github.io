@@ -31,13 +31,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch229.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch229.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày bốn trăm bảy mươi tám, Quỳnh giữ tay ở mép bản sao khi người coi hồ sơ ghép mấy chữ tắt thành tên một kho quen, chữ đầu nằm trên dòng kiện dài.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch229-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch229-640.webp",
       "width": 640,
       "height": 360
     }

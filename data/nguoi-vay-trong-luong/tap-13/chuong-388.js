@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch388.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch388.webp",
   "width": 1280,
   "height": 720,
   "alt": "Tối đó cô ở nhà một mình, nhìn chậu vừa gieo chưa thấy gì thay đổi. Nỗi nhớ Kha tới qua mùi đất ướt trên tay, một mùi anh từng mang về sau việc rất nhỏ. Miên rửa tay, để cảm giác ở lại mà không tìm thêm thư cũ để ép nó hết. Cô ngồi vào chiếc ghế riêng, viết Sen chuyện hạt đã gửi, chuyện bữa ăn vừa chọn. Trong ngõ, mưa ngừng, người bán hàng kéo tấm bạt lên cho ráo.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch388-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch388-640.webp",
       "width": 640,
       "height": 360
     }

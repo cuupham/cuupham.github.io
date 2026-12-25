@@ -132,13 +132,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch022.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/chuyen-sinh-di-gioi/ch022.webp",
   "width": 1280,
   "height": 720,
   "alt": "Khi đã ngồi vững, cậu nhìn mưa bụi đọng trên một chiếc lá phía ngoài mái, nước gom ở đầu lá, nặng lên rồi rơi, cậu đếm được mấy lần rồi bắt đầu lại mà không tự mắng.",
   "variants": [
     {
-      "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch022-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/chuyen-sinh-di-gioi/ch022-640.webp",
       "width": 640,
       "height": 360
     }
