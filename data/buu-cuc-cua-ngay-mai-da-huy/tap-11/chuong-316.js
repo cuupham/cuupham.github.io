@@ -19,13 +19,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch316.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch316.webp",
   "width": 1280,
   "height": 720,
   "alt": "Tần quay sang người vợ để kể lại điều anh nghe từ ngoài sân.",
   "variants": [
     {
-      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch316-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch316-640.webp",
       "width": 640,
       "height": 360
     }

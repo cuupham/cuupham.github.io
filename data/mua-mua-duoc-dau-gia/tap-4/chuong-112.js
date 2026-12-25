@@ -31,13 +31,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch112.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch112.webp",
   "width": 1280,
   "height": 720,
   "alt": "Hà Lâm ghi lại phần việc và giờ dừng của buổi chọn quả ngắn hơn.",
   "variants": [
     {
-      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch112-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch112-640.webp",
       "width": 640,
       "height": 360
     }

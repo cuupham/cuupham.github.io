@@ -28,13 +28,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch400.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch400.webp",
   "width": 1280,
   "height": 720,
   "alt": "An tự bước vào căn với chiếc túi vá, quay lại mời Kha đang đứng phía ngoài cửa.",
   "variants": [
     {
-      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch400-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch400-640.webp",
       "width": 640,
       "height": 360
     }

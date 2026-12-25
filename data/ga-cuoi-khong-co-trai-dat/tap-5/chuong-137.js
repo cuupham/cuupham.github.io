@@ -32,13 +32,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch137.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch137.webp",
   "width": 1280,
   "height": 720,
   "alt": "Lụa giữ phiếu ở phía mình, chưa đưa lô dải kim loại sang ô hoàn tất.",
   "variants": [
     {
-      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch137-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch137-640.webp",
       "width": 640,
       "height": 360
     }

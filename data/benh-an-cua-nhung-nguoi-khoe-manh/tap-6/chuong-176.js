@@ -29,13 +29,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch176.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch176.webp",
   "width": 1280,
   "height": 720,
   "alt": "Người giữ cổng chặn trang ghi giờ đến bằng một viên đá trước khi chạy đi gọi.",
   "variants": [
     {
-      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch176-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch176-640.webp",
       "width": 640,
       "height": 360
     }

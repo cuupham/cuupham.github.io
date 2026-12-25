@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch051.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch051.webp",
   "width": 1280,
   "height": 720,
   "alt": "Đêm, chiếc giường Du trống. Kha tìm thấy anh ở sân, ngồi xỏ lại dây giày. Anh nói đã tưởng mình sợ bị đuổi khỏi Nha Cân; tới lúc tháo phù hiệu mới biết còn sợ không ai nghe bất cứ câu nào mình nói nữa.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch051-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch051-640.webp",
       "width": 640,
       "height": 360
     }

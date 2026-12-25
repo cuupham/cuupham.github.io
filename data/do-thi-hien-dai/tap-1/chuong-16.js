@@ -72,13 +72,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/do-thi-hien-dai/ch016.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/do-thi-hien-dai/ch016.webp",
   "width": 1280,
   "height": 720,
   "alt": "Tin tới lúc Mai Anh đang chờ thang máy. Cô trả lời mình sẽ về ăn với Vy, nếu anh xong đúng giờ có thể hỏi lại, đừng coi cô đang đợi.",
   "variants": [
     {
-      "path": "assets/images/illustrations/do-thi-hien-dai/ch016-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/do-thi-hien-dai/ch016-640.webp",
       "width": 640,
       "height": 360
     }

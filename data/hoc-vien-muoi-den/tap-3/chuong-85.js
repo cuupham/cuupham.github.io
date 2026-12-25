@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch085.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch085.webp",
   "width": 1280,
   "height": 720,
   "alt": "Buổi giám sát hợp đồng mở cửa; Lệ trình bảng giờ thực giao, Ngạn chỉ phần mình đã khai quan hệ.",
   "variants": [
     {
-      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch085-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch085-640.webp",
       "width": 640,
       "height": 360
     }

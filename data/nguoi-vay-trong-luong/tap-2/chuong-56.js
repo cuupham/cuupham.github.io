@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch056.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch056.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ông cười, nói vậy nên bỏ cái tên chợ mua năm sống khỏi miệng. Từ sau vách, Sậy bước ra. Chị bảo đó là tên người ở đây dùng cho những năm họ không được tự chọn giường ngủ. Chị không cần một phép lạ mới biết thứ mình mất.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch056-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch056-640.webp",
       "width": 640,
       "height": 360
     }

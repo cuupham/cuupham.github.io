@@ -28,13 +28,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch184.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch184.webp",
   "width": 1280,
   "height": 720,
   "alt": "Đào đặt tờ mời xem nằm phẳng hướng về phía khách, chặn một góc để trống giữa bàn.",
   "variants": [
     {
-      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch184-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch184-640.webp",
       "width": 640,
       "height": 360
     }

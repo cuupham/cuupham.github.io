@@ -62,13 +62,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch015.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/chuyen-sinh-di-gioi/ch015.webp",
   "width": 1280,
   "height": 720,
   "alt": "Một vệt đất mới trượt xuống dưới thềm, Lộc hô dừng ngay khi dây đo bị kéo lệch, An giữ cánh tay Viên cùng lùi về nền gạch.",
   "variants": [
     {
-      "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch015-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/chuyen-sinh-di-gioi/ch015-640.webp",
       "width": 640,
       "height": 360
     }

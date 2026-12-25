@@ -62,13 +62,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch026.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/tien-hiep-huyen-huyen/ch026.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ấn chấp pháp được đưa tới bàn trực ngoài điện, chiếc hộp mở trước Ngô Thận, vật nhỏ nằm trên vải trắng, một góc mẻ đúng dấu trên lệnh cửa đông.",
   "variants": [
     {
-      "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch026-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/tien-hiep-huyen-huyen/ch026-640.webp",
       "width": 640,
       "height": 360
     }

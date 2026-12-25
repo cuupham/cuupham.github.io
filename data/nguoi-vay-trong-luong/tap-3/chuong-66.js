@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch066.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch066.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ở lượt thực tập tiếp, Hạc giao Kha ba điểm đã bắt chốt và một cân đá. Cậu chỉ làm hai điểm như giấy cũ, điểm thứ ba để đo tải nền. Sau hai hơi, tải trả nằm gọn trong hõm chặn. Vòng nợ hiện vệt mảnh, đủ để buổi sáng còn lại phải có lịch trả riêng.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch066-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch066-640.webp",
       "width": 640,
       "height": 360
     }

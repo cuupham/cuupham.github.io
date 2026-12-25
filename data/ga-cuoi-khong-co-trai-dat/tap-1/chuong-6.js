@@ -27,13 +27,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch006.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch006.webp",
   "width": 1280,
   "height": 720,
   "alt": "An tự viết bài bên cửa sổ toa tàu, còn Đào Kha chỉ giữ một góc tờ giấy giúp cô.",
   "variants": [
     {
-      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch006-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch006-640.webp",
       "width": 640,
       "height": 360
     }

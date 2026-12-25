@@ -31,13 +31,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch393.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch393.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày một nghìn lẻ hai, mùi gừng đập dậy lên dưới mái thấp khi Sồi mở gói cá cuối buổi, giữ một con nhỏ để kho.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch393-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch393-640.webp",
       "width": 640,
       "height": 360
     }

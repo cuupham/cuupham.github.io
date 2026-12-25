@@ -33,13 +33,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch241.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch241.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày năm trăm mười bốn, lời Lộc tới qua đúng đường đã chuyển, Vạn đọc cho Lưu nghe lúc người thay ca còn đứng bên bàn: người thợ thuận nói chuyện, nhưng chưa thuận rời cửa hàng.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch241-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch241-640.webp",
       "width": 640,
       "height": 360
     }

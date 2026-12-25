@@ -79,13 +79,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch022.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/sieu-nang-hoc-duong/ch022.webp",
   "width": 1280,
   "height": 720,
   "alt": "Bách cúi nhìn cánh tay, tháo chiếc băng đội trưởng vẫn mang trên áo như một thói quen, đặt nó lên bàn, không giấu dưới quyển vở.",
   "variants": [
     {
-      "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch022-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/sieu-nang-hoc-duong/ch022-640.webp",
       "width": 640,
       "height": 360
     }

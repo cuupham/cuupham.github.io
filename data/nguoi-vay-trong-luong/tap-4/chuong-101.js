@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch101.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch101.webp",
   "width": 1280,
   "height": 720,
   "alt": "Buổi kiểm kết thúc trước khi đèn dầu cạn. Chấp niêm bản đo cùng đoàn, giữ chìa ở phần mình có quyền. Ra ngoài, ông dừng trước hòm thư, đọc tên bến đã bị gạch khỏi tuyến. Kha đưa ông danh mục thư trả, không kèm lời buộc tội.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch101-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch101-640.webp",
       "width": 640,
       "height": 360
     }

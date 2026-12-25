@@ -29,13 +29,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch308.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch308.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày bảy trăm hai mươi, tờ bảng thu cũ trải dưới tấm chặn, mặt gỗ bên cạnh còn hai vết khoen sắt, người thợ từng làm ở bến đặt ngón tay lên vết.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch308-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch308-640.webp",
       "width": 640,
       "height": 360
     }

@@ -28,13 +28,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch102.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch102.webp",
   "width": 1280,
   "height": 720,
   "alt": "Kính nhận lại tờ nháp, các bản đã lưu vẫn nằm trên bàn.",
   "variants": [
     {
-      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch102-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch102-640.webp",
       "width": 640,
       "height": 360
     }

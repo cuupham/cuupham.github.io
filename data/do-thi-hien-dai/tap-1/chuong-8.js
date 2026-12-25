@@ -69,13 +69,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/do-thi-hien-dai/ch008.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/do-thi-hien-dai/ch008.webp",
   "width": 1280,
   "height": 720,
   "alt": "Bàn ăn ở góc trong có hai chiếc ghế gỗ hơi thấp, cả hai cùng chỉ món đã khoanh trong ảnh, chiếc bàn vừa đủ rộng cho món ăn, chẳng còn chỗ đặt màn hình.",
   "variants": [
     {
-      "path": "assets/images/illustrations/do-thi-hien-dai/ch008-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/do-thi-hien-dai/ch008-640.webp",
       "width": 640,
       "height": 360
     }

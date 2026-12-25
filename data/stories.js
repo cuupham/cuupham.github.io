@@ -11,7 +11,7 @@ export const TRANG_THAI = {
 
 // Đường dẫn bìa suy từ id truyện — chỉ hàm này biết quy ước thư mục bìa.
 export function duongDanBia(id) {
-  return `assets/images/covers/${id}.webp`;
+  return `https://tobirift-assets.m-y-m-t.workers.dev/assets/images/covers/${id}.webp`;
 }
 
 export const STORIES = [
@@ -24,12 +24,12 @@ export const STORIES = [
   "releasedAt": "2026-12-07",
     bia: duongDanBia('trieu-dinh-duoi-mai-cho'),
     biaMeta: { width: 1024, height: 1536, variants: [
-      { path: 'assets/images/covers/trieu-dinh-duoi-mai-cho-256.webp', width: 256, height: 384 },
-      { path: 'assets/images/covers/trieu-dinh-duoi-mai-cho-512.webp', width: 512, height: 768 },
+      { path: 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/covers/trieu-dinh-duoi-mai-cho-256.webp', width: 256, height: 384 },
+      { path: 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/covers/trieu-dinh-duoi-mai-cho-512.webp', width: 512, height: 768 },
     ] },
-    anhDauTrang: { path: 'assets/images/headers/trieu-dinh-duoi-mai-cho.webp', width: 1280, height: 460,
+    anhDauTrang: { path: 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/headers/trieu-dinh-duoi-mai-cho.webp', width: 1280, height: 460,
       alt: "Mái chợ Đại Nham, cân hàng và sổ thuế.", variants: [
-        { path: 'assets/images/headers/trieu-dinh-duoi-mai-cho-640.webp', width: 640, height: 230 },
+        { path: 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/headers/trieu-dinh-duoi-mai-cho-640.webp', width: 640, height: 230 },
       ] },
   "capNhat": "2026-12-07",
   "trangThai": TRANG_THAI.DANG_RA,
@@ -52,12 +52,12 @@ export const STORIES = [
   "releasedAt": "2026-12-07",
     bia: duongDanBia('benh-an-cua-nhung-nguoi-khoe-manh'),
     biaMeta: { width: 1024, height: 1536, variants: [
-      { path: 'assets/images/covers/benh-an-cua-nhung-nguoi-khoe-manh-256.webp', width: 256, height: 384 },
-      { path: 'assets/images/covers/benh-an-cua-nhung-nguoi-khoe-manh-512.webp', width: 512, height: 768 },
+      { path: 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/covers/benh-an-cua-nhung-nguoi-khoe-manh-256.webp', width: 256, height: 384 },
+      { path: 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/covers/benh-an-cua-nhung-nguoi-khoe-manh-512.webp', width: 512, height: 768 },
     ] },
-    anhDauTrang: { path: 'assets/images/headers/benh-an-cua-nhung-nguoi-khoe-manh.webp', width: 1280, height: 460,
+    anhDauTrang: { path: 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/headers/benh-an-cua-nhung-nguoi-khoe-manh.webp', width: 1280, height: 460,
       alt: "Kỹ thuật viên và điều dưỡng đối chiếu kết quả xét nghiệm.", variants: [
-        { path: 'assets/images/headers/benh-an-cua-nhung-nguoi-khoe-manh-640.webp', width: 640, height: 230 },
+        { path: 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/headers/benh-an-cua-nhung-nguoi-khoe-manh-640.webp', width: 640, height: 230 },
       ] },
   "capNhat": "2026-12-07",
   "trangThai": TRANG_THAI.HOAN_THANH,
@@ -88,12 +88,12 @@ export const STORIES = [
   "releasedAt": "2026-12-06",
     bia: duongDanBia('buu-cuc-cua-ngay-mai-da-huy'),
     biaMeta: { width: 1024, height: 1536, variants: [
-      { path: 'assets/images/covers/buu-cuc-cua-ngay-mai-da-huy-256.webp', width: 256, height: 384 },
-      { path: 'assets/images/covers/buu-cuc-cua-ngay-mai-da-huy-512.webp', width: 512, height: 768 },
+      { path: 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/covers/buu-cuc-cua-ngay-mai-da-huy-256.webp', width: 256, height: 384 },
+      { path: 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/covers/buu-cuc-cua-ngay-mai-da-huy-512.webp', width: 512, height: 768 },
     ] },
-    anhDauTrang: { path: 'assets/images/headers/buu-cuc-cua-ngay-mai-da-huy.webp', width: 1280, height: 460,
+    anhDauTrang: { path: 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/headers/buu-cuc-cua-ngay-mai-da-huy.webp', width: 1280, height: 460,
       alt: "Bưu tá trên đường núi sạt lở lúc bình minh.", variants: [
-        { path: 'assets/images/headers/buu-cuc-cua-ngay-mai-da-huy-640.webp', width: 640, height: 230 },
+        { path: 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/headers/buu-cuc-cua-ngay-mai-da-huy-640.webp', width: 640, height: 230 },
       ] },
   "capNhat": "2026-12-07",
   "trangThai": TRANG_THAI.HOAN_THANH,
@@ -124,12 +124,12 @@ export const STORIES = [
   "releasedAt": "2026-12-06",
     bia: duongDanBia('bao-tang-nhung-vat-chua-tung-co'),
     biaMeta: { width: 1024, height: 1536, variants: [
-      { path: 'assets/images/covers/bao-tang-nhung-vat-chua-tung-co-256.webp', width: 256, height: 384 },
-      { path: 'assets/images/covers/bao-tang-nhung-vat-chua-tung-co-512.webp', width: 512, height: 768 },
+      { path: 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/covers/bao-tang-nhung-vat-chua-tung-co-256.webp', width: 256, height: 384 },
+      { path: 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/covers/bao-tang-nhung-vat-chua-tung-co-512.webp', width: 512, height: 768 },
     ] },
-    anhDauTrang: { path: 'assets/images/headers/bao-tang-nhung-vat-chua-tung-co.webp', width: 1280, height: 460,
+    anhDauTrang: { path: 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/headers/bao-tang-nhung-vat-chua-tung-co.webp', width: 1280, height: 460,
       alt: "Thợ phục chế kiểm tra đồ gốm trong bảo tàng.", variants: [
-        { path: 'assets/images/headers/bao-tang-nhung-vat-chua-tung-co-640.webp', width: 640, height: 230 },
+        { path: 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/headers/bao-tang-nhung-vat-chua-tung-co-640.webp', width: 640, height: 230 },
       ] },
   "capNhat": "2026-12-06",
   "trangThai": TRANG_THAI.HOAN_THANH,
@@ -160,12 +160,12 @@ export const STORIES = [
   "releasedAt": "2026-12-05",
     bia: duongDanBia('lang-khong-duoc-goi-ten-nguoi-chet'),
     biaMeta: { width: 1024, height: 1536, variants: [
-      { path: 'assets/images/covers/lang-khong-duoc-goi-ten-nguoi-chet-256.webp', width: 256, height: 384 },
-      { path: 'assets/images/covers/lang-khong-duoc-goi-ten-nguoi-chet-512.webp', width: 512, height: 768 },
+      { path: 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/covers/lang-khong-duoc-goi-ten-nguoi-chet-256.webp', width: 256, height: 384 },
+      { path: 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/covers/lang-khong-duoc-goi-ten-nguoi-chet-512.webp', width: 512, height: 768 },
     ] },
-    anhDauTrang: { path: 'assets/images/headers/lang-khong-duoc-goi-ten-nguoi-chet.webp', width: 1280, height: 460,
+    anhDauTrang: { path: 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/headers/lang-khong-duoc-goi-ten-nguoi-chet.webp', width: 1280, height: 460,
       alt: "Người phụ nữ ôm sổ trước bàn thờ tổ tiên trong làng về đêm.", variants: [
-        { path: 'assets/images/headers/lang-khong-duoc-goi-ten-nguoi-chet-640.webp', width: 640, height: 230 },
+        { path: 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/headers/lang-khong-duoc-goi-ten-nguoi-chet-640.webp', width: 640, height: 230 },
       ] },
   "capNhat": "2026-12-06",
   "trangThai": TRANG_THAI.HOAN_THANH,
@@ -196,12 +196,12 @@ export const STORIES = [
   "releasedAt": "2026-12-04T23:46:16+00:00",
     bia: duongDanBia('mua-mua-duoc-dau-gia'),
     biaMeta: { width: 1024, height: 1536, variants: [
-      { path: 'assets/images/covers/mua-mua-duoc-dau-gia-256.webp', width: 256, height: 384 },
-      { path: 'assets/images/covers/mua-mua-duoc-dau-gia-512.webp', width: 512, height: 768 },
+      { path: 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/covers/mua-mua-duoc-dau-gia-256.webp', width: 256, height: 384 },
+      { path: 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/covers/mua-mua-duoc-dau-gia-512.webp', width: 512, height: 768 },
     ] },
-    anhDauTrang: { path: 'assets/images/headers/mua-mua-duoc-dau-gia.webp', width: 1280, height: 460,
+    anhDauTrang: { path: 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/headers/mua-mua-duoc-dau-gia.webp', width: 1280, height: 460,
       alt: "Đội kỹ sư quan sát hệ thống điều phối mưa trên cao nguyên.", variants: [
-        { path: 'assets/images/headers/mua-mua-duoc-dau-gia-640.webp', width: 640, height: 230 },
+        { path: 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/headers/mua-mua-duoc-dau-gia-640.webp', width: 640, height: 230 },
       ] },
   "capNhat": "2026-12-05T23:25:41+00:00",
   "trangThai": TRANG_THAI.HOAN_THANH,
@@ -232,12 +232,12 @@ export const STORIES = [
   "releasedAt": "2026-12-04T10:03:15+00:00",
     bia: duongDanBia('ga-cuoi-khong-co-trai-dat'),
     biaMeta: { width: 1024, height: 1536, variants: [
-      { path: 'assets/images/covers/ga-cuoi-khong-co-trai-dat-256.webp', width: 256, height: 384 },
-      { path: 'assets/images/covers/ga-cuoi-khong-co-trai-dat-512.webp', width: 512, height: 768 },
+      { path: 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/covers/ga-cuoi-khong-co-trai-dat-256.webp', width: 256, height: 384 },
+      { path: 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/covers/ga-cuoi-khong-co-trai-dat-512.webp', width: 512, height: 768 },
     ] },
-    anhDauTrang: { path: 'assets/images/headers/ga-cuoi-khong-co-trai-dat.webp', width: 1280, height: 460,
+    anhDauTrang: { path: 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/headers/ga-cuoi-khong-co-trai-dat.webp', width: 1280, height: 460,
       alt: "Thợ ghép toa và con gái nuôi tại ga vũ trụ.", variants: [
-        { path: 'assets/images/headers/ga-cuoi-khong-co-trai-dat-640.webp', width: 640, height: 230 },
+        { path: 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/headers/ga-cuoi-khong-co-trai-dat-640.webp', width: 640, height: 230 },
       ] },
   "capNhat": "2026-12-05T06:21:09+07:00",
   "trangThai": TRANG_THAI.HOAN_THANH,
@@ -264,12 +264,12 @@ export const STORIES = [
     releasedAt: "2026-12-03T21:16:19+00:00",
     bia: duongDanBia('ho-khau-cua-nguoi-chua-sinh'),
     biaMeta: { width: 1024, height: 1536, variants: [
-      { path: 'assets/images/covers/ho-khau-cua-nguoi-chua-sinh-256.webp', width: 256, height: 384 },
-      { path: 'assets/images/covers/ho-khau-cua-nguoi-chua-sinh-512.webp', width: 512, height: 768 },
+      { path: 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/covers/ho-khau-cua-nguoi-chua-sinh-256.webp', width: 256, height: 384 },
+      { path: 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/covers/ho-khau-cua-nguoi-chua-sinh-512.webp', width: 512, height: 768 },
     ] },
-    anhDauTrang: { path: 'assets/images/headers/ho-khau-cua-nguoi-chua-sinh.webp', width: 1280, height: 460,
+    anhDauTrang: { path: 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/headers/ho-khau-cua-nguoi-chua-sinh.webp', width: 1280, height: 460,
       alt: "Nhân viên hộ tịch trước những hồ sơ kỳ lạ.", variants: [
-        { path: 'assets/images/headers/ho-khau-cua-nguoi-chua-sinh-640.webp', width: 640, height: 230 },
+        { path: 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/headers/ho-khau-cua-nguoi-chua-sinh-640.webp', width: 640, height: 230 },
       ] },
   "highlightProperNames": true,
   "tieuDe": "Hộ Khẩu Của Người Chưa Sinh",
@@ -300,8 +300,8 @@ export const STORIES = [
     releasedAt: "2026-12-03T04:17:02+00:00",
   "bia": duongDanBia('muoi-nam-giu-kiem-ben-song'),
   "biaMeta": { width: 1024, height: 1536, variants: [
-    { path: 'assets/images/covers/muoi-nam-giu-kiem-ben-song-256.webp', width: 256, height: 384 },
-    { path: 'assets/images/covers/muoi-nam-giu-kiem-ben-song-512.webp', width: 512, height: 768 },
+    { path: 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/covers/muoi-nam-giu-kiem-ben-song-256.webp', width: 256, height: 384 },
+    { path: 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/covers/muoi-nam-giu-kiem-ben-song-512.webp', width: 512, height: 768 },
   ] },
   "highlightProperNames": true,
   "tieuDe": "Mười Năm Giữ Kiếm Bên Sông",
@@ -326,13 +326,13 @@ export const STORIES = [
   ],
   "trangChiTiet": "truyen/muoi-nam-giu-kiem-ben-song.html",
   anhDauTrang: {
-    "path": "assets/images/headers/muoi-nam-giu-kiem-ben-song.webp",
+    "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/headers/muoi-nam-giu-kiem-ben-song.webp",
     "width": 1280,
     "height": 460,
     "alt": "Bến Vạc lúc sớm, nhà giữ kiếm Thu Thủy bên sông Lục.",
     "variants": [
       {
-        "path": "assets/images/headers/muoi-nam-giu-kiem-ben-song-640.webp",
+        "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/headers/muoi-nam-giu-kiem-ben-song-640.webp",
         "width": 640,
         "height": 230
       }
@@ -345,18 +345,18 @@ export const STORIES = [
     releasedAt: "2026-11-30T09:59:02+00:00",
     bia: duongDanBia('doi-chong'),
     biaMeta: { width: 1024, height: 1536, variants: [
-      { path: 'assets/images/covers/doi-chong-256.webp', width: 256, height: 384 },
-      { path: 'assets/images/covers/doi-chong-512.webp', width: 512, height: 768 },
+      { path: 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/covers/doi-chong-256.webp', width: 256, height: 384 },
+      { path: 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/covers/doi-chong-512.webp', width: 512, height: 768 },
     ] },
     trangChiTiet: 'truyen/doi-chong.html',
     anhDauTrang: {
-      "path": "assets/images/headers/doi-chong.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/headers/doi-chong.webp",
       "width": 1280,
       "height": 460,
       "alt": "Phòng trọ ẩm thấp trong đêm mưa, ảnh cưới trên màn hình điện thoại.",
       "variants": [
         {
-          "path": "assets/images/headers/doi-chong-640.webp",
+          "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/headers/doi-chong-640.webp",
           "width": 640,
           "height": 230
         }
@@ -379,18 +379,18 @@ export const STORIES = [
     releasedAt: "2026-11-30T12:44:36+00:00",
     bia: duongDanBia('chuyen-sinh-di-gioi'),
     biaMeta: { width: 1024, height: 1536, variants: [
-      { path: 'assets/images/covers/chuyen-sinh-di-gioi-256.webp', width: 256, height: 384 },
-      { path: 'assets/images/covers/chuyen-sinh-di-gioi-512.webp', width: 512, height: 768 },
+      { path: 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/covers/chuyen-sinh-di-gioi-256.webp', width: 256, height: 384 },
+      { path: 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/covers/chuyen-sinh-di-gioi-512.webp', width: 512, height: 768 },
     ] },
     trangChiTiet: 'truyen/chuyen-sinh-di-gioi.html',
     anhDauTrang: {
-      "path": "assets/images/headers/chuyen-sinh-di-gioi.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/headers/chuyen-sinh-di-gioi.webp",
       "width": 1280,
       "height": 460,
       "alt": "Làng gốm Bến Tro dưới nắng hạn, phù văn sáng trên gốm.",
       "variants": [
         {
-          "path": "assets/images/headers/chuyen-sinh-di-gioi-640.webp",
+          "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/headers/chuyen-sinh-di-gioi-640.webp",
           "width": 640,
           "height": 230
         }
@@ -410,18 +410,18 @@ export const STORIES = [
     releasedAt: "2026-11-30T12:44:36+00:00",
     bia: duongDanBia('sieu-nang-hoc-duong'),
     biaMeta: { width: 1024, height: 1536, variants: [
-      { path: 'assets/images/covers/sieu-nang-hoc-duong-256.webp', width: 256, height: 384 },
-      { path: 'assets/images/covers/sieu-nang-hoc-duong-512.webp', width: 512, height: 768 },
+      { path: 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/covers/sieu-nang-hoc-duong-256.webp', width: 256, height: 384 },
+      { path: 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/covers/sieu-nang-hoc-duong-512.webp', width: 512, height: 768 },
     ] },
     trangChiTiet: 'truyen/sieu-nang-hoc-duong.html',
     anhDauTrang: {
-      "path": "assets/images/headers/sieu-nang-hoc-duong.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/headers/sieu-nang-hoc-duong.webp",
       "width": 1280,
       "height": 460,
       "alt": "Hành lang trường Vọng Khê, tấm kính rơi giữa giờ ra chơi.",
       "variants": [
         {
-          "path": "assets/images/headers/sieu-nang-hoc-duong-640.webp",
+          "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/headers/sieu-nang-hoc-duong-640.webp",
           "width": 640,
           "height": 230
         }
@@ -441,18 +441,18 @@ export const STORIES = [
     releasedAt: "2026-11-30T12:44:36+00:00",
     bia: duongDanBia('tien-hiep-huyen-huyen'),
     biaMeta: { width: 1024, height: 1536, variants: [
-      { path: 'assets/images/covers/tien-hiep-huyen-huyen-256.webp', width: 256, height: 384 },
-      { path: 'assets/images/covers/tien-hiep-huyen-huyen-512.webp', width: 512, height: 768 },
+      { path: 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/covers/tien-hiep-huyen-huyen-256.webp', width: 256, height: 384 },
+      { path: 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/covers/tien-hiep-huyen-huyen-512.webp', width: 512, height: 768 },
     ] },
     trangChiTiet: 'truyen/tien-hiep-huyen-huyen.html',
     anhDauTrang: {
-      "path": "assets/images/headers/tien-hiep-huyen-huyen.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/headers/tien-hiep-huyen-huyen.webp",
       "width": 1280,
       "height": 460,
       "alt": "Mảnh chuông đồng vỡ phát sáng trên núi Thanh Huyền Tông.",
       "variants": [
         {
-          "path": "assets/images/headers/tien-hiep-huyen-huyen-640.webp",
+          "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/headers/tien-hiep-huyen-huyen-640.webp",
           "width": 640,
           "height": 230
         }
@@ -472,18 +472,18 @@ export const STORIES = [
     releasedAt: "2026-11-30T12:44:36+00:00",
     bia: duongDanBia('do-thi-hien-dai'),
     biaMeta: { width: 1024, height: 1536, variants: [
-      { path: 'assets/images/covers/do-thi-hien-dai-256.webp', width: 256, height: 384 },
-      { path: 'assets/images/covers/do-thi-hien-dai-512.webp', width: 512, height: 768 },
+      { path: 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/covers/do-thi-hien-dai-256.webp', width: 256, height: 384 },
+      { path: 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/covers/do-thi-hien-dai-512.webp', width: 512, height: 768 },
     ] },
     trangChiTiet: 'truyen/do-thi-hien-dai.html',
     anhDauTrang: {
-      "path": "assets/images/headers/do-thi-hien-dai.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/headers/do-thi-hien-dai.webp",
       "width": 1280,
       "height": 460,
       "alt": "Thành phố về đêm, quán cà phê sáng đèn dưới tòa nhà văn phòng.",
       "variants": [
         {
-          "path": "assets/images/headers/do-thi-hien-dai-640.webp",
+          "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/headers/do-thi-hien-dai-640.webp",
           "width": 640,
           "height": 230
         }
@@ -503,18 +503,18 @@ export const STORIES = [
     releasedAt: "2026-11-30T12:44:36+00:00",
     bia: duongDanBia('trinh-tham-bi-an'),
     biaMeta: { width: 1024, height: 1536, variants: [
-      { path: 'assets/images/covers/trinh-tham-bi-an-256.webp', width: 256, height: 384 },
-      { path: 'assets/images/covers/trinh-tham-bi-an-512.webp', width: 512, height: 768 },
+      { path: 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/covers/trinh-tham-bi-an-256.webp', width: 256, height: 384 },
+      { path: 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/covers/trinh-tham-bi-an-512.webp', width: 512, height: 768 },
     ] },
     trangChiTiet: 'truyen/trinh-tham-bi-an.html',
     anhDauTrang: {
-      "path": "assets/images/headers/trinh-tham-bi-an.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/headers/trinh-tham-bi-an.webp",
       "width": 1280,
       "height": 460,
       "alt": "Chiếu nghỉ cầu thang trong đêm mưa, ánh đèn vàng hắt lên bậc thềm.",
       "variants": [
         {
-          "path": "assets/images/headers/trinh-tham-bi-an-640.webp",
+          "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/headers/trinh-tham-bi-an-640.webp",
           "width": 640,
           "height": 230
         }
@@ -534,18 +534,18 @@ export const STORIES = [
     releasedAt: "2026-12-01T11:05:44+07:00",
     bia: duongDanBia('nguoi-vay-trong-luong'),
     biaMeta: { width: 1024, height: 1536, variants: [
-      { path: 'assets/images/covers/nguoi-vay-trong-luong-256.webp', width: 256, height: 384 },
-      { path: 'assets/images/covers/nguoi-vay-trong-luong-512.webp', width: 512, height: 768 },
+      { path: 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/covers/nguoi-vay-trong-luong-256.webp', width: 256, height: 384 },
+      { path: 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/covers/nguoi-vay-trong-luong-512.webp', width: 512, height: 768 },
     ] },
     trangChiTiet: 'truyen/nguoi-vay-trong-luong.html',
     anhDauTrang: {
-      "path": "assets/images/headers/nguoi-vay-trong-luong.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/headers/nguoi-vay-trong-luong.webp",
       "width": 1280,
       "height": 460,
       "alt": "Bãi Vành và cầu dây trên những tầng mây.",
       "variants": [
         {
-          "path": "assets/images/headers/nguoi-vay-trong-luong-640.webp",
+          "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/headers/nguoi-vay-trong-luong-640.webp",
           "width": 640,
           "height": 230
         }
@@ -563,18 +563,18 @@ export const STORIES = [
     releasedAt: "2026-12-01T11:13:19+07:00",
     bia: duongDanBia('hoc-vien-muoi-den'),
     biaMeta: { width: 1024, height: 1536, variants: [
-      { path: 'assets/images/covers/hoc-vien-muoi-den-256.webp', width: 256, height: 384 },
-      { path: 'assets/images/covers/hoc-vien-muoi-den-512.webp', width: 512, height: 768 },
+      { path: 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/covers/hoc-vien-muoi-den-256.webp', width: 256, height: 384 },
+      { path: 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/covers/hoc-vien-muoi-den-512.webp', width: 512, height: 768 },
     ] },
     trangChiTiet: 'truyen/hoc-vien-muoi-den.html',
     anhDauTrang: {
-      "path": "assets/images/headers/hoc-vien-muoi-den.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/headers/hoc-vien-muoi-den.webp",
       "width": 1280,
       "height": 460,
       "alt": "Cảng Cửa Mặn dưới ánh đèn học viện Hải Đăng.",
       "variants": [
         {
-          "path": "assets/images/headers/hoc-vien-muoi-den-640.webp",
+          "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/headers/hoc-vien-muoi-den-640.webp",
           "width": 640,
           "height": 230
         }
@@ -592,18 +592,18 @@ export const STORIES = [
     releasedAt: "2026-12-01T11:21:43+07:00",
     bia: duongDanBia('doi-tuan-hanh-so-khong'),
     biaMeta: { width: 1024, height: 1536, variants: [
-      { path: 'assets/images/covers/doi-tuan-hanh-so-khong-256.webp', width: 256, height: 384 },
-      { path: 'assets/images/covers/doi-tuan-hanh-so-khong-512.webp', width: 512, height: 768 },
+      { path: 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/covers/doi-tuan-hanh-so-khong-256.webp', width: 256, height: 384 },
+      { path: 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/covers/doi-tuan-hanh-so-khong-512.webp', width: 512, height: 768 },
     ] },
     trangChiTiet: 'truyen/doi-tuan-hanh-so-khong.html',
     anhDauTrang: {
-      "path": "assets/images/headers/doi-tuan-hanh-so-khong.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/headers/doi-tuan-hanh-so-khong.webp",
       "width": 1280,
       "height": 460,
       "alt": "Con đường đá dẫn qua trạm đèo và sân tập.",
       "variants": [
         {
-          "path": "assets/images/headers/doi-tuan-hanh-so-khong-640.webp",
+          "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/headers/doi-tuan-hanh-so-khong-640.webp",
           "width": 640,
           "height": 230
         }

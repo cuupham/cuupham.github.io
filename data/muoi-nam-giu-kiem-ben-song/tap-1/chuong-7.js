@@ -31,13 +31,13 @@ export const CHUONG = {
   ]};
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch007.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch007.webp",
   "width": 1280,
   "height": 720,
   "alt": "Bà Vẹn chỉ khoảng cách giữa ba vạch xiên trên bản kê, sân chòi đầy vỏ bào.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch007-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch007-640.webp",
       "width": 640,
       "height": 360
     }

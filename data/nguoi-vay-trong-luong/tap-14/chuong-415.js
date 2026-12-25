@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch415.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch415.webp",
   "width": 1280,
   "height": 720,
   "alt": "Cô ngồi một lát cạnh quả chuẩn, nhớ Kha từng cân một vật nhỏ lâu hơn người ngoài nghĩ cần thiết. Ký ức không bảo cô phải giữ mọi cuốn sổ trên đời. Những khoản hôm nay có người đã nhận, những việc còn đang chạy có tên cùng hạn; phần của cô nằm trong hộp thư và căn nhà mình chăm. Cô đặt quả chuẩn lên mép vải, giữ đường may thẳng dưới đèn. Ngoài xa bến vẫn sáng, nhưng tối ấy không có món nợ nào gọi tên cô từ ánh sáng đó.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch415-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch415-640.webp",
       "width": 640,
       "height": 360
     }

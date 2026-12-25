@@ -68,13 +68,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/trinh-tham-bi-an/ch012.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trinh-tham-bi-an/ch012.webp",
   "width": 1280,
   "height": 720,
   "alt": "Hà mang điện thoại đến trong chiếc túi vải con gái dùng đi học thêm. Bên cạnh máy là quyển sổ có nhiều miếng giấy đánh dấu. Chị đặt cả hai lên bàn nhưng vẫn giữ tay trên sổ.",
   "variants": [
     {
-      "path": "assets/images/illustrations/trinh-tham-bi-an/ch012-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trinh-tham-bi-an/ch012-640.webp",
       "width": 640,
       "height": 360
     }

@@ -26,13 +26,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch020.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch020.webp",
   "width": 1280,
   "height": 720,
   "alt": "Hà Nghi kéo phiếu kiểm chưa đạt về trước chỗ ký trong cuộc họp có An Kha tham dự từ trạm Đông.",
   "variants": [
     {
-      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch020-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch020-640.webp",
       "width": 640,
       "height": 360
     }

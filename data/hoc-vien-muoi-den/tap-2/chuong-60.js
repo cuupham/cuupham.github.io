@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch060.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch060.webp",
   "width": 1280,
   "height": 720,
   "alt": "Lệ thu dọn phần thực địa vào kho bộ môn, giữ bản hướng dẫn nhỏ để mang đi giải.",
   "variants": [
     {
-      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch060-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch060-640.webp",
       "width": 640,
       "height": 360
     }

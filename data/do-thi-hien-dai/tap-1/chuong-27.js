@@ -68,13 +68,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/do-thi-hien-dai/ch027.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/do-thi-hien-dai/ch027.webp",
   "width": 1280,
   "height": 720,
   "alt": "Mưa tạo thành những hạt sáng dưới đèn. Mai Anh nhìn giọt nước trên tay áo mình... Khi mưa thưa, anh hỏi có thể ôm cô không. Mai Anh gật, bước lại. Vòng tay anh ấm qua lớp áo mỏng, cô đặt tay sau lưng anh, nghe tiếng xe lướt qua mặt đường ướt.",
   "variants": [
     {
-      "path": "assets/images/illustrations/do-thi-hien-dai/ch027-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/do-thi-hien-dai/ch027-640.webp",
       "width": 640,
       "height": 360
     }

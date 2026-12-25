@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch408.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch408.webp",
   "width": 1280,
   "height": 720,
   "alt": "Vân ngồi nghe người phụ trách; cha để hai tay trên gối, hộp đóng trên nền, bà may giữ bọc và Hạnh đứng ở ngưỡng.",
   "variants": [
     {
-      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch408-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch408-640.webp",
       "width": 640,
       "height": 360
     }

@@ -67,13 +67,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch027.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/sieu-nang-hoc-duong/ch027.webp",
   "width": 1280,
   "height": 720,
   "alt": "Giá dẫn phụ bỗng nghiêng, kéo đầu thanh máy quét xuống ngang vai người kỹ thuật viên, An hét lùi khỏi thanh, anh bỏ chốt lùi vào khoảng nền trống, thanh quét xuống đập vào bộ chặn dưới sàn.",
   "variants": [
     {
-      "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch027-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/sieu-nang-hoc-duong/ch027-640.webp",
       "width": 640,
       "height": 360
     }

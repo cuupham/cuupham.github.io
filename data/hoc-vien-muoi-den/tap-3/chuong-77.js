@@ -22,13 +22,13 @@ export const CHUONG = {
     "Đêm ấy, thẻ của Lệ nằm yên trong ngăn khô, hai thẻ kia ở chỗ Tầm và Ngạn đã cất. Hai vòng đã được chứng nhận trong giới hạn tổng mười tám vạch, nhưng nguồn vẫn hữu hạn, tay người vẫn mất nhiệt, và chữ ký cũ của cô Đo vẫn chờ kiểm độc lập. Lệ ngủ với những giới hạn ấy rõ hơn cả niềm vui."
   ],
   "minhHoa": {
-    "path": "assets/images/illustrations/hoc-vien-muoi-den/ch077.webp",
+    "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch077.webp",
     "width": 1280,
     "height": 720,
     "alt": "Lệ nhận nguồn mười hai vạch trong kỳ kiểm Kết Văn, đọc giới hạn tổng và ngắt trước khi chia.",
     "variants": [
       {
-        "path": "assets/images/illustrations/hoc-vien-muoi-den/ch077-640.webp",
+        "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch077-640.webp",
         "width": 640,
         "height": 360
       }

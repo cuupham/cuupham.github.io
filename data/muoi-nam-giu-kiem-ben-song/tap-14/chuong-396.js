@@ -32,13 +32,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch396.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch396.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày một nghìn hai mươi ba, Vạn đọc câu Lưu chọn để mở thư rồi chờ, họ có lượt trả lời riêng cho Nghiêm.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch396-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch396-640.webp",
       "width": 640,
       "height": 360
     }

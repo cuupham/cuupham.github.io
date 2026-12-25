@@ -32,13 +32,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch269.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch269.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày năm trăm tám mươi lăm, Lộc bước khỏi cổng trước khi người mang đề nghị mới kéo được ghế vào, ông muốn tự nghe bản đọc công khai.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch269-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch269-640.webp",
       "width": 640,
       "height": 360
     }

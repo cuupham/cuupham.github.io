@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch029.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch029.webp",
   "width": 1280,
   "height": 720,
   "alt": "Lệ đo dung lượng nguồn trong kỳ kiểm Chấp Bút.",
   "variants": [
     {
-      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch029-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch029-640.webp",
       "width": 640,
       "height": 360
     }

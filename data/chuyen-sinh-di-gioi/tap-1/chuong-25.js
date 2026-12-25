@@ -116,13 +116,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch025.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/chuyen-sinh-di-gioi/ch025.webp",
   "width": 1280,
   "height": 720,
   "alt": "Nhóm tới từ phần dốc phía sau, dựng hỗ trợ qua quãng bờ sạt ngắn đã kiểm, giữ người chờ ổn định trước khi đưa anh lên theo lối đất cao, sợi dây chùng rồi căng, người giữ không buông.",
   "variants": [
     {
-      "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch025-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/chuyen-sinh-di-gioi/ch025-640.webp",
       "width": 640,
       "height": 360
     }

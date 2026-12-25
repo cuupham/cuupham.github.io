@@ -130,13 +130,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch005.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/chuyen-sinh-di-gioi/ch005.webp",
   "width": 1280,
   "height": 720,
   "alt": "Mai kiểm tra thân van gốm trước khi mang đi.",
   "variants": [
     {
-      "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch005-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/chuyen-sinh-di-gioi/ch005-640.webp",
       "width": 640,
       "height": 360
     }

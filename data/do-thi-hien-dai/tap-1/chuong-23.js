@@ -70,13 +70,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/do-thi-hien-dai/ch023.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/do-thi-hien-dai/ch023.webp",
   "width": 1280,
   "height": 720,
   "alt": "Anh và Mai Anh gặp ngắn ở quán nước gần phòng cô. Món tráng miệng chúc mừng đã được chọn từ trước, một phần đủ chia. Hai người cười, đẩy chiếc đĩa vào giữa.",
   "variants": [
     {
-      "path": "assets/images/illustrations/do-thi-hien-dai/ch023-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/do-thi-hien-dai/ch023-640.webp",
       "width": 640,
       "height": 360
     }

@@ -25,13 +25,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch064.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch064.webp",
   "width": 1280,
   "height": 720,
   "alt": "Lớp nền học ở sàn thấp có rào, tất cả vật thử nằm sát đất. Người dạy tên Hạc, một thợ Kết Neo đã đăng lịch trực kiểm công trình. Ông đặt ba đế gỗ xuống, yêu cầu học viên chỉ thứ nào có thể nhận tải nếu hai đế kia đổi sức kéo. Kha nhìn hình tam giác rồi nhìn chân sàn.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch064-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch064-640.webp",
       "width": 640,
       "height": 360
     }

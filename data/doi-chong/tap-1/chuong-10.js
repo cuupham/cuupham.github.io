@@ -21,13 +21,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/doi-chong/ch010.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/doi-chong/ch010.webp",
   "width": 1280,
   "height": 720,
   "alt": "Hân soạn câu từ chối, xóa rồi viết lại, không muốn biến thư thành một bài giảng.",
   "variants": [
     {
-      "path": "assets/images/illustrations/doi-chong/ch010-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/doi-chong/ch010-640.webp",
       "width": 640,
       "height": 360
     }

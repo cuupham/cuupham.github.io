@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch068.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch068.webp",
   "width": 1280,
   "height": 720,
   "alt": "Tầm thử độ đọc nhãn trong hơi bếp sau giờ ăn, Lệ cầm bảng theo góc người bê bình.",
   "variants": [
     {
-      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch068-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch068-640.webp",
       "width": 640,
       "height": 360
     }

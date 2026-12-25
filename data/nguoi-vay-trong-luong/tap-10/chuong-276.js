@@ -22,13 +22,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch276.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch276.webp",
   "width": 1280,
   "height": 720,
   "alt": "Khi tàu rời trạm, nền đá dưới mây lùi dần thành những vệt nâu. Miên giữ túi hạt trên đầu gối, nghe tiếng cáp chuyển qua bánh dẫn. Chuyến đi chưa tới nhà, nhưng khoảng vắng của cô đã bắt đầu mà không ai gọi đòi một lời cho phép. Cô nhớ Kha từng nhìn mây ở cửa tàu, rồi nhìn chiếc ghế trống bên mình. Gió tạt lạnh vào má. Cô kéo khăn lên, ăn một miếng bánh, để mùi củ nướng dẫn mình về một buổi trưa Sen đang đợi.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch276-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch276-640.webp",
       "width": 640,
       "height": 360
     }

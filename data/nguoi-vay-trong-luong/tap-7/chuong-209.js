@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch209.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch209.webp",
   "width": 1280,
   "height": 720,
   "alt": "Tối, Kha cất tập khảo sát vào ngăn chờ, ngoài những bản cần trả lời ở tuần này. Tin Bãi Vành vẫn đều, Sen nhắc nồi nước ở nhà đã thay quai. Du có ca sao sáng, Củ chưa nhận lịch tập, Miên để ngày nghỉ nguyên. Cậu nhìn những việc nhỏ ấy trước khi tắt đèn. Dưới lớp mây còn một mặt đá chưa được đo đủ, trên cao còn những con số phải quay lại kiểm. Cậu không chọn bỏ một bên để tưởng bên còn lại đã xong; sáng mai chỉ cần mở đúng bìa tới hạn trước.",
   "variants": [
     {
-    "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch209-640.webp",
+    "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch209-640.webp",
     "width": 640,
     "height": 360
     }

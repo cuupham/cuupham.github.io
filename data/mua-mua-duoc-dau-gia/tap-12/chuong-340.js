@@ -21,13 +21,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch340.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch340.webp",
   "width": 1280,
   "height": 720,
   "alt": "Hà Nghi ngồi một mình trước hai tờ giấy, chừa một dải bàn trống giữa hai mép.",
   "variants": [
     {
-      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch340-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch340-640.webp",
       "width": 640,
       "height": 360
     }

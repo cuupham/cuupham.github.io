@@ -36,13 +36,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch261.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch261.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày năm trăm sáu mươi tám, Lộc phản đối ngay khi nghe bản dự định buổi hỏi, sơ đồ xếp ghế ông sau chỗ người nhà kiếm.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch261-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch261-640.webp",
       "width": 640,
       "height": 360
     }

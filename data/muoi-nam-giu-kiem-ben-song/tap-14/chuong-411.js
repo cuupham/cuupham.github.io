@@ -32,13 +32,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch411.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch411.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày một nghìn chín trăm, mưa gõ lên mái chăm, từng giọt rơi vào chiếc ang ngoài hiên, Lưu nghe Vạn đọc lại bảng thi hành.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch411-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch411-640.webp",
       "width": 640,
       "height": 360
     }

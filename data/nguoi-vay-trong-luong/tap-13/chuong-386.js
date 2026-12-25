@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch386.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch386.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ở quầy, ngày hết kỳ mới được đánh dấu trong sổ ngay từ ca đầu. Bãi Vành và Mũi Dền vẫn ở trên cao, nhận phần dịch vụ mình đã chọn cùng những trách nhiệm hiện có của từng nơi. Đường hẹp không mở lại nhờ nguồn này. Rêu tới ca sau, đối bàn giao rồi đặt bút vào mục đúng quyền. Bên ngoài cửa, người mua hàng tránh một vũng nước cũ; người trực chỉ lối khô, giọng bình thường như một sáng khác.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch386-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch386-640.webp",
       "width": 640,
       "height": 360
     }

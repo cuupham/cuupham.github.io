@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch389.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch389.webp",
   "width": 1280,
   "height": 720,
   "alt": "Sáng hôm sau, tấm biển đường hẹp đã đứng lại đúng chỗ nhờ phần bảo quản được đặt, còn bảng thiết yếu ghi tuyến đã được nhận tiếp trong điều kiện hiện tại. Rêu tới quầy, thấy người ca trước để lại chú thích rõ ngay nơi em cần đọc. Em cảm ơn rồi bắt đầu việc. Ngoài xa những bến còn treo không thấp xuống vì mưa vừa qua, dưới nền vẫn có người quét bùn. Mỗi nơi tiếp tục phần đã nhận, với người làm và ngày giờ cụ thể.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch389-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch389-640.webp",
       "width": 640,
       "height": 360
     }

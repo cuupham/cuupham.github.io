@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch121.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch121.webp",
   "width": 1280,
   "height": 720,
   "alt": "Trước trưa, người coi bến đóng lại bảng chỉ dẫn bằng chính chiếc đinh cong. Ông chỉ hứa tới chuông chiều. Kha viết giờ ấy bên cạnh tên ông, để lời hứa nhỏ không bị lẫn vào hai con dấu lớn đang đẩy mọi người qua lại.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch121-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch121-640.webp",
       "width": 640,
       "height": 360
     }

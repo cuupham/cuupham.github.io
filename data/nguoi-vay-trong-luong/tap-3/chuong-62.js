@@ -26,13 +26,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch062.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch062.webp",
   "width": 1280,
   "height": 720,
   "alt": "Một người thợ trong hàng ngồi xuống quá nhanh, túi cát va chân ghế. Kha đưa nước, hỏi có cần gọi y tế không. Người ấy tên Vực, làm xưởng chân neo tầng thấp. Anh bảo đã trả hết nợ phép từ nửa đêm, nhưng giám công yêu cầu đeo tiếp để trừ khoản ứng thuốc. Vòng đo trên cổ tay anh không có vạch.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch062-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch062-640.webp",
       "width": 640,
       "height": 360
     }

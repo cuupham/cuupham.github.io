@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch083.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch083.webp",
   "width": 1280,
   "height": 720,
   "alt": "Sổ xuất cho thấy đại lý cấp bình qua ba đơn vị cùng một mẫu phụ lục; Ngạn khai dấu công ty gia đình góp vốn.",
   "variants": [
     {
-      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch083-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch083-640.webp",
       "width": 640,
       "height": 360
     }

@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch420.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch420.webp",
   "width": 1280,
   "height": 720,
   "alt": "Lá thư của Sen nằm trong hộp, chậu cây đứng nơi cô đã chọn, phần ăn sáng mai được đậy trên bàn. Cô lấy quả chuẩn chặn mép vải, may nốt đường chỉ ngắn rồi cất kim khi xong. Ngoài xa có những đảo vẫn treo, có mái nhà dưới nền, có người đang trực và người được nghỉ. Miên tắt đèn, đặt tay lên cánh cửa nhà mình trước khi khép. Sức nặng vẫn còn trong thế giới ấy. Đêm nay, nó ở những chỗ đã nhận giữ; cô buông tay khỏi cửa, đi vào giấc ngủ của mình.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch420-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch420-640.webp",
       "width": 640,
       "height": 360
     }

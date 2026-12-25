@@ -35,13 +35,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch265.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch265.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày năm trăm bảy mươi bảy, ở bàn kê trong sân có mái, Lộc đặt tờ nhận trong bọc riêng cạnh khuỷu tay người đọc, muốn trả lời hết trước tiếng mõ.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch265-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch265-640.webp",
       "width": 640,
       "height": 360
     }

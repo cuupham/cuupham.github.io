@@ -28,13 +28,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch319.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch319.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày bảy trăm năm mươi sáu, mùn gỗ bám vào cổ tay người thợ khi người báo tin tới, ông đang thử cánh cửa đã sửa cho người thuê mình.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch319-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch319-640.webp",
       "width": 640,
       "height": 360
     }

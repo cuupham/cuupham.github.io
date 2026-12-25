@@ -28,13 +28,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch029.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch029.webp",
   "width": 1280,
   "height": 720,
   "alt": "Hà Lâm đưa Hà Nghi một quả lê còn vết xước; chiếc hộp đã rửa nằm trong giỏ của ông.",
   "variants": [
     {
-      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch029-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch029-640.webp",
       "width": 640,
       "height": 360
     }

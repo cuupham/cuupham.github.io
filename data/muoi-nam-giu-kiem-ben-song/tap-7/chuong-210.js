@@ -30,13 +30,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch210.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch210.webp",
   "width": 1280,
   "height": 720,
   "alt": "Sáng ngày bốn trăm hai mươi, tấm bảng mới quay ra sông, mái mở đúng giờ có Đào, người đun nước và hai chỗ nhận đã dọn.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch210-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch210-640.webp",
       "width": 640,
       "height": 360
     }

@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch082.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch082.webp",
   "width": 1280,
   "height": 720,
   "alt": "Lệ và Tầm nhận mô hình bồn rửa cùng hộp giữ băng, đọc đề chậm để chia nguồn mười hai vạch cho hai nơi.",
   "variants": [
     {
-      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch082-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch082-640.webp",
       "width": 640,
       "height": 360
     }

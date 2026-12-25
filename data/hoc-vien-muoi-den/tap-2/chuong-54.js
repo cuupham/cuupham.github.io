@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch054.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch054.webp",
   "width": 1280,
   "height": 720,
   "alt": "Lệ đưa bản gửi có đánh dấu phần chỉ báo, hỏi mục nào thật sự bí mật trước hội đồng.",
   "variants": [
     {
-      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch054-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch054-640.webp",
       "width": 640,
       "height": 360
     }

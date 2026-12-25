@@ -68,13 +68,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch028.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/sieu-nang-hoc-duong/ch028.webp",
   "width": 1280,
   "height": 720,
   "alt": "Bàn tay lạnh không còn sức nặng, vạt áo trên ghế cũng mất hình cùng thân thể đã mang nó, chỉ còn những đồ cậu dùng ngoài này nằm lại: chiếc bút, bìa giấy, cốc rỗng và chiếc lá khô trong trang sổ.",
   "variants": [
     {
-      "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch028-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/sieu-nang-hoc-duong/ch028-640.webp",
       "width": 640,
       "height": 360
     }

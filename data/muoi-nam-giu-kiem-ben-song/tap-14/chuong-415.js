@@ -32,13 +32,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch415.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch415.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày hai nghìn sáu trăm bảy mươi, đầu buổi ở Bến Vạc, Nứa đọc bảng chở trước mặt người xét tuyến.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch415-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch415-640.webp",
       "width": 640,
       "height": 360
     }

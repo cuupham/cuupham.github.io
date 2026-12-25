@@ -25,13 +25,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch354.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch354.webp",
   "width": 1280,
   "height": 720,
   "alt": "Trên Mũi Dền, chủ kiện sợi đem tấm bao ướt ra giặt sau khi đã giữ phần chứng từ cần thiết. Tấm bao vẫn dùng được cho việc khác, được phơi riêng khỏi hàng bán. Bà Sồi nhìn những ô kỳ này đã đối chiếu xong, chừa trang kế bên chưa viết ngày. Xa dưới mây, nhiều đường vẫn phải trả tiền để có người giữ. Ở sân nhỏ, một lớp vải đang khô bằng gió, chậm hơn lời giục buổi sáng nhưng không làm ai mắc nợ cơ thể.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch354-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch354-640.webp",
       "width": 640,
       "height": 360
     }

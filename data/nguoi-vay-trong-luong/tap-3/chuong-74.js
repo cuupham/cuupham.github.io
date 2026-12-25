@@ -22,13 +22,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch074.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch074.webp",
   "width": 1280,
   "height": 720,
   "alt": "Vực tới bàn tranh chấp với băng quanh ngón cái. Anh có thể cầm thìa, không đủ sức giữ bút lâu. Người thư ký đẩy tờ nhận trợ giúp sang, bảo cứ điểm chỉ. Kha được nhờ đặt thước giữ giấy, làm đúng việc ấy.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch074-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch074-640.webp",
       "width": 640,
       "height": 360
     }

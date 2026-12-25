@@ -28,13 +28,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch365.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch365.webp",
   "width": 1280,
   "height": 720,
   "alt": "Hộp đã đặt ở điểm chờ; một người mang xoa tay, người kia ngồi nghỉ, Tuân và Hà Nghi đứng ngoài lối.",
   "variants": [
     {
-      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch365-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch365-640.webp",
       "width": 640,
       "height": 360
     }

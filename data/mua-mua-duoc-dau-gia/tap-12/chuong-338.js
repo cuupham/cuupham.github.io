@@ -29,13 +29,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch338.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch338.webp",
   "width": 1280,
   "height": 720,
   "alt": "Tuân chỉ phần giấy để lộ và giữ phần còn lại dưới một tờ che; Hà Nghi nhìn theo, tay cầm bút.",
   "variants": [
     {
-      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch338-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch338-640.webp",
       "width": 640,
       "height": 360
     }

@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch070.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch070.webp",
   "width": 1280,
   "height": 720,
   "alt": "Họ được vào sau giờ trưa. Một cầu thang ngủ bị chắn bằng giỏ hàng, bảng ca không có lối nghỉ riêng khi vòng lên ba vạch. Người kiểm yêu cầu dọn lối ngay, phần hợp đồng đưa về xét sau. Kha phụ bê giỏ bằng sức thường khi được phân, chẳng chạm phép vào sàn đang đầy dây lạ.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch070-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch070-640.webp",
       "width": 640,
       "height": 360
     }

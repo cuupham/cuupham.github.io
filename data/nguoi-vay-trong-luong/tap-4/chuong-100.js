@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch100.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch100.webp",
   "width": 1280,
   "height": 720,
   "alt": "Sầm gửi yêu cầu tiếp cận thiết bị tới cơ quan quản tuyến. Bản đồ mới ghi Hõm Chìm bằng tên dân dùng. Kha đặt tờ sao vào hộp khô, nghe tiếng gõ vẫn đều sau vách.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch100-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch100-640.webp",
       "width": 640,
       "height": 360
     }

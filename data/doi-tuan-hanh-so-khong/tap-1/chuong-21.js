@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch021.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/doi-tuan-hanh-so-khong/ch021.webp",
   "width": 1280,
   "height": 720,
   "alt": "Yên giữ cờ, Rào bên trái và Dực bên phải trước hiệu lệnh.",
   "variants": [
     {
-      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch021-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/doi-tuan-hanh-so-khong/ch021-640.webp",
       "width": 640,
       "height": 360
     }

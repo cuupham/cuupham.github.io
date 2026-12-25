@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch306.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch306.webp",
   "width": 1280,
   "height": 720,
   "alt": "Sau bữa ăn cô mở cửa nhìn khoảng ngõ khô dần. Xe hàng hôm nay ít hơn những ngày thử, tiếng bánh vì thế thưa, nhưng không phải dấu hiệu cả xóm đã ngừng sống. Có người đang rửa nồi, có người chẻ củi nhỏ dưới mái được phép dùng. Miên đặt chiếc kẹp trở vào túi, nghĩ những buổi không chất hàng cũng cần được tính trước để người ta về nhà đúng lúc. Trong bếp vẫn còn đậu cho mai. Cô đậy nắp, vặn đèn thấp xuống khi Du mang hai chiếc bát ra rửa.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch306-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch306-640.webp",
       "width": 640,
       "height": 360
     }

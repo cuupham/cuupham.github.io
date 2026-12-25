@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch034.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/doi-tuan-hanh-so-khong/ch034.webp",
   "width": 1280,
   "height": 720,
   "alt": "Đoàn dừng để đổi cách báo xe sau.",
   "variants": [
     {
-      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch034-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/doi-tuan-hanh-so-khong/ch034-640.webp",
       "width": 640,
       "height": 360
     }

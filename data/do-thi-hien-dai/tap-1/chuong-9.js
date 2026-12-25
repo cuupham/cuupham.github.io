@@ -61,13 +61,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/do-thi-hien-dai/ch009.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/do-thi-hien-dai/ch009.webp",
   "width": 1280,
   "height": 720,
   "alt": "Khang đứng trước bảng phân ca của cửa hàng mới, bốn tài xế đứng chờ cùng lúc, bạn thu ngân xoay màn hình giữa đơn tại quầy và mã giao hàng.",
   "variants": [
     {
-      "path": "assets/images/illustrations/do-thi-hien-dai/ch009-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/do-thi-hien-dai/ch009-640.webp",
       "width": 640,
       "height": 360
     }

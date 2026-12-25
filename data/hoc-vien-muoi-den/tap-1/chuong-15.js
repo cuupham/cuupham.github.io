@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch015.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch015.webp",
   "width": 1280,
   "height": 720,
   "alt": "Cô Đo hướng dẫn ba phép đo độc lập.",
   "variants": [
     {
-      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch015-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch015-640.webp",
       "width": 640,
       "height": 360
     }

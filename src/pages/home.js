@@ -1,10 +1,10 @@
-import { STORY_OVERVIEW } from '../../data/story-overview.js?v=5849371a6359';
+import { STORY_OVERVIEW } from '../../data/story-overview.js?v=5180e6d4fefb';
 import { ARTICLE_META } from '../../data/article-meta.js';
-import { LISTED_GAMES } from '../../data/games.js?v=15b7294cfaaf';
+import { LISTED_GAMES } from '../../data/games.js?v=8900309ac7c4';
 import { getProgress } from '../features/novel/progress.js';
 import { loadStoryInfo, nhanChuong, nhanTap, timTap, urlDocChuong } from '../features/novel/story-data.js';
 import { WelcomeGate } from '../features/welcome/welcome-gate.js?v=d1b325753991';
-import { createPortalScene } from '../features/welcome/portal-scene.js?v=3791c7e13b03';
+import { createPortalScene } from '../features/welcome/portal-scene.js?v=f40ad0ef4392';
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 

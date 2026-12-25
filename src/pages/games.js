@@ -1,4 +1,4 @@
-import { GAMES_COLLECTION, featuredGame } from '../features/catalog/games-collection.js?v=6d2cde066778';
+import { GAMES_COLLECTION, featuredGame } from '../features/catalog/games-collection.js?v=ae7edb8a6dda';
 import { gameThumb } from '../features/catalog/game-card.js?v=47ef7bf8a44c';
 import { mountLibrary } from '../features/catalog/library-controls.js?v=1471eb756667';
 import { initThemeToggle } from '../features/theme/theme-toggle.js';

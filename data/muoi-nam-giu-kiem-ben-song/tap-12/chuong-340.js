@@ -30,13 +30,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch340.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch340.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày tám trăm mười, mùi dây gai mới lẫn trong nắng sau mưa, người coi cửa đứng ở nền chờ nhìn hai phu đưa một chiếu trống theo lối bờ.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch340-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch340-640.webp",
       "width": 640,
       "height": 360
     }

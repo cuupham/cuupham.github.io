@@ -58,13 +58,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch029.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/tien-hiep-huyen-huyen/ch029.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ba hộp cốt được đưa lên theo đường đã thử, An trải mảnh vải sạch dưới hộp của cha, đặt chiếc bát mới trước bia, nước đứng yên trong bát.",
   "variants": [
     {
-      "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch029-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/tien-hiep-huyen-huyen/ch029-640.webp",
       "width": 640,
       "height": 360
     }

@@ -72,13 +72,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/do-thi-hien-dai/ch015.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/do-thi-hien-dai/ch015.webp",
   "width": 1280,
   "height": 720,
   "alt": "Khang đưa tay qua một đoạn bàn trống, hỏi cầm tay em được không. Mai Anh đặt tay mình vào tay anh. Bàn tay ấm, ngón cái hơi ráp, không ai trong quán quay sang.",
   "variants": [
     {
-      "path": "assets/images/illustrations/do-thi-hien-dai/ch015-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/do-thi-hien-dai/ch015-640.webp",
       "width": 640,
       "height": 360
     }

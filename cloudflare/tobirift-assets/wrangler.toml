@@ -1,0 +1,11 @@
+name = "tobirift-assets"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[[r2_buckets]]
+binding = "BUCKET"
+bucket_name = "tobirift-images"
+
+[vars]
+ALLOWED_REFERER_HOSTS = "cuupham.github.io"

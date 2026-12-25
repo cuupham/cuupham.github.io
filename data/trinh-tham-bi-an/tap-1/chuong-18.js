@@ -68,13 +68,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/trinh-tham-bi-an/ch018.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trinh-tham-bi-an/ch018.webp",
   "width": 1280,
   "height": 720,
   "alt": "Bảo đọc chậm đến chỗ trả nợ rồi dừng. An đưa bản ghi cho anh xem theo buổi làm việc, để anh tự chỉ câu muốn sửa.",
   "variants": [
     {
-      "path": "assets/images/illustrations/trinh-tham-bi-an/ch018-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trinh-tham-bi-an/ch018-640.webp",
       "width": 640,
       "height": 360
     }

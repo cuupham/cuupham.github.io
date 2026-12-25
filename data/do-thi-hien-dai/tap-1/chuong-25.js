@@ -72,13 +72,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/do-thi-hien-dai/ch025.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/do-thi-hien-dai/ch025.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ba đưa anh rổ rau, bảo nhặt nốt giúp, rồi quay sang kiểm chảo cá. Khang rửa tay, kéo ghế ngồi cạnh bàn. Ba lấy một nhánh làm mẫu, không cười. Hai cha con im lặng làm một lúc, tiếng nước nhỏ từ rổ xuống chậu nghe rõ.",
   "variants": [
     {
-      "path": "assets/images/illustrations/do-thi-hien-dai/ch025-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/do-thi-hien-dai/ch025-640.webp",
       "width": 640,
       "height": 360
     }

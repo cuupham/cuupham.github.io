@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch390.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch390.webp",
   "width": 1280,
   "height": 720,
   "alt": "Nghi viết trên hai phần trang cạnh nhau, Tuân đứng nhìn; bà giữ vật liệu cắt bọc ở bàn khô phía sau.",
   "variants": [
     {
-      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch390-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch390-640.webp",
       "width": 640,
       "height": 360
     }

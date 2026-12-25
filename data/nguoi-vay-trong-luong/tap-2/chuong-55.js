@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch055.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch055.webp",
   "width": 1280,
   "height": 720,
   "alt": "Kha đọc xong muốn đem tiền cước còn dư giúp nhà trú. Miên hỏi khoản dư thuộc ai. Tiền ấy hội thợ đã góp để mang vật liệu về; cậu giữ trong túi không có nghĩa cậu được đổi mục đích. Cậu đặt nó trở lại phong bì, viết thư xin ý kiến thay vì tự quyết.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch055-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch055-640.webp",
       "width": 640,
       "height": 360
     }

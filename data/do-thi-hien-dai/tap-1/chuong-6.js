@@ -69,13 +69,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/do-thi-hien-dai/ch006.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/do-thi-hien-dai/ch006.webp",
   "width": 1280,
   "height": 720,
   "alt": "Mai Anh đọc tin nhắn của Khang trong thang máy, ôm tập giấy trước ngực, mỉm cười vào cửa kính tối om của văn phòng đã đóng cửa.",
   "variants": [
     {
-      "path": "assets/images/illustrations/do-thi-hien-dai/ch006-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/do-thi-hien-dai/ch006-640.webp",
       "width": 640,
       "height": 360
     }

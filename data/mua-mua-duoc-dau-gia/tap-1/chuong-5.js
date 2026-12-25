@@ -32,13 +32,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch005.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch005.webp",
   "width": 1280,
   "height": 720,
   "alt": "Hà Nghi giữ cốc nước bằng hai tay bên những tờ ghi chép ở trạm, sau khi nhận tin từ tuyến dưới.",
   "variants": [
     {
-      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch005-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch005-640.webp",
       "width": 640,
       "height": 360
     }

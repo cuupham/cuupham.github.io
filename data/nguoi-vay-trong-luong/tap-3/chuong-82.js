@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch082.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch082.webp",
   "width": 1280,
   "height": 720,
   "alt": "Một quầy hàng tầng thấp báo sàn võng sau khi kho bên cạnh chuyển kiện. Hội cử Hạc cùng tổ kết cấu tới, Kha đi vai học việc đã đăng ký. Chợ vẫn đông, người bán muốn giữ khách tới hết buổi. Miên đo được chốt cơ trượt, yêu cầu rào đoạn chịu lực trước khi ai đặt đồng.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch082-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch082-640.webp",
       "width": 640,
       "height": 360
     }

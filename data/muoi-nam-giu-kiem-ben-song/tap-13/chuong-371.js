@@ -26,13 +26,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch371.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch371.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày chín trăm mười một, vệt nắng bò tới chân tủ khi Vạn mở gói hồi đáp, Lưu nhờ anh lấy tờ phạm vi ra trước.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch371-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch371-640.webp",
       "width": 640,
       "height": 360
     }

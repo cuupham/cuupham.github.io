@@ -31,13 +31,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch378.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch378.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày chín trăm ba mươi bốn, Kha kéo ghế tới chỗ có thể duỗi đầu gối rồi trả lại tờ nháp cho viên ghi.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch378-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch378-640.webp",
       "width": 640,
       "height": 360
     }

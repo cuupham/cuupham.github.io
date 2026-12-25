@@ -30,13 +30,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch070.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch070.webp",
   "width": 1280,
   "height": 720,
   "alt": "Khuê gọi khi thuyền đã đứng hẳn; người bán cơm cuộn chiếu, đặt đấu vào rá rồi đi theo lối trống.",
   "variants": [
     {
-      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch070-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch070-640.webp",
       "width": 640,
       "height": 360
     }

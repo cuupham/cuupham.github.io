@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch110.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch110.webp",
   "width": 1280,
   "height": 720,
   "alt": "Chiều, Kha trả lời thư Du bằng ba đoạn ngắn. Du vẫn chờ quyết định, được nhận bản ghi phiên xét, không phục chức. Hai người ở hai phòng khác nhau cùng có những ô chưa được điền. Kha đặt bút xuống trước lúc ho, để bức thư còn đủ hơi cho ngày mai viết tiếp.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch110-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch110-640.webp",
       "width": 640,
       "height": 360
     }

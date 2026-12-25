@@ -29,13 +29,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch335.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch335.webp",
   "width": 1280,
   "height": 720,
   "alt": "Tuân dịch tấm bìa trên bàn; Hà Nghi nhìn khoảng trống cạnh hai mảnh đánh dấu chỗ đứng.",
   "variants": [
     {
-      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch335-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch335-640.webp",
       "width": 640,
       "height": 360
     }

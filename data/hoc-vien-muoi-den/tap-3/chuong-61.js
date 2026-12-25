@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch061.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch061.webp",
   "width": 1280,
   "height": 720,
   "alt": "Lệ cầm bản phương pháp tới bàn đăng ký giữa sảnh Hải Đăng, hành lý chỉ có giấy, găng và nhãn gỗ.",
   "variants": [
     {
-      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch061-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch061-640.webp",
       "width": 640,
       "height": 360
     }

@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch381.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch381.webp",
   "width": 1280,
   "height": 720,
   "alt": "Trước khi ngủ, Rêu ghi vào sổ tiền đường đã dùng, phần còn lại trả về túi nhà. Ở mép trang em muốn viết đã xong, cuối cùng thêm hai chữ làm bài. Một buổi dài vừa hết, chưa phải cả con đường học. Tiếng gà nhà bên động lên khi có người đóng cửa bếp. Em nằm nghe một lúc rồi ngủ, lần đầu sau nhiều ngày không mang một câu hỏi nguồn vào tận giấc mơ.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch381-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch381-640.webp",
       "width": 640,
       "height": 360
     }

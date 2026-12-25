@@ -22,13 +22,13 @@ export const CHUONG = {
     "Lệ nghe tiếng cậu trở mình một lúc rồi yên. Cô không gọi thêm lời động viên qua bóng tối. Sáng mai, Ngạn phải tự bảo vệ phương án trước Huyên; phần của bạn bè tối nay là để cậu có một bàn học yên và một giấc ngủ đủ dài."
   ],
   "minhHoa": {
-    "path": "assets/images/illustrations/hoc-vien-muoi-den/ch078.webp",
+    "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch078.webp",
     "width": 1280,
     "height": 720,
     "alt": "Ngạn xin một tối chuẩn bị yên trước vòng đối đáp; Lệ và Tầm sang thư viện, để bàn cho cậu học.",
     "variants": [
       {
-        "path": "assets/images/illustrations/hoc-vien-muoi-den/ch078-640.webp",
+        "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch078-640.webp",
         "width": 640,
         "height": 360
       }

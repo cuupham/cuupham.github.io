@@ -34,13 +34,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch233.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch233.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày bốn trăm chín mươi, Miên đếm lại bông sạch trước khi mở cửa, hai giường ở trạm ngày còn nguyên chỗ, nhưng túi bông đã thấp xuống gần đáy.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch233-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch233-640.webp",
       "width": 640,
       "height": 360
     }

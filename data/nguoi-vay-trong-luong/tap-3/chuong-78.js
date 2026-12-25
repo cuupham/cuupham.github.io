@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch078.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch078.webp",
   "width": 1280,
   "height": 720,
   "alt": "Vòng cuối cuộc đấu cho mỗi đội dựng một mẫu giữ tải, dùng thợ có chứng nhận phù hợp. Kha chọn cấu hình vừa được kiểm, tải một cân sát sàn. Đội Dần đưa mẫu lớn hơn có cơ cấu bù cơ học. Khán giả đứng dày phía bên ấy, nơi đồng sáng và các chốt chạy thành hàng.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch078-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch078-640.webp",
       "width": 640,
       "height": 360
     }

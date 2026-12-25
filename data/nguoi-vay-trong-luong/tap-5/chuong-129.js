@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch129.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch129.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngoài cửa, Hinh đếm bậc tới nhà cân bằng những hạt kê không ăn được đã nhặt từ khe ván. Nó muốn biết bao giờ tự mang chén xuống bếp. Miên ngồi cạnh, sửa đường vẽ của nó ở khúc rẽ sát lò hấp, rồi nhờ bà Dẻ kiểm lại ngày mai. Cô không còn là người duy nhất giữ được đường trên giấy. Kha nhìn ba bàn tay chụm quanh những hạt nhỏ, thấy đoàn người có thể bắt đầu đi cùng nhau ngay cả trước khi mở khóa một mái nhà mới.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch129-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch129-640.webp",
       "width": 640,
       "height": 360
     }

@@ -32,13 +32,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch001.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch001.webp",
   "width": 1280,
   "height": 720,
   "alt": "Đỗ Vân hạ chân cây chống lên tấm ván sạp mắm mà Nhạn và Khuê vừa đẩy vào dưới xà chợ.",
   "variants": [
     {
-      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch001-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch001-640.webp",
       "width": 640,
       "height": 360
     }

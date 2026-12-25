@@ -31,13 +31,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch331.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch331.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày bảy trăm chín mươi hai, sợi dây buộc bản hồi đáp còn khô giòn, khác hẳn vệt nước dưới chân người mang, Lưu nhờ Vạn mở bì.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch331-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch331-640.webp",
       "width": 640,
       "height": 360
     }

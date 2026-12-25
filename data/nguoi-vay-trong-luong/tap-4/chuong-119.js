@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch119.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch119.webp",
   "width": 1280,
   "height": 720,
   "alt": "Miên tới chuyến tối, ôm theo chiếc nắp hòm vẽ than được dân cho mượn làm bản lưu. Cô đã trả hòm thư mới ở bến dưới bằng quỹ được chấp thuận. Kha nhìn đường than dừng ở bậc gãy, nơi mọi chuyện bắt đầu rõ. Cậu kéo ghế cho cô, chờ ăn xong mới hỏi ngày mai họ đi đâu.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch119-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch119-640.webp",
       "width": 640,
       "height": 360
     }

@@ -25,13 +25,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch154.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch154.webp",
   "width": 1280,
   "height": 720,
   "alt": "Trên đường về, Kha dừng nghỉ cạnh quán trà. Miên đang nhận tiền dây ở bàn bên, thấy cậu thì đưa ghế nhưng không bỏ việc đang tính. Cậu ngồi đợi cô nhận đủ biên nhận, rồi kể hôm nay đã nói điều gì với hai người trong kho. Cô hỏi họ có để cậu tự chọn phần được chép không. Cậu đáp có, ngạc nhiên vì đó là câu làm vai mình hạ xuống. Một từ lạ vẫn chưa có nghĩa. Lần đầu sau nhiều ngày, cậu có thể để nó như vậy tới sáng mà không thấy đang bỏ người nào ở đầu kia một cánh cửa.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch154-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch154-640.webp",
       "width": 640,
       "height": 360
     }

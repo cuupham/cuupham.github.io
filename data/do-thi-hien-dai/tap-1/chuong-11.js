@@ -70,13 +70,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/do-thi-hien-dai/ch011.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/do-thi-hien-dai/ch011.webp",
   "width": 1280,
   "height": 720,
   "alt": "Chiều chủ nhật, Mai Anh tới điểm hẹn với một túi cam, Khang cầm hộp bánh cháu anh đã chọn, hai người ngồi ở quán nước nhỏ, đặt những thứ mang theo cạnh nhau.",
   "variants": [
     {
-      "path": "assets/images/illustrations/do-thi-hien-dai/ch011-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/do-thi-hien-dai/ch011-640.webp",
       "width": 640,
       "height": 360
     }

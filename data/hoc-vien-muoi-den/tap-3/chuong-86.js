@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch086.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch086.webp",
   "width": 1280,
   "height": 720,
   "alt": "Giải kết thúc vào chiều gió khô; nhóm Hải Đăng được công nhận phương pháp có kiểm chứng, Lệ giữ tờ chứng nhận thay vì bút dẫn.",
   "variants": [
     {
-      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch086-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch086-640.webp",
       "width": 640,
       "height": 360
     }

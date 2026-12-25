@@ -31,13 +31,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch217.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch217.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày bốn trăm bốn mươi mốt, Quỳnh lùi khỏi mép sân khi giọt mưa đầu làm bụi nổi sẫm trên đường kéo, người nâng đã đặt tay dưới đai mà chưa nhấc khỏi gối kê.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch217-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch217-640.webp",
       "width": 640,
       "height": 360
     }

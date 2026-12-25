@@ -30,13 +30,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch305.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch305.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày bảy trăm lẻ chín, người ghi đọc lượng tiền và đơn vị trước khi mở chứng nhập, họ phải trả lời khoản chuyển riêng trên chứng thép đã được kho nhận hay chưa.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch305-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch305-640.webp",
       "width": 640,
       "height": 360
     }

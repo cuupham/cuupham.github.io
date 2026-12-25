@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch333.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch333.webp",
   "width": 1280,
   "height": 720,
   "alt": "Vào sân, cô thấy chiếc bát mình để lại còn ở kệ, cái lá sâu ăn mép vẫn chưa rụng. Sen rót nước bằng ấm nhỏ vừa sức tay, giao cô việc rửa cá vì bác muốn ngồi chỉ nồi kho. Miên đặt túi xuống, cởi áo ngoài cho thoáng. Cô đã tới thật, sau một ngày hoãn và đủ những chặng phải đi, không phải trong nét bút trên lịch. Khi bác hỏi dưới nền dạo này ra sao, cô kể trước chuyện chiếc ghế thấp sửa xong và món canh đã ăn bằng chiếc bát mới.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch333-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch333-640.webp",
       "width": 640,
       "height": 360
     }

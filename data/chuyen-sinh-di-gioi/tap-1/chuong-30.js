@@ -116,13 +116,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch030.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/chuyen-sinh-di-gioi/ch030.webp",
   "width": 1280,
   "height": 720,
   "alt": "Sáng hôm sau, mặt trời lên sau dải mái ngói Bến Tro, An mở cửa thấy Mai chờ bên xe, tóc lẫn vài sợi bạc sáng trong nắng, từ giếng vọng tiếng gàu đầu tiên chạm nước.",
   "variants": [
     {
-      "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch030-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/chuyen-sinh-di-gioi/ch030-640.webp",
       "width": 640,
       "height": 360
     }

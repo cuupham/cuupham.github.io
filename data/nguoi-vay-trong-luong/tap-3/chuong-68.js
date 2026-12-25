@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch068.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch068.webp",
   "width": 1280,
   "height": 720,
   "alt": "Vực tới muộn, mang giấy khám gấp trong mũ. Anh đồng ý dùng tên trước người xét, muốn bản ngoài sân chỉ để mã. Kha đưa tờ chọn phạm vi cho anh đọc, không giục ký ở câu dễ nhất. Miên mua nước rồi ra xa, để người tư vấn giải thích điều khoản không có ánh mắt cả nhóm chờ đợi.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch068-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch068-640.webp",
       "width": 640,
       "height": 360
     }

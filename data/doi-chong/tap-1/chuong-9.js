@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/doi-chong/ch009.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/doi-chong/ch009.webp",
   "width": 1280,
   "height": 720,
   "alt": "Đến trưa, Hân gọi cho mẹ, hộp cơm đặt trên bàn bên cạnh.",
   "variants": [
     {
-      "path": "assets/images/illustrations/doi-chong/ch009-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/doi-chong/ch009-640.webp",
       "width": 640,
       "height": 360
     }

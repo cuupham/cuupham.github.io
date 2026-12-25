@@ -26,13 +26,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch061.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch061.webp",
   "width": 1280,
   "height": 720,
   "alt": "Người tiếp hồ sơ sáng hôm sau tên Cẩn, thợ định chuẩn của hội. Bà đặt bản vẽ Bãi Vành lên bàn kính, phía dưới là mây chạy qua giàn nhà. Kha phải nhìn mép bàn một lúc mới thôi cảm giác giấy sắp rơi. Miên kê hộp dụng cụ xuống sàn, chọn ghế không che lối thoát.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch061-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch061-640.webp",
       "width": 640,
       "height": 360
     }

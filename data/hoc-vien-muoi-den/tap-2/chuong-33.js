@@ -24,13 +24,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch033.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch033.webp",
   "width": 1280,
   "height": 720,
   "alt": "Hai chiếc bình trên bàn đo ở bến.",
   "variants": [
     {
-      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch033-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/hoc-vien-muoi-den/ch033-640.webp",
       "width": 640,
       "height": 360
     }

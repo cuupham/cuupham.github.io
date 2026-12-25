@@ -10,7 +10,7 @@ snapshot: 6 stories, 30 chapter modules, 6 covers | local-as-of: 2026-12-01; re-
 registry: data/stories.js | exports STORIES, TRANG_THAI, TRANG_THAI_LABEL, duongDanBia
 story-info: data/<story-id>/info.js | export STORY_INFO | nhanVat/timeline/quanHe/tapN/cacChuong
 chapter: data/<story-id>/tap-N/chuong-N.js | export CHUONG | fields id/soChuong/tieuDe/noiDung
-cover: assets/images/covers/<story-id>.webp | path construction: duongDanBia
+cover: https://tobirift-assets.m-y-m-t.workers.dev/assets/images/covers/<story-id>.webp | path construction: duongDanBia
 status: use registry constants | sap-co/dang-ra/hoan-thanh | no fabricated ratings/readership/owner biography
 unknown-data: retain explicit unknown/empty UI; no invented owner facts
 

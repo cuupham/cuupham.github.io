@@ -65,13 +65,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/trinh-tham-bi-an/ch023.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trinh-tham-bi-an/ch023.webp",
   "width": 1280,
   "height": 720,
   "alt": "Đến chiếc túi nâu, bà sờ ngăn chìa khóa rồi lấy ra một sợi thun còn kẹt trong đường lót.",
   "variants": [
     {
-      "path": "assets/images/illustrations/trinh-tham-bi-an/ch023-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trinh-tham-bi-an/ch023-640.webp",
       "width": 640,
       "height": 360
     }

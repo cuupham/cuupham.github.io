@@ -31,13 +31,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch225.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch225.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày bốn trăm sáu mươi lăm, hai gói đã được nhắc trong sổ công, Lộc chỉ nhận tự buộc gói ngắn, Lưu muốn có một tờ giao độc lập.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch225-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch225-640.webp",
       "width": 640,
       "height": 360
     }

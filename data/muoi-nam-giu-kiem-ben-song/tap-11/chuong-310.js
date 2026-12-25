@@ -31,13 +31,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch310.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch310.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày bảy trăm hai mươi tám, Lưu mở chiếc túi đã vá để Vạn đặt giấy báo nhận vào, rồi nhờ anh buộc lại, chưa có quyết định xóa nợ.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch310-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch310-640.webp",
       "width": 640,
       "height": 360
     }

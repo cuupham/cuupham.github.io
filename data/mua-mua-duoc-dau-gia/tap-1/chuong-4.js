@@ -31,13 +31,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch004.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch004.webp",
   "width": 1280,
   "height": 720,
   "alt": "Mưa phủ mặt kính trạm khi Duyên ngắt cấp hạt, còn Hà Nghi báo kết thúc lượt rải qua bộ đàm.",
   "variants": [
     {
-      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch004-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch004-640.webp",
       "width": 640,
       "height": 360
     }

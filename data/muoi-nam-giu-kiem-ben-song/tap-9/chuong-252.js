@@ -33,13 +33,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch252.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch252.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày năm trăm bốn mươi hai, Lộc đặt tờ nhận công đã sờn giữa bàn sạch, chặn hai góc bằng miếng gỗ nhẵn để người ghi thấy vật thật.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch252-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch252-640.webp",
       "width": 640,
       "height": 360
     }

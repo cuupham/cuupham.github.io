@@ -32,13 +32,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch322.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch322.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày bảy trăm sáu mươi lăm, người chủ trì buổi nghe kín đọc hết câu trả lời rồi đặt nó trước Kha, tờ ấy không được dùng ngoài hồ sơ bảo vệ.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch322-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch322-640.webp",
       "width": 640,
       "height": 360
     }

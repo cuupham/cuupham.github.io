@@ -25,13 +25,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch296.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch296.webp",
   "width": 1280,
   "height": 720,
   "alt": "Tối về, cô đặt biên nhận buổi dạy vào ngăn công việc mới, rửa khăn bọc cơm dù bữa trưa đã ăn ngoài. Mệt nằm ở vai và cổ, một cơn mệt có đầu cuối rõ. Cô mở cửa sổ, ngồi cho gió qua rồi mới thắp đèn. Còn buổi thứ hai và phần chỉnh đã định, nhưng tối nay không có người bệnh nào đang đợi bài học của cô hoàn tất. Miên ăn một miếng bánh nhỏ, thấy bụng vẫn đói sau một ngày đã làm đủ việc mình nhận.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch296-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch296-640.webp",
       "width": 640,
       "height": 360
     }

@@ -36,13 +36,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch356.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch356.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày tám trăm bốn mươi, chiếc bát Miên mua được đặt bên phải chỗ cô ngồi, có một miếng khăn dưới đáy cho khỏi trượt, cô muốn tự ăn một bữa bằng bát mình.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch356-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch356-640.webp",
       "width": 640,
       "height": 360
     }

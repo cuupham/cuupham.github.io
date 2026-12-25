@@ -27,13 +27,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch368.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch368.webp",
   "width": 1280,
   "height": 720,
   "alt": "Tuân đặt bản xuất xuống, Hà Nghi giữ tờ báo; hai người mang đứng cạnh kiện còn nguyên niêm.",
   "variants": [
     {
-      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch368-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch368-640.webp",
       "width": 640,
       "height": 360
     }

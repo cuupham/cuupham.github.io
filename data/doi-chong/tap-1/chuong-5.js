@@ -68,13 +68,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/doi-chong/ch005.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/doi-chong/ch005.webp",
   "width": 1280,
   "height": 720,
   "alt": "Hân chuẩn bị sửa bản thảo trong phòng trọ lúc đêm.",
   "variants": [
     {
-      "path": "assets/images/illustrations/doi-chong/ch005-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/doi-chong/ch005-640.webp",
       "width": 640,
       "height": 360
     }

@@ -67,13 +67,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch012.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/chuyen-sinh-di-gioi/ch012.webp",
   "width": 1280,
   "height": 720,
   "alt": "Dưới một hộp gốm có mảnh vật liệu màu trắng đục, cong, nhẹ, vết gãy để lộ sợi mềm. An lấy tấm thẻ bọc trong túi ra.",
   "variants": [
     {
-      "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch012-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/chuyen-sinh-di-gioi/ch012-640.webp",
       "width": 640,
       "height": 360
     }

@@ -100,13 +100,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch013.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/sieu-nang-hoc-duong/ch013.webp",
   "width": 1280,
   "height": 720,
   "alt": "Bách lao tới, chạm bàn tay phải vào khung giá kim loại đang trượt nghiêng, người bảo trì mắc tay qua ô khung, bụi ở mép nắp kỹ thuật đổ xuống thành đường mỏng.",
   "variants": [
     {
-      "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch013-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/sieu-nang-hoc-duong/ch013-640.webp",
       "width": 640,
       "height": 360
     }

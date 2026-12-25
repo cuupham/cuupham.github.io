@@ -74,13 +74,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/trinh-tham-bi-an/ch010.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trinh-tham-bi-an/ch010.webp",
   "width": 1280,
   "height": 720,
   "alt": "Trang đối chiếu ba bên nằm đúng vị trí số năm. Nó ghi tổng chi phí nhân công, phần đã tạm ứng và số cuối cùng mười bốn triệu bốn. Dòng sau cùng xác nhận không còn công nợ về phần việc máy bơm theo mã hợp đồng này. Có chữ ký của Sơn, đại diện Nam Phúc và người kiểm tra phía công ty quản lý.",
   "variants": [
     {
-      "path": "assets/images/illustrations/trinh-tham-bi-an/ch010-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/trinh-tham-bi-an/ch010-640.webp",
       "width": 640,
       "height": 360
     }

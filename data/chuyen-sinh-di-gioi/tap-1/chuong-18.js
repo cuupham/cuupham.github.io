@@ -122,13 +122,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch018.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/chuyen-sinh-di-gioi/ch018.webp",
   "width": 1280,
   "height": 720,
   "alt": "Dưới nét mực nhạt, dấu cạo mỏng làm giấy xơ lên, Nghi đặt tấm kê màu sẫm phía sau rồi nghiêng nó ra ánh cửa để đọc phần chữ cũ còn đủ nét.",
   "variants": [
     {
-      "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch018-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/chuyen-sinh-di-gioi/ch018-640.webp",
       "width": 640,
       "height": 360
     }

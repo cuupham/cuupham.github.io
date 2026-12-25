@@ -53,13 +53,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/doi-chong/ch028.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/doi-chong/ch028.webp",
   "width": 1280,
   "height": 720,
   "alt": "Hùng đứng chọn bàn, Hân chọn chỗ gần cửa sổ tránh nắng thẳng, hai cốc nước trên bàn không có giấy tờ.",
   "variants": [
     {
-      "path": "assets/images/illustrations/doi-chong/ch028-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/doi-chong/ch028-640.webp",
       "width": 640,
       "height": 360
     }

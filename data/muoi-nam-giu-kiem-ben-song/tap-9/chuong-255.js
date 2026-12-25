@@ -33,13 +33,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch255.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch255.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày năm trăm năm mươi, người từng mang gỗ đặt bản nhận riêng lên bàn tiếp đơn, ông muốn về kịp lượt hàng chiều.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch255-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch255-640.webp",
       "width": 640,
       "height": 360
     }

@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch076.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch076.webp",
   "width": 1280,
   "height": 720,
   "alt": "Miên tìm thấy hai bảng lương cùng ca. Tầng trên ghi đã trả tiền nghỉ hồi phục, tầng dưới khấu đúng số ấy vào phí chỗ ngủ bắt buộc. Cẩn cho kế toán độc lập đối chiếu biên nhận.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch076-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch076-640.webp",
       "width": 640,
       "height": 360
     }

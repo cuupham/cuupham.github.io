@@ -65,13 +65,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch024.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/tien-hiep-huyen-huyen/ch024.webp",
   "width": 1280,
   "height": 720,
   "alt": "Đêm sơ tán, cáng của An được nâng lên cầu thang trạm hẹp, đèn dầu soi đường, Hoài cầm cán tre cho em thấy khoảng cách không đổi.",
   "variants": [
     {
-      "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch024-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/tien-hiep-huyen-huyen/ch024-640.webp",
       "width": 640,
       "height": 360
     }

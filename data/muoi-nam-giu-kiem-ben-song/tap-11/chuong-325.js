@@ -31,13 +31,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch325.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch325.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày bảy trăm bảy mươi bốn, Kha nói tại nơi tiếp nhận việc thu rằng mình chưa được bỏ hạn chế, xin ghi điều ấy trước lời khai, người nhận đặt bút xuống.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch325-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch325-640.webp",
       "width": 640,
       "height": 360
     }

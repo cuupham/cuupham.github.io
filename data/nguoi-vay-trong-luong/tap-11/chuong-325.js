@@ -23,13 +23,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch325.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch325.webp",
   "width": 1280,
   "height": 720,
   "alt": "Du ghé mang sách trả, thấy cô mắt đỏ thì ngồi xuống chiếc ghế cô kéo. Miên nói hôm nay nhớ Kha, rồi hỏi anh có muốn ăn bánh đã nguội không. Anh nhận một nửa. Hai người ngồi nghe tiếng chợ vãn, chia nhau phần vỏ hơi cứng vì để lâu. Ngoài kia đã có một lượt đi thật được hoàn tất cùng những chỗ phải sửa. Trong nhà, cô khâu nốt cúc áo của mình, cất kim, rồi mở sách ở đoạn có trang rách mà cả hai đã muốn đọc tiếp.",
   "variants": [
     {
-      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch325-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/nguoi-vay-trong-luong/ch325-640.webp",
       "width": 640,
       "height": 360
     }

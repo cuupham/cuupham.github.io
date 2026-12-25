@@ -30,13 +30,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch412.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch412.webp",
   "width": 1280,
   "height": 720,
   "alt": "Hai bầu cây đặt trên vật kê ngoài hai khoảnh đất; Nghi xem bầu thấp, Hà Lâm cầm tờ mô tả.",
   "variants": [
     {
-      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch412-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/mua-mua-duoc-dau-gia/ch412-640.webp",
       "width": 640,
       "height": 360
     }

@@ -33,13 +33,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch247.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch247.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày năm trăm hai mươi chín, người đại diện hỏi ngay khi ngồi xuống, bên Tuyên đã được xem phần nào, mang theo văn thư bổ sung xác nhận bên từng chào tiền sao.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch247-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch247-640.webp",
       "width": 640,
       "height": 360
     }

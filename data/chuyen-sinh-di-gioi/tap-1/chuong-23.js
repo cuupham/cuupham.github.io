@@ -122,13 +122,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch023.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/chuyen-sinh-di-gioi/ch023.webp",
   "width": 1280,
   "height": 720,
   "alt": "Gần giữa buổi, nước bắt đầu qua lòng tràn vừa mở, chỉ một lớp đục mỏng trườn qua đá rồi dày dần, vòng phù văn ở nhánh phụ giữ dòng trong phần việc của nó.",
   "variants": [
     {
-      "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch023-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/chuyen-sinh-di-gioi/ch023-640.webp",
       "width": 640,
       "height": 360
     }

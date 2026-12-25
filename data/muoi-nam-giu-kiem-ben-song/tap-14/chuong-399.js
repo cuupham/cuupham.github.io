@@ -30,13 +30,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch399.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch399.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày một nghìn năm mươi tư, tại kho khô công, người coi khóa đặt bảng kỳ trực xuống trước khi nhận lời sắp đặt lâu dài.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch399-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch399-640.webp",
       "width": 640,
       "height": 360
     }

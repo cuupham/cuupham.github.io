@@ -34,13 +34,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch267.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch267.webp",
   "width": 1280,
   "height": 720,
   "alt": "Ngày năm trăm tám mươi, Kha lên tiếng khi người đọc tới đoạn về đề nghị phía Tuyên, anh cần giữ cả câu mình từng muốn được xin nhẹ.",
   "variants": [
     {
-      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch267-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch267-640.webp",
       "width": 640,
       "height": 360
     }

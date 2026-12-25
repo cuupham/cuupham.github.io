@@ -55,13 +55,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/doi-chong/ch027.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/doi-chong/ch027.webp",
   "width": 1280,
   "height": 720,
   "alt": "Hân gắp đậu rán ra đĩa đặt giữa bàn, mẹ ngồi đối diện, nắng sáng rơi tới mép giường.",
   "variants": [
     {
-      "path": "assets/images/illustrations/doi-chong/ch027-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/doi-chong/ch027-640.webp",
       "width": 640,
       "height": 360
     }

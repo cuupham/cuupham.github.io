@@ -65,13 +65,13 @@ export const CHUONG = {
 };
 
 CHUONG.minhHoa = {
-  "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch022.webp",
+  "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/tien-hiep-huyen-huyen/ch022.webp",
   "width": 1280,
   "height": 720,
   "alt": "Trong hòm có nghị quyết dẫn linh triều qua Bến Lau để giữ nền Thanh Huyền; dưới cùng là một phụ lục lập trước ngày lũ: mở lối tản cư trước khi vận trận.",
   "variants": [
     {
-      "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch022-640.webp",
+      "path": "https://tobirift-assets.m-y-m-t.workers.dev/assets/images/illustrations/tien-hiep-huyen-huyen/ch022-640.webp",
       "width": 640,
       "height": 360
     }
