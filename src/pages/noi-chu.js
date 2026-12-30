@@ -1,6 +1,6 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
+import { createTonePlayer } from '../features/shared/audio.js';
 import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
@@ -74,7 +74,7 @@ const restartButton = document.querySelector('#restart');
 
 let best = loadBest();
 let score, turns, streak, longest, hints, used, nextLetter, turnHints, hintsShown, deadline, timer;
-let audio;
+const tonePlayer = createTonePlayer();
 
 function loadBest() {
   try {
@@ -96,18 +96,8 @@ function updateHud() {
   hintState.textContent = playing && hints > 0 && turnExhausted ? ' · Hết ở lượt này' : '';
 }
 
-function openAudio() {
-  const AudioContext = getAudioContextConstructor();
-  if (!AudioContext) return;
-  try {
-    audio ??= new AudioContext();
-    if (audio.state === 'suspended') void audio.resume().catch(() => {});
-  } catch {}
-}
-
 function beep(correct) {
-  if (audio?.state !== 'running') return;
-  playTone(audio, { from: correct ? 520 : 240, to: correct ? 780 : 140, duration: .15, type: 'triangle', gain: .055 });
+  tonePlayer.play({ from: correct ? 520 : 240, to: correct ? 780 : 140, duration: .15, type: 'triangle', gain: .055 });
 }
 
 function availableWords(letter) {
@@ -216,7 +206,7 @@ function tick() {
 }
 
 function start() {
-  openAudio();
+  tonePlayer.unlock();
   score = streak = longest = 0;
   turns = TURN_COUNT;
   hints = HINT_COUNT;

@@ -1,8 +1,8 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { setupHiDpiCanvas } from '../features/shared/canvas-dpr.js';
-import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
-import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
+import { createTonePlayer } from '../features/shared/audio.js';
+import { clamp, readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
 initReveal();
@@ -50,7 +50,7 @@ let jumpedThisTurn;
 let turnResolved;
 let frameId;
 let pausedAt;
-let audio;
+const tonePlayer = createTonePlayer();
 let shortcutSpaceHeld = false;
 let shortcutSpaceRelease;
 
@@ -84,18 +84,8 @@ function updateHud() {
   bestOutput.value = `${best.jumps} lần · ${best.score} điểm`;
 }
 
-function openAudio() {
-  const AudioContext = getAudioContextConstructor();
-  if (!AudioContext) return;
-  try {
-    audio ??= new AudioContext();
-    if (audio.state === 'suspended') void audio.resume().catch(() => {});
-  } catch {}
-}
-
 function beep(success) {
-  if (audio?.state !== 'running') return;
-  playTone(audio, { from: success ? 520 : 250, to: success ? 800 : 130, duration: .15, type: 'triangle', gain: .055 });
+  tonePlayer.play({ from: success ? 520 : 250, to: success ? 800 : 130, duration: .15, type: 'triangle', gain: .055 });
 }
 
 function finish() {
@@ -221,7 +211,7 @@ function drawJumper(lift, jumpProgress) {
 function draw(now) {
   const untilContact = contactAt - now;
   const angle = -untilContact / period * Math.PI * 2;
-  const progress = Math.min(1, Math.max(0, (now - jumpAt) / JUMP_DURATION));
+  const progress = clamp((now - jumpAt) / JUMP_DURATION, 0, 1);
   const lift = Math.sin(Math.PI * progress) * 54;
   const inWindow = !turnResolved && untilContact <= EARLY_WINDOW && untilContact >= -LATE_WINDOW;
 
@@ -266,7 +256,7 @@ function showPlayDeck() {
 }
 
 function start() {
-  openAudio();
+  tonePlayer.unlock();
   jumps = trips = 0;
   period = FIRST_PERIOD;
   inputReadyAt = -Infinity;

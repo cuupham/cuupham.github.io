@@ -1,7 +1,7 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { shuffle } from '../features/shared/shuffle.js';
-import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
+import { createTonePlayer } from '../features/shared/audio.js';
 import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
@@ -55,7 +55,7 @@ const status = document.querySelector('#round-status');
 
 let round;
 let timerId;
-let audio;
+const tonePlayer = createTonePlayer();
 let best = loadBest();
 bestOutput.value = best;
 
@@ -67,18 +67,8 @@ function loadBest() {
   return 0;
 }
 
-function unlockAudio() {
-  const AudioContext = getAudioContextConstructor();
-  if (!AudioContext) return;
-  try {
-    audio ??= new AudioContext();
-    if (audio.state !== 'running') void audio.resume().catch(() => {});
-  } catch {}
-}
-
 function beep(from, to, duration) {
-  if (audio?.state !== 'running') return;
-  playTone(audio, { from: from, to: to, duration: duration, type: 'triangle', gain: .065 });
+  tonePlayer.play({ from: from, to: to, duration: duration, type: 'triangle', gain: .065 });
 }
 
 function updateHud() {
@@ -117,7 +107,7 @@ function showPlayDeck() {
 
 function startRound() {
   if (playArea.dataset.phase === 'playing') return;
-  unlockAudio();
+  tonePlayer.unlock();
   best = Math.max(best, loadBest());
   const available = LETTER_SETS.filter(letters => letters !== round?.letterSet);
   const letterSet = available[Math.floor(Math.random() * available.length)];

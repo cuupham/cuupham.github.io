@@ -1,6 +1,6 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
+import { createTonePlayer } from '../features/shared/audio.js';
 import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
@@ -51,7 +51,7 @@ let best = loadBest();
 let found = 0;
 let digs = MAX_DIGS;
 let selected = 0;
-let audio;
+const tonePlayer = createTonePlayer();
 
 function loadBest() {
   try {
@@ -78,18 +78,8 @@ function updateBest() {
   }
 }
 
-function openAudio() {
-  const AudioContext = getAudioContextConstructor();
-  if (!AudioContext) return;
-  try {
-    audio ??= new AudioContext();
-    if (audio.state === 'suspended') void audio.resume().catch(() => {});
-  } catch {}
-}
-
 function beep(from, to, duration, delay = 0) {
-  if (audio?.state !== 'running') return;
-  playTone(audio, { from: from, to: to, duration: duration, type: 'triangle', delay: delay, gain: .06 });
+  tonePlayer.play({ from: from, to: to, duration: duration, type: 'triangle', delay: delay, gain: .06 });
 }
 
 function placeChests() {
@@ -164,7 +154,7 @@ function selectCell(index, reveal = false) {
 }
 
 function startRound() {
-  openAudio();
+  tonePlayer.unlock();
   hiddenChests = placeChests();
   found = 0;
   digs = MAX_DIGS;
@@ -232,7 +222,7 @@ function finishRound(won) {
 
 function dig(index) {
   if (cells[index].dataset.state !== 'covered') return;
-  openAudio();
+  tonePlayer.unlock();
 
   if (hiddenChests.delete(index)) {
     found += 1;

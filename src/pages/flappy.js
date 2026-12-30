@@ -1,8 +1,8 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { readStorageText, recordGamePlay, writeStorageText } from '../features/shared/game-common.js';
+import { clamp, readStorageText, recordGamePlay, writeStorageText } from '../features/shared/game-common.js';
 import { setupHiDpiCanvas } from '../features/shared/canvas-dpr.js';
-import { createAudioContext, playTone, unlockAudioContext } from '../features/shared/audio.js';
+import { createTonePlayer } from '../features/shared/audio.js';
 
 initThemeToggle();
 initReveal();
@@ -42,7 +42,7 @@ let running = false;
 let frameId;
 let previousFrame;
 let soundEnabled = true;
-let audio;
+const tonePlayer = createTonePlayer({ enabled: () => soundEnabled, requireRunning: false });
 
 function readBest() {
   try {
@@ -67,11 +67,7 @@ function recordPoint() {
 
 function beep(frequency, duration = 0.08) {
   if (!soundEnabled) return;
-  try {
-    audio ??= createAudioContext();
-    unlockAudioContext(audio);
-    playTone(audio, { from: frequency, duration: duration, type: 'triangle', gain: 0.06, endGain: 0.0001 });
-  } catch {}
+  tonePlayer.play({ from: frequency, duration: duration, type: 'triangle', gain: 0.06, endGain: 0.0001 });
 }
 
 function addPipe(x, difficulty) {
@@ -79,13 +75,13 @@ function addPipe(x, difficulty) {
   const previous = pipes.at(-1);
   const candidate = previous ? previous.center + (Math.random() * 2 - 1) * 74 : ground / 2;
   const margin = gap / 2 + 42;
-  const center = Math.max(margin, Math.min(ground - margin, candidate));
+  const center = clamp(candidate, margin, ground - margin);
   pipes.push({ x, center, top: center - gap / 2, bottom: center + gap / 2, passed: false });
 }
 
 function hitPipe(x, top, bottom) {
-  const nearestX = Math.max(x, Math.min(x + pipeWidth, birdX));
-  const nearestY = Math.max(top, Math.min(bottom, birdY));
+  const nearestX = clamp(birdX, x, x + pipeWidth);
+  const nearestY = clamp(birdY, top, bottom);
   return (nearestX - birdX) ** 2 + (nearestY - birdY) ** 2 <= birdRadius ** 2;
 }
 
@@ -136,7 +132,7 @@ function draw() {
 
   context.save();
   context.translate(birdX, birdY);
-  context.rotate(Math.max(-0.32, Math.min(0.65, velocity / 720)));
+  context.rotate(clamp(velocity / 720, -0.32, 0.65));
   ellipse(0, 0, birdRadius, birdRadius, '#ffd36d');
   ellipse(-5, 3, 7, 5, '#eea34d');
   ellipse(10, 2, 6, 3, '#ff9b78');

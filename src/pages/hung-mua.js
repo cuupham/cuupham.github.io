@@ -1,7 +1,7 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
-import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
+import { createTonePlayer } from '../features/shared/audio.js';
+import { clamp, readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
 initReveal();
@@ -27,7 +27,7 @@ const bestOutput = document.querySelector('#best');
 
 const heldKeys = new Set();
 const drops = [];
-let audio;
+const tonePlayer = createTonePlayer();
 let best = readBest();
 let score = 0;
 let caught = 0;
@@ -47,23 +47,12 @@ function readBest() {
   return null;
 }
 
-function unlockAudio() {
-  const AudioContext = getAudioContextConstructor();
-  if (!AudioContext) return;
-
-  try {
-    audio ??= new AudioContext();
-    if (audio.state !== 'running') void audio.resume().catch(() => {});
-  } catch {}
-}
-
 function beep(isBolt) {
-  if (audio?.state !== 'running') return;
-  playTone(audio, { from: isBolt ? 180 : 740, to: isBolt ? 85 : 990, duration: (isBolt ? .18 : .09), type: isBolt ? 'triangle' : 'sine', gain: .07 });
+  tonePlayer.play({ from: isBolt ? 180 : 740, to: isBolt ? 85 : 990, duration: (isBolt ? .18 : .09), type: isBolt ? 'triangle' : 'sine', gain: .07 });
 }
 
 function moveBucket(x) {
-  bucketX = Math.max(BUCKET_HALF_WIDTH, Math.min(1 - BUCKET_HALF_WIDTH, x));
+  bucketX = clamp(x, BUCKET_HALF_WIDTH, 1 - BUCKET_HALF_WIDTH);
   bucket.style.left = `${bucketX * 100}%`;
 }
 
@@ -132,7 +121,7 @@ function finishGame() {
 
 function tick(now) {
   // The first animation timestamp can predate the click that started the run.
-  const frameTime = Math.min(Math.max(now, previousFrame), deadline);
+  const frameTime = clamp(now, previousFrame, deadline);
   const direction = Number(heldKeys.has('ArrowRight')) - Number(heldKeys.has('ArrowLeft'));
   if (direction) {
     const elapsed = Math.min(frameTime - previousFrame, 50) / 1000;
@@ -184,7 +173,7 @@ function restorePlayView() {
 }
 
 function startGame() {
-  unlockAudio();
+  tonePlayer.unlock();
   score = 0;
   caught = 0;
   strikes = 0;

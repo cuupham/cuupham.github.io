@@ -2,7 +2,7 @@ import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { bestKey, readStorageText, writeStorageText } from '../features/shared/game-common.js';
 import { setupHiDpiCanvas } from '../features/shared/canvas-dpr.js';
-import { getAudioContextConstructor, playTone as playSynthTone } from '../features/shared/audio.js';
+import { createTonePlayer } from '../features/shared/audio.js';
 
 initThemeToggle();
 initReveal();
@@ -54,7 +54,7 @@ let lastClearDistance;
 let nextObstacleDistance;
 let running = false;
 let previousFrame;
-let audio;
+const tonePlayer = createTonePlayer();
 
 function readBest() {
   try {
@@ -64,18 +64,8 @@ function readBest() {
   return 0;
 }
 
-function unlockAudio() {
-  try {
-    const AudioContext = getAudioContextConstructor();
-    if (!AudioContext) return;
-    audio ??= new AudioContext();
-    if (audio.state === 'suspended') audio.resume().catch(() => {});
-  } catch {}
-}
-
 function playTone(from, to, duration) {
-  if (audio?.state !== 'running') return;
-  playSynthTone(audio, { from: from, to: to, duration: duration, type: 'triangle', gain: 0.08 });
+  tonePlayer.play({ from: from, to: to, duration: duration, type: 'triangle', gain: 0.08 });
 }
 
 function ellipse(x, y, radiusX, radiusY, color) {
@@ -270,7 +260,7 @@ function fitPlayDeck() {
 
 function startRound() {
   if (running) return;
-  unlockAudio();
+  tonePlayer.unlock();
   obstacles = [{ ...shapes[0], x: width - 120 }];
   nextObstacleDistance = 206;
   distance = 0;

@@ -1,9 +1,9 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { readStorageText, recordGamePlay, removeStorageItem, writeStorageText } from '../features/shared/game-common.js';
+import { readStorageText, recordGamePlay, reducedMotionQuery, removeStorageItem, writeStorageText } from '../features/shared/game-common.js';
 import { ARTS, CHAPTERS, SAVE_KEY, sanitizeSave, createRun, begin, pause, resume, retry, choose, tick } from '../features/an-kiem/engine.js?v=01a22f6ca736';
 import { draw } from '../features/an-kiem/renderer.js?v=52d9e268f363';
-import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
+import { createTonePlayer } from '../features/shared/audio.js';
 
 initThemeToggle();
 initReveal();
@@ -18,7 +18,7 @@ const status = byId('an-kiem-event'), hp = byId('an-kiem-hp'), sp = byId('an-kie
 const hpText = byId('an-kiem-hpn'), spText = byId('an-kiem-spn'), gates = byId('an-kiem-gate');
 const pauseButton = byId('an-kiem-pause'), soundButton = byId('an-kiem-sound');
 const help = byId('an-kiem-help'), helpOpen = byId('an-kiem-help-open');
-const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+const reduced = reducedMotionQuery();
 const inputMap = new Map(Object.entries({
   ArrowUp: 'up', ArrowDown: 'down', ArrowLeft: 'left', ArrowRight: 'right',
   KeyW: 'up', KeyS: 'down', KeyA: 'left', KeyD: 'right', KeyJ: 'attack',
@@ -34,7 +34,8 @@ const write = (key, value) => { try { writeStorageText(key, value); } catch {} }
 const forget = () => { try { removeStorageItem(SAVE_KEY); } catch {} };
 const readSave = () => { try { return sanitizeSave(JSON.parse(read(SAVE_KEY))); } catch { return null; } };
 let saved = readSave(), state = createRun(saved), screen = 'menu', sound = read(soundKey) !== 'off';
-let audio, frame = 0, previous = 0, lag = 0, effectSeen = null;
+const tonePlayer = createTonePlayer({ enabled: () => sound });
+let frame = 0, previous = 0, lag = 0, effectSeen = null;
 
 function label(el, value) { if (el.textContent !== value) el.textContent = value; }
 function meter(el, value, max) { if (el.max !== max) el.max = max; if (el.value !== value) el.value = value; }
@@ -42,17 +43,10 @@ function clearInput() {
   held.clear(); pointers.clear(); pending.clear();
   touch.querySelectorAll('[data-held]').forEach(el => el.removeAttribute('data-held'));
 }
-function audioStart() {
-  if (!sound) return;
-  const Context = getAudioContextConstructor();
-  if (!Context) return;
-  try { audio ??= new Context(); if (audio.state !== 'running') void audio.resume().catch(() => {}); } catch {}
-}
 function tone(kind) {
-  if (!sound || audio?.state !== 'running') return;
   const pair = { hit: [460, 300], end: [560, 840], wave: [210, 430], guard: [540, 720], gate: [360, 700] }[kind];
   if (!pair) return;
-  playTone(audio, { from: pair[0], to: pair[1], duration: .14, type: kind === 'wave' ? 'sine' : 'triangle', gain: .045 });
+  tonePlayer.play({ from: pair[0], to: pair[1], duration: .14, type: kind === 'wave' ? 'sine' : 'triangle', gain: .045 });
 }
 function updateHud() {
   const stage = CHAPTERS[state.stage], p = state.p, energy = Math.floor(p.sp);
@@ -169,8 +163,8 @@ function loop(now) {
 }
 const PLAY_ACTIONS = {
   menu: () => { state = createRun(); saved = null; forget(); screen = 'run'; renderScreen(); },
-  story: () => { recordGamePlay(game); begin(state); audioStart(); renderScreen(); frame = requestAnimationFrame(loop); },
-  pause: () => { resume(state); audioStart(); renderScreen(); frame = requestAnimationFrame(loop); },
+  story: () => { recordGamePlay(game); begin(state); tonePlayer.unlock(); renderScreen(); frame = requestAnimationFrame(loop); },
+  pause: () => { resume(state); tonePlayer.unlock(); renderScreen(); frame = requestAnimationFrame(loop); },
   lost: () => { state = retry(state); renderScreen(); },
   won: () => { state = createRun(); renderScreen(); },
 };
@@ -199,7 +193,7 @@ function syncSound() {
   label(soundButton, sound ? 'Âm thanh bật' : 'Âm thanh tắt');
 }
 soundButton.addEventListener('click', () => {
-  sound = !sound; write(soundKey, sound ? 'on' : 'off'); syncSound(); audioStart();
+  sound = !sound; write(soundKey, sound ? 'on' : 'off'); syncSound(); tonePlayer.unlock();
 });
 function containHelpBackdrop(event) {
   if (!help.open || event.target !== help || event.ctrlKey || event.metaKey || event.touches?.length > 1) return;

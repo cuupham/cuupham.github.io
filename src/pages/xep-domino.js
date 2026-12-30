@@ -1,6 +1,6 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
+import { createTonePlayer } from '../features/shared/audio.js';
 import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
@@ -83,7 +83,7 @@ let rightPips;
 let selectedTile;
 let selectedEnd;
 let consecutivePasses = 0;
-let audio;
+const tonePlayer = createTonePlayer();
 
 function shuffledSet() {
   const tiles = [];
@@ -114,18 +114,8 @@ function saveBest() {
   } catch {}
 }
 
-function openAudio() {
-  const AudioContext = getAudioContextConstructor();
-  if (!AudioContext) return;
-  try {
-    audio ??= new AudioContext();
-    if (audio.state === 'suspended') void audio.resume().catch(() => {});
-  } catch {}
-}
-
 function beep(from, to, duration = .17) {
-  if (audio?.state !== 'running') return;
-  playTone(audio, { from: from, to: to, duration: duration, type: 'triangle', gain: .055 });
+  tonePlayer.play({ from: from, to: to, duration: duration, type: 'triangle', gain: .055 });
 }
 
 function makeTile(face) {
@@ -361,7 +351,7 @@ function finishRound(points, message, tied = false, focusResult = inPlayControls
 }
 
 function startRound() {
-  openAudio();
+  tonePlayer.unlock();
   best = Math.max(best, loadBest());
   stock = shuffledSet();
   player = stock.splice(0, 7);

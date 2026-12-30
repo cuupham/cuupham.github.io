@@ -1,7 +1,7 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { readGameScore, recordGamePlay, writeStorageText } from '../features/shared/game-common.js';
-import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
+import { readGameScore, recordGamePlay, reducedMotionQuery, writeStorageText } from '../features/shared/game-common.js';
+import { createTonePlayer } from '../features/shared/audio.js';
 
 initThemeToggle();
 initReveal();
@@ -29,7 +29,7 @@ const athletes = {
   rival: [...rig.querySelectorAll('[data-pull-side="rival"] i')],
 };
 const motions = new Map();
-const motionPreference = matchMedia('(prefers-reduced-motion: reduce)');
+const motionPreference = reducedMotionQuery();
 const portraits = Object.values(athletes).flat().flatMap(athlete => (
   ['ready', 'brace'].map(pose => athlete.querySelector(`img[data-tug-pose="${pose}"]`))
 ));
@@ -48,7 +48,7 @@ let position = 0;
 let deadline = 0;
 let nextRivalPull = 0;
 let clock;
-let audio;
+const tonePlayer = createTonePlayer();
 let paced = false;
 let pendingPulls = 0;
 let nextPacedPull = 0;
@@ -59,19 +59,8 @@ function readBest() {
   return readGameScore(STORAGE_KEY);
 }
 
-function unlockAudio() {
-  const AudioContext = getAudioContextConstructor();
-  if (!AudioContext) return;
-
-  try {
-    audio ??= new AudioContext();
-    if (audio.state !== 'running') void audio.resume().catch(() => {});
-  } catch {}
-}
-
 function beep(frequency, duration = .16) {
-  if (audio?.state !== 'running') return;
-  playTone(audio, { from: frequency, duration, gain: .07 });
+  tonePlayer.play({ from: frequency, duration, gain: .07 });
 }
 
 function resetTugs() {
@@ -296,7 +285,7 @@ function pullRope() {
 function startMatch() {
   stopClock();
   recordGamePlay(game);
-  unlockAudio();
+  tonePlayer.unlock();
   round = 0;
   paced = modeSelect.value === 'paced';
   modeSelect.disabled = true;

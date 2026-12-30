@@ -1,6 +1,6 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
+import { createTonePlayer } from '../features/shared/audio.js';
 import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
@@ -58,7 +58,7 @@ let correct = 0;
 let correctIndex = 0;
 let deadline;
 let timer;
-let audio;
+const tonePlayer = createTonePlayer();
 
 function readBest() {
   try {
@@ -72,18 +72,8 @@ function readBest() {
   return null;
 }
 
-function unlockAudio() {
-  const AudioContext = getAudioContextConstructor();
-  if (!AudioContext) return;
-  try {
-    audio ??= new AudioContext();
-    if (audio.state !== 'running') void audio.resume().catch(() => {});
-  } catch {}
-}
-
 function beep(from, to, duration) {
-  if (audio?.state !== 'running') return;
-  playTone(audio, { from: from, to: to, duration: duration, gain: .09 });
+  tonePlayer.play({ from: from, to: to, duration: duration, gain: .09 });
 }
 
 function shuffle(items) {
@@ -149,7 +139,7 @@ function beginRound(initial = false) {
 }
 
 function beginGame() {
-  unlockAudio();
+  tonePlayer.unlock();
   questions = shuffle(occupations).slice(0, TOTAL_ROUNDS);
   round = 1;
   correct = 0;

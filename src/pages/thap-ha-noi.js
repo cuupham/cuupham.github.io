@@ -1,6 +1,6 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
+import { createTonePlayer } from '../features/shared/audio.js';
 import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
@@ -44,7 +44,7 @@ let hintsLeft = HINT_LIMIT;
 let startedAt = 0;
 let timer;
 let pointer;
-let audio;
+const tonePlayer = createTonePlayer();
 
 function scoreFor(moves) {
   return Math.max(0, START_SCORE - 10 * Math.max(0, moves - MIN_MOVES));
@@ -77,18 +77,8 @@ function saveBest() {
   bestOutput.value = bestText();
 }
 
-function openAudio() {
-  const AudioContext = getAudioContextConstructor();
-  if (!AudioContext) return;
-  try {
-    audio ??= new AudioContext();
-    if (audio.state === 'suspended') void audio.resume().catch(() => {});
-  } catch {}
-}
-
 function beep(frequency, delay = 0) {
-  if (!audio || audio.state !== 'running') return;
-  playTone(audio, { from: frequency, duration: 0.09, type: 'triangle', delay: delay, gain: 0.045 });
+  tonePlayer.play({ from: frequency, duration: 0.09, type: 'triangle', delay: delay, gain: 0.045 });
 }
 
 function showFeedback(message, isError = false) {
@@ -155,7 +145,7 @@ function showPlayDeck() {
 function startGame() {
   clearInterval(timer);
   endPointer();
-  openAudio();
+  tonePlayer.unlock();
   towers = [[4, 3, 2, 1], [], []];
   history = [];
   paidHints.clear();

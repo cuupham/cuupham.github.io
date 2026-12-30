@@ -1,7 +1,7 @@
 import { readGameScore, readStorageText, writeGameRecord } from '../features/shared/game-common.js';
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
+import { createTonePlayer } from '../features/shared/audio.js';
 
 initThemeToggle();
 initReveal();
@@ -31,7 +31,7 @@ let sequence = [];
 let inputPosition = 0;
 let acceptingInput = false;
 let bestRound = 0;
-let audioContext;
+const tonePlayer = createTonePlayer();
 const flashTimers = [];
 
 try {
@@ -44,20 +44,8 @@ bestOutput.value = bestRound;
 
 const wait = milliseconds => new Promise(resolve => setTimeout(resolve, milliseconds));
 
-function enableAudio() {
-  const AudioContext = getAudioContextConstructor();
-  if (!AudioContext) return;
-  try {
-    audioContext ??= new AudioContext();
-    if (audioContext.state !== 'running') audioContext.resume().catch(() => {});
-  } catch {
-    // Các ô vẫn sáng nếu trình duyệt không phát được âm thanh.
-  }
-}
-
 function playToneNote(index, milliseconds) {
-  if (audioContext?.state !== 'running') return;
-  playTone(audioContext, {
+  tonePlayer.play({
     from: tones[index],
     duration: milliseconds / 1000,
     gain: .12,
@@ -144,7 +132,7 @@ async function choosePad(index) {
 }
 
 startButton.addEventListener('click', () => {
-  enableAudio();
+  tonePlayer.unlock();
   sequence = [];
   overlay.hidden = true;
   board.inert = false;

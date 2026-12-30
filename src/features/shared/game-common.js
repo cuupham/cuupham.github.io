@@ -9,6 +9,13 @@ import { gameCategoryUrl } from '../catalog/category-url.js';
 // Cả ba game chạm (rắn, Tetris, 2048) dùng cùng độ nhạy.
 export const SWIPE_MIN_PX = 24;
 
+export const clamp = (value, min, max) => Math.max(min, Math.min(max, value));
+
+export function reducedMotionQuery() {
+  return globalThis.matchMedia?.('(prefers-reduced-motion: reduce)')
+    ?? { matches: false, addEventListener() {}, removeEventListener() {} };
+}
+
 // Key localStorage lưu kỷ lục của một game: 'tobirift-<game>-best'.
 export const bestKey = (gameId) => `tobirift-${gameId}-best`;
 export const lastPlayedKey = (gameId) => `tobirift-${gameId}-last-played`;

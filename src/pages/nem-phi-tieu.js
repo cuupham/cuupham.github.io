@@ -1,6 +1,6 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { createAudioContext, playTone, unlockAudioContext } from '../features/shared/audio.js';
+import { createTonePlayer } from '../features/shared/audio.js';
 import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
@@ -45,7 +45,7 @@ let dartOffset = null;
 let frame;
 let board;
 let referenceWidth;
-let audio;
+const tonePlayer = createTonePlayer({ requireRunning: false });
 
 function loadBest() {
   try {
@@ -73,11 +73,7 @@ function renderHud() {
 }
 
 function beep(frequency, delay = 0) {
-  try {
-    audio ??= createAudioContext();
-    unlockAudioContext(audio);
-    playTone(audio, { from: frequency, duration: 0.09, type: 'triangle', delay: delay, gain: 0.045 });
-  } catch {}
+  tonePlayer.play({ from: frequency, duration: 0.09, type: 'triangle', delay: delay, gain: 0.045 });
 }
 
 // Sample the former canvas dimensions, independent of the visible arena.

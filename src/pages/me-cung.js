@@ -1,8 +1,8 @@
 import { ButtonDirections, KeyboardDirections, SwipeDirections } from '../features/snake/direction-inputs.js';
-import { bestKey, readStorageText, writeStorageText } from '../features/shared/game-common.js';
+import { bestKey, clamp, readStorageText, reducedMotionQuery, writeStorageText } from '../features/shared/game-common.js';
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
+import { createTonePlayer } from '../features/shared/audio.js';
 
 initThemeToggle();
 initReveal();
@@ -18,7 +18,7 @@ const directions = {
   left: { dx: -1, dy: 0, wall: 8, opposite: 2 },
 };
 const allDirections = Object.values(directions);
-const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+const reducedMotion = reducedMotionQuery();
 
 const game = document.querySelector('.me-cung-game');
 const board = game.querySelector('#board');
@@ -65,7 +65,7 @@ let timer;
 let motionFrame;
 let bumpEnd;
 let facing = 1;
-let audio;
+const tonePlayer = createTonePlayer();
 
 function generateMaze(size) {
   const cells = Array.from({ length: size }, () => Array(size).fill(15));
@@ -283,24 +283,12 @@ function resetMaze(nextSize) {
   render();
 }
 
-function unlockAudio() {
-  try {
-    const AudioContext = getAudioContextConstructor();
-    if (!AudioContext) return;
-    audio ??= new AudioContext();
-    if (audio.state === 'suspended') audio.resume().catch(() => {});
-  } catch {
-    // Vẫn chơi được khi trình duyệt không phát âm thanh.
-  }
-}
-
 function beep() {
-  if (audio?.state !== 'running') return;
-  playTone(audio, { from: 660, duration: 0.2, gain: 0.12, endGain: 0, attack: 0.015 });
+  tonePlayer.play({ from: 660, duration: 0.2, gain: 0.12, endGain: 0, attack: 0.015 });
 }
 
 function play() {
-  unlockAudio();
+  tonePlayer.unlock();
   state = 'playing';
   overlay.dataset.gameState = 'playing';
   overlay.hidden = true;
@@ -362,7 +350,7 @@ function showMove(dx, dy, now, bumped) {
   // A legal step is already committed. The destination cell owns its animation;
   // a blocked step only leans from the current center, never through a wall.
   function animate(frameTime) {
-    const progress = Math.max(0, Math.min(1, (frameTime - now) / duration));
+    const progress = clamp((frameTime - now) / duration, 0, 1);
     const impulse = Math.sin(progress * Math.PI);
     const offset = bumped ? impulse * .105 : impulse * .065;
     const stride = bumped ? 0 : impulse * (steps % 2 === 0 ? -1 : 1);

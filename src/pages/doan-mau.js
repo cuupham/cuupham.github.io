@@ -1,6 +1,6 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
+import { createTonePlayer } from '../features/shared/audio.js';
 import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
@@ -49,7 +49,7 @@ let best = loadBest();
 let pair;
 let deadline;
 let timer;
-let audio;
+const tonePlayer = createTonePlayer();
 
 function loadBest() {
   try {
@@ -60,19 +60,9 @@ function loadBest() {
   return 0;
 }
 
-function unlockAudio() {
-  const AudioContext = getAudioContextConstructor();
-  if (!AudioContext) return;
-  try {
-    audio ??= new AudioContext();
-    if (audio.state !== 'running') void audio.resume().catch(() => {});
-  } catch {}
-}
-
 function beep(result) {
-  if (audio?.state !== 'running') return;
   const [from, to, duration] = sounds[result];
-  playTone(audio, { from, to, duration, type: 'triangle', gain: .065 });
+  tonePlayer.play({ from, to, duration, type: 'triangle', gain: .065 });
 }
 
 function showTime(remaining) {
@@ -167,7 +157,7 @@ function tick() {
 
 start.addEventListener('click', () => {
   if (playArea.dataset.phase === 'playing') return;
-  unlockAudio();
+  tonePlayer.unlock();
   round = 0;
   correct = 0;
   scoreOutput.value = 0;

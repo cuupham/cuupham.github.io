@@ -1,9 +1,9 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { bestKey, readGameScore, writeGameRecord } from '../features/shared/game-common.js';
+import { bestKey, clamp, readGameScore, writeGameRecord } from '../features/shared/game-common.js';
 import { bindLaneControls } from '../features/shared/lane-controls.js';
 import { setupHiDpiCanvas } from '../features/shared/canvas-dpr.js';
-import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
+import { createTonePlayer } from '../features/shared/audio.js';
 
 initThemeToggle();
 initReveal();
@@ -51,24 +51,14 @@ let phase = 'idle';
 let practice = false;
 let previousFrame;
 let frameId;
-let audio;
+const tonePlayer = createTonePlayer();
 
 function laneCenter(index) {
   return roadLeft + (index + 0.5) * laneWidth;
 }
 
-function unlockAudio() {
-  try {
-    const AudioContext = getAudioContextConstructor();
-    if (!AudioContext) return;
-    audio ??= new AudioContext();
-    if (audio.state === 'suspended') audio.resume().catch(() => {});
-  } catch {}
-}
-
 function playCoinSound() {
-  if (audio?.state !== 'running') return;
-  playTone(audio, { from: 740, to: 1120, duration: 0.13, type: 'triangle', gain: 0.08 });
+  tonePlayer.play({ from: 740, to: 1120, duration: 0.13, type: 'triangle', gain: 0.08 });
 }
 
 function addRow(y, hasCoin) {
@@ -226,7 +216,7 @@ function frame(timestamp) {
 
   const targetX = laneCenter(lane);
   const maxTravel = 820 * seconds;
-  playerX += Math.max(-maxTravel, Math.min(maxTravel, targetX - playerX));
+  playerX += clamp(targetX - playerX, -maxTravel, maxTravel);
 
   let crashed = false;
   for (const row of rows) {
@@ -264,7 +254,7 @@ function frame(timestamp) {
 
 function startRound() {
   if (phase !== 'idle' && phase !== 'over') return;
-  unlockAudio();
+  tonePlayer.unlock();
   practice = modeSelect.value === 'practice';
   modeSelect.disabled = true;
   lane = Math.floor(lanes / 2);
@@ -286,7 +276,7 @@ function startRound() {
 }
 
 function changeLane(direction) {
-  lane = Math.max(0, Math.min(lanes - 1, lane + direction));
+  lane = clamp(lane + direction, 0, lanes - 1);
 }
 
 const controls = bindLaneControls({
@@ -296,7 +286,7 @@ const controls = bindLaneControls({
   getLane: () => lane,
   moveBy: changeLane,
   chooseLaneAt: x => {
-    const target = Math.max(0, Math.min(lanes - 1, Math.floor((x - roadLeft) / laneWidth)));
+    const target = clamp(Math.floor((x - roadLeft) / laneWidth), 0, lanes - 1);
     changeLane(target - lane);
   },
   togglePause,

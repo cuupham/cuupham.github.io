@@ -1,8 +1,8 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { setupHiDpiCanvas } from '../features/shared/canvas-dpr.js';
-import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
-import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
+import { createTonePlayer } from '../features/shared/audio.js';
+import { clamp, readStorageText, reducedMotionQuery, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
 initReveal();
@@ -12,7 +12,7 @@ const ROUND_MS = 60000;
 const MAX_LIVES = 3;
 const BALLOON_POINTS = 10;
 const BURST_MS = 220;
-const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+const reducedMotion = reducedMotionQuery();
 const COLORS = ['#ff6888', '#49d8ca', '#ffca59', '#bb9cff', '#6cb6ff'];
 const ARROWS = {
   ArrowLeft: [-1, 0],
@@ -50,7 +50,7 @@ let nextSpawn;
 let frameId;
 let pointer;
 let keyboardAim;
-let audio;
+const tonePlayer = createTonePlayer();
 
 function loadBest() {
   try {
@@ -76,18 +76,8 @@ function updateHud() {
   bestOutput.value = String(best);
 }
 
-function openAudio() {
-  const AudioContext = getAudioContextConstructor();
-  if (!AudioContext) return;
-  try {
-    audio ??= new AudioContext();
-    if (audio.state === 'suspended') void audio.resume().catch(() => {});
-  } catch {}
-}
-
 function beep(from, to, duration) {
-  if (audio?.state !== 'running') return;
-  playTone(audio, { from: from, to: to, duration: duration, type: 'triangle', gain: .06 });
+  tonePlayer.play({ from: from, to: to, duration: duration, type: 'triangle', gain: .06 });
 }
 
 function random(min, max) {
@@ -179,8 +169,8 @@ function draw(now) {
 
     const label = bomb ? '−1 mạng' : `+${BALLOON_POINTS}`;
     const inset = bomb ? 63 : 31;
-    const labelX = Math.max(inset, Math.min(width - inset, x));
-    const labelY = Math.max(22, Math.min(height - 22, y - 27));
+    const labelX = clamp(x, inset, width - inset);
+    const labelY = clamp(y - 27, 22, height - 22);
     ctx.font = '700 24px system-ui, sans-serif';
     ctx.textAlign = 'center';
     ctx.textBaseline = 'middle';
@@ -253,7 +243,7 @@ function showPlayDeck() {
 
 function startRound() {
   if (playing) return;
-  openAudio();
+  tonePlayer.unlock();
   targets = [];
   bursts = [];
   keyboardAim = undefined;
@@ -319,7 +309,7 @@ function shoot({ x, y }) {
 
   const [target] = targets.splice(index, 1);
   bursts.push({ x: target.x, y: target.y, color: target.color, bomb: target.bomb, until: now + BURST_MS });
-  openAudio();
+  tonePlayer.unlock();
   if (target.bomb) {
     lives -= 1;
     beep(220, 92, .26);
@@ -370,8 +360,8 @@ board.addEventListener('keydown', event => {
     const [dx, dy] = ARROWS[event.key];
     const { x, y } = keyboardAim ?? { x: width / 2, y: height / 2 };
     keyboardAim = {
-      x: Math.max(0, Math.min(width, x + dx * 12)),
-      y: Math.max(0, Math.min(height, y + dy * 12)),
+      x: clamp(x + dx * 12, 0, width),
+      y: clamp(y + dy * 12, 0, height),
     };
   }
 });

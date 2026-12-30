@@ -1,8 +1,8 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { createGameOverlay } from '../features/overlay/game-overlay.js';
-import { SWIPE_MIN_PX, readGameScore, writeGameRecord } from '../features/shared/game-common.js';
-import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
+import { SWIPE_MIN_PX, readGameScore, reducedMotionQuery, writeGameRecord } from '../features/shared/game-common.js';
+import { createTonePlayer } from '../features/shared/audio.js';
 
 initThemeToggle();
 initReveal();
@@ -49,7 +49,7 @@ let busy = false;
 let selected = -1;
 let focused = 0;
 let gesture;
-let audio;
+const tonePlayer = createTonePlayer();
 
 bestEl.value = best;
 
@@ -176,23 +176,11 @@ function updateClock() {
   return false;
 }
 
-async function enableAudio() {
-  const AudioContext = getAudioContextConstructor();
-  if (!AudioContext) return;
-  try {
-    audio ??= new AudioContext();
-    if (audio.state !== 'running') await audio.resume();
-  } catch {
-    // Trò chơi vẫn tiếp tục khi âm thanh không khả dụng.
-  }
-}
-
 function beep(frequency) {
-  if (audio?.state !== 'running') return;
-  playTone(audio, { from: frequency, duration: .11, gain: .08, endGain: 0, attack: .01, disconnect: true });
+  tonePlayer.play({ from: frequency, duration: .11, gain: .08, endGain: 0, attack: .01, disconnect: true });
 }
 
-const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
+const reduceMotion = reducedMotionQuery();
 
 function animateTiles(entries, duration) {
   if (reduceMotion.matches) return Promise.resolve();
@@ -363,7 +351,7 @@ startButton.addEventListener('click', () => {
   boardEl.inert = false;
   focusTile(0);
   refitBoard();
-  void enableAudio();
+  void tonePlayer.unlock();
   deadline = performance.now() + ROUND_MS;
   updateClock();
   timer = setInterval(updateClock, 100);

@@ -4,7 +4,9 @@ import { createRenderer } from '../features/an-phieu-du/render.js?v=451634c5253a
 import { createCutaway } from '../features/an-phieu-du/cutaways.js';
 import { createAudio } from '../features/an-phieu-du/audio.js';
 import { SLOT_KEY, startRun, decodeSave, mergeSave, getStory, advanceStory, finishObjective, stageStatus, resumeMode } from '../features/an-phieu-du/progress.js?v=5f3fd1970461';
-import { createArtLoader, describeTask, renderStageList } from '../features/an-phieu-du/ui-helpers.js';
+import { createArtLoader, renderStageList } from '../features/an-phieu-du/ui-helpers.js';
+import { renderGearOptions, renderRouteList, refreshHud } from '../features/an-phieu-du/hud.js';
+import { createInputController } from '../features/an-phieu-du/input.js';
 import { assetUrl } from '../features/shared/assets.js';
 
 const get = id => document.getElementById('apd-' + id);
@@ -25,47 +27,32 @@ const bindings = {
   KeyL: 'hook', KeyJ: 'attack', KeyK: 'dodge', KeyU: 'special', KeyE: 'interact',
 };
 const labels = { assist: 'Hỗ trợ', standard: 'Chuẩn' };
-const signalLabels = { red: '■ Dừng', yellow: '▲ Chuẩn bị', green: '● Đi tiếp' };
-const held = new Map();
-const pointers = new Map();
-const queued = new Map();
 const controls = [...get('controls').querySelectorAll('[data-key]')];
-const coarsePointer = matchMedia('(pointer: coarse)');
-const anyCoarsePointer = matchMedia('(any-pointer: coarse)');
-const finePointer = matchMedia('(any-pointer: fine)');
-function preferTouch() {
-  return coarsePointer.matches || (navigator.maxTouchPoints > 0 && !finePointer.matches);
-}
 const guideIcons = get('guide-icons');
-guideIcons.replaceChildren(...controls.map(control => {
-  const item = document.createElement('li');
-  item.append(control.querySelector('svg').cloneNode(true), control.getAttribute('aria-label'));
-  return item;
-}));
-let recentInput;
-let showPad = preferTouch();
-function syncPad() {
-  frame.toggleAttribute('data-touch-capable', navigator.maxTouchPoints > 0 || anyCoarsePointer.matches);
-  showPad = (recentInput ?? (preferTouch() ? 'touch' : 'keyboard')) === 'touch' || pointers.size > 0;
-  const pad = get('controls');
-  pad.hidden = view !== 'play' || !showPad;
-  pad.inert = pad.hidden;
-  get('guide-intro').hidden = showPad;
-  get('guide-keys').hidden = showPad;
-  get('guide-touch').hidden = !showPad;
-  guideIcons.hidden = !showPad;
-  canvas.setAttribute('aria-describedby', showPad ? 'apd-guide-touch' : 'apd-guide-intro');
-}
-for (const query of [coarsePointer, anyCoarsePointer, finePointer]) {
-  query.addEventListener('change', syncPad);
-}
-frame.closest('main').addEventListener('pointerdown', event => {
-  if (!event.isTrusted) return;
-  const isTouch = event.pointerType === 'touch' || event.pointerType === 'pen';
-  if (!isTouch && event.pointerType !== 'mouse') return;
-  recentInput = isTouch ? 'touch' : 'keyboard';
-  syncPad();
-}, { capture: true });
+const inputController = createInputController({
+  frame,
+  canvas,
+  controls,
+  guideIcons,
+  get,
+  bindings,
+  getView: () => view,
+  isModalOpen: () => get('history').open || stagePicker.open || get('settings').open,
+  isArtOnly: () => scene.hasAttribute('data-art-only'),
+  isMainMenu: () => scene.hasAttribute('data-main-menu'),
+  onClearArtOnly: () => {
+    setArtOnly(false);
+    get('title').focus({ preventScroll: true });
+  },
+  onPause: pause,
+  onCycleGear: () => {
+    const choices = [...get('gear').querySelectorAll('input')];
+    const current = choices.findIndex(option => option.checked);
+    setGear(choices[(current + 1) % choices.length].value);
+  },
+  onAdvanceStory: () => get('actions').firstElementChild?.click(),
+});
+const clearInput = () => inputController.clearInput();
 let storeOkay = true;
 let saves = {};
 let lastPlayed;
@@ -132,13 +119,6 @@ function save(progress = true) {
   } catch { storeOkay = false; }
   reportSave();
 }
-function clearInput() {
-  held.clear();
-  pointers.clear();
-  queued.clear();
-  controls.forEach(button => button.removeAttribute('data-held'));
-  syncPad();
-}
 function button(text, click, main = false) {
   const node = document.createElement('button');
   node.type = 'button';
@@ -147,13 +127,12 @@ function button(text, click, main = false) {
   node.addEventListener('click', click);
   return node;
 }
-const artLoader = createArtLoader({
+const { loadArt, setArt } = createArtLoader({
   scene,
   artRoot,
   getVisibleArt: () => visibleArt,
   setVisibleArt: image => { visibleArt = image; },
 });
-const setArt = art => artLoader.setArt(art);
 function setView(next) {
   const entering = next !== view;
   if (next !== 'story') showCutaway();
@@ -270,18 +249,7 @@ get('overlay').addEventListener('click', event => {
 });
 function route() {
   const progress = run ?? Object.values(saves).sort((a, b) => b.chapter - a.chapter || b.step - a.step)[0];
-  const finished = ['ending', 'finished'].includes(progress?.screen);
-  get('route').replaceChildren(...LEVELS.map((level, index) => {
-    const node = document.createElement('li');
-    const title = document.createElement('strong');
-    const state = document.createElement('span');
-    title.textContent = level.name;
-    const active = !finished && index === (progress?.chapter ?? 0);
-    if (active) node.setAttribute('aria-current', 'step');
-    state.textContent = finished || index < (progress?.chapter ?? 0) ? 'Đã qua' : active ? 'Đang đi' : 'Chưa đến';
-    node.append(title, state);
-    return node;
-  }));
+  renderRouteList(get('route'), { levels: LEVELS, progress });
 }
 function home() {
   replaying = false;
@@ -434,27 +402,7 @@ async function playCheckpoint() {
   audio.scene(level.id);
   const gear = Object.keys(GEAR).filter(id => GEAR[id].unlock <= run.chapter);
   const selected = gear.includes(run.gear) ? run.gear : 'sword';
-  get('gear').replaceChildren(...gear.map(id => {
-    const label = document.createElement('label');
-    const input = document.createElement('input');
-    input.type = 'radio';
-    input.name = 'apd-loadout';
-    input.value = id;
-    input.checked = id === selected;
-    const icon = document.createElement('span');
-    icon.className = 'apd-gear-icon';
-    icon.dataset.gear = id;
-    icon.setAttribute('aria-hidden', 'true');
-    const copy = document.createElement('span');
-    const caption = document.createElement('strong');
-    caption.textContent = GEAR[id].name;
-    const description = document.createElement('small');
-    description.textContent = GEAR[id].description;
-    input.setAttribute('aria-description', GEAR[id].description);
-    copy.append(caption, description);
-    label.append(input, icon, copy);
-    return label;
-  }));
+  renderGearOptions(get('gear'), { gearConfig: GEAR, unlockedIds: gear, selected });
   game = createGame(level, { mode, checkpoint: run.step, gear: selected });
   get('gear-note').textContent = GEAR[selected].description;
   get('mission-art').src = artRoot + level.art + '.webp';
@@ -502,69 +450,13 @@ function pause() {
     button('Tiếp tục', () => setView('play'), true), button('Về đầu', home),
   ]);
 }
-function updateTask(hero, enemies, key, goal) {
-  const task = get('task');
-  const keycap = get('task-key');
-  const text = get('task-text');
-  const meter = get('threat-meter');
-  const { phase, label, progress } = describeTask(hero, enemies, goal);
-
-  if (task.dataset.threat !== phase) task.dataset.threat = phase;
-  if (text.textContent !== label) text.textContent = label;
-  keycap.toggleAttribute('hidden', showPad || Boolean(phase));
-  if (keycap.textContent !== key) keycap.textContent = key;
-  meter.toggleAttribute('hidden', progress === null);
-  if (progress !== null) {
-    // Keep the visible countdown tied to the simulation clock.
-    meter.style.transform = 'scaleX(' + progress + ')';
-  }
-}
-
 function refreshHUD() {
-  const { hero, signal, objective, linked, enemies, rescued, lastDamage, time } = game.state;
-  const healthMeter = get('hp');
-  const energyMeter = get('energy');
-  if (healthMeter.value !== hero.hp) healthMeter.value = hero.hp;
-  if (energyMeter.value !== hero.energy) energyMeter.value = hero.energy;
-  if (get('hp-value').textContent !== String(hero.hp)) get('hp-value').textContent = hero.hp;
-  if (get('energy-value').textContent !== String(hero.energy)) get('energy-value').textContent = hero.energy;
-  const boss = compactCombat.matches ? enemies.find(enemy => enemy.hp > 0 && enemy.profile.boss) : null;
-  const bossLabel = get('boss');
-  bossLabel.toggleAttribute('hidden', !boss);
-  if (boss && bossLabel.textContent !== boss.profile.name) bossLabel.textContent = boss.profile.name;
-  const badge = get('signal');
-  const useSignal = objective.action === 'signal' || objective.action === 'special';
-  const water = !useSignal && objective.hazards?.some(hazard => hazard.type === 'water');
-  const anchorCount = objective.sequence?.length ?? objective.anchors.length;
-  badge.toggleAttribute('hidden', !useSignal && !water);
-  if (!badge.hidden) {
-    if (badge.dataset.signal !== signal) badge.dataset.signal = signal;
-    const waterLabels = { red: '▲ Nước xiết · Lên bệ', yellow: '◇ Nước đang rút', green: '● Nước êm' };
-    const label = (water ? waterLabels[signal] : signalLabels[signal]) + (objective.action === 'special' ? ' · Neo ' + linked.length + '/' + anchorCount : '');
-    if (badge.textContent !== label) badge.textContent = label;
-  }
-  const damage = get('damage');
-  damage.toggleAttribute('hidden', !lastDamage || time - lastDamage.time > 1);
-  if (!damage.hidden) {
-    const label = '−' + lastDamage.amount + ' · ' + lastDamage.source;
-    if (damage.textContent !== label) damage.textContent = label;
-  }
-  const alive = enemies.filter(enemy => enemy.hp > 0).length;
-  const rescueHint = objective.action === 'rescue' && linked.length && objective.rescue[rescued];
-  let help = objective.hint;
-  if (alive) help = 'Còn ' + alive + ' máy · ' + help;
-  else if (rescueHint) help = rescueHint + (showPad ? ' · Bấm Tương tác (' : ' · Nhấn E (') + rescued + '/2)';
-  else if (objective.action === 'special' && linked.length === anchorCount) {
-    help = mode === 'standard'
-      ? 'Đến cọc bờ, chờ đèn xanh rồi bấm ' + (showPad ? 'Chiêu' : 'U') + '. Nếu đang giữ, nhả ra rồi bấm lại.'
-      : 'Đến cọc bờ và giữ ' + (showPad ? 'Chiêu' : 'U') + ' đến khi đèn xanh.';
-  }
-  const needHook = objective.action === 'hook' || (objective.action === 'rescue' && !linked.length)
-    || (objective.action === 'special' && linked.length < anchorCount);
-  const key = alive ? 'J' : needHook ? 'L' : objective.action === 'special' ? 'U' : 'E';
-  const goal = alive ? 'Còn ' + alive + ' máy' : rescueHint || (needHook && objective.action !== 'hook' ? 'Móc vào điểm neo' : objective.label);
-  updateTask(hero, enemies, key, goal);
-  if (get('hint').textContent !== help) get('hint').textContent = help;
+  refreshHud(get, {
+    state: game.state,
+    mode,
+    showPad: inputController.isTouchPadActive(),
+    compactCombat,
+  });
 }
 function nextFrame(now) {
   animationFrame = null;
@@ -575,10 +467,7 @@ function nextFrame(now) {
   previousTime = now;
   while (accumulator >= 1 / 60 && game.state.phase === 'playing') {
     accumulator -= 1 / 60;
-    const pressed = new Set(queued.values());
-    const touching = [...pointers.values()].map(pointer => pointer.name);
-    const input = Object.fromEntries([...held.values(), ...touching, ...pressed].map(name => [name, true]));
-    queued.clear();
+    const { input, pressed } = inputController.consumeFrameInput();
     game.step(1 / 60, input, pressed);
   }
   for (const effect of game.state.effects) {
@@ -610,82 +499,6 @@ function setGear(value) {
 get('gear').addEventListener('change', event => {
   setGear(event.target.value);
 });
-window.addEventListener('keydown', event => {
-  if (event.altKey || event.ctrlKey || event.metaKey) return;
-  if (get('history').open || stagePicker.open || get('settings').open) return;
-  if (scene.hasAttribute('data-main-menu') && ['ArrowUp', 'ArrowDown'].includes(event.code)
-    && (event.target === get('title') || get('actions').contains(event.target))) {
-    event.preventDefault();
-    const choices = [...get('actions').querySelectorAll('button:enabled')];
-    const index = choices.indexOf(document.activeElement);
-    const next = index < 0 ? (event.code === 'ArrowUp' ? choices.length - 1 : 0)
-      : (index + (event.code === 'ArrowDown' ? 1 : -1) + choices.length) % choices.length;
-    choices[next]?.focus();
-    return;
-  }
-  if (event.isTrusted && (bindings[event.code] || event.code === 'KeyQ' || event.code === 'Escape')) {
-    recentInput = 'keyboard';
-    syncPad();
-  }
-  if (event.code === 'Escape' && scene.hasAttribute('data-art-only')) {
-    event.preventDefault();
-    setArtOnly(false);
-    get('title').focus({ preventScroll: true });
-    return;
-  }
-  if (event.code === 'Escape' && ['play', 'pause'].includes(view)) {
-    event.preventDefault();
-    if (!event.repeat) pause();
-    return;
-  }
-  if (view === 'story' && ['Enter', 'Space'].includes(event.code) && event.target === get('title')) {
-    event.preventDefault();
-    if (!event.repeat) get('actions').firstElementChild?.click();
-    return;
-  }
-  if (view !== 'play' || event.target?.closest?.('button, select, summary, a')) return;
-  if (event.code === 'KeyQ' && !event.repeat) {
-    const choices = [...get('gear').querySelectorAll('input')];
-    const current = choices.findIndex(option => option.checked);
-    setGear(choices[(current + 1) % choices.length].value);
-    return;
-  }
-  const name = bindings[event.code];
-  if (!name) return;
-  event.preventDefault();
-  if (event.repeat) return;
-  queued.set(event.code, name);
-  held.set(event.code, name);
-});
-window.addEventListener('keyup', event => held.delete(event.code));
-for (const node of controls) {
-  const name = node.dataset.key;
-  node.addEventListener('pointerdown', event => {
-    if (view !== 'play' || event.button !== 0) return;
-    event.preventDefault();
-    node.setPointerCapture(event.pointerId);
-    const pointer = { name };
-    pointers.set(event.pointerId, pointer);
-    queued.set(pointer, name);
-    node.setAttribute('data-held', '');
-  });
-  for (const type of ['pointerup', 'pointercancel', 'lostpointercapture']) {
-    node.addEventListener(type, event => {
-      const pointer = pointers.get(event.pointerId);
-      if (!pointer) return;
-      pointers.delete(event.pointerId);
-      syncPad();
-      if (type !== 'pointerup') queued.delete(pointer);
-      if (![...pointers.values()].some(active => active.name === name)) {
-        node.removeAttribute('data-held');
-      }
-    });
-  }
-  node.addEventListener('click', event => {
-    if (view === 'play' && event.detail === 0) queued.set(node, name);
-  });
-}
-window.addEventListener('blur', clearInput);
 document.addEventListener('visibilitychange', () => {
   if (document.hidden) {
     clearInput();

@@ -1,7 +1,7 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { readGameScore, writeGameRecord } from '../features/shared/game-common.js';
-import { getAudioContextConstructor, playTone as playSynthTone } from '../features/shared/audio.js';
+import { createTonePlayer } from '../features/shared/audio.js';
 
 initThemeToggle();
 initReveal();
@@ -31,25 +31,24 @@ let sequence = [];
 let inputPosition = 0;
 let score = 0;
 let best = readGameScore(BEST_KEY);
-let audioContext;
+const tonePlayer = createTonePlayer();
 let audioReady;
 
 bestOutput.value = best;
 
 async function enableAudio() {
-  const AudioContext = getAudioContextConstructor();
-  if (!AudioContext) return;
-  try {
-    audioContext ??= new AudioContext();
-    if (audioContext.state !== 'running') await audioContext.resume();
-  } catch {
-    // Trò chơi vẫn tiếp tục khi âm thanh không khả dụng.
+  const ctx = tonePlayer.unlock();
+  if (ctx && ctx.state !== 'running') {
+    try {
+      await ctx.resume();
+    } catch {
+      // Trò chơi vẫn tiếp tục khi âm thanh không khả dụng.
+    }
   }
 }
 
 function playTone(frequency, duration) {
-  if (audioContext?.state !== 'running') return;
-  playSynthTone(audioContext, { from: frequency, duration: duration, gain: .1, endGain: 0, attack: .01, disconnect: true });
+  tonePlayer.play({ from: frequency, duration: duration, gain: .1, endGain: 0, attack: .01, disconnect: true });
 }
 
 function updateInputProgress() {

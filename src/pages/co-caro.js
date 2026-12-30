@@ -1,7 +1,7 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { readStorageText, recordGamePlay, writeStorageText } from '../features/shared/game-common.js';
-import { createAudioContext, playTone, unlockAudioContext } from '../features/shared/audio.js';
+import { createTonePlayer } from '../features/shared/audio.js';
 
 initThemeToggle();
 initReveal();
@@ -33,7 +33,7 @@ let computerTimer = null;
 let winningCells = [];
 let stats = loadStats();
 let lastResult = null;
-let audio = null;
+const tonePlayer = createTonePlayer({ enabled: () => soundEnabled, requireRunning: false });
 let soundEnabled = true;
 
 const game = document.querySelector('.co-caro');
@@ -81,11 +81,7 @@ function saveStats(update) {
 
 function beep(frequency, duration = 0.08) {
   if (!soundEnabled) return;
-  try {
-    audio ??= createAudioContext();
-    unlockAudioContext(audio);
-    playTone(audio, { from: frequency, duration: duration, type: 'triangle', gain: 0.065 });
-  } catch {}
+  tonePlayer.play({ from: frequency, duration: duration, type: 'triangle', gain: 0.065 });
 }
 
 function inBoard(row, column) {

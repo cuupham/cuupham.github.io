@@ -1,8 +1,8 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { setupHiDpiCanvas } from '../features/shared/canvas-dpr.js';
-import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
-import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
+import { createTonePlayer } from '../features/shared/audio.js';
+import { clamp, readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
 initReveal();
@@ -45,7 +45,7 @@ const fallMessages = {
 
 let round;
 let best = loadBest();
-let audio;
+const tonePlayer = createTonePlayer();
 
 function loadBest() {
   try {
@@ -64,18 +64,8 @@ function saveBest() {
   } catch {}
 }
 
-function unlockAudio() {
-  const AudioContext = getAudioContextConstructor();
-  if (!AudioContext) return;
-  try {
-    audio ??= new AudioContext();
-    if (audio.state !== 'running') void audio.resume().catch(() => {});
-  } catch {}
-}
-
 function beep(from, to, duration) {
-  if (audio?.state !== 'running') return;
-  playTone(audio, { from: from, to: to, duration: duration, type: 'triangle', gain: .065 });
+  tonePlayer.play({ from: from, to: to, duration: duration, type: 'triangle', gain: .065 });
 }
 
 function fillTrack(tiles) {
@@ -113,7 +103,7 @@ function showPlayDeck() {
 
 function startRound() {
   if (isPlaying()) return;
-  unlockAudio();
+  tonePlayer.unlock();
   best = Math.max(best, loadBest());
   round = {
     score: 0,
@@ -318,7 +308,7 @@ function paint(now) {
   let lift = 0;
   let fallProgress = 0;
   if (motion) {
-    const animation = Math.min(1, Math.max(0, (now - motion.at) / motion.duration));
+    const animation = clamp((now - motion.at) / motion.duration, 0, 1);
     if (motion.cells) {
       playerPosition = motion.cells * animation;
       scroll = motion.scroll + (motion.cells - motion.scroll) * animation;

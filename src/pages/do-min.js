@@ -1,6 +1,6 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { createAudioContext, playTone, unlockAudioContext } from '../features/shared/audio.js';
+import { createTonePlayer } from '../features/shared/audio.js';
 import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
@@ -44,7 +44,7 @@ let timerId;
 let touchPress;
 let suppressClick = false;
 let soundEnabled = true;
-let audio;
+const tonePlayer = createTonePlayer({ enabled: () => soundEnabled, requireRunning: false });
 
 const panNav = document.createElement('div');
 panNav.className = 'mine-board-nav';
@@ -102,11 +102,7 @@ boardResize.observe(board);
 
 function beep(frequency, duration = 0.08) {
   if (!soundEnabled) return;
-  try {
-    audio ??= createAudioContext();
-    unlockAudioContext(audio);
-    playTone(audio, { from: frequency, duration: duration, type: 'triangle', gain: 0.065, endGain: 0.0001 });
-  } catch {}
+  tonePlayer.play({ from: frequency, duration: duration, type: 'triangle', gain: 0.065, endGain: 0.0001 });
 }
 
 function recordKey() {

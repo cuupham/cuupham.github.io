@@ -1,6 +1,6 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
+import { createTonePlayer } from '../features/shared/audio.js';
 import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
@@ -46,7 +46,7 @@ let round = 0;
 let score = 0;
 let correctRounds = 0;
 let starCount = 0;
-let audio;
+const tonePlayer = createTonePlayer();
 let countdownTick;
 
 function loadBest() {
@@ -57,19 +57,9 @@ function loadBest() {
   return 0;
 }
 
-function unlockAudio() {
-  const AudioContext = getAudioContextConstructor();
-  if (!AudioContext) return;
-  try {
-    audio ??= new AudioContext();
-    if (audio.state !== 'running') void audio.resume().catch(() => {});
-  } catch {}
-}
-
 function beep(kind, delay = 0) {
-  if (audio?.state !== 'running') return;
   const [pitch, endPitch, duration] = BEEPS[kind];
-  playTone(audio, { from: pitch, to: endPitch, duration, delay, gain: .12 });
+  tonePlayer.play({ from: pitch, to: endPitch, duration, delay, gain: .12 });
 }
 
 function randomInt(min, max) {
@@ -207,7 +197,7 @@ function submitGuess(guess) {
 start.addEventListener('click', () => {
   const phase = playArea.dataset.phase;
   if (phase === 'ready' || phase === 'finished') {
-    unlockAudio();
+    tonePlayer.unlock();
     round = 0;
     score = 0;
     correctRounds = 0;

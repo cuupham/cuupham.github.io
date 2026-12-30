@@ -1,6 +1,6 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { createAudioContext, playTone, unlockAudioContext } from '../features/shared/audio.js';
+import { createTonePlayer } from '../features/shared/audio.js';
 import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
@@ -30,7 +30,7 @@ let secondsLeft = ROUND_DURATION / 1000;
 let roundEndsAt = 0;
 let nextChangeAt = 0;
 let activeMole = null;
-let audio = null;
+const tonePlayer = createTonePlayer({ requireRunning: false });
 
 function loadScores() {
   try {
@@ -50,11 +50,7 @@ function saveScores() {
 }
 
 function beep(frequency, duration = 0.09) {
-  try {
-    audio ??= createAudioContext();
-    unlockAudioContext(audio);
-    playTone(audio, { from: frequency, duration: duration, type: 'triangle', gain: 0.055 });
-  } catch {}
+  tonePlayer.play({ from: frequency, duration: duration, type: 'triangle', gain: 0.055 });
 }
 
 const holes = Array.from({ length: HOLE_COUNT }, (_, index) => {

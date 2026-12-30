@@ -1,6 +1,6 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { createAudioContext, playTone, unlockAudioContext } from '../features/shared/audio.js';
+import { createTonePlayer } from '../features/shared/audio.js';
 import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
@@ -47,7 +47,7 @@ let answering = false;
 let weighings = 0;
 let result = '';
 let best = loadBest();
-let audio;
+const tonePlayer = createTonePlayer({ requireRunning: false });
 
 function loadBest() {
   try {
@@ -68,13 +68,8 @@ function updateBest(score) {
   }
 }
 
-async function beep(from, to, duration) {
-  if (audio.state !== 'running') return;
-  try {
-    audio ??= createAudioContext();
-    unlockAudioContext(audio);
-    playTone(audio, { from: from, to: to, duration: duration, type: 'triangle', gain: .055 });
-  } catch {}
+function beep(from, to, duration) {
+  tonePlayer.play({ from: from, to: to, duration: duration, type: 'triangle', gain: .055 });
 }
 
 function isPlaying() {

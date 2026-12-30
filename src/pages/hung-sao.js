@@ -1,8 +1,8 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { setupHiDpiCanvas } from '../features/shared/canvas-dpr.js';
-import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
-import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
+import { createTonePlayer } from '../features/shared/audio.js';
+import { clamp, readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
 initReveal();
@@ -33,7 +33,7 @@ const basketY = SKY_HEIGHT - 44;
 const keys = new Set();
 
 let round;
-let audio;
+const tonePlayer = createTonePlayer();
 let best = loadBest();
 bestOutput.value = best;
 const basketSprite = createBasketSprite();
@@ -58,18 +58,8 @@ function updateBest() {
   }
 }
 
-function unlockAudio() {
-  const AudioContext = getAudioContextConstructor();
-  if (!AudioContext) return;
-  try {
-    audio ??= new AudioContext();
-    if (audio.state !== 'running') void audio.resume().catch(() => {});
-  } catch {}
-}
-
 function beep(from, to, duration) {
-  if (audio?.state !== 'running') return;
-  playTone(audio, { from: from, to: to, duration: duration, type: 'triangle', gain: .065 });
+  tonePlayer.play({ from: from, to: to, duration: duration, type: 'triangle', gain: .065 });
 }
 
 function drawStar(radius) {
@@ -182,7 +172,7 @@ function draw() {
 
 function moveBasket(x) {
   const half = BASKET_WIDTH / 2;
-  round.basketX = Math.max(half, Math.min(SKY_WIDTH - half, x));
+  round.basketX = clamp(x, half, SKY_WIDTH - half);
 }
 
 function spawnItem(progress) {
@@ -255,7 +245,7 @@ function showPlayDeck() {
 
 function startRound() {
   if (playArea.dataset.phase === 'playing') return;
-  unlockAudio();
+  tonePlayer.unlock();
   showPlayDeck();
 
   const now = performance.now();
@@ -306,7 +296,7 @@ function tick(now) {
     return;
   }
 
-  const seconds = Math.max(0, Math.min(now - round.lastFrame, 50)) / 1_000;
+  const seconds = clamp(now - round.lastFrame, 0, 50) / 1_000;
   const progress = 1 - Math.min(remaining, ROUND_MS) / ROUND_MS;
   round.lastFrame = now;
 

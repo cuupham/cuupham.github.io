@@ -1,6 +1,6 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
+import { createTonePlayer } from '../features/shared/audio.js';
 import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
@@ -42,7 +42,7 @@ let playing = false;
 let deadline;
 let timer;
 let best = loadBest();
-let audio;
+const tonePlayer = createTonePlayer();
 
 function loadBest() {
   try {
@@ -63,18 +63,8 @@ function updateBest(score) {
   }
 }
 
-function openAudio() {
-  const AudioContext = getAudioContextConstructor();
-  if (!AudioContext) return;
-  try {
-    audio ??= new AudioContext();
-    if (audio.state === 'suspended') void audio.resume().catch(() => {});
-  } catch {}
-}
-
 function beep(from, to, duration, delay = 0) {
-  if (audio?.state !== 'running') return;
-  playTone(audio, { from: from, to: to, duration: duration, type: 'triangle', delay: delay, gain: .055 });
+  tonePlayer.play({ from: from, to: to, duration: duration, type: 'triangle', delay: delay, gain: .055 });
 }
 
 function rotate(ports) {
@@ -286,7 +276,7 @@ function fitDeck() {
 
 function startRound() {
   if (playing) return;
-  openAudio();
+  tonePlayer.unlock();
   resetBoard();
   updateBest(0);
   scoreOutput.value = '0';
@@ -355,7 +345,7 @@ function turnTile(index) {
   pipes[index] = rotate(pipes[index]);
   const wet = traceWater();
   updateBoard(wet);
-  openAudio();
+  tonePlayer.unlock();
   beep(325, 490, .065);
   if (reachesDestination(wet)) finishRound(true, now);
 }

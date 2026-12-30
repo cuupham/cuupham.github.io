@@ -1,8 +1,8 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { setupHiDpiCanvas } from '../features/shared/canvas-dpr.js';
-import { getAudioContextConstructor, playTone as playSynthTone } from '../features/shared/audio.js';
-import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
+import { createTonePlayer } from '../features/shared/audio.js';
+import { clamp, readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
 initReveal();
@@ -101,7 +101,7 @@ let spawnIn = 0;
 let flashUntil = 0;
 let running = false;
 let previousFrame;
-let audio;
+const tonePlayer = createTonePlayer();
 
 function readBest() {
   try {
@@ -123,18 +123,8 @@ function updateBest() {
   bestOutput.value = best;
 }
 
-function unlockAudio() {
-  try {
-    const AudioContext = getAudioContextConstructor();
-    if (!AudioContext) return;
-    audio ??= new AudioContext();
-    if (audio.state !== 'running') audio.resume().catch(() => {});
-  } catch {}
-}
-
 function playTone([from, to, duration]) {
-  if (audio?.state !== 'running') return;
-  playSynthTone(audio, { from: from, to: to, duration: duration, type: 'triangle', gain: 0.08 });
+  tonePlayer.play({ from: from, to: to, duration: duration, type: 'triangle', gain: 0.08 });
 }
 
 function circle(x, y, radius, color) {
@@ -223,11 +213,11 @@ function draw() {
 }
 
 function clampBasket(x) {
-  return Math.max(basketHalfWidth, Math.min(width - basketHalfWidth, x));
+  return clamp(x, basketHalfWidth, width - basketHalfWidth);
 }
 
 function touchesBasket({ x, y }) {
-  const depth = Math.max(0, Math.min(basketHeight, y - basketY));
+  const depth = clamp(y - basketY, 0, basketHeight);
   const halfWidth = basketHalfWidth - 10 * depth / basketHeight;
   const dx = Math.max(0, Math.abs(x - basketX) - halfWidth);
   const dy = y - basketY - depth;
@@ -319,7 +309,7 @@ function showCatchDeck() {
 
 function startRound() {
   if (running) return;
-  unlockAudio();
+  tonePlayer.unlock();
   heldKeys.clear();
   balls = [];
   basketX = width / 2;

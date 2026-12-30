@@ -1,8 +1,8 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { readGameScore, writeGameRecord } from '../features/shared/game-common.js';
+import { clamp, readGameScore, writeGameRecord } from '../features/shared/game-common.js';
 import { setupHiDpiCanvas } from '../features/shared/canvas-dpr.js';
-import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
+import { createTonePlayer } from '../features/shared/audio.js';
 
 initThemeToggle();
 initReveal();
@@ -321,23 +321,13 @@ let score = 0;
 let seconds = ROUND_SECONDS;
 let deadline = 0;
 let timer;
-let audio;
+const tonePlayer = createTonePlayer();
 let hintZone;
 let hintTimer;
 let cursor;
 
-function openAudio() {
-  const AudioContext = getAudioContextConstructor();
-  if (!AudioContext) return;
-  try {
-    audio ??= new AudioContext();
-    if (audio.state === 'suspended') void audio.resume().catch(() => {});
-  } catch {}
-}
-
 function beep(frequency, delay = 0) {
-  if (audio?.state !== 'running') return;
-  playTone(audio, { from: frequency, duration: .13, type: 'triangle', delay: delay, gain: .045 });
+  tonePlayer.play({ from: frequency, duration: .13, type: 'triangle', delay: delay, gain: .045 });
 }
 
 function ring(context, x, y, radius, color, dashed = false) {
@@ -431,7 +421,7 @@ function restoreComparisonView() {
 function startRound() {
   clearInterval(timer);
   clearHint();
-  openAudio();
+  tonePlayer.unlock();
   const sceneIndex = round % scenes.length;
   scene = scenes[sceneIndex];
   const order = sceneOrders[sceneIndex];
@@ -485,7 +475,7 @@ function spotRegion([x, y]) {
 
 function checkSpot(x, y) {
   if (!canPlay()) return;
-  openAudio();
+  tonePlayer.unlock();
   let spot;
   let nearest = Infinity;
   for (const candidate of differences) {
@@ -541,8 +531,8 @@ picture.addEventListener('keydown', event => {
   cursor ??= { x: WIDTH / 2, y: HEIGHT / 2 };
   if (direction) {
     const [dx, dy] = direction;
-    cursor.x = Math.max(8, Math.min(WIDTH - 8, cursor.x + 16 * dx));
-    cursor.y = Math.max(8, Math.min(HEIGHT - 8, cursor.y + 16 * dy));
+    cursor.x = clamp(cursor.x + 16 * dx, 8, WIDTH - 8);
+    cursor.y = clamp(cursor.y + 16 * dy, 8, HEIGHT - 8);
     drawPicture(changedContext, true);
   } else if (!event.repeat) {
     checkSpot(cursor.x, cursor.y);

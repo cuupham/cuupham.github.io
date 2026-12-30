@@ -1,7 +1,7 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { readGameRecord, writeGameRecord } from '../features/shared/game-common.js';
-import { createAudioContext, playTone, unlockAudioContext } from '../features/shared/audio.js';
+import { createTonePlayer } from '../features/shared/audio.js';
 
 initThemeToggle();
 initReveal();
@@ -33,7 +33,7 @@ let low = MIN_NUMBER;
 let high = MAX_NUMBER;
 const acceptedGuesses = new Set();
 let score = 0;
-let audio;
+const tonePlayer = createTonePlayer({ requireRunning: false });
 
 function loadRecord() {
   const saved = readGameRecord(STORAGE_KEY);
@@ -80,11 +80,7 @@ function renderRange() {
 }
 
 function beep(frequency, delay = 0) {
-  try {
-    audio ??= createAudioContext();
-    unlockAudioContext(audio);
-    playTone(audio, { from: frequency, duration: 0.09, type: 'triangle', delay: delay, gain: 0.045 });
-  } catch {}
+  tonePlayer.play({ from: frequency, duration: 0.09, type: 'triangle', delay: delay, gain: 0.045 });
 }
 
 function startGame() {

@@ -1,7 +1,7 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { setupHiDpiCanvas } from '../features/shared/canvas-dpr.js';
-import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
+import { createTonePlayer } from '../features/shared/audio.js';
 import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
@@ -37,7 +37,7 @@ let turns = Array(tiles.length).fill(0);
 let moves = 0;
 let startedAt = 0;
 let timer;
-let audio;
+const tonePlayer = createTonePlayer();
 
 function loadBest() {
   try {
@@ -158,18 +158,8 @@ function focusTile(index) {
   tiles[index].focus({ preventScroll: true });
 }
 
-function unlockAudio() {
-  const AudioContext = getAudioContextConstructor();
-  if (!AudioContext) return;
-  try {
-    audio ??= new AudioContext();
-    if (audio.state !== 'running') void audio.resume().catch(() => {});
-  } catch {}
-}
-
 function beep(pitch, endPitch, duration, delay = 0) {
-  if (audio?.state !== 'running') return;
-  playTone(audio, { from: pitch, to: endPitch, duration: duration, delay: delay, gain: .09 });
+  tonePlayer.play({ from: pitch, to: endPitch, duration: duration, delay: delay, gain: .09 });
 }
 
 function updateTime() {
@@ -195,7 +185,7 @@ function showPlayDeck() {
 }
 
 function beginGame() {
-  unlockAudio();
+  tonePlayer.unlock();
   clearInterval(timer);
   const scramble = tiles.map(() => Math.floor(Math.random() * 4));
   if (scramble.every(turn => turn === 0)) scramble[0] = 1;

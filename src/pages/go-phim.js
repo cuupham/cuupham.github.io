@@ -1,6 +1,6 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
+import { createTonePlayer } from '../features/shared/audio.js';
 import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
@@ -43,7 +43,7 @@ let endsAt;
 let nextLetterAt;
 let lastLane;
 let frame;
-let audio;
+const tonePlayer = createTonePlayer();
 const tiles = [];
 
 function loadBest() {
@@ -54,19 +54,9 @@ function loadBest() {
   return 0;
 }
 
-function unlockAudio() {
-  const AudioContext = getAudioContextConstructor();
-  if (!AudioContext) return;
-  try {
-    audio ??= new AudioContext();
-    if (audio.state !== 'running') void audio.resume().catch(() => {});
-  } catch {}
-}
-
 function beep(kind) {
-  if (audio?.state !== 'running') return;
   const [pitch, endPitch, duration] = BEEPS[kind];
-  playTone(audio, { from: pitch, to: endPitch, duration, gain: .12 });
+  tonePlayer.play({ from: pitch, to: endPitch, duration, gain: .12 });
 }
 
 function ownsLetterFocus(element) {
@@ -200,7 +190,7 @@ function showPlayDeck() {
 
 start.addEventListener('click', () => {
   if (playArea.dataset.phase === 'playing') return;
-  unlockAudio();
+  tonePlayer.unlock();
   hits = 0;
   lives = MAX_LIVES;
   lastLane = undefined;

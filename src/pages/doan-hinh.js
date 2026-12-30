@@ -1,7 +1,7 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { setupHiDpiCanvas } from '../features/shared/canvas-dpr.js';
-import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
+import { createTonePlayer } from '../features/shared/audio.js';
 import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
@@ -133,7 +133,7 @@ let roundStart;
 let frameId;
 let visibleTiles;
 let displayedSeconds;
-let audio;
+const tonePlayer = createTonePlayer();
 
 function shuffle(items) {
   const shuffled = [...items];
@@ -169,18 +169,8 @@ function updateHud() {
   livesOutput.value = lives;
 }
 
-function openAudio() {
-  const AudioContext = getAudioContextConstructor();
-  if (!AudioContext) return;
-  try {
-    audio ??= new AudioContext();
-    if (audio.state === 'suspended') void audio.resume().catch(() => {});
-  } catch {}
-}
-
 function beep(from, to) {
-  if (audio?.state !== 'running') return;
-  playTone(audio, { from: from, to: to, duration: .17, type: 'triangle', gain: .055 });
+  tonePlayer.play({ from: from, to: to, duration: .17, type: 'triangle', gain: .055 });
 }
 
 function drawPicture(revealed) {
@@ -320,7 +310,7 @@ function nextQuestion(initial = false) {
 
 function start() {
   if (board.dataset.phase === 'playing' || board.dataset.phase === 'feedback') return;
-  openAudio();
+  tonePlayer.unlock();
   best = Math.max(best, loadBest());
   score = correct = questionIndex = 0;
   lives = MAX_MISTAKES;

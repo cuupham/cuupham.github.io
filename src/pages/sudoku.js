@@ -1,7 +1,7 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { readStorageText, recordGamePlay, writeStorageText } from '../features/shared/game-common.js';
-import { createAudioContext, getAudioContextConstructor, playTone, unlockAudioContext } from '../features/shared/audio.js';
+import { createTonePlayer } from '../features/shared/audio.js';
 
 const SIZE = 9;
 const BOX_SIZE = 3;
@@ -141,9 +141,8 @@ const timer = document.querySelector('#timer');
 const bestTime = document.querySelector('#best-time');
 const mistakes = document.querySelector('#mistakes');
 const soundToggle = document.querySelector('#sound-toggle');
-const AudioContext = getAudioContextConstructor();
-let audioContext;
-let soundEnabled = Boolean(AudioContext);
+const tonePlayer = createTonePlayer({ enabled: () => soundEnabled, requireRunning: false });
+let soundEnabled = tonePlayer.supported;
 let round;
 let timerId;
 
@@ -195,18 +194,13 @@ function startTimer() {
 }
 
 function beep(frequency, duration = 0.11) {
-  if (!soundEnabled) return;
-  try {
-    audioContext ??= createAudioContext();
-    unlockAudioContext(audioContext);
-    playTone(audioContext, { from: frequency, duration: duration, gain: 0.075 });
-  } catch {}
+  tonePlayer.play({ from: frequency, duration: duration, gain: 0.075 });
 }
 
 function updateSound() {
   soundToggle.textContent = soundEnabled ? 'Âm thanh: Bật' : 'Âm thanh: Tắt';
   soundToggle.setAttribute('aria-pressed', String(soundEnabled));
-  soundToggle.disabled = !AudioContext;
+  soundToggle.disabled = !tonePlayer.supported;
 }
 
 function renderCell(index) {

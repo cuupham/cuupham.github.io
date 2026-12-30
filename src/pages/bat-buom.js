@@ -3,8 +3,8 @@ import { initReveal } from '../features/reveal/reveal.js';
 import '../features/shared/game-common.js';
 import { restoreLibraryReturn } from '../features/catalog/return-link.js';
 import { setupHiDpiCanvas } from '../features/shared/canvas-dpr.js';
-import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
-import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
+import { createTonePlayer } from '../features/shared/audio.js';
+import { clamp, readStorageText, reducedMotionQuery, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
 initReveal();
@@ -44,7 +44,7 @@ const livesOutput = document.querySelector('#lives');
 const bestOutput = document.querySelector('#best');
 const aimMarker = document.querySelector('#keyboard-aim');
 const heldArrows = new Set();
-const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+const reducedMotion = reducedMotionQuery();
 
 let insects = [];
 let best = loadBest();
@@ -56,7 +56,7 @@ let lastFrame;
 let nextSpawn;
 let frameId;
 let keyboardAim;
-let audio;
+const tonePlayer = createTonePlayer();
 let impact;
 
 function loadBest() {
@@ -77,18 +77,8 @@ function updateBest() {
   }
 }
 
-function openAudio() {
-  const AudioContext = getAudioContextConstructor();
-  if (!AudioContext) return;
-  try {
-    audio ??= new AudioContext();
-    if (audio.state === 'suspended') void audio.resume().catch(() => {});
-  } catch {}
-}
-
 function beep(from, to, duration) {
-  if (audio?.state !== 'running') return;
-  playTone(audio, { from: from, to: to, duration: duration, type: 'triangle', gain: .06 });
+  tonePlayer.play({ from: from, to: to, duration: duration, type: 'triangle', gain: .06 });
 }
 
 function random(min, max) {
@@ -124,11 +114,11 @@ function moveInsect(insect, elapsed, progress, now) {
   insect.y += Math.sin(insect.direction) * distance;
 
   if (insect.x < HIT_RADIUS || insect.x > width - HIT_RADIUS) {
-    insect.x = Math.max(HIT_RADIUS, Math.min(width - HIT_RADIUS, insect.x));
+    insect.x = clamp(insect.x, HIT_RADIUS, width - HIT_RADIUS);
     insect.direction = Math.PI - insect.direction;
   }
   if (insect.y < HIT_RADIUS || insect.y > height - HIT_RADIUS) {
-    insect.y = Math.max(HIT_RADIUS, Math.min(height - HIT_RADIUS, insect.y));
+    insect.y = clamp(insect.y, HIT_RADIUS, height - HIT_RADIUS);
     insect.direction = -insect.direction;
   }
 }
@@ -252,8 +242,8 @@ function checkClock(now) {
 
 function moveAim(dx, dy) {
   const previous = keyboardAim ?? { x: width / 2, y: height / 2 };
-  const x = Math.max(AIM_MARGIN, Math.min(width - AIM_MARGIN, previous.x + dx));
-  const y = Math.max(AIM_MARGIN, Math.min(height - AIM_MARGIN, previous.y + dy));
+  const x = clamp(previous.x + dx, AIM_MARGIN, width - AIM_MARGIN);
+  const y = clamp(previous.y + dy, AIM_MARGIN, height - AIM_MARGIN);
   keyboardAim = { x, y };
   aimMarker.style.left = `${x / width * 100}%`;
   aimMarker.style.top = `${y / height * 100}%`;
@@ -269,7 +259,7 @@ function clearAim() {
 function frame(now) {
   if (!checkClock(now)) return;
   const progress = (ROUND_MS - (deadline - now)) / ROUND_MS;
-  const elapsed = Math.max(0, Math.min((now - lastFrame) / 1000, .05));
+  const elapsed = clamp((now - lastFrame) / 1000, 0, .05);
   lastFrame = now;
   if (heldArrows.size) {
     const dx = Number(heldArrows.has('ArrowRight')) - Number(heldArrows.has('ArrowLeft'));
@@ -301,7 +291,7 @@ function showPlayDeck() {
 
 function startRound() {
   if (playing) return;
-  openAudio();
+  tonePlayer.unlock();
   insects = [];
   impact = undefined;
   clearAim();
@@ -361,7 +351,7 @@ function catchInsect({ x, y }) {
   if (index === -1) return;
   const [insect] = insects.splice(index, 1);
   impact = { x: insect.x, y: insect.y, until: now + IMPACT_MS, bee: insect.bee };
-  openAudio();
+  tonePlayer.unlock();
   if (insect.bee) {
     lives -= 1;
     beep(210, 95, .24);

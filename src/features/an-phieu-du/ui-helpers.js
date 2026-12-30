@@ -35,7 +35,7 @@ export function createArtLoader({ scene, artRoot, getVisibleArt, setVisibleArt }
     artwork.delete(url);
   }
 
-  return { setArt };
+  return { loadArt, setArt };
 }
 
 const STAGE_STATUS_LABELS = {

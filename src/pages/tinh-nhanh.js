@@ -1,7 +1,7 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { createGameOverlay } from '../features/overlay/game-overlay.js';
-import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
+import { createTonePlayer } from '../features/shared/audio.js';
 import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 const QUESTION_MS = 10_000;
@@ -36,7 +36,7 @@ const overlay = createGameOverlay({
 let round;
 let deadline = 0;
 let timerId;
-let audio;
+const tonePlayer = createTonePlayer();
 let best = 0;
 try {
   const saved = Number(readStorageText(BEST_KEY));
@@ -71,21 +71,8 @@ function makeQuestion(correct, index) {
   return { text: `${left} + ${right}`, solution: left + right };
 }
 
-async function enableAudio() {
-  const AudioContext = getAudioContextConstructor();
-  if (!AudioContext) return;
-
-  try {
-    audio ??= new AudioContext();
-    if (audio.state !== 'running') await audio.resume();
-  } catch {
-    // Ván chơi vẫn chạy nếu trình duyệt chặn âm thanh.
-  }
-}
-
 function beep(frequency, duration) {
-  if (audio?.state !== 'running') return;
-  playTone(audio, { from: frequency, duration: duration, gain: .08, endGain: 0, attack: .01, disconnect: true });
+  tonePlayer.play({ from: frequency, duration: duration, gain: .08, endGain: 0, attack: .01, disconnect: true });
 }
 
 function renderStats() {
@@ -129,7 +116,7 @@ function fitPlayDeck() {
 function startRound() {
   if (deadline) return;
 
-  void enableAudio();
+  void tonePlayer.unlock();
   round = { score: 0, correct: 0, lives: MAX_LIVES, index: 0 };
   feedback.textContent = '';
   renderStats();

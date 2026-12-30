@@ -1,7 +1,7 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { readStorageText, recordGamePlay, writeStorageText } from '../features/shared/game-common.js';
-import { getAudioContextConstructor, playTone as playSynthTone } from '../features/shared/audio.js';
+import { createTonePlayer } from '../features/shared/audio.js';
 
 initThemeToggle();
 initReveal();
@@ -83,7 +83,7 @@ let round = 0;
 let travelMs = 0;
 let roundEndsAt = 0;
 let notes = [];
-let audio;
+const tonePlayer = createTonePlayer({ enabled: () => soundEnabled });
 let soundEnabled = true;
 let countInEndsAt = 0;
 let lastCountInBeat = 0;
@@ -100,21 +100,8 @@ function loadBest() {
   return 0;
 }
 
-function unlockAudio() {
-  if (!soundEnabled) return;
-  const AudioContext = getAudioContextConstructor();
-  if (!AudioContext) return;
-  try {
-    audio ??= new AudioContext();
-    if (audio.state !== 'running') void audio.resume().catch(() => {});
-  } catch {
-    // All timing information also has a visual cue.
-  }
-}
-
 function playTone(pitch, level, type = 'sine') {
-  if (!soundEnabled || audio?.state !== 'running') return;
-  playSynthTone(audio, { from: pitch, to: pitch / 3, duration: .13, type: type, gain: level });
+  tonePlayer.play({ from: pitch, to: pitch / 3, duration: .13, type: type, gain: level });
 }
 
 function startRound(now) {
@@ -245,7 +232,7 @@ function resumeGame() {
     }
     roundEndsAt += elapsed;
   }
-  unlockAudio();
+  tonePlayer.unlock();
   tick();
 }
 
@@ -322,7 +309,7 @@ function beginGame(selectedMode) {
   notes.forEach(resolveNote);
   notes = [];
   lanes.forEach(clearFeedback);
-  unlockAudio();
+  tonePlayer.unlock();
   mode = selectedMode;
   score = 0;
   hits = 0;
@@ -404,7 +391,7 @@ if (guide && guideLink && typeof guideDialog?.showModal === 'function') {
 sound.addEventListener('click', () => {
   soundEnabled = !soundEnabled;
   sound.setAttribute('aria-pressed', String(soundEnabled));
-  if (soundEnabled) unlockAudio();
+  if (soundEnabled) tonePlayer.unlock();
 });
 
 board.addEventListener('keydown', event => {

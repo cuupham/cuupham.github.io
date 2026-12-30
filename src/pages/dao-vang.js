@@ -4,7 +4,7 @@ import { beginRound, buy, closeRound, createClock, createRun, discard, drop, ope
 import { ROUND_TICKS, SHOP_ITEMS, TICKS, targetFor } from '../features/gold-miner/levels.js?v=mine3';
 import { createRenderer } from '../features/gold-miner/renderer.js?v=mine3';
 import { BEST_CASH_KEY, BEST_LEVEL_KEY, LEGACY_CASH_KEY, SOUND_KEY, readScore, storeScore } from '../features/gold-miner/records.js?v=mine2';
-import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
+import { createTonePlayer } from '../features/shared/audio.js';
 
 initThemeToggle();
 initReveal();
@@ -29,7 +29,7 @@ const seed = () => crypto.getRandomValues(new Uint32Array(1))[0];
 let run = createRun(seed());
 const clock = createClock(() => step(run));
 
-let sound;
+const tonePlayer = createTonePlayer({ enabled: () => !muted });
 let muted = true;
 try { muted = storage?.getItem(SOUND_KEY) === 'off'; } catch {}
 let best = readScore(storage, BEST_CASH_KEY);
@@ -43,19 +43,8 @@ const offersUI = new Map();
 const setText = (el, value) => { if (el.textContent !== value) el.textContent = value; };
 const text = (id, value) => setText(elements[id], String(value));
 
-function enableAudio() {
-  if (muted) return;
-  const Audio = getAudioContextConstructor();
-  if (!Audio) return;
-  try {
-    sound ??= new Audio();
-    if (sound.state === 'suspended') void sound.resume().catch(() => {});
-  } catch {}
-}
-
 function tone(from, to, type = 'sine') {
-  if (muted || sound?.state !== 'running') return;
-  playTone(sound, { from, to, duration: .18, type, gain: .055, disconnect: true });
+  tonePlayer.play({ from, to, duration: .18, type, gain: .055, disconnect: true });
 }
 
 function showSound() {
@@ -248,7 +237,7 @@ function act(action) {
 }
 
 elements.start.addEventListener('click', () => {
-  enableAudio();
+  tonePlayer.unlock();
   if (run.phase === 'ready' || run.phase === 'failed') {
     if (run.phase === 'failed') run = createRun(seed());
     openRound(run);
@@ -275,7 +264,7 @@ elements['gold-sound'].addEventListener('click', () => {
   muted = !muted;
   try { storage?.setItem(SOUND_KEY, muted ? 'off' : 'on'); } catch {}
   showSound();
-  enableAudio();
+  tonePlayer.unlock();
   tone(420, 640);
 });
 

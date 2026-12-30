@@ -1,8 +1,8 @@
-import { bestKey, readStorageText, writeStorageText } from '../features/shared/game-common.js';
+import { bestKey, clamp, readStorageText, writeStorageText } from '../features/shared/game-common.js';
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { setupHiDpiCanvas } from '../features/shared/canvas-dpr.js';
-import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
+import { createTonePlayer } from '../features/shared/audio.js';
 
 initThemeToggle();
 initReveal();
@@ -46,11 +46,7 @@ let state = 'ready';
 let frameId;
 let previousTime;
 let soundEnabled = true;
-let audio;
-
-function clamp(value, min, max) {
-  return Math.min(max, Math.max(min, value));
-}
+const tonePlayer = createTonePlayer({ enabled: () => soundEnabled });
 
 function readBest() {
   try {
@@ -72,19 +68,8 @@ function recordBrick() {
   }
 }
 
-function unlockAudio() {
-  if (!soundEnabled) return;
-  try {
-    const AudioContext = getAudioContextConstructor();
-    if (!AudioContext) return;
-    audio ??= new AudioContext();
-    if (audio.state === 'suspended') audio.resume().catch(() => {});
-  } catch {}
-}
-
 function beep(frequency, duration = 0.08) {
-  if (!soundEnabled || audio?.state !== 'running') return;
-  playTone(audio, { from: frequency, duration: duration, type: 'triangle', gain: 0.06, endGain: 0.0001 });
+  tonePlayer.play({ from: frequency, duration: duration, type: 'triangle', gain: 0.06, endGain: 0.0001 });
 }
 
 function resetBall() {
@@ -277,7 +262,7 @@ function play() {
     prepareLevel();
     draw();
   }
-  unlockAudio();
+  tonePlayer.unlock();
   state = 'playing';
   previousTime = undefined;
   overlay.hidden = true;
@@ -303,7 +288,7 @@ soundToggle.addEventListener('click', () => {
   soundToggle.setAttribute('aria-pressed', String(soundEnabled));
   soundToggle.setAttribute('aria-label', soundEnabled ? 'Tắt âm thanh' : 'Bật âm thanh');
   soundToggle.textContent = soundEnabled ? '♪ Âm thanh: Bật' : '♪ Âm thanh: Tắt';
-  unlockAudio();
+  tonePlayer.unlock();
 });
 
 game.addEventListener('keydown', event => {

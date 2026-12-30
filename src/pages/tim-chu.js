@@ -3,7 +3,7 @@ import { initReveal } from '../features/reveal/reveal.js';
 import { THEMES } from '../features/tim-chu/word-bank.js';
 import { makePuzzle, SIZE, STAGES } from '../features/tim-chu/puzzle.js';
 import { BEST_TIM_CHU_KEY, LEGACY_TIM_CHU_KEY } from '../features/tim-chu/records.js';
-import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
+import { createTonePlayer } from '../features/shared/audio.js';
 import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
@@ -54,7 +54,7 @@ let timer;
 let anchor;
 let pointer;
 let startPress;
-let audio;
+const tonePlayer = createTonePlayer();
 
 bestOutput.value = best;
 renderScore();
@@ -128,18 +128,8 @@ function renderWords() {
   }));
 }
 
-function openAudio() {
-  const AudioContext = getAudioContextConstructor();
-  if (!AudioContext) return;
-  try {
-    audio ??= new AudioContext();
-    if (audio.state === 'suspended') void audio.resume().catch(() => {});
-  } catch {}
-}
-
 function beep(frequency, delay = 0) {
-  if (!audio || audio.state !== 'running') return;
-  playTone(audio, { from: frequency, duration: 0.09, type: 'triangle', delay: delay, gain: 0.045 });
+  tonePlayer.play({ from: frequency, duration: 0.09, type: 'triangle', delay: delay, gain: 0.045 });
 }
 
 function renderTime(seconds) {
@@ -177,7 +167,7 @@ function startGame() {
   stageIndex = 0;
   score = 0;
   hintUsed = false;
-  openAudio();
+  tonePlayer.unlock();
   startStage();
 }
 

@@ -17,6 +17,10 @@ import {
   resolveFocusAction,
 } from '../features/noi-cap/viewport.js';
 import { buildGridDom, renderTileDom, drawRouteSvg } from '../features/noi-cap/board-dom.js';
+import {
+  GRAVITY_TEXT, scoreFormatter, formatRecord, buildPanelView, buildStatusText,
+} from '../features/noi-cap/panel-views.js';
+import { createShuffleController } from '../features/noi-cap/shuffle-controller.js';
 
 const byId = (id) => document.getElementById(id);
 const game = document.querySelector('.nc-game');
@@ -46,7 +50,6 @@ const header = document.querySelector('.site-header');
 const libraryReturn = document.querySelector('#library-return .game-category-link');
 const MATCH_LINE_MS = 400;
 const ARTWORK_START_WAIT_MS = 2500;
-const scoreFormatter = new Intl.NumberFormat('vi-VN');
 const cells = [];
 
 
@@ -65,8 +68,6 @@ let lastLine = null;
 let lineTimer = 0;
 let displayedLineToken = null;
 let displayedStatus;
-let worker;
-let workerJob = null;
 let fullscreenOrigin = null;
 let recordWriteStatus = null;
 let pendingStart = null;
@@ -82,39 +83,9 @@ const artworkSettled = Promise.allSettled(artwork.map(image => image.decode())).
   artworkReady = true;
 });
 
-const GRAVITY_TEXT = {
-  fixed: 'Đứng yên',
-  down: 'Dồn xuống',
-  up: 'Dồn lên',
-  left: 'Dồn sang trái',
-  right: 'Dồn sang phải',
-  'vertical-out': 'Dồn lên hai mép trên – dưới',
-  'vertical-in': 'Dồn vào giữa theo chiều dọc',
-  'horizontal-out': 'Dồn sang hai mép trái – phải',
-  'horizontal-in': 'Dồn vào giữa theo chiều ngang',
-};
-const NOTICE = {
-  'invalid-pair': 'Cặp này chưa nối được.',
-  'hints-empty': 'Đã dùng hết gợi ý.',
-  stuck: 'Không còn cặp nào để nối.',
-  shuffling: 'Đang đổi vị trí…',
-  'shuffle-cancelled': 'Đã hủy đổi vị trí.',
-  'shuffle-failed': 'Không đổi được. Anh chưa mất lượt.',
-  'shuffle-empty': 'Đã hết lượt đổi.',
-  shuffled: 'Đã đổi vị trí. Bàn mới có lời giải.',
-  paused: 'Đã tạm dừng.',
-  timeout: 'Đã hết giờ.',
-  'stage-clear': 'Đã qua bàn.',
-  'campaign-complete': 'Đã vượt cả chín bàn.',
-  'no-moves': 'Không còn cặp để nối và đã hết lượt đổi.',
-  abandoned: 'Đã dừng ván. Kết quả này không được ghi vào bảng thành tích.',
-};
-
 function browserStorage() {
   try { return window.localStorage; } catch { return null; }
 }
-
-const layoutNames = { 'full-16x9': 'Đầy đủ', 'compact-6x8': 'Gọn', 'compact-8x6': 'Gọn' };
 
 function rememberResult(action) {
   if (action.type === 'START' || action.type === 'REPLAY') recordWriteStatus = null;
@@ -124,14 +95,10 @@ function rememberResult(action) {
   recordWriteStatus = writeCampaignResult(browserStorage(), layoutId, { phase, score, stagesCleared }).writeStatus;
 }
 
-function formatRecord(result) {
-  return result ? scoreFormatter.format(result.score) + ' điểm · ' + result.stagesCleared + '/' + STAGES.length + ' bàn' : 'Chưa có';
-}
-
 function displayRecords(layoutId) {
   const snapshot = readCampaignRecords(browserStorage(), layoutId);
-  changeText(byId('best'), formatRecord(snapshot.completed));
-  changeText(byId('unfinished-best'), formatRecord(snapshot.unfinished));
+  changeText(byId('best'), formatRecord(snapshot.completed, STAGES.length));
+  changeText(byId('unfinished-best'), formatRecord(snapshot.unfinished, STAGES.length));
   changeText(byId('ledger-note'), snapshot.storageStatus === 'unavailable' || recordWriteStatus === 'unavailable'
     ? 'Không thể lưu trên trình duyệt này.'
     : snapshot.storageStatus === 'corrupt'
@@ -226,88 +193,29 @@ function drawRoute() {
   drawRouteSvg({ line, lastLine, scroll, field, cells, cols, rows });
 }
 
-const MENU_VIEWS = {
-  records: () => {
-    const id = state.phase === 'ready' ? chosenLayout() : state.layoutId;
-    const { cols, rows } = LAYOUTS[id];
-    return {
-      title: 'Bảng thành tích',
-      detail: layoutNames[id] + ' · ' + cols + ' × ' + rows,
-      ledgerId: id,
-      first: 'Đóng',
-      onFirst: closeMenu,
-    };
-  },
-  help: () => ({
-    title: 'Cách chơi',
-    detail: 'Chọn hai ô cùng hình. Đường nối tối đa hai góc, kể cả vòng mép. Mũi tên trái/phải đi qua hàng kế tiếp. Enter hoặc Space để chọn. ' +
-      `Có ${INITIAL_HINTS} gợi ý và ${INITIAL_SHUFFLES} lượt đổi khi bắt đầu. ` +
-      'Nếu còn ô mà không nối được, đồng hồ dừng. Đổi ô rồi bấm Tiếp tục.',
-    first: 'Đóng',
-    onFirst: closeMenu,
-  }),
-  confirm: () => ({
-    title: 'Chơi lại từ đầu?',
-    detail: 'Ván hiện tại sẽ kết thúc. Thành tích đã lưu vẫn được giữ.',
-    first: 'Chơi lại',
-    onFirst: restart,
-    other: 'Đóng',
-    onOther: closeMenu,
-  }),
-};
-
-const PHASE_VIEWS = {
-  ready: () => ({
-    title: 'Mở đường cho linh thú',
-    detail: 'Nối hai linh thú giống nhau qua tối đa hai góc. Vượt đủ chín bàn.',
-  }),
-  paused: () => ({
-    title: 'Tạm dừng',
-    detail: state.pauseReason === 'shuffle'
-      ? 'Đã đổi vị trí. Sẵn sàng thì bấm Tiếp tục.'
-      : 'Đồng hồ đang dừng. Ván chơi vẫn ở đây.',
-    first: 'Tiếp tục',
-    onFirst: () => command({ type: 'RESUME' }, 'board'),
-  }),
-  stuck: () => ({
-    title: state.shuffleRequest ? 'Đang đổi vị trí…' : 'Hết cặp để nối',
-    detail: state.shuffleRequest ? 'Đang tìm cách sắp lại những quân còn trên bàn.'
-      : 'Đồng hồ đang dừng. Đổi ô để tiếp tục; nếu dừng ván, kết quả sẽ không được lưu.',
-    first: state.shuffleRequest ? null : 'Đổi ô',
-    onFirst: requestShuffle,
-    other: state.shuffleRequest ? 'Hủy đổi' : 'Dừng ván',
-    onOther: state.shuffleRequest ? cancelShuffle : () => command({ type: 'END_RUN' }, 'panel'),
-  }),
-  'stage-clear': () => {
-    const nextRule = STAGES[state.stageIndex]?.gravityId;
-    return {
-      title: 'Qua bàn ' + state.stageIndex + '!',
-      detail: 'Thưởng +' + scoreFormatter.format(state.stageBonus) + ' điểm · Bàn tiếp: ' + (GRAVITY_TEXT[nextRule] ?? 'Dồn quân') + '.',
-      first: 'Bàn tiếp theo',
-      onFirst: () => command({ type: 'NEXT_STAGE' }, 'board'),
-    };
-  },
-  'campaign-complete': () => resultView('Hoàn thành 9 bàn!'),
-  'lost-timeout': () => resultView('Hết giờ'),
-  'lost-stuck': () => state.notice === 'abandoned'
-    ? resultView('Đã dừng ván', 'Kết quả này không được lưu.')
-    : resultView('Hết lượt đổi', 'Không còn cặp để nối.'),
+const viewCallbacks = {
+  closeMenu,
+  restart,
+  resume: () => command({ type: 'RESUME' }, 'board'),
+  requestShuffle,
+  cancelShuffle,
+  endRun: () => command({ type: 'END_RUN' }, 'panel'),
+  nextStage: () => command({ type: 'NEXT_STAGE' }, 'board'),
+  goLibrary: () => { location.href = libraryReturn.href; },
 };
 
 function viewFor() {
-  return (MENU_VIEWS[menu] ?? PHASE_VIEWS[state.phase])?.() ?? null;
-}
-
-function resultView(title, reason = '') {
-  return {
-    title,
-    detail: 'Ván này · ' + scoreFormatter.format(state.score) + ' điểm · Qua ' + state.stagesCleared + '/' + STAGES.length + ' bàn' + (reason ? '. ' + reason : ''),
-    ledgerId: state.layoutId,
-    first: 'Chơi lại',
-    onFirst: restart,
-    other: 'Về thư viện',
-    onOther: () => { location.href = libraryReturn.href; },
-  };
+  const layoutId = state.phase === 'ready' ? chosenLayout() : state.layoutId;
+  return buildPanelView({
+    menu,
+    state,
+    layoutId,
+    layouts: LAYOUTS,
+    stages: STAGES,
+    initialHints: INITIAL_HINTS,
+    initialShuffles: INITIAL_SHUFFLES,
+    callbacks: viewCallbacks,
+  });
 }
 
 function changeText(el, text) {
@@ -392,13 +300,7 @@ function render() {
   setControl(help, Boolean(state.shuffleRequest));
   setControl(replay, ready);
   shuffle.setAttribute('aria-busy', String(Boolean(state.shuffleRequest)));
-  const hintPosition = (index) => 'hàng ' + (Math.floor(index / cols) + 1) + ' cột ' + (index % cols + 1);
-  const hintStatus = state.notice === 'hint' && state.hint
-    ? (state.selected === null
-      ? 'Gợi ý: ' + state.hint.map(hintPosition).join(' và ') + '.'
-      : 'Nối với ' + hintPosition(state.hint.find((index) => index !== state.selected)) + '.')
-    : '';
-  setStatus(pendingStart ? 'Đang tải hình linh thú…' : hintStatus || NOTICE[state.notice] || '');
+  setStatus(buildStatusText({ pendingStart, state, cols }));
 }
 
 function settleRoute() {
@@ -417,54 +319,11 @@ function settleRoute() {
   lineTimer = setTimeout(() => command({ type: 'TRANSITION_DONE', token: effect.token }), MATCH_LINE_MS);
 }
 
-function sameToken(a, b) {
-  return Boolean(a && b && a.runId === b.runId && a.stageId === b.stageId &&
-    a.revision === b.revision && a.transitionId === b.transitionId);
-}
-
-function finishShuffle(token, result) {
-  if (!sameToken(workerJob?.token, token)) return;
-  workerJob = null;
-  command({ type: 'SHUFFLE_COMMIT', token, result }, 'return-panel');
-}
-
-function fallbackShuffle(request) {
-  // Keep Cancel responsive before the bounded synchronous fallback begins.
-  setTimeout(() => {
-    if (!sameToken(workerJob?.token, request.token)) return;
-    let result;
-    try { result = buildShuffle(request); } catch {}
-    finishShuffle(request.token, result);
-  }, 0);
-}
-
-function startShuffle(request) {
-  if (!request || sameToken(workerJob?.token, request.token)) return;
-  workerJob = request;
-  try {
-    if (!worker) {
-      const instance = new Worker(new URL('../features/noi-cap/shuffle-worker.js', import.meta.url), { type: 'module' });
-      worker = instance;
-      const recover = () => {
-        if (worker !== instance) return;
-        instance.terminate();
-        worker = null;
-        if (workerJob) fallbackShuffle(workerJob);
-      };
-      instance.addEventListener('message', ({ data }) => {
-        if (worker === instance) finishShuffle(data?.token, data?.result);
-      });
-      instance.addEventListener('error', recover);
-      instance.addEventListener('messageerror', recover);
-    }
-    worker.postMessage(request);
-  } catch {
-    worker?.terminate();
-    worker = null;
-    // Some browsers reject module workers before the load event.
-    fallbackShuffle(request);
-  }
-}
+const shuffleController = createShuffleController({
+  workerUrl: new URL('../features/noi-cap/shuffle-worker.js', import.meta.url),
+  buildShuffle,
+  onCommit: (token, result) => command({ type: 'SHUFFLE_COMMIT', token, result }, 'return-panel'),
+});
 
 function command(action, focus = null) {
   const previous = state;
@@ -486,10 +345,10 @@ function command(action, focus = null) {
     } else if (state.notice === 'invalid-pair' && state.selected !== previous.selected) playSound('miss');
     else if (state.selected !== previous.selected && state.selected != null) playSound('select');
   }
-  if (state.shuffleRequest == null && sameToken(workerJob?.token, previous.shuffleRequest?.token)) workerJob = null;
+  if (state.shuffleRequest == null) shuffleController.cancelIfMatches(previous.shuffleRequest?.token);
   render();
   settleRoute();
-  if (state.shuffleRequest && state.shuffleRequest !== previous.shuffleRequest) startShuffle(state.shuffleRequest);
+  shuffleController.syncFromState(state.shuffleRequest, previous.shuffleRequest);
   const showingPanel = !panel.hidden;
   const focusTarget = resolveFocusAction({ focus, showingPanel, scrollHidden: scroll.hidden, menu, priorOverlay, state, previous, oldIndex, ownedVisible, ownedVisibleTile });
   if (focusTarget === 'board') focusTile(action.type === 'RESUME' ? focusIndex : -1, true);

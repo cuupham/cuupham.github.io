@@ -1,7 +1,7 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import '../features/shared/game-common.js';
-import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
+import { createTonePlayer } from '../features/shared/audio.js';
 import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
@@ -35,7 +35,7 @@ let turnsLeft = TURN_COUNT;
 let catches = [0, 0, 0];
 let fishIndex;
 let timer;
-let audio;
+const tonePlayer = createTonePlayer();
 
 function loadBest() {
   try {
@@ -56,18 +56,8 @@ function saveBest() {
   bestOutput.value = best;
 }
 
-function openAudio() {
-  const AudioContext = getAudioContextConstructor();
-  if (!AudioContext) return;
-  try {
-    audio ??= new AudioContext();
-    if (audio.state === 'suspended') void audio.resume().catch(() => {});
-  } catch {}
-}
-
 function beep(frequency, delay = 0) {
-  if (!audio || audio.state !== 'running') return;
-  playTone(audio, { from: frequency, duration: 0.1, type: 'triangle', delay: delay, gain: 0.045 });
+  tonePlayer.play({ from: frequency, duration: 0.1, type: 'triangle', delay: delay, gain: 0.045 });
 }
 
 function renderHud() {
@@ -102,7 +92,7 @@ function startTurn() {
 
 function startGame() {
   clearTimeout(timer);
-  openAudio();
+  tonePlayer.unlock();
   score = 0;
   turnsLeft = TURN_COUNT;
   catches = [0, 0, 0];

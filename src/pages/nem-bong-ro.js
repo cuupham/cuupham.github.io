@@ -1,12 +1,12 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { readGameScore, writeGameRecord } from '../features/shared/game-common.js';
-import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
+import { readGameScore, reducedMotionQuery, writeGameRecord } from '../features/shared/game-common.js';
+import { createTonePlayer } from '../features/shared/audio.js';
 
 initThemeToggle();
 initReveal();
 
-const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+const reducedMotion = reducedMotionQuery();
 
 // Giữ nguyên khóa cũ để không làm mất kỷ lục đã có.
 const STORAGE_KEY = 'tobirift:nem-bong-ro:best';
@@ -76,7 +76,7 @@ let shotNumber = 1;
 let score = 0;
 let hits = 0;
 let best = loadBest();
-let audio;
+const tonePlayer = createTonePlayer();
 let flight;
 let animationFrame;
 let practice = false;
@@ -98,18 +98,8 @@ function saveBest() {
   bestOutput.value = best;
 }
 
-function unlockAudio() {
-  const AudioContext = getAudioContextConstructor();
-  if (!AudioContext) return;
-  try {
-    audio ??= new AudioContext();
-    if (audio.state !== 'running') void audio.resume().catch(() => {});
-  } catch {}
-}
-
 function beep(from, to, duration, delay = 0) {
-  if (audio?.state !== 'running') return;
-  playTone(audio, { from: from, to: to, duration: duration, type: 'triangle', delay: delay, gain: .065 });
+  tonePlayer.play({ from: from, to: to, duration: duration, type: 'triangle', delay: delay, gain: .065 });
 }
 
 function pointsForPosition(x) {
@@ -343,7 +333,7 @@ function updateOpeningMode() {
 }
 
 function startGame() {
-  unlockAudio();
+  tonePlayer.unlock();
   best = Math.max(best, loadBest());
   bestOutput.value = best;
   completedShots = 0;
@@ -433,7 +423,7 @@ function animate(now) {
 
 function shoot() {
   if (playArea.dataset.phase !== 'playing' || flight) return;
-  unlockAudio();
+  tonePlayer.unlock();
   const aim = readAim();
   // Chỉ tính điểm khi cả bóng lọt qua miệng rổ trên nhánh đi xuống.
   const rimTime = descendingTime(aim.vy, RIM_Y);

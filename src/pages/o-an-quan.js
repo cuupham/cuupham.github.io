@@ -5,8 +5,8 @@ import {
   PLAYER, COMPUTER, ROWS, ROYAL_PITS, PIT_COUNT, ROYAL_POINTS, MAX_POINTS,
   initialGame, pitSize, capturePoints, scores, planMove, resolveMove,
 } from '../features/o-an-quan/rules.js';
-import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
-import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
+import { createTonePlayer } from '../features/shared/audio.js';
+import { readStorageText, reducedMotionQuery, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
 initReveal();
@@ -34,14 +34,14 @@ const startButton = document.querySelector('#start');
 const restartButton = document.querySelector('#restart');
 const rulesButton = document.querySelector('#rules');
 const rulesDialog = document.querySelector('#rules-dialog');
-const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+const reducedMotion = reducedMotionQuery();
 
 let best = loadBest();
 let game = initialGame();
 let selected = null;
 let highlighted = null;
 let timer;
-let audio;
+const tonePlayer = createTonePlayer();
 
 function loadBest() {
   try {
@@ -59,18 +59,8 @@ function renderBest() {
   bestOutput.value = `${best.wins} ván thắng · Hiệu điểm ${margin}`;
 }
 
-function openAudio() {
-  const AudioContext = getAudioContextConstructor();
-  if (!AudioContext) return;
-  try {
-    audio ??= new AudioContext();
-    if (audio.state === 'suspended') void audio.resume().catch(() => {});
-  } catch {}
-}
-
 function beep(frequency, delay = 0) {
-  if (audio?.state !== 'running') return;
-  playTone(audio, { from: frequency, duration: 0.1, type: 'triangle', delay: delay, gain: 0.037 });
+  tonePlayer.play({ from: frequency, duration: 0.1, type: 'triangle', delay: delay, gain: 0.037 });
 }
 
 function renderPit(index, board = game.board) {
@@ -129,7 +119,7 @@ function playerTurn(message, focusBoard = false) {
 function startGame() {
   clearTimeout(timer);
   clearHighlight();
-  openAudio();
+  tonePlayer.unlock();
   game = initialGame();
   selected = null;
   renderBoard();
@@ -282,7 +272,7 @@ for (const index of ROWS[PLAYER]) {
 for (const button of directionButtons) {
   button.addEventListener('click', () => {
     if (directions.hidden) return;
-    openAudio();
+    tonePlayer.unlock();
     const direction = Number(button.dataset.direction);
     const message = `Bạn rải ${direction === -1 ? 'trái' : 'phải'} từ ô dân ${selected + 1}.`;
     const move = planMove(game, selected, direction);

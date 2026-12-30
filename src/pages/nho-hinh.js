@@ -1,7 +1,7 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { createGameObjectImage, GAME_OBJECTS } from '../features/shared/game-object-art.js?v=5becb861fd74';
-import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
+import { createTonePlayer } from '../features/shared/audio.js';
 import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
@@ -55,7 +55,7 @@ let deadline = 0;
 let previewTimer;
 let clockTimer;
 let mismatchTimer;
-let audio;
+const tonePlayer = createTonePlayer();
 
 const tiles = Array.from({ length: SYMBOLS.length * 2 }, (_, index) => {
   const button = document.createElement('button');
@@ -84,18 +84,8 @@ function updateBest(score) {
   } catch {}
 }
 
-function openAudio() {
-  const AudioContext = getAudioContextConstructor();
-  if (!AudioContext) return;
-  try {
-    audio ??= new AudioContext();
-    if (audio.state === 'suspended') void audio.resume().catch(() => {});
-  } catch {}
-}
-
 function beep(from, to, duration, delay = 0) {
-  if (audio?.state !== 'running') return;
-  playTone(audio, { from: from, to: to, duration: duration, type: 'triangle', delay: delay, gain: .05 });
+  tonePlayer.play({ from: from, to: to, duration: duration, type: 'triangle', delay: delay, gain: .05 });
 }
 
 function shuffleDeck() {
@@ -214,7 +204,7 @@ function showPlayDeck() {
 }
 
 function startRound() {
-  openAudio();
+  tonePlayer.unlock();
   deck = shuffleDeck();
   roundFaces = dealFaces();
   matched.clear();
@@ -275,7 +265,7 @@ function finishRound(won) {
 function flipTile(index) {
   if (phase !== 'playing' || !updateClock()) return;
   if (matched.has(index) || flipped.includes(index) || flipped.length === 2) return;
-  openAudio();
+  tonePlayer.unlock();
   beep(400, 530, .08);
   selectTile(index);
   flipped.push(index);

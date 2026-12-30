@@ -1,7 +1,7 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
-import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
+import { createTonePlayer } from '../features/shared/audio.js';
+import { clamp, readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
 initReveal();
@@ -41,7 +41,7 @@ let nextSpawn;
 let lastLane;
 let secondsLeft;
 let frame;
-let audio;
+const tonePlayer = createTonePlayer();
 let logicalHeight;
 let boardHeight;
 let diameter;
@@ -56,18 +56,8 @@ function loadBest() {
   return 0;
 }
 
-function unlockAudio() {
-  const AudioContext = getAudioContextConstructor();
-  if (!AudioContext) return;
-  try {
-    audio ??= new AudioContext();
-    if (audio.state !== 'running') void audio.resume().catch(() => {});
-  } catch {}
-}
-
 function beep([from, to, duration]) {
-  if (audio?.state !== 'running') return;
-  playTone(audio, { from: from, to: to, type: 'triangle', gain: volume });
+  tonePlayer.play({ from: from, to: to, type: 'triangle', gain: volume });
 }
 
 function readBoardSizes() {
@@ -109,7 +99,7 @@ function renderBubble(bubble) {
 
 function showTime(remaining) {
   // The first animation timestamp may precede the start click.
-  const seconds = Math.ceil(Math.min(DURATION_MS, Math.max(0, remaining)) / 1000);
+  const seconds = Math.ceil(clamp(remaining, 0, DURATION_MS) / 1000);
   if (seconds === secondsLeft) return;
   secondsLeft = seconds;
   timeOutput.value = `${seconds} giây`;
@@ -272,7 +262,7 @@ function revealReplay() {
 
 start.addEventListener('click', () => {
   if (playArea.dataset.phase === 'playing') return;
-  unlockAudio();
+  tonePlayer.unlock();
   score = 0;
   popped = 0;
   scoreOutput.value = score;

@@ -1,8 +1,8 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { setupHiDpiCanvas } from '../features/shared/canvas-dpr.js';
-import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
-import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
+import { createTonePlayer } from '../features/shared/audio.js';
+import { clamp, readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
 initReveal();
@@ -49,7 +49,7 @@ let startedAt;
 let nextWave;
 let waveNumber;
 let frameId;
-let audio;
+const tonePlayer = createTonePlayer();
 let targets = [];
 let particles = [];
 let trail = [];
@@ -80,18 +80,8 @@ function updateScore() {
   bestOutput.value = best;
 }
 
-function openAudio() {
-  const AudioContext = getAudioContextConstructor();
-  if (!AudioContext) return;
-  try {
-    audio ??= new AudioContext();
-    if (audio.state === 'suspended') void audio.resume().catch(() => {});
-  } catch {}
-}
-
 function beep(from, to) {
-  if (audio?.state !== 'running') return;
-  playTone(audio, { from: from, to: to, duration: .15, type: 'triangle', gain: .055 });
+  tonePlayer.play({ from: from, to: to, duration: .15, type: 'triangle', gain: .055 });
 }
 
 function ellipse(x, y, radiusX, radiusY, fill, angle = 0) {
@@ -326,7 +316,7 @@ function finish(message) {
 function startRound() {
   cancelAnimationFrame(frameId);
   stopPointer();
-  openAudio();
+  tonePlayer.unlock();
   startedAt = performance.now();
   nextWave = startedAt + 250;
   waveNumber = 0;
@@ -368,7 +358,7 @@ function slice(from, to, now) {
     const offsetX = target.x - from.x;
     const offsetY = target.y - from.y;
     const projection = (offsetX * dx + offsetY * dy) / lengthSquared;
-    const closest = Math.max(0, Math.min(1, projection));
+    const closest = clamp(projection, 0, 1);
     const distance = Math.hypot(offsetX - dx * closest, offsetY - dy * closest);
     if (distance <= target.radius) hits.push({ target, closest });
   }
@@ -470,8 +460,8 @@ canvas.addEventListener('keydown', event => {
   const from = keyboardPoint;
   const [dx, dy] = direction;
   keyboardPoint = {
-    x: Math.max(0, Math.min(width, from.x + dx * 24)),
-    y: Math.max(0, Math.min(height, from.y + dy * 24)),
+    x: clamp(from.x + dx * 24, 0, width),
+    y: clamp(from.y + dy * 24, 0, height),
   };
   if (keyboardSlicing) slice(from, keyboardPoint, performance.now());
 });

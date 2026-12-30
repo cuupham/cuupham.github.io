@@ -1,7 +1,7 @@
-import { bestKey, readStorageText, writeStorageText } from '../features/shared/game-common.js';
+import { bestKey, clamp, readStorageText, reducedMotionQuery, writeStorageText } from '../features/shared/game-common.js';
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
+import { createTonePlayer } from '../features/shared/audio.js';
 
 initThemeToggle();
 initReveal();
@@ -15,7 +15,7 @@ const SIDE_MARGIN = 18;
 const COLLAPSE_SECONDS = 0.65;
 const BEST_KEY = bestKey('xay-thap');
 const BASE = { x: 130, width: 100 };
-const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+const reducedMotion = reducedMotionQuery();
 
 const game = document.querySelector('.xay-thap-game');
 const siteHeader = document.querySelector('.site-header');
@@ -39,7 +39,7 @@ let collapseTime = 0;
 let flashUntil = 0;
 let offcut;
 let lastFrame;
-let audio;
+const tonePlayer = createTonePlayer();
 let best = 0;
 
 try {
@@ -54,20 +54,8 @@ board.width = WIDTH * dpr;
 board.height = HEIGHT * dpr;
 context.setTransform(board.width / WIDTH, 0, 0, board.height / HEIGHT, 0, 0);
 
-function unlockAudio() {
-  try {
-    const AudioContext = getAudioContextConstructor();
-    if (!AudioContext) return;
-    audio ??= new AudioContext();
-    if (audio.state === 'suspended') audio.resume().catch(() => {});
-  } catch {
-    // Vẫn chơi được khi trình duyệt không phát âm thanh.
-  }
-}
-
 function beep(frequency, duration) {
-  if (audio?.state !== 'running') return;
-  playTone(audio, { from: frequency, duration, type: 'sine', gain: 0.09, attack: 0.01 });
+  tonePlayer.play({ from: frequency, duration, type: 'sine', gain: 0.09, attack: 0.01 });
 }
 
 function spawnBlock() {
@@ -92,7 +80,7 @@ function showPlayDeck() {
 }
 
 function start() {
-  unlockAudio();
+  tonePlayer.unlock();
   tower = [BASE];
   camera = 0;
   flashUntil = 0;
@@ -110,7 +98,7 @@ function start() {
 
 function drop() {
   if (state !== 'swinging') return;
-  unlockAudio();
+  tonePlayer.unlock();
   beep(600, 0.08);
   state = 'dropping';
 }
@@ -220,7 +208,7 @@ function render(now) {
 }
 
 function frame(now) {
-  const dt = Math.max(0, Math.min((now - lastFrame) / 1000, 0.05));
+  const dt = clamp((now - lastFrame) / 1000, 0, 0.05);
   lastFrame = now;
 
   if (state === 'swinging') {
@@ -230,7 +218,7 @@ function frame(now) {
     block.x += speed * direction * dt;
     if (block.x < SIDE_MARGIN || block.x > rightEdge) {
       direction *= -1;
-      const edge = Math.min(rightEdge, Math.max(SIDE_MARGIN, block.x));
+      const edge = clamp(block.x, SIDE_MARGIN, rightEdge);
       block.x = 2 * edge - block.x;
     }
   } else if (state === 'dropping') {

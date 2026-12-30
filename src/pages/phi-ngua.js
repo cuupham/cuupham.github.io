@@ -1,8 +1,8 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { setupHiDpiCanvas } from '../features/shared/canvas-dpr.js';
-import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
-import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
+import { createTonePlayer } from '../features/shared/audio.js';
+import { clamp, readStorageText, reducedMotionQuery, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
 initReveal();
@@ -50,7 +50,7 @@ let round;
 let lastFrame;
 let pointer;
 let best = loadBest();
-let audio;
+const tonePlayer = createTonePlayer();
 
 function loadBest() {
   try {
@@ -69,18 +69,8 @@ function saveBest() {
   } catch {}
 }
 
-function unlockAudio() {
-  const AudioContext = getAudioContextConstructor();
-  if (!AudioContext) return;
-  try {
-    audio ??= new AudioContext();
-    if (audio.state !== 'running') void audio.resume().catch(() => {});
-  } catch {}
-}
-
 function beep(from, to, duration, delay = 0) {
-  if (audio?.state !== 'running') return;
-  playTone(audio, { from: from, to: to, duration: duration, type: 'triangle', delay: delay, gain: .065 });
+  tonePlayer.play({ from: from, to: to, duration: duration, type: 'triangle', delay: delay, gain: .065 });
 }
 
 function isPlaying() {
@@ -141,7 +131,7 @@ function addFence() {
 
 function startRound() {
   if (isPlaying()) return;
-  unlockAudio();
+  tonePlayer.unlock();
   best = Math.max(best, loadBest());
   round = {
     elapsed: 0,
@@ -220,7 +210,7 @@ function fenceOffset(fence) {
 
 function tick(now) {
   // Bound the step after a stalled frame so the horse cannot skip a fence.
-  const dt = Math.min(Math.max(0, now - lastFrame) / 1000, .04);
+  const dt = clamp((now - lastFrame) / 1000, 0, .04);
   lastFrame = now;
   round.elapsed += dt;
 
@@ -379,7 +369,7 @@ function createHorseArt() {
 
 const trackArt = createTrackArt();
 const horseArt = createHorseArt();
-const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+const reducedMotion = reducedMotionQuery();
 
 function drawTrack(distance) {
   const scroll = distance * PIXELS_PER_METER;

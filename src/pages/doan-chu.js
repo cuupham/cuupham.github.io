@@ -1,6 +1,6 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { createAudioContext, getAudioContextConstructor, playTone, unlockAudioContext } from '../features/shared/audio.js';
+import { createTonePlayer } from '../features/shared/audio.js';
 import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 const WORD_LENGTH = 5;
@@ -87,11 +87,10 @@ const keyboard = document.querySelector('#keyboard');
 const attempts = document.querySelector('#attempts');
 const best = document.querySelector('#best');
 const streak = document.querySelector('#streak');
-const AudioContext = getAudioContextConstructor();
+const tonePlayer = createTonePlayer({ requireRunning: false });
 
 const wordList = Object.keys(WORDS);
 const submittedGuesses = new Map();
-let audioContext;
 let solution;
 let record = readRecord();
 let guess = '';
@@ -150,11 +149,7 @@ function renderHud() {
 }
 
 function beep(frequency, duration = 0.08) {
-  try {
-    audioContext ??= createAudioContext();
-    unlockAudioContext(audioContext);
-    playTone(audioContext, { from: frequency, duration: duration, gain: 0.05 });
-  } catch {}
+  tonePlayer.play({ from: frequency, duration: duration, gain: 0.05 });
 }
 
 function scoreGuess(word, target) {

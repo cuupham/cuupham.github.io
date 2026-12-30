@@ -2,8 +2,8 @@ import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { restoreLibraryReturn } from '../features/catalog/return-link.js';
 import { setupHiDpiCanvas } from '../features/shared/canvas-dpr.js';
-import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
-import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
+import { createTonePlayer } from '../features/shared/audio.js';
+import { readStorageText, reducedMotionQuery, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
 initReveal();
@@ -38,7 +38,7 @@ const scoreOutput = document.querySelector('#score');
 const countOutput = document.querySelector('#constellations');
 const timeOutput = document.querySelector('#time-left');
 const bestOutput = document.querySelector('#best');
-const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+const reducedMotion = reducedMotionQuery();
 
 // Keep the original pre-game RNG stream. Only flecks on the frame are painted.
 const backgroundStars = Array.from({ length: 95 }, () => ({
@@ -59,7 +59,7 @@ const palettes = {
 
 let round;
 let best = loadBest();
-let audio;
+const tonePlayer = createTonePlayer();
 let frameId;
 
 function loadBest() {
@@ -79,18 +79,8 @@ function saveBest() {
   } catch {}
 }
 
-function unlockAudio() {
-  const AudioContext = getAudioContextConstructor();
-  if (!AudioContext) return;
-  try {
-    audio ??= new AudioContext();
-    if (audio.state !== 'running') void audio.resume().catch(() => {});
-  } catch {}
-}
-
 function beep(from, to, duration, delay = 0) {
-  if (audio?.state !== 'running') return;
-  playTone(audio, { from: from, to: to, duration: duration, type: 'triangle', delay: delay, gain: .065 });
+  tonePlayer.play({ from: from, to: to, duration: duration, type: 'triangle', delay: delay, gain: .065 });
 }
 
 function createStars() {
@@ -141,7 +131,7 @@ function ownsGameFocus() {
 
 function startRound() {
   if (isPlaying()) return;
-  unlockAudio();
+  tonePlayer.unlock();
   best = Math.max(best, loadBest());
   round = { completed: 0, score: 0 };
   nextConstellation();

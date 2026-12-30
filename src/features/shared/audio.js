@@ -13,7 +13,7 @@ export function createAudioContext() {
 }
 
 export function unlockAudioContext(context) {
-  if (!context || context.state !== 'suspended') return;
+  if (!context || context.state === 'running' || context.state === 'closed') return;
   void context.resume?.().catch(() => {});
 }
 
@@ -76,6 +76,7 @@ export function createTonePlayer({ enabled = () => true, requireRunning = true }
     return context;
   };
   return {
+    get supported() { return Boolean(getAudioContextConstructor()); },
     get context() { return context; },
     unlock,
     play(options) {

@@ -1,6 +1,6 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
+import { createTonePlayer } from '../features/shared/audio.js';
 import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
@@ -38,7 +38,7 @@ let selectedIndex = 0;
 let wrongCell;
 let deadline;
 let timer;
-let audio;
+const tonePlayer = createTonePlayer();
 let best = loadBest();
 bestOutput.value = best;
 
@@ -71,18 +71,8 @@ function saveBest(score) {
   }
 }
 
-function unlockAudio() {
-  const AudioContext = getAudioContextConstructor();
-  if (!AudioContext) return;
-  try {
-    audio ??= new AudioContext();
-    if (audio.state !== 'running') void audio.resume().catch(() => {});
-  } catch {}
-}
-
 function beep(from, to, duration, delay = 0) {
-  if (audio?.state !== 'running') return;
-  playTone(audio, { from: from, to: to, duration: duration, type: 'triangle', delay: delay, gain: .065 });
+  tonePlayer.play({ from: from, to: to, duration: duration, type: 'triangle', delay: delay, gain: .065 });
 }
 
 function randomIndex(length) {
@@ -149,7 +139,7 @@ function beginRound(message) {
 
 function startGame() {
   if (playArea.dataset.phase === 'playing') return;
-  unlockAudio();
+  tonePlayer.unlock();
   best = Math.max(best, loadBest());
   bestOutput.value = best;
   roundNumber = 0;
