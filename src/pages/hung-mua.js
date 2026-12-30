@@ -1,6 +1,6 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { getAudioContextConstructor } from '../features/shared/audio.js';
+import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
 import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
@@ -59,19 +59,7 @@ function unlockAudio() {
 
 function beep(isBolt) {
   if (audio?.state !== 'running') return;
-
-  const now = audio.currentTime;
-  const end = now + (isBolt ? .18 : .09);
-  const oscillator = audio.createOscillator();
-  const gain = audio.createGain();
-  oscillator.type = isBolt ? 'triangle' : 'sine';
-  oscillator.frequency.setValueAtTime(isBolt ? 180 : 740, now);
-  oscillator.frequency.exponentialRampToValueAtTime(isBolt ? 85 : 990, end);
-  gain.gain.setValueAtTime(.07, now);
-  gain.gain.exponentialRampToValueAtTime(.001, end);
-  oscillator.connect(gain).connect(audio.destination);
-  oscillator.start(now);
-  oscillator.stop(end);
+  playTone(audio, { from: isBolt ? 180 : 740, to: isBolt ? 85 : 990, duration: (isBolt ? .18 : .09), type: isBolt ? 'triangle' : 'sine', gain: .07 });
 }
 
 function moveBucket(x) {

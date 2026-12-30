@@ -1,6 +1,6 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { getAudioContextConstructor } from '../features/shared/audio.js';
+import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
 import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
@@ -107,18 +107,7 @@ function openAudio() {
 
 function beep(correct) {
   if (audio?.state !== 'running') return;
-  const start = audio.currentTime;
-  const stop = start + .15;
-  const oscillator = audio.createOscillator();
-  const gain = audio.createGain();
-  oscillator.type = 'triangle';
-  oscillator.frequency.setValueAtTime(correct ? 520 : 240, start);
-  oscillator.frequency.exponentialRampToValueAtTime(correct ? 780 : 140, stop);
-  gain.gain.setValueAtTime(.055, start);
-  gain.gain.exponentialRampToValueAtTime(.001, stop);
-  oscillator.connect(gain).connect(audio.destination);
-  oscillator.start(start);
-  oscillator.stop(stop);
+  playTone(audio, { from: correct ? 520 : 240, to: correct ? 780 : 140, duration: .15, type: 'triangle', gain: .055 });
 }
 
 function availableWords(letter) {

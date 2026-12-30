@@ -3,7 +3,7 @@ import { initReveal } from '../features/reveal/reveal.js';
 import { THEMES } from '../features/tim-chu/word-bank.js';
 import { makePuzzle, SIZE, STAGES } from '../features/tim-chu/puzzle.js';
 import { BEST_TIM_CHU_KEY, LEGACY_TIM_CHU_KEY } from '../features/tim-chu/records.js';
-import { getAudioContextConstructor } from '../features/shared/audio.js';
+import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
 import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
@@ -139,17 +139,7 @@ function openAudio() {
 
 function beep(frequency, delay = 0) {
   if (!audio || audio.state !== 'running') return;
-  const start = audio.currentTime + delay;
-  const end = start + 0.09;
-  const oscillator = audio.createOscillator();
-  const gain = audio.createGain();
-  oscillator.type = 'triangle';
-  oscillator.frequency.value = frequency;
-  gain.gain.setValueAtTime(0.045, start);
-  gain.gain.exponentialRampToValueAtTime(0.001, end);
-  oscillator.connect(gain).connect(audio.destination);
-  oscillator.start(start);
-  oscillator.stop(end);
+  playTone(audio, { from: frequency, duration: 0.09, type: 'triangle', delay: delay, gain: 0.045 });
 }
 
 function renderTime(seconds) {

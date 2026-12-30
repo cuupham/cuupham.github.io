@@ -1,7 +1,7 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { readGameScore, recordGamePlay, writeStorageText } from '../features/shared/game-common.js';
-import { getAudioContextConstructor } from '../features/shared/audio.js';
+import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
 
 initThemeToggle();
 initReveal();
@@ -71,17 +71,7 @@ function unlockAudio() {
 
 function beep(frequency, duration = .16) {
   if (audio?.state !== 'running') return;
-
-  const now = audio.currentTime;
-  const end = now + duration;
-  const oscillator = audio.createOscillator();
-  const gain = audio.createGain();
-  oscillator.frequency.setValueAtTime(frequency, now);
-  gain.gain.setValueAtTime(.07, now);
-  gain.gain.exponentialRampToValueAtTime(.001, end);
-  oscillator.connect(gain).connect(audio.destination);
-  oscillator.start(now);
-  oscillator.stop(end);
+  playTone(audio, { from: frequency, duration, gain: .07 });
 }
 
 function resetTugs() {

@@ -1,6 +1,6 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { getAudioContextConstructor } from '../features/shared/audio.js';
+import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
 import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
@@ -66,17 +66,7 @@ function unlockAudio() {
 function beep(kind) {
   if (audio?.state !== 'running') return;
   const [pitch, endPitch, duration] = BEEPS[kind];
-  const now = audio.currentTime;
-  const end = now + duration;
-  const oscillator = audio.createOscillator();
-  const gain = audio.createGain();
-  oscillator.frequency.setValueAtTime(pitch, now);
-  oscillator.frequency.exponentialRampToValueAtTime(endPitch, end);
-  gain.gain.setValueAtTime(.12, now);
-  gain.gain.exponentialRampToValueAtTime(.001, end);
-  oscillator.connect(gain).connect(audio.destination);
-  oscillator.start(now);
-  oscillator.stop(end);
+  playTone(audio, { from: pitch, to: endPitch, duration, gain: .12 });
 }
 
 function ownsLetterFocus(element) {

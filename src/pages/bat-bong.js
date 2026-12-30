@@ -1,7 +1,7 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { setupHiDpiCanvas } from '../features/shared/canvas-dpr.js';
-import { getAudioContextConstructor } from '../features/shared/audio.js';
+import { getAudioContextConstructor, playTone as playSynthTone } from '../features/shared/audio.js';
 import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
@@ -134,17 +134,7 @@ function unlockAudio() {
 
 function playTone([from, to, duration]) {
   if (audio?.state !== 'running') return;
-  const now = audio.currentTime;
-  const oscillator = audio.createOscillator();
-  const gain = audio.createGain();
-  oscillator.type = 'triangle';
-  oscillator.frequency.setValueAtTime(from, now);
-  oscillator.frequency.exponentialRampToValueAtTime(to, now + duration);
-  gain.gain.setValueAtTime(0.08, now);
-  gain.gain.exponentialRampToValueAtTime(0.001, now + duration);
-  oscillator.connect(gain).connect(audio.destination);
-  oscillator.start(now);
-  oscillator.stop(now + duration);
+  playSynthTone(audio, { from: from, to: to, duration: duration, type: 'triangle', gain: 0.08 });
 }
 
 function circle(x, y, radius, color) {

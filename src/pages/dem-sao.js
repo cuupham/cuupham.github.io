@@ -1,6 +1,6 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { getAudioContextConstructor } from '../features/shared/audio.js';
+import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
 import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
@@ -69,17 +69,7 @@ function unlockAudio() {
 function beep(kind, delay = 0) {
   if (audio?.state !== 'running') return;
   const [pitch, endPitch, duration] = BEEPS[kind];
-  const begins = audio.currentTime + delay;
-  const ends = begins + duration;
-  const oscillator = audio.createOscillator();
-  const gain = audio.createGain();
-  oscillator.frequency.setValueAtTime(pitch, begins);
-  oscillator.frequency.exponentialRampToValueAtTime(endPitch, ends);
-  gain.gain.setValueAtTime(.12, begins);
-  gain.gain.exponentialRampToValueAtTime(.001, ends);
-  oscillator.connect(gain).connect(audio.destination);
-  oscillator.start(begins);
-  oscillator.stop(ends);
+  playTone(audio, { from: pitch, to: endPitch, duration, delay, gain: .12 });
 }
 
 function randomInt(min, max) {

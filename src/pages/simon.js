@@ -1,7 +1,7 @@
 import { readGameScore, readStorageText, writeGameRecord } from '../features/shared/game-common.js';
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { getAudioContextConstructor } from '../features/shared/audio.js';
+import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
 
 initThemeToggle();
 initReveal();
@@ -55,31 +55,23 @@ function enableAudio() {
   }
 }
 
-function playTone(index, milliseconds) {
+function playToneNote(index, milliseconds) {
   if (audioContext?.state !== 'running') return;
-  const oscillator = audioContext.createOscillator();
-  const volume = audioContext.createGain();
-  const start = audioContext.currentTime;
-  const end = start + milliseconds / 1000;
-  oscillator.frequency.value = tones[index];
-  volume.gain.setValueAtTime(0, start);
-  volume.gain.linearRampToValueAtTime(.12, start + .02);
-  volume.gain.linearRampToValueAtTime(.12, end - .04);
-  volume.gain.linearRampToValueAtTime(0, end);
-  oscillator.connect(volume);
-  volume.connect(audioContext.destination);
-  oscillator.start(start);
-  oscillator.stop(end);
-  oscillator.onended = () => {
-    oscillator.disconnect();
-    volume.disconnect();
-  };
+  playTone(audioContext, {
+    from: tones[index],
+    duration: milliseconds / 1000,
+    gain: .12,
+    endGain: 0,
+    attack: .02,
+    release: .04,
+    disconnect: true,
+  });
 }
 
 function flashPad(index, duration) {
   clearTimeout(flashTimers[index]);
   pads[index].classList.add('is-lit');
-  playTone(index, duration);
+  playToneNote(index, duration);
   flashTimers[index] = setTimeout(() => pads[index].classList.remove('is-lit'), duration);
 }
 

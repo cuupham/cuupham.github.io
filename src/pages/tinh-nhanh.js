@@ -1,7 +1,7 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { createGameOverlay } from '../features/overlay/game-overlay.js';
-import { getAudioContextConstructor } from '../features/shared/audio.js';
+import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
 import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 const QUESTION_MS = 10_000;
@@ -85,21 +85,7 @@ async function enableAudio() {
 
 function beep(frequency, duration) {
   if (audio?.state !== 'running') return;
-
-  const oscillator = audio.createOscillator();
-  const volume = audio.createGain();
-  const now = audio.currentTime;
-  oscillator.frequency.value = frequency;
-  volume.gain.setValueAtTime(0, now);
-  volume.gain.linearRampToValueAtTime(.08, now + .01);
-  volume.gain.linearRampToValueAtTime(0, now + duration);
-  oscillator.connect(volume).connect(audio.destination);
-  oscillator.start(now);
-  oscillator.stop(now + duration);
-  oscillator.onended = () => {
-    oscillator.disconnect();
-    volume.disconnect();
-  };
+  playTone(audio, { from: frequency, duration: duration, gain: .08, endGain: 0, attack: .01, disconnect: true });
 }
 
 function renderStats() {

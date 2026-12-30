@@ -1,7 +1,7 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { setupHiDpiCanvas } from '../features/shared/canvas-dpr.js';
-import { getAudioContextConstructor } from '../features/shared/audio.js';
+import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
 import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
@@ -91,18 +91,7 @@ function openAudio() {
 
 function beep(from, to) {
   if (audio?.state !== 'running') return;
-  const start = audio.currentTime;
-  const stop = start + .15;
-  const oscillator = audio.createOscillator();
-  const gain = audio.createGain();
-  oscillator.type = 'triangle';
-  oscillator.frequency.setValueAtTime(from, start);
-  oscillator.frequency.exponentialRampToValueAtTime(to, stop);
-  gain.gain.setValueAtTime(.055, start);
-  gain.gain.exponentialRampToValueAtTime(.001, stop);
-  oscillator.connect(gain).connect(audio.destination);
-  oscillator.start(start);
-  oscillator.stop(stop);
+  playTone(audio, { from: from, to: to, duration: .15, type: 'triangle', gain: .055 });
 }
 
 function ellipse(x, y, radiusX, radiusY, fill, angle = 0) {

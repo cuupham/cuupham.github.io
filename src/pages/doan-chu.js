@@ -1,6 +1,6 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { getAudioContextConstructor } from '../features/shared/audio.js';
+import { createAudioContext, getAudioContextConstructor, playTone, unlockAudioContext } from '../features/shared/audio.js';
 import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 const WORD_LENGTH = 5;
@@ -150,20 +150,10 @@ function renderHud() {
 }
 
 function beep(frequency, duration = 0.08) {
-  if (!AudioContext) return;
   try {
-    audioContext ??= new AudioContext();
-    if (audioContext.state === 'suspended') audioContext.resume().catch(() => {});
-    const oscillator = audioContext.createOscillator();
-    const gain = audioContext.createGain();
-    const now = audioContext.currentTime;
-    oscillator.frequency.value = frequency;
-    gain.gain.setValueAtTime(0.05, now);
-    gain.gain.exponentialRampToValueAtTime(0.001, now + duration);
-    oscillator.connect(gain);
-    gain.connect(audioContext.destination);
-    oscillator.start(now);
-    oscillator.stop(now + duration);
+    audioContext ??= createAudioContext();
+    unlockAudioContext(audioContext);
+    playTone(audioContext, { from: frequency, duration: duration, gain: 0.05 });
   } catch {}
 }
 

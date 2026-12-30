@@ -1,6 +1,6 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { getAudioContextConstructor } from '../features/shared/audio.js';
+import { createAudioContext, playTone, unlockAudioContext } from '../features/shared/audio.js';
 import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
@@ -69,25 +69,11 @@ function updateBest(score) {
 }
 
 async function beep(from, to, duration) {
-  const AudioContext = getAudioContextConstructor();
-  if (!AudioContext) return;
+  if (audio.state !== 'running') return;
   try {
-    audio ??= new AudioContext();
-    if (audio.state === 'suspended') await audio.resume();
-    if (audio.state !== 'running') return;
-
-    const start = audio.currentTime;
-    const end = start + duration;
-    const oscillator = audio.createOscillator();
-    const gain = audio.createGain();
-    oscillator.type = 'triangle';
-    oscillator.frequency.setValueAtTime(from, start);
-    oscillator.frequency.exponentialRampToValueAtTime(to, end);
-    gain.gain.setValueAtTime(.055, start);
-    gain.gain.exponentialRampToValueAtTime(.001, end);
-    oscillator.connect(gain).connect(audio.destination);
-    oscillator.start(start);
-    oscillator.stop(end);
+    audio ??= createAudioContext();
+    unlockAudioContext(audio);
+    playTone(audio, { from: from, to: to, duration: duration, type: 'triangle', gain: .055 });
   } catch {}
 }
 

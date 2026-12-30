@@ -2,7 +2,7 @@ import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { createGameOverlay } from '../features/overlay/game-overlay.js';
 import { SWIPE_MIN_PX, readGameScore, writeGameRecord } from '../features/shared/game-common.js';
-import { getAudioContextConstructor } from '../features/shared/audio.js';
+import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
 
 initThemeToggle();
 initReveal();
@@ -189,21 +189,7 @@ async function enableAudio() {
 
 function beep(frequency) {
   if (audio?.state !== 'running') return;
-  const oscillator = audio.createOscillator();
-  const volume = audio.createGain();
-  const now = audio.currentTime;
-  oscillator.frequency.value = frequency;
-  volume.gain.setValueAtTime(0, now);
-  volume.gain.linearRampToValueAtTime(.08, now + .01);
-  volume.gain.linearRampToValueAtTime(0, now + .11);
-  oscillator.connect(volume);
-  volume.connect(audio.destination);
-  oscillator.start(now);
-  oscillator.stop(now + .11);
-  oscillator.onended = () => {
-    oscillator.disconnect();
-    volume.disconnect();
-  };
+  playTone(audio, { from: frequency, duration: .11, gain: .08, endGain: 0, attack: .01, disconnect: true });
 }
 
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');

@@ -9,6 +9,14 @@ import { getTileArt, NOI_CAP_SOUNDS, TILE_ART } from '../features/noi-cap/art.js
 import { isRepeatedGameActivation, nextOccupiedTile } from '../features/noi-cap/navigation.js';
 
 import { createMascotFeedback } from '../features/noi-cap/mascot.js?v=8de8d5cf4c65';
+import {
+  visibleWithin as isElementVisibleWithin,
+  revealPageElement as revealElementInPage,
+  revealTile as revealTileInScroll,
+  nearestTile as findNearestTile,
+  resolveFocusAction,
+} from '../features/noi-cap/viewport.js';
+import { buildGridDom, renderTileDom, drawRouteSvg } from '../features/noi-cap/board-dom.js';
 
 const byId = (id) => document.getElementById(id);
 const game = document.querySelector('.nc-game');
@@ -176,51 +184,9 @@ function setClock() {
 function constructGrid(layoutId) {
   if (layoutId === drawnLayout) return;
   drawnLayout = layoutId;
-  cells.length = 0;
-  board.replaceChildren();
   focusIndex = -1;
-  scroll.scrollTop = 0;
-  scroll.scrollLeft = 0;
   const { rows, cols } = LAYOUTS[layoutId];
-  board.style.setProperty('--nc-columns', cols);
-  board.setAttribute('aria-rowcount', String(rows));
-  board.setAttribute('aria-colcount', String(cols));
-  board.setAttribute('aria-label', 'Bàn nối linh thú ' + cols + ' cột, ' + rows + ' hàng');
-  const rowsNode = document.createDocumentFragment();
-  for (let row = 0; row < rows; row += 1) {
-    const rowNode = document.createElement('div');
-    rowNode.className = 'nc-row';
-    rowNode.setAttribute('role', 'row');
-    for (let col = 0; col < cols; col += 1) {
-      const cell = document.createElement('div');
-      const button = document.createElement('button');
-      const image = document.createElement('img');
-      const fallback = document.createElement('span');
-      cell.className = 'nc-cell';
-      cell.setAttribute('role', 'gridcell');
-      button.className = 'nc-tile';
-      button.type = 'button';
-      button.tabIndex = -1;
-      button.dataset.index = String(row * cols + col);
-      button.dataset.row = String(row);
-      button.dataset.col = String(col);
-      image.alt = '';
-      image.draggable = false;
-      image.decoding = 'async';
-      fallback.className = 'nc-tile-fallback';
-      fallback.setAttribute('aria-hidden', 'true');
-      fallback.hidden = true;
-      const syncArtwork = () => syncTileArtwork(image, fallback);
-      image.addEventListener('error', syncArtwork);
-      image.addEventListener('load', syncArtwork);
-      button.append(image, fallback);
-      cell.append(button);
-      rowNode.append(cell);
-      cells.push({ cell, button, image, fallback, kind: undefined });
-    }
-    rowsNode.append(rowNode);
-  }
-  board.append(rowsNode);
+  buildGridDom({ board, scroll, cells, rows, cols });
 }
 
 function moveFocusIndex(index) {
@@ -230,45 +196,10 @@ function moveFocusIndex(index) {
   if (cells[index]) cells[index].button.tabIndex = 0;
 }
 
-function visibleBottom() { return window.visualViewport?.height ?? window.innerHeight; }
-function pageTop() {
-  return document.fullscreenElement === frame ? 0 : Math.max(0, header.getBoundingClientRect().bottom);
-}
-
-function visibleWithin(element, region = null) {
-  const rect = element.getBoundingClientRect();
-  if (rect.width < 1 || rect.height < 1) return false;
-  const clip = region?.getBoundingClientRect();
-  return rect.bottom > Math.max(pageTop(), clip?.top ?? 0) + 8 &&
-    rect.top < Math.min(visibleBottom(), clip?.bottom ?? Infinity) - 8 &&
-    rect.right > Math.max(0, clip?.left ?? 0) + 8 && rect.left < Math.min(innerWidth, clip?.right ?? Infinity) - 8;
-}
-
-function revealPageElement(element) {
-  const r = element.getBoundingClientRect();
-  const top = pageTop() + 5;
-  const bottom = visibleBottom() - 5;
-  if (r.top < top) {
-    (document.fullscreenElement === frame ? frame : window).scrollBy({ top: r.top - top, behavior: 'instant' });
-  } else if (r.bottom > bottom) {
-    (document.fullscreenElement === frame ? frame : window).scrollBy({ top: r.bottom - bottom, behavior: 'instant' });
-  }
-}
-
-function revealTile(button) {
-  // Use two explicit scroll owners; never pan the entire document sideways.
-  const item = button.getBoundingClientRect();
-  const own = scroll.getBoundingClientRect();
-  if (item.left < own.left + 3) scroll.scrollLeft -= own.left + 3 - item.left;
-  else if (item.right > own.left + scroll.clientWidth - 3) {
-    scroll.scrollLeft += item.right - (own.left + scroll.clientWidth - 3);
-  }
-  if (item.top < own.top + 3) scroll.scrollTop -= own.top + 3 - item.top;
-  else if (item.bottom > own.top + scroll.clientHeight - 3) {
-    scroll.scrollTop += item.bottom - (own.top + scroll.clientHeight - 3);
-  }
-  revealPageElement(button);
-}
+const visibleWithin = (element, region = null) => isElementVisibleWithin(element, frame, header, region);
+const revealPageElement = (element) => revealElementInPage(element, frame, header);
+const revealTile = (button) => revealTileInScroll(button, scroll, frame, header);
+const nearestTile = (tiles, old) => findNearestTile(tiles, old, LAYOUTS[state.layoutId].cols);
 
 function focusButton(button, { reveal = true } = {}) {
   if (!button || button.hidden || button.disabled) return;
@@ -286,88 +217,13 @@ function focusTile(index, reveal) {
   if (reveal) revealTile(button);
 }
 
-function nearestTile(tiles, old) {
-  const { cols } = LAYOUTS[state.layoutId];
-  if (old < 0) return tiles.findIndex((tile) => tile != null);
-  const x = old % cols;
-  const y = Math.floor(old / cols);
-  let best = -1;
-  let distance = Infinity;
-  tiles.forEach((tile, index) => {
-    if (tile == null) return;
-    const d = Math.abs(index % cols - x) + Math.abs(Math.floor(index / cols) - y);
-    if (d < distance) { best = index; distance = d; }
-  });
-  return best;
-}
-
-function syncTileArtwork(image, fallback) {
-  // Browsers may continue painting the last decoded image while a new src loads.
-  const ready = image.complete && image.naturalWidth > 0 && image.currentSrc === image.src;
-  image.hidden = !ready;
-  fallback.hidden = ready;
-}
-
 function renderTile(index, kind, selected, matched, hinted) {
-  const slot = cells[index];
-  if (slot.kind !== kind) {
-    slot.kind = kind;
-    if (kind == null) {
-      slot.cell.setAttribute('aria-hidden', 'true');
-      slot.button.hidden = true;
-      delete slot.button.dataset.kind;
-    } else {
-      const { name, short, src } = getTileArt(kind + 1);
-      slot.cell.removeAttribute('aria-hidden');
-      slot.button.hidden = false;
-      slot.button.dataset.kind = String(kind);
-      slot.button.setAttribute('aria-label', name + ', hàng ' + (Number(slot.button.dataset.row) + 1) + ', cột ' + (Number(slot.button.dataset.col) + 1));
-      slot.fallback.textContent = short ?? name;
-      // A previously failed resource can retry on a later assignment, not on each render.
-      if (slot.image.getAttribute('src') !== src || (slot.image.complete && !slot.image.naturalWidth)) {
-        slot.image.src = src;
-      }
-      syncTileArtwork(slot.image, slot.fallback);
-    }
-  }
-  const active = String(index === selected);
-  const pair = String(Boolean(matched?.includes(index)));
-  const clue = String(Boolean(hinted?.includes(index)));
-  if (slot.button.dataset.selected !== active) {
-    slot.button.dataset.selected = active;
-    slot.button.setAttribute('aria-pressed', active);
-  }
-  if (slot.button.dataset.matched !== pair) slot.button.dataset.matched = pair;
-  if (slot.button.dataset.hint !== clue) {
-    slot.button.dataset.hint = clue;
-    if (clue === 'true') slot.button.setAttribute('aria-description', 'Ô được gợi ý');
-    else slot.button.removeAttribute('aria-description');
-  }
+  renderTileDom(cells[index], index, kind, selected, matched, hinted, getTileArt);
 }
 
 function drawRoute() {
-  if (!lastLine || scroll.hidden) {
-    line.setAttribute('hidden', '');
-    return;
-  }
   const { cols, rows } = LAYOUTS[state.layoutId];
-  const outer = field.getBoundingClientRect();
-  const first = cells[0]?.cell.getBoundingClientRect();
-  const second = cells[1]?.cell.getBoundingClientRect();
-  const below = cells[cols]?.cell.getBoundingClientRect();
-  if (!first || !second || !below || outer.width === 0) return;
-  const dx = second.left - first.left;
-  const dy = below.top - first.top;
-  const x0 = first.left - outer.left + first.width / 2;
-  const y0 = first.top - outer.top + first.height / 2;
-  const edge = 3.75;
-  const coords = lastLine.path.map(({ x, y }) => [
-    x < 0 ? edge : x >= cols ? outer.width - edge : x0 + x * dx,
-    y < 0 ? edge : y >= rows ? outer.height - edge : y0 + y * dy,
-  ].join(',')).join(' ');
-  line.querySelectorAll('polyline').forEach((poly) => poly.setAttribute('points', coords));
-  // SVG elements do not reflect the HTML .hidden property.
-  line.removeAttribute('hidden');
+  drawRouteSvg({ line, lastLine, scroll, field, cells, cols, rows });
 }
 
 const MENU_VIEWS = {
@@ -608,15 +464,6 @@ function startShuffle(request) {
     // Some browsers reject module workers before the load event.
     fallbackShuffle(request);
   }
-}
-
-function resolveFocusAction({ focus, showingPanel, scrollHidden, menu, priorOverlay, state, previous, oldIndex, ownedVisible, ownedVisibleTile }) {
-  if (focus === 'board' && !showingPanel && !scrollHidden) return 'board';
-  if (focus === 'start' && state.phase === 'ready') return 'start';
-  if (showingPanel && (focus === 'panel' || (focus === 'return-panel' && ownedVisible))) return 'panel';
-  if (showingPanel && !menu && (!priorOverlay || previous.transition) && ownedVisible) return 'panel';
-  if (!showingPanel && oldIndex >= 0 && !state.transition && state.board[oldIndex] == null && ownedVisibleTile) return 'tile';
-  return null;
 }
 
 function command(action, focus = null) {

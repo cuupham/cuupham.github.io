@@ -1,7 +1,7 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import '../features/shared/game-common.js';
-import { getAudioContextConstructor } from '../features/shared/audio.js';
+import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
 import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
@@ -67,17 +67,7 @@ function openAudio() {
 
 function beep(frequency, delay = 0) {
   if (!audio || audio.state !== 'running') return;
-  const start = audio.currentTime + delay;
-  const end = start + 0.1;
-  const oscillator = audio.createOscillator();
-  const gain = audio.createGain();
-  oscillator.type = 'triangle';
-  oscillator.frequency.value = frequency;
-  gain.gain.setValueAtTime(0.045, start);
-  gain.gain.exponentialRampToValueAtTime(0.001, end);
-  oscillator.connect(gain).connect(audio.destination);
-  oscillator.start(start);
-  oscillator.stop(end);
+  playTone(audio, { from: frequency, duration: 0.1, type: 'triangle', delay: delay, gain: 0.045 });
 }
 
 function renderHud() {

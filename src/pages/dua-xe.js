@@ -3,7 +3,7 @@ import { initReveal } from '../features/reveal/reveal.js';
 import { bestKey, readGameScore, writeGameRecord } from '../features/shared/game-common.js';
 import { bindLaneControls } from '../features/shared/lane-controls.js';
 import { setupHiDpiCanvas } from '../features/shared/canvas-dpr.js';
-import { getAudioContextConstructor } from '../features/shared/audio.js';
+import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
 
 initThemeToggle();
 initReveal();
@@ -68,17 +68,7 @@ function unlockAudio() {
 
 function playCoinSound() {
   if (audio?.state !== 'running') return;
-  const now = audio.currentTime;
-  const oscillator = audio.createOscillator();
-  const gain = audio.createGain();
-  oscillator.type = 'triangle';
-  oscillator.frequency.setValueAtTime(740, now);
-  oscillator.frequency.exponentialRampToValueAtTime(1120, now + 0.1);
-  gain.gain.setValueAtTime(0.08, now);
-  gain.gain.exponentialRampToValueAtTime(0.001, now + 0.13);
-  oscillator.connect(gain).connect(audio.destination);
-  oscillator.start(now);
-  oscillator.stop(now + 0.13);
+  playTone(audio, { from: 740, to: 1120, duration: 0.13, type: 'triangle', gain: 0.08 });
 }
 
 function addRow(y, hasCoin) {

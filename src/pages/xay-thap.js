@@ -1,7 +1,7 @@
 import { bestKey, readStorageText, writeStorageText } from '../features/shared/game-common.js';
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { getAudioContextConstructor } from '../features/shared/audio.js';
+import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
 
 initThemeToggle();
 initReveal();
@@ -67,17 +67,7 @@ function unlockAudio() {
 
 function beep(frequency, duration) {
   if (audio?.state !== 'running') return;
-  const now = audio.currentTime;
-  const oscillator = audio.createOscillator();
-  const gain = audio.createGain();
-  oscillator.type = 'sine';
-  oscillator.frequency.value = frequency;
-  gain.gain.setValueAtTime(0.001, now);
-  gain.gain.exponentialRampToValueAtTime(0.09, now + 0.01);
-  gain.gain.exponentialRampToValueAtTime(0.001, now + duration);
-  oscillator.connect(gain).connect(audio.destination);
-  oscillator.start(now);
-  oscillator.stop(now + duration);
+  playTone(audio, { from: frequency, duration, type: 'sine', gain: 0.09, attack: 0.01 });
 }
 
 function spawnBlock() {

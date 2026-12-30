@@ -1,7 +1,7 @@
 import { restoreLibraryReturn } from '../features/catalog/return-link.js';
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { getAudioContextConstructor } from '../features/shared/audio.js';
+import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
 import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
@@ -76,18 +76,7 @@ function unlockAudio() {
 
 function beep(from, to, duration, delay = 0) {
   if (audio?.state !== 'running') return;
-  const start = audio.currentTime + delay;
-  const end = start + duration;
-  const oscillator = audio.createOscillator();
-  const gain = audio.createGain();
-  oscillator.type = 'triangle';
-  oscillator.frequency.setValueAtTime(from, start);
-  oscillator.frequency.exponentialRampToValueAtTime(to, end);
-  gain.gain.setValueAtTime(.065, start);
-  gain.gain.exponentialRampToValueAtTime(.001, end);
-  oscillator.connect(gain).connect(audio.destination);
-  oscillator.start(start);
-  oscillator.stop(end);
+  playTone(audio, { from: from, to: to, duration: duration, type: 'triangle', delay: delay, gain: .065 });
 }
 
 function isSingleColor(tube) {

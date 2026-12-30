@@ -4,6 +4,7 @@ import { createRenderer } from '../features/an-phieu-du/render.js?v=451634c5253a
 import { createCutaway } from '../features/an-phieu-du/cutaways.js';
 import { createAudio } from '../features/an-phieu-du/audio.js';
 import { SLOT_KEY, startRun, decodeSave, mergeSave, getStory, advanceStory, finishObjective, stageStatus, resumeMode } from '../features/an-phieu-du/progress.js?v=5f3fd1970461';
+import { createArtLoader, describeTask, renderStageList } from '../features/an-phieu-du/ui-helpers.js';
 import { assetUrl } from '../features/shared/assets.js';
 
 const get = id => document.getElementById('apd-' + id);
@@ -79,8 +80,6 @@ let muted = false;
 let animationFrame = null;
 let previousTime;
 let accumulator = 0;
-const artwork = new Map();
-let requestedArt;
 let visibleArt = scene.querySelector('.apd-art');
 let dialogue = null;
 const portraitPositions = new Map([
@@ -148,35 +147,13 @@ function button(text, click, main = false) {
   node.addEventListener('click', click);
   return node;
 }
-function loadArt(url) {
-  if (visibleArt.getAttribute('src') === url) return Promise.resolve(visibleArt);
-
-  if (!artwork.has(url)) {
-    const image = new Image();
-    image.className = 'apd-art';
-    image.alt = '';
-    image.src = url;
-    artwork.set(url, image.decode().then(() => image, () => {
-      artwork.delete(url);
-      return null;
-    }));
-  }
-  return artwork.get(url);
-}
-async function setArt(art) {
-  const url = artRoot + art + '.webp';
-  requestedArt = url;
-  if (scene.dataset.art === art) return;
-
-  const image = await loadArt(url);
-  if (!image || requestedArt !== url || visibleArt === image) return;
-
-  // Use the decoded node itself so the previous art stays in place until the swap.
-  visibleArt.replaceWith(image);
-  visibleArt = image;
-  scene.dataset.art = art;
-  artwork.delete(url);
-}
+const artLoader = createArtLoader({
+  scene,
+  artRoot,
+  getVisibleArt: () => visibleArt,
+  setVisibleArt: image => { visibleArt = image; },
+});
+const setArt = art => artLoader.setArt(art);
 function setView(next) {
   const entering = next !== view;
   if (next !== 'story') showCutaway();
@@ -358,33 +335,23 @@ function renderStages(difficulty) {
     }));
   }
   stageResume.hidden = !stageResume.firstElementChild;
-  const stages = LEVELS.map((level, chapter) => {
-    const group = document.createElement('section');
-    const title = document.createElement('h3');
-    title.textContent = level.name;
-    const grid = document.createElement('div');
-    for (const [step, objective] of level.steps.entries()) {
-      const status = stageStatus(saved, chapter, step);
-      const node = button(objective.label, () => {
-        if (stageStatus(saves[difficulty], chapter, step) === 'locked') return;
-        stagePicker.close();
-        audio.unlock();
-        mode = difficulty;
-        replaying = true;
-        const gear = saved && GEAR[saved.gear].unlock <= chapter ? saved.gear : 'sword';
-        run = { chapter, step, screen: 'play', line: 0, gear };
-        showRun();
-      });
-      node.dataset.stage = chapter + '-' + step;
-      node.disabled = status === 'locked';
-      if (status === 'available') node.setAttribute('aria-current', 'step');
-      const badge = document.createElement('small');
-      badge.textContent = { cleared: 'Đã qua', available: 'Đã mở', locked: 'Đã khóa' }[status];
-      node.append(badge);
-      grid.append(node);
-    }
-    group.append(title, grid);
-    return group;
+  const stages = renderStageList({
+    levels: LEVELS,
+    saved,
+    difficulty,
+    stageStatus,
+    createButton: button,
+    onSelectStage(selectedDifficulty, chapter, step) {
+      if (stageStatus(saves[selectedDifficulty], chapter, step) === 'locked') return;
+      stagePicker.close();
+      audio.unlock();
+      mode = selectedDifficulty;
+      replaying = true;
+      const selectedSaved = saves[selectedDifficulty];
+      const gear = selectedSaved && GEAR[selectedSaved.gear].unlock <= chapter ? selectedSaved.gear : 'sword';
+      run = { chapter, step, screen: 'play', line: 0, gear };
+      showRun();
+    },
   });
   stageList.replaceChildren(...stages);
   stageList.scrollTop = 0;
@@ -540,22 +507,15 @@ function updateTask(hero, enemies, key, goal) {
   const keycap = get('task-key');
   const text = get('task-text');
   const meter = get('threat-meter');
-  // A live attack takes priority over a different machine in recovery.
-  const threat = enemies.find(enemy => enemy.hp > 0 && enemy.action === 'strike' && enemy.attack)
-    ?? enemies.find(enemy => enemy.hp > 0 && enemy.attack);
-  const opening = !threat && enemies.some(enemy =>
-    enemy.hp > 0 && enemy.profile.boss && enemy.action === 'recover' && Math.abs(hero.x - enemy.x) <= 180);
-  const phase = threat ? threat.action : opening ? 'opening' : '';
-  const label = threat ? '▲ ' + threat.attack.spec.name : opening ? '◇ Hở lõi · Phản công' : goal;
+  const { phase, label, progress } = describeTask(hero, enemies, goal);
 
   if (task.dataset.threat !== phase) task.dataset.threat = phase;
   if (text.textContent !== label) text.textContent = label;
   keycap.toggleAttribute('hidden', showPad || Boolean(phase));
   if (keycap.textContent !== key) keycap.textContent = key;
-  meter.toggleAttribute('hidden', phase !== 'windup');
-  if (!meter.hidden) {
+  meter.toggleAttribute('hidden', progress === null);
+  if (progress !== null) {
     // Keep the visible countdown tied to the simulation clock.
-    const progress = 1 - threat.timer / threat.duration;
     meter.style.transform = 'scaleX(' + progress + ')';
   }
 }

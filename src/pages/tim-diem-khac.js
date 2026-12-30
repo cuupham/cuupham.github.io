@@ -2,7 +2,7 @@ import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { readGameScore, writeGameRecord } from '../features/shared/game-common.js';
 import { setupHiDpiCanvas } from '../features/shared/canvas-dpr.js';
-import { getAudioContextConstructor } from '../features/shared/audio.js';
+import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
 
 initThemeToggle();
 initReveal();
@@ -337,17 +337,7 @@ function openAudio() {
 
 function beep(frequency, delay = 0) {
   if (audio?.state !== 'running') return;
-  const start = audio.currentTime + delay;
-  const end = start + .13;
-  const oscillator = audio.createOscillator();
-  const gain = audio.createGain();
-  oscillator.type = 'triangle';
-  oscillator.frequency.value = frequency;
-  gain.gain.setValueAtTime(.045, start);
-  gain.gain.exponentialRampToValueAtTime(.001, end);
-  oscillator.connect(gain).connect(audio.destination);
-  oscillator.start(start);
-  oscillator.stop(end);
+  playTone(audio, { from: frequency, duration: .13, type: 'triangle', delay: delay, gain: .045 });
 }
 
 function ring(context, x, y, radius, color, dashed = false) {

@@ -2,7 +2,7 @@ import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { readStorageText, recordGamePlay, writeStorageText } from '../features/shared/game-common.js';
 import { setupHiDpiCanvas } from '../features/shared/canvas-dpr.js';
-import { getAudioContextConstructor } from '../features/shared/audio.js';
+import { createAudioContext, playTone, unlockAudioContext } from '../features/shared/audio.js';
 
 initThemeToggle();
 initReveal();
@@ -68,20 +68,9 @@ function recordPoint() {
 function beep(frequency, duration = 0.08) {
   if (!soundEnabled) return;
   try {
-    const AudioContext = getAudioContextConstructor();
-    if (!AudioContext) return;
-    audio ??= new AudioContext();
-    if (audio.state === 'suspended') audio.resume().catch(() => {});
-    const now = audio.currentTime;
-    const oscillator = audio.createOscillator();
-    const gain = audio.createGain();
-    oscillator.type = 'triangle';
-    oscillator.frequency.value = frequency;
-    gain.gain.setValueAtTime(0.06, now);
-    gain.gain.exponentialRampToValueAtTime(0.0001, now + duration);
-    oscillator.connect(gain).connect(audio.destination);
-    oscillator.start(now);
-    oscillator.stop(now + duration);
+    audio ??= createAudioContext();
+    unlockAudioContext(audio);
+    playTone(audio, { from: frequency, duration: duration, type: 'triangle', gain: 0.06, endGain: 0.0001 });
   } catch {}
 }
 

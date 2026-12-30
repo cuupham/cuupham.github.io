@@ -1,6 +1,6 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { getAudioContextConstructor } from '../features/shared/audio.js';
+import { createAudioContext, playTone, unlockAudioContext } from '../features/shared/audio.js';
 import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
@@ -103,23 +103,10 @@ boardResize.observe(board);
 function beep(frequency, duration = 0.08) {
   if (!soundEnabled) return;
   try {
-    const AudioContext = getAudioContextConstructor();
-    if (!AudioContext) return;
-    audio ??= new AudioContext();
-    if (audio.state === 'suspended') audio.resume().catch(() => {});
-    const now = audio.currentTime;
-    const oscillator = audio.createOscillator();
-    const gain = audio.createGain();
-    oscillator.type = 'triangle';
-    oscillator.frequency.value = frequency;
-    gain.gain.setValueAtTime(0.065, now);
-    gain.gain.exponentialRampToValueAtTime(0.0001, now + duration);
-    oscillator.connect(gain).connect(audio.destination);
-    oscillator.start(now);
-    oscillator.stop(now + duration);
-  } catch {
-    // Trình duyệt có thể không cho phép phát âm thanh.
-  }
+    audio ??= createAudioContext();
+    unlockAudioContext(audio);
+    playTone(audio, { from: frequency, duration: duration, type: 'triangle', gain: 0.065, endGain: 0.0001 });
+  } catch {}
 }
 
 function recordKey() {

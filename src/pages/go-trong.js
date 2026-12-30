@@ -1,7 +1,7 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { readStorageText, recordGamePlay, writeStorageText } from '../features/shared/game-common.js';
-import { getAudioContextConstructor } from '../features/shared/audio.js';
+import { getAudioContextConstructor, playTone as playSynthTone } from '../features/shared/audio.js';
 
 initThemeToggle();
 initReveal();
@@ -114,18 +114,7 @@ function unlockAudio() {
 
 function playTone(pitch, level, type = 'sine') {
   if (!soundEnabled || audio?.state !== 'running') return;
-  const now = audio.currentTime;
-  const end = now + .13;
-  const oscillator = audio.createOscillator();
-  const gain = audio.createGain();
-  oscillator.type = type;
-  oscillator.frequency.setValueAtTime(pitch, now);
-  oscillator.frequency.exponentialRampToValueAtTime(pitch / 3, end);
-  gain.gain.setValueAtTime(level, now);
-  gain.gain.exponentialRampToValueAtTime(.001, end);
-  oscillator.connect(gain).connect(audio.destination);
-  oscillator.start(now);
-  oscillator.stop(end);
+  playSynthTone(audio, { from: pitch, to: pitch / 3, duration: .13, type: type, gain: level });
 }
 
 function startRound(now) {

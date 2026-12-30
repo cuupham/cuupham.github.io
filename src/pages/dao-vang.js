@@ -4,7 +4,7 @@ import { beginRound, buy, closeRound, createClock, createRun, discard, drop, ope
 import { ROUND_TICKS, SHOP_ITEMS, TICKS, targetFor } from '../features/gold-miner/levels.js?v=mine3';
 import { createRenderer } from '../features/gold-miner/renderer.js?v=mine3';
 import { BEST_CASH_KEY, BEST_LEVEL_KEY, LEGACY_CASH_KEY, SOUND_KEY, readScore, storeScore } from '../features/gold-miner/records.js?v=mine2';
-import { getAudioContextConstructor } from '../features/shared/audio.js';
+import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
 
 initThemeToggle();
 initReveal();
@@ -55,18 +55,7 @@ function enableAudio() {
 
 function tone(from, to, type = 'sine') {
   if (muted || sound?.state !== 'running') return;
-  const now = sound.currentTime;
-  const oscillator = sound.createOscillator();
-  const volume = sound.createGain();
-  oscillator.type = type;
-  oscillator.frequency.setValueAtTime(from, now);
-  oscillator.frequency.exponentialRampToValueAtTime(to, now + .15);
-  volume.gain.setValueAtTime(.055, now);
-  volume.gain.exponentialRampToValueAtTime(.001, now + .18);
-  oscillator.connect(volume).connect(sound.destination);
-  oscillator.start();
-  oscillator.stop(now + .18);
-  oscillator.addEventListener('ended', () => { oscillator.disconnect(); volume.disconnect(); }, { once: true });
+  playTone(sound, { from, to, duration: .18, type, gain: .055, disconnect: true });
 }
 
 function showSound() {

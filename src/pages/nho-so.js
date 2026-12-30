@@ -1,7 +1,7 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { readGameScore, writeGameRecord } from '../features/shared/game-common.js';
-import { getAudioContextConstructor } from '../features/shared/audio.js';
+import { getAudioContextConstructor, playTone as playSynthTone } from '../features/shared/audio.js';
 
 initThemeToggle();
 initReveal();
@@ -49,22 +49,7 @@ async function enableAudio() {
 
 function playTone(frequency, duration) {
   if (audioContext?.state !== 'running') return;
-  const oscillator = audioContext.createOscillator();
-  const volume = audioContext.createGain();
-  const start = audioContext.currentTime;
-  const end = start + duration;
-  oscillator.frequency.value = frequency;
-  volume.gain.setValueAtTime(0, start);
-  volume.gain.linearRampToValueAtTime(.1, start + .01);
-  volume.gain.linearRampToValueAtTime(0, end);
-  oscillator.connect(volume);
-  volume.connect(audioContext.destination);
-  oscillator.start(start);
-  oscillator.stop(end);
-  oscillator.onended = () => {
-    oscillator.disconnect();
-    volume.disconnect();
-  };
+  playSynthTone(audioContext, { from: frequency, duration: duration, gain: .1, endGain: 0, attack: .01, disconnect: true });
 }
 
 function updateInputProgress() {

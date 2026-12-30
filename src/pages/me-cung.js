@@ -2,7 +2,7 @@ import { ButtonDirections, KeyboardDirections, SwipeDirections } from '../featur
 import { bestKey, readStorageText, writeStorageText } from '../features/shared/game-common.js';
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { getAudioContextConstructor } from '../features/shared/audio.js';
+import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
 
 initThemeToggle();
 initReveal();
@@ -296,16 +296,7 @@ function unlockAudio() {
 
 function beep() {
   if (audio?.state !== 'running') return;
-  const now = audio.currentTime;
-  const oscillator = audio.createOscillator();
-  const gain = audio.createGain();
-  oscillator.frequency.value = 660;
-  gain.gain.setValueAtTime(0, now);
-  gain.gain.linearRampToValueAtTime(0.12, now + 0.015);
-  gain.gain.linearRampToValueAtTime(0, now + 0.2);
-  oscillator.connect(gain).connect(audio.destination);
-  oscillator.start(now);
-  oscillator.stop(now + 0.2);
+  playTone(audio, { from: 660, duration: 0.2, gain: 0.12, endGain: 0, attack: 0.015 });
 }
 
 function play() {

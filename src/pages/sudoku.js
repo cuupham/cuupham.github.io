@@ -1,7 +1,7 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { readStorageText, recordGamePlay, writeStorageText } from '../features/shared/game-common.js';
-import { getAudioContextConstructor } from '../features/shared/audio.js';
+import { createAudioContext, getAudioContextConstructor, playTone, unlockAudioContext } from '../features/shared/audio.js';
 
 const SIZE = 9;
 const BOX_SIZE = 3;
@@ -197,18 +197,9 @@ function startTimer() {
 function beep(frequency, duration = 0.11) {
   if (!soundEnabled) return;
   try {
-    audioContext ??= new AudioContext();
-    if (audioContext.state === 'suspended') audioContext.resume().catch(() => {});
-    const oscillator = audioContext.createOscillator();
-    const gain = audioContext.createGain();
-    const now = audioContext.currentTime;
-    oscillator.frequency.value = frequency;
-    gain.gain.setValueAtTime(0.075, now);
-    gain.gain.exponentialRampToValueAtTime(0.001, now + duration);
-    oscillator.connect(gain);
-    gain.connect(audioContext.destination);
-    oscillator.start(now);
-    oscillator.stop(now + duration);
+    audioContext ??= createAudioContext();
+    unlockAudioContext(audioContext);
+    playTone(audioContext, { from: frequency, duration: duration, gain: 0.075 });
   } catch {}
 }
 

@@ -3,7 +3,7 @@ import { initReveal } from '../features/reveal/reveal.js';
 import { readStorageText, recordGamePlay, removeStorageItem, writeStorageText } from '../features/shared/game-common.js';
 import { ARTS, CHAPTERS, SAVE_KEY, sanitizeSave, createRun, begin, pause, resume, retry, choose, tick } from '../features/an-kiem/engine.js?v=01a22f6ca736';
 import { draw } from '../features/an-kiem/renderer.js?v=52d9e268f363';
-import { getAudioContextConstructor } from '../features/shared/audio.js';
+import { getAudioContextConstructor, playTone } from '../features/shared/audio.js';
 
 initThemeToggle();
 initReveal();
@@ -52,13 +52,7 @@ function tone(kind) {
   if (!sound || audio?.state !== 'running') return;
   const pair = { hit: [460, 300], end: [560, 840], wave: [210, 430], guard: [540, 720], gate: [360, 700] }[kind];
   if (!pair) return;
-  const oscillator = audio.createOscillator(), gain = audio.createGain(), now = audio.currentTime;
-  oscillator.type = kind === 'wave' ? 'sine' : 'triangle';
-  oscillator.frequency.setValueAtTime(pair[0], now);
-  oscillator.frequency.exponentialRampToValueAtTime(pair[1], now + .12);
-  gain.gain.setValueAtTime(.045, now); gain.gain.exponentialRampToValueAtTime(.001, now + .14);
-  oscillator.connect(gain).connect(audio.destination);
-  oscillator.start(now); oscillator.stop(now + .15);
+  playTone(audio, { from: pair[0], to: pair[1], duration: .14, type: kind === 'wave' ? 'sine' : 'triangle', gain: .045 });
 }
 function updateHud() {
   const stage = CHAPTERS[state.stage], p = state.p, energy = Math.floor(p.sp);
