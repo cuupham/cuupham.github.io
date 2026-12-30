@@ -1,4 +1,4 @@
-import { CHAPTERS, WORLD } from './engine.js?v=0560d810a54e';
+import { CHAPTERS, WORLD } from './engine.js?v=01a22f6ca736';
 
 const { width: W, height: H } = WORLD;
 const floor = y => 211 + y;

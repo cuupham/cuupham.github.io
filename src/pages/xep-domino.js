@@ -407,23 +407,34 @@ document.addEventListener('fullscreenchange', () => {
   if (board.contains(document.activeElement)) requestAnimationFrame(fitBoard);
 });
 
-document.addEventListener('keydown', event => {
-  if (!playerIsActive() || !inPlayControls(event.target) || event.altKey || event.ctrlKey || event.metaKey || event.repeat) return;
+const END_KEYS = { arrowleft: 'left', arrowright: 'right' };
+
+function handleGameKey(event) {
   const key = event.key.toLowerCase();
   if (/^[1-7]$/.test(key)) {
     selectTile(player[Number(key) - 1]);
-  } else if (key === 'arrowleft' || key === 'arrowright') {
-    selectEnd(key === 'arrowleft' ? 'left' : 'right');
+    return true;
+  }
+  if (Object.hasOwn(END_KEYS, key)) {
+    selectEnd(END_KEYS[key]);
     board.focus({ preventScroll: true });
-  } else if (key === 'enter' && (event.target === board ||
+    return true;
+  }
+  if (key === 'enter' && (event.target === board ||
       (hand.contains(event.target) && selectedEnd && selectedTile))) {
     placeSelected();
-  } else if (key === 'r') {
-    drawTile();
-  } else {
-    return;
+    return true;
   }
-  event.preventDefault();
+  if (key === 'r') {
+    drawTile();
+    return true;
+  }
+  return false;
+}
+
+document.addEventListener('keydown', event => {
+  if (!playerIsActive() || !inPlayControls(event.target) || event.altKey || event.ctrlKey || event.metaKey || event.repeat) return;
+  if (handleGameKey(event)) event.preventDefault();
 });
 
 updateDisplay();

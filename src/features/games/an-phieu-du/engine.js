@@ -15,6 +15,41 @@ export const SETS = {
 const clamp = (n, min, max) => Math.max(min, Math.min(max, n));
 const near = (a, b, x, y) => Math.abs(a.x - b.x) <= x && Math.abs(a.y - b.y) <= y;
 
+function resolveHeroPose({ hero, ropeProgress, dodge, attackAge, stateTime, ropeReleasedAt, landedAt }) {
+  if (hero.rope) return ropeProgress < .22 ? 'cast' : ropeProgress < .68 ? 'swing' : 'tuck';
+  if (dodge > 0) return dodge > .18 ? 'duck' : dodge > .06 ? 'slide' : 'brake';
+  if (hero.action === 'attack' && attackAge < .14) return attackAge < .065 ? 'strike' : 'recover';
+  if (!hero.grounded) {
+    if (stateTime - ropeReleasedAt < .065) return 'vault';
+    return hero.vy < -310 ? 'launch' : hero.vy < 95 ? 'rise' : 'fall';
+  }
+  if (stateTime - landedAt < .085) return 'land';
+  return hero.action === 'attack' ? 'guard' : null;
+}
+
+const OBJECTIVE_COMPLETION_HANDLERS = {
+  hook: ({ state, hero }) => Boolean(state.linked.length && !hero.rope),
+  rescue: ({ objective, state, hero, atTarget, down, effect, target }) => {
+    if (!state.linked.length || hero.rope || !atTarget || !down('interact')) return false;
+    state.rescued += 1;
+    effect('signal', target.x, target.y - 30);
+    return state.rescued === objective.rescue.length;
+  },
+  interact: ({ atTarget, input }) => Boolean(atTarget && input.interact),
+  signal: ({ atTarget, input, state }) => Boolean(atTarget && input.interact && state.signal === 'green'),
+  special: ({ readySpecial, atTarget, assist, input, down, state, effect, target }) => {
+    if (!readySpecial || !atTarget || !(assist ? input.special : down('special')) || state.signal !== 'green') {
+      return false;
+    }
+    effect('special', target.x, target.y);
+    return true;
+  },
+};
+
+function checkObjectiveComplete(ctx) {
+  return Boolean(OBJECTIVE_COMPLETION_HANDLERS[ctx.objective.action]?.(ctx));
+}
+
 export function createGame(level, { checkpoint = 0, mode = 'assist', gear = 'sword' } = {}) {
   const objective = level.steps[checkpoint];
   if (!objective) throw new RangeError('Unknown checkpoint');
@@ -300,14 +335,9 @@ export function createGame(level, { checkpoint = 0, mode = 'assist', gear = 'swo
     hero.movingStrike = blade && !hero.rope && attackAge < .18 && (showAirStrike || showLowStrike)
       ? { form: movingStrike, phase: attackAge < .065 ? 'strike' : 'recover' }
       : null;
-    if (hero.rope) hero.pose = ropeProgress < .22 ? 'cast' : ropeProgress < .68 ? 'swing' : 'tuck';
-    else if (dodge > 0) hero.pose = dodge > .18 ? 'duck' : dodge > .06 ? 'slide' : 'brake';
-    else if (hero.action === 'attack' && attackAge < .14) hero.pose = attackAge < .065 ? 'strike' : 'recover';
-    else if (!hero.grounded) {
-      if (state.time - ropeReleasedAt < .065) hero.pose = 'vault';
-      else hero.pose = hero.vy < -310 ? 'launch' : hero.vy < 95 ? 'rise' : 'fall';
-    } else if (state.time - landedAt < .085) hero.pose = 'land';
-    else hero.pose = hero.action === 'attack' ? 'guard' : null;
+    hero.pose = resolveHeroPose({
+      hero, ropeProgress, dodge, attackAge, stateTime: state.time, ropeReleasedAt, landedAt,
+    });
 
     const readySpecial = objective.action === 'special' && state.linked.length === wanted.length;
     if (down('special') && hero.energy >= 30 && !readySpecial) {
@@ -329,19 +359,8 @@ export function createGame(level, { checkpoint = 0, mode = 'assist', gear = 'swo
     const target = objective.target;
     const atTarget = near(hero, target, 82, 95);
     if (!hero.hp) state.phase = 'lost';
-    else if (clear) {
-      if (objective.action === 'hook' && state.linked.length && !hero.rope) state.phase = 'won';
-      if (objective.action === 'rescue' && state.linked.length && !hero.rope && atTarget && down('interact')) {
-        state.rescued += 1;
-        effect('signal', target.x, target.y - 30);
-        if (state.rescued === objective.rescue.length) state.phase = 'won';
-      }
-      if (objective.action === 'interact' && atTarget && input.interact) state.phase = 'won';
-      if (objective.action === 'signal' && atTarget && input.interact && state.signal === 'green') state.phase = 'won';
-      if (readySpecial && atTarget && (assist ? input.special : down('special')) && state.signal === 'green') {
-        effect('special', target.x, target.y);
-        state.phase = 'won';
-      }
+    else if (clear && checkObjectiveComplete({ objective, state, hero, atTarget, readySpecial, assist, input, down, effect, target })) {
+      state.phase = 'won';
     }
     state.camera += (clamp(hero.x - 380, 0, Math.max(0, objective.width - VIEW_WIDTH)) - state.camera) * Math.min(1, dt * 8);
     state.anchor = chooseAnchor();

@@ -4,8 +4,9 @@ import { readFileSync, realpathSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { GAMES } from '../data/games.js';
+import { SITE_ORIGIN } from './site-config.mjs';
 
-const origin = 'https://cuupham.github.io';
+const origin = SITE_ORIGIN;
 const paths = ['/assets/styles/games.css', '/assets/styles/covers.css'];
 const root = resolve(import.meta.dirname, '..');
 const gameRoute = /^\/games\/[a-z0-9]+(?:-[a-z0-9]+)*\.html$/;

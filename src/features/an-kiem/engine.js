@@ -81,7 +81,7 @@ export function choose(s, art) {
 }
 export const retry = s => createRun(s.checkpoint);
 function notify(s, text) { s.notice = text; s.noticeTime = 2.5; }
-function fx(s, kind, x, y, z = 0, dir = 1) { s.fx.push({ kind, x, y, z, dir, t: 0 }); }
+function pushEffect(s, kind, x, y, z = 0, dir = 1) { s.fx.push({ kind, x, y, z, dir, t: 0 }); }
 function spawn(s, gate) {
   s.locked = true;
   s.enemies = gate.foes.map((type, i) => {
@@ -93,7 +93,7 @@ function spawn(s, gate) {
     };
   });
   notify(s, gate.foes.includes('boss') ? 'Hộ Linh xuất hiện' : 'Hóa giải linh ảnh để mở đường');
-  fx(s, 'gate', gate.x + 266, 80);
+  pushEffect(s, 'gate', gate.x + 266, 80);
 }
 function strike(s, enemy, power, knock) {
   if (enemy.hp <= 0) return;
@@ -103,20 +103,20 @@ function strike(s, enemy, power, knock) {
   if (enemy.type !== 'boss' && !enemy.tell) {
     enemy.x = clamp(enemy.x + knock, 22, CHAPTERS[s.stage].length - 24);
   }
-  fx(s, enemy.hp ? 'hit' : 'end', enemy.x, enemy.y, 22, s.p.dir);
+  pushEffect(s, enemy.hp ? 'hit' : 'end', enemy.x, enemy.y, 22, s.p.dir);
 }
 function hurt(s, enemy, damage) {
   const p = s.p;
   if (p.inv || p.z > 33 || p.dash) return;
   if (p.guarding && p.sp >= 9 && (enemy.x - p.x) * p.dir >= -10) {
     p.sp -= 9; p.inv = .29;
-    fx(s, 'guard', p.x, p.y, 24, p.dir);
+    pushEffect(s, 'guard', p.x, p.y, 24, p.dir);
     return;
   }
   p.hp = Math.max(0, p.hp - damage);
   p.inv = .56; p.hurt = .23; p.swing = 0; p.combo = 0;
   p.x = clamp(p.x - sign(enemy.x - p.x) * 18, 25, CHAPTERS[s.stage].length - 24);
-  fx(s, 'hit', p.x, p.y, 22, -p.dir);
+  pushEffect(s, 'hit', p.x, p.y, 22, -p.dir);
   if (!p.hp) { s.mode = 'lost'; notify(s, 'Linh đã kiệt sức'); }
 }
 function moveFoe(s, enemy, dt) {
@@ -129,7 +129,7 @@ function moveFoe(s, enemy, dt) {
   if (enemy.type === 'boss' && enemy.hp <= enemy.max * .5 && enemy.phase === 1) {
     enemy.phase = 2; enemy.tell = 0; enemy.cool = .65;
     notify(s, 'Vỏ bão vỡ. Tránh vòng gió khi hiện dấu!');
-    fx(s, 'gate', enemy.x, enemy.y);
+    pushEffect(s, 'gate', enemy.x, enemy.y);
   }
   const dx = p.x - enemy.x, dy = p.y - enemy.y, far = enemy.type === 'seer';
   if (enemy.tell > 0) {
@@ -139,8 +139,8 @@ function moveFoe(s, enemy, dt) {
       const wave = enemy.cast === 2;
       const range = wave ? 174 : a.reach, depth = wave ? 62 : a.depth;
       if (enemy.type === 'rush') enemy.x += enemy.dir * 31;
-      if (wave || far) fx(s, 'wave', enemy.x, enemy.y, 16, enemy.dir);
-      else fx(s, 'slash', enemy.x + enemy.dir * 43, enemy.y, 24, enemy.dir);
+      if (wave || far) pushEffect(s, 'wave', enemy.x, enemy.y, 16, enemy.dir);
+      else pushEffect(s, 'slash', enemy.x + enemy.dir * 43, enemy.y, 24, enemy.dir);
       if ((p.x - enemy.x) * enemy.dir >= -27 && Math.abs(p.x - enemy.x) <= range &&
           Math.abs(p.y - enemy.y) <= depth) hurt(s, enemy, wave ? 27 : a.damage);
       enemy.cool = enemy.phase === 2 ? .57 : a.rest;
@@ -179,7 +179,7 @@ export function tick(s, input, dt) {
   if (input.jump && !p.z && !p.hurt && !p.guarding && !p.dash) p.vz = 417;
   if (input.dash && !p.dashCd && p.sp >= 10 && !p.hurt) {
     p.sp -= 10; p.dash = .19; p.dashCd = p.dashRate; p.swing = 0; p.guarding = false;
-    fx(s, 'dash', p.x, p.y, p.z, p.dir);
+    pushEffect(s, 'dash', p.x, p.y, p.z, p.dir);
   }
   if (p.z > 0 || p.vz > 0) {
     p.z = Math.max(0, p.z + p.vz * dt); p.vz -= 950 * dt;
@@ -187,7 +187,7 @@ export function tick(s, input, dt) {
   }
   if (input.skill && !p.swing && !p.dash && !p.hurt && p.sp >= 40 && !p.spell) {
     p.sp -= 40; p.spell = .46; p.guarding = false;
-    fx(s, 'wave', p.x, p.y, p.z + 25, p.dir);
+    pushEffect(s, 'wave', p.x, p.y, p.z + 25, p.dir);
     for (const e of s.enemies) if ((e.x - p.x) * p.dir >= -22 &&
         Math.abs(e.x - p.x) < 243 && Math.abs(e.y - p.y) < 59) strike(s, e, 37, p.dir * 19);
   }
@@ -200,7 +200,7 @@ export function tick(s, input, dt) {
     p.swing = timer(p.swing, dt);
     if (!p.swingHit && p.swing <= p.swingTime * .59) {
       p.swingHit = true;
-      fx(s, 'slash', p.x + p.dir * 42, p.y, p.z + 28, p.dir);
+      pushEffect(s, 'slash', p.x + p.dir * 42, p.y, p.z + 28, p.dir);
       for (const e of s.enemies) if ((e.x - p.x) * p.dir >= -22 &&
           Math.abs(e.x - p.x) < (p.combo === 3 ? 115 : 90) &&
           Math.abs(e.y - p.y) < 37 && p.z < 74) strike(s, e, [0, 13, 16, 25][p.combo], p.dir * (p.combo === 3 ? 21 : 8));

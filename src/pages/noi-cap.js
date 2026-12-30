@@ -598,6 +598,15 @@ function startShuffle(request) {
   }
 }
 
+function resolveFocusAction({ focus, showingPanel, scrollHidden, menu, priorOverlay, state, previous, oldIndex, ownedVisible, ownedVisibleTile }) {
+  if (focus === 'board' && !showingPanel && !scrollHidden) return 'board';
+  if (focus === 'start' && state.phase === 'ready') return 'start';
+  if (showingPanel && (focus === 'panel' || (focus === 'return-panel' && ownedVisible))) return 'panel';
+  if (showingPanel && !menu && (!priorOverlay || previous.transition) && ownedVisible) return 'panel';
+  if (!showingPanel && oldIndex >= 0 && !state.transition && state.board[oldIndex] == null && ownedVisibleTile) return 'tile';
+  return null;
+}
+
 function command(action, focus = null) {
   const previous = state;
   const active = document.activeElement;
@@ -623,16 +632,11 @@ function command(action, focus = null) {
   settleRoute();
   if (state.shuffleRequest && state.shuffleRequest !== previous.shuffleRequest) startShuffle(state.shuffleRequest);
   const showingPanel = !panel.hidden;
-  if (focus === 'board' && !showingPanel && !scroll.hidden) {
-    focusTile(action.type === 'RESUME' ? focusIndex : -1, true);
-  } else if (focus === 'start' && state.phase === 'ready') focusButton(start);
-  else if (focus === 'panel' && showingPanel) focusButton(primary.hidden ? secondary : primary);
-  else if (focus === 'return-panel' && showingPanel && ownedVisible) focusButton(primary.hidden ? secondary : primary);
-  else if (showingPanel && !menu && (!priorOverlay || previous.transition) && ownedVisible) {
-    focusButton(primary.hidden ? secondary : primary);
-  } else if (!showingPanel && oldIndex >= 0 && !state.transition && state.board[oldIndex] == null && ownedVisibleTile) {
-    focusTile(oldIndex, true);
-  }
+  const focusTarget = resolveFocusAction({ focus, showingPanel, scrollHidden: scroll.hidden, menu, priorOverlay, state, previous, oldIndex, ownedVisible, ownedVisibleTile });
+  if (focusTarget === 'board') focusTile(action.type === 'RESUME' ? focusIndex : -1, true);
+  else if (focusTarget === 'start') focusButton(start);
+  else if (focusTarget === 'panel') focusButton(primary.hidden ? secondary : primary);
+  else if (focusTarget === 'tile') focusTile(oldIndex, true);
 }
 
 function closeMenu() {

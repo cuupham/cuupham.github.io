@@ -6,6 +6,7 @@ import { gameCategoryUrl } from '../src/features/catalog/category-url.js';
 import { COLLECTIONS } from '../src/features/catalog/collections.js';
 import { sortedItems, paginate } from '../src/features/catalog/engine.js';
 import { assertReleaseDate, formatReleaseDate } from '../src/features/catalog/dates.js';
+import { SITE_ORIGIN } from './site-config.mjs';
 // Same-day launches must retain their known release moments: date-only
 // values would let the ID tie-break reorder them. The descending-releasedAt
 // assertion in the COLLECTIONS loop below covers every pair, so no story
@@ -109,7 +110,7 @@ const linkedGames = LISTED_GAMES.map(game => [
 for (const game of GAMES.filter(entry => entry.listed === false)) {
   const page = readFileSync(new URL(`..${game.href}`, import.meta.url), 'utf8');
   assert.match(page, /<meta name="robots" content="noindex">/, `${game.id}: unlisted direct page must be noindex`);
-  assert(!sitemap.includes(`https://cuupham.github.io${game.href}<`), `${game.id}: unlisted game in sitemap`);
+  assert(!sitemap.includes(`${SITE_ORIGIN}${game.href}<`), `${game.id}: unlisted game in sitemap`);
   for (const [id, html] of linkedGames) {
     assert(!html.includes(`href="${game.href}"`), `${id}: links to unlisted game ${game.id}`);
   }

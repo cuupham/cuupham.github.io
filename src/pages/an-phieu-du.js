@@ -1,9 +1,10 @@
 import { LEVELS, GEAR, ENDING } from '../features/games/an-phieu-du/levels.js';
-import { createGame } from '../features/games/an-phieu-du/engine.js?v=75849cb477e6';
-import { createRenderer } from '../features/games/an-phieu-du/render.js?v=b31bc709360c';
+import { createGame } from '../features/games/an-phieu-du/engine.js?v=29a2eded1714';
+import { createRenderer } from '../features/games/an-phieu-du/render.js?v=488618671d77';
 import { createCutaway } from '../features/games/an-phieu-du/cutaways.js';
 import { createAudio } from '../features/games/an-phieu-du/audio.js';
 import { SLOT_KEY, startRun, decodeSave, mergeSave, getStory, advanceStory, finishObjective, stageStatus, resumeMode } from '../features/games/an-phieu-du/progress.js?v=5f3fd1970461';
+import { assetUrl } from '../features/shared/assets.js';
 
 const get = id => document.getElementById('apd-' + id);
 const canvas = get('canvas');
@@ -15,7 +16,7 @@ const audio = createAudio();
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 const showCutaway = createCutaway(get('cutaway'), reduced);
 const compactCombat = matchMedia('(max-width: 740px), (pointer: coarse) and (orientation: landscape) and (max-height: 500px)');
-const artRoot = 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/games/an-phieu-du/';
+const artRoot = assetUrl('assets/images/games/an-phieu-du/');
 const weddingArt = artRoot + 'wedding.webp';
 const bindings = {
   KeyA: 'left', ArrowLeft: 'left', KeyD: 'right', ArrowRight: 'right',

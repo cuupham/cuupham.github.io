@@ -1,7 +1,7 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { shuffle } from '../features/shared/shuffle.js';
-import { createGameObjectImage, GAME_OBJECTS } from '../features/shared/game-object-art.js?v=9bdc8dd07895';
+import { createGameObjectImage, GAME_OBJECTS } from '../features/shared/game-object-art.js?v=5becb861fd74';
 
 initThemeToggle();
 initReveal();

@@ -4,7 +4,7 @@
 /* Keep the keyboard outline inside the scrollable home navigation. */
 .library .site-header .site-nav a:focus-visible { outline-offset: -3px; }
 
-.library-content { padding-block: clamp(var(--space-4), 4vw, var(--space-5)) var(--space-2); }
+.library-content { padding-block: clamp(1.5rem, 3vw, 3rem) 1.5rem; }
 
 /* Resume banner (mirrors the story detail banner in stories.css). */
 .resume-banner {
@@ -28,18 +28,22 @@
   line-height: 1.6;
 }
 
+/* Three equal routes, with recognition art and decision facts sharing a baseline. */
 .library-gateways {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: var(--space-3);
-  margin-top: var(--space-4);
+  margin-top: var(--space-3);
 }
 
 .gateway-card {
-  grid-template-columns: minmax(0, var(--cover-thumb-width-narrow)) minmax(0, 1fr);
+  grid-template-columns: 7rem minmax(0, 1fr);
   align-items: center;
-  gap: var(--space-2);
-  padding: var(--space-3);
+  gap: 1.25rem;
+  padding: 1.25rem;
+  border-radius: var(--story-card-radius);
+  border-color: var(--story-card-line);
+  box-shadow: var(--story-card-shadow);
 }
 .gateway-image {
   display: block;
@@ -48,10 +52,24 @@
   border-radius: var(--panel-radius);
   box-shadow: var(--shadow-soft);
 }
-.gateway-body { display: grid; justify-items: start; gap: var(--space-2); }
-.gateway-title { margin: 0; font-size: var(--space-4); }
-.gateway-desc { color: var(--muted); font-size: var(--font-sm); }
-.gateway-arrow { color: var(--accent); font-size: var(--space-4); }
+.gateway-body {
+  display: grid;
+  justify-items: start;
+  align-self: stretch;
+  align-content: center;
+  gap: .625rem;
+}
+.gateway-title { margin: 0; font-size: 1.75rem; font-weight: 600; line-height: 1.25; }
+.gateway-body .stat-chip {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--accent);
+  font-size: var(--font-sm);
+  line-height: 1.5;
+}
+.gateway-desc { color: var(--muted); font-size: var(--font-sm); line-height: 1.6; }
 
 @media (min-width: 48rem) {
   .library-gateways { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -61,6 +79,12 @@
   .library-gateways { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
+@media (max-width: 47.99rem) {
+  .gateway-card { grid-template-columns: 5.5rem minmax(0, 1fr); padding: 1rem; gap: 1rem; }
+  .gateway-title { font-size: 1.5rem; }
+  .gateway-body { gap: .5rem; }
+}
+
 .library.is-revealing {
   position: absolute;
   inset: 0;
@@ -68,69 +92,20 @@
   overflow: hidden;
   background: var(--paper);
 }
-.library h1 { margin-block: var(--space-3); font-size: clamp(3rem, 7vw, 6.5rem); }
+.library h1 {
+  margin: 0 0 var(--space-2);
+  font-size: clamp(2.25rem, 5vw, 4rem);
+  font-weight: 700;
+  line-height: 1.2;
+}
 .library h1:focus { outline: none; }
-.library .library-section { margin-top: var(--space-4); }
+.library .library-section {
+  max-width: var(--measure);
+  margin-top: clamp(2.75rem, 5vw, 4.5rem);
+}
 .library .library-section + .library-section { margin-top: calc(var(--space-4) + var(--space-1)); }
-
-.article-excerpt {
-  display: -webkit-box;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 2;
-  overflow: hidden;
-}
-.article-details summary {
-  width: fit-content;
-  min-height: var(--touch);
-  padding-block: var(--space-1);
-  color: var(--accent);
-  font-weight: 600;
-  cursor: pointer;
-}
-.article-details summary:hover,
-.article-details summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 4px; }
-
-.activity:active { background: var(--line); }
-.activity-title { display: block; font-size: 1.125rem; font-weight: var(--weight-ui, 600); }
-.activity-body { display: grid; gap: .25rem; padding: var(--space-2) var(--space-3) var(--space-3); }
-.activity-desc { color: var(--muted); font-size: .9375rem; line-height: 1.55; }
-
-.empty-state {
-  margin: 0;
-  padding: var(--space-3);
-  border: 1px dashed var(--line);
-  border-radius: var(--panel-radius);
-  color: var(--muted);
-}
-
-@media (hover: hover) {
-  .activity:hover .activity-title { color: var(--accent); }
-}
-
-/* Three equal routes, with recognition art and decision facts sharing a baseline. */
-.library-content { padding-block: clamp(1.5rem, 3vw, 3rem) 1.5rem; }
-.library h1 { margin: 0 0 var(--space-2); font-size: clamp(2.25rem, 5vw, 4rem); font-weight: 700; line-height: 1.2; }
-.library-gateways { margin-top: var(--space-3); gap: var(--space-3); }
-.gateway-card {
-  grid-template-columns: 7rem minmax(0, 1fr);
-  gap: 1.25rem;
-  padding: 1.25rem;
-  border-radius: var(--story-card-radius);
-  border-color: var(--story-card-line);
-  box-shadow: var(--story-card-shadow);
-}
-.gateway-body { align-self: stretch; align-content: center; gap: .625rem; }
-.gateway-title { font-size: 1.75rem; font-weight: 600; line-height: 1.25; }
-.gateway-body .stat-chip { padding: 0; border: 0; border-radius: 0; background: transparent; color: var(--accent); font-size: var(--font-sm); line-height: 1.5; }
-.gateway-desc { line-height: 1.6; }
-.library .library-section { max-width: var(--measure); margin-top: clamp(2.75rem, 5vw, 4.5rem); }
 .library-source { white-space: nowrap; }
 .library-source a { color: var(--accent); text-decoration: underline; text-underline-offset: .14em; }
-@media (max-width: 47.99rem) {
-  .gateway-card { grid-template-columns: 5.5rem minmax(0, 1fr); padding: 1rem; gap: 1rem; }
-  .gateway-title { font-size: 1.5rem; }
-  .gateway-body { gap: .5rem; }
-}
 
 /* Group Home identity, shortcuts and copyright without changing other footers. */
 .home-footer {

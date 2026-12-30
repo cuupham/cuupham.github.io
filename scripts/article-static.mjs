@@ -1,10 +1,11 @@
 import { readFileSync } from 'node:fs';
 import { criticalStyle, readThemePaper } from './site-theme.mjs';
+import { SITE_ORIGIN, assetUrl } from './site-config.mjs';
 import { articleHeadingId } from '../src/features/catalog/article-heading.js';
 import { articleCategoryTone, normalizeArticleCategory } from '../src/features/catalog/article-category.js';
 
 export const PILOT_IDS = Object.freeze(['tin-cong-nghe', 'tin-cong-nghe-cuoi-thang-12', 'tin-cong-nghe-giua-thang-12']);
-const SITE = 'https://cuupham.github.io';
+const SITE = SITE_ORIGIN;
 const paper = readThemePaper(readFileSync(new URL('../assets/styles/base.css', import.meta.url), 'utf8'));
 const escape = value => String(value).replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[ch]);
 
@@ -52,7 +53,7 @@ export function readingPage(article) {
   <meta property="og:url" content="${escape(legacy.href)}">
   <meta property="article:published_time" content="${escape(article.date)}">
   <link rel="canonical" href="${escape(legacy.href)}">
-  <link rel="icon" type="image/svg+xml" sizes="any" href="https://tobirift-assets.m-y-m-t.workers.dev/assets/images/brand/favicon.svg">
+  <link rel="icon" type="image/svg+xml" sizes="any" href="${assetUrl('assets/images/brand/favicon.svg')}">
   <link rel="stylesheet" href="/assets/styles/novel-fonts.css">
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/articles.css?v=20261218-editorial">

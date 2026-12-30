@@ -1,8 +1,8 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { recordGamePlay } from '../features/shared/game-common.js';
-import { ARTS, CHAPTERS, SAVE_KEY, sanitizeSave, createRun, begin, pause, resume, retry, choose, tick } from '../features/an-kiem/engine.js?v=0560d810a54e';
-import { draw } from '../features/an-kiem/renderer.js?v=cf23ea5099d7';
+import { ARTS, CHAPTERS, SAVE_KEY, sanitizeSave, createRun, begin, pause, resume, retry, choose, tick } from '../features/an-kiem/engine.js?v=01a22f6ca736';
+import { draw } from '../features/an-kiem/renderer.js?v=386957325dec';
 
 initThemeToggle();
 initReveal();
@@ -88,25 +88,54 @@ function renderScreen(withFocus = true) {
   const stage = CHAPTERS[state.stage];
   secondary.hidden = true; upgrades.hidden = true; primary.hidden = false;
   panel.dataset.gameState = screen === 'menu' ? 'opening' : state.mode === 'won' ? 'result' : state.mode;
-  if (screen === 'menu') {
-    label(headline, 'Ấn Kiếm: Trấn Phong');
-    label(story, saved ? 'Tiếp tục từ mốc đã lưu, hoặc bắt đầu lại hành trình.' : 'Ba hồi. Một lời thề giữ gió. Cùng Linh đưa mảnh ấn trở về đỉnh núi.');
-    label(primary, saved ? 'Chơi từ đầu' : 'Bắt đầu'); secondary.hidden = !saved;
-    if (saved) label(secondary, 'Tiếp tục · ' + CHAPTERS[saved.stage].title);
-  } else if (state.mode === 'story') {
-    label(headline, stage.title + ' · ' + stage.subtitle); label(story, stage.story); label(primary, 'Vào trận');
-  } else if (state.mode === 'pause') {
-    label(headline, 'Tạm dừng'); label(story, 'Tiếp tục khi sẵn sàng.'); label(primary, 'Tiếp tục');
-    secondary.hidden = false; label(secondary, 'Thử lại chương');
-  } else if (state.mode === 'upgrade') {
-    label(headline, 'Đã qua ' + stage.title); label(story, stage.end + ' Chọn một bí thuật cho hồi sau.');
-    primary.hidden = true; upgrades.hidden = false;
-  } else if (state.mode === 'lost') {
-    label(headline, 'Linh đã kiệt sức');
-    label(story, 'Thử lại hồi này với đầy sinh lực và bí thuật đã chọn.');
-    label(primary, 'Thử lại chương');
-  } else if (state.mode === 'won') {
-    label(headline, 'Trấn Phong đã sáng'); label(story, stage.end); label(primary, 'Chơi lại');
+  const SCREEN_STATES = {
+    menu: () => ({
+      title: 'Ấn Kiếm: Trấn Phong',
+      body: saved ? 'Tiếp tục từ mốc đã lưu, hoặc bắt đầu lại hành trình.' : 'Ba hồi. Một lời thề giữ gió. Cùng Linh đưa mảnh ấn trở về đỉnh núi.',
+      primaryLabel: saved ? 'Chơi từ đầu' : 'Bắt đầu',
+      secondaryLabel: saved ? 'Tiếp tục · ' + CHAPTERS[saved.stage].title : null,
+    }),
+    story: () => ({
+      title: stage.title + ' · ' + stage.subtitle,
+      body: stage.story,
+      primaryLabel: 'Vào trận',
+    }),
+    pause: () => ({
+      title: 'Tạm dừng',
+      body: 'Tiếp tục khi sẵn sàng.',
+      primaryLabel: 'Tiếp tục',
+      secondaryLabel: 'Thử lại chương',
+    }),
+    upgrade: () => ({
+      title: 'Đã qua ' + stage.title,
+      body: stage.end + ' Chọn một bí thuật cho hồi sau.',
+      showUpgrades: true,
+    }),
+    lost: () => ({
+      title: 'Linh đã kiệt sức',
+      body: 'Thử lại hồi này với đầy sinh lực và bí thuật đã chọn.',
+      primaryLabel: 'Thử lại chương',
+    }),
+    won: () => ({
+      title: 'Trấn Phong đã sáng',
+      body: stage.end,
+      primaryLabel: 'Chơi lại',
+    }),
+  };
+  const view = SCREEN_STATES[screen === 'menu' ? 'menu' : state.mode]?.();
+  if (view) {
+    label(headline, view.title);
+    label(story, view.body);
+    if (view.showUpgrades) {
+      primary.hidden = true;
+      upgrades.hidden = false;
+    } else {
+      label(primary, view.primaryLabel);
+    }
+    if (view.secondaryLabel) {
+      secondary.hidden = false;
+      label(secondary, view.secondaryLabel);
+    }
   }
   if (withFocus) focus(primary.hidden ? upgrades.querySelector('button') : primary);
 }
@@ -143,15 +172,15 @@ function loop(now) {
     renderScreen(focusOwned);
   }
 }
+const PLAY_ACTIONS = {
+  menu: () => { state = createRun(); saved = null; forget(); screen = 'run'; renderScreen(); },
+  story: () => { recordGamePlay(game); begin(state); audioStart(); renderScreen(); frame = requestAnimationFrame(loop); },
+  pause: () => { resume(state); audioStart(); renderScreen(); frame = requestAnimationFrame(loop); },
+  lost: () => { state = retry(state); renderScreen(); },
+  won: () => { state = createRun(); renderScreen(); },
+};
 function play() {
-  if (screen === 'menu') { state = createRun(); saved = null; forget(); screen = 'run'; renderScreen(); return; }
-  if (state.mode === 'story') {
-    recordGamePlay(game); begin(state); audioStart(); renderScreen();
-    frame = requestAnimationFrame(loop); return;
-  }
-  if (state.mode === 'pause') { resume(state); audioStart(); renderScreen(); frame = requestAnimationFrame(loop); return; }
-  if (state.mode === 'lost') { state = retry(state); renderScreen(); return; }
-  if (state.mode === 'won') { state = createRun(); renderScreen(); }
+  PLAY_ACTIONS[screen === 'menu' ? 'menu' : state.mode]?.();
 }
 function halt(withFocus = true) {
   if (pause(state)) { stop(); renderScreen(withFocus); }

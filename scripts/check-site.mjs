@@ -1,6 +1,7 @@
 import './check-an-kiem.mjs';
 import { attributes, decodeEntities, findTag, htmlTag, stripNonContent } from './site-html.mjs';
 import { checkSiteTheme, readThemePaper } from './site-theme.mjs';
+import { ASSET_ORIGIN, SITE_ORIGIN } from './site-config.mjs';
 import { syncGameCategoryPages } from './build-game-category-pages.mjs';
 import { toArticleListing } from '../data/article-listing.js';
 import { syncGameSharedStyles } from './build-game-shared-styles.mjs';
@@ -182,7 +183,7 @@ async function checkSitemap() {
   const { STORIES } = await import('../data/stories.js');
   const { GAMES, LISTED_GAMES } = await import('../data/games.js');
   const { ARTICLES } = await import('../data/articles.js');
-  const origin = 'https://cuupham.github.io';
+  const origin = SITE_ORIGIN;
   const sitemap = readFileSync(join(root, 'sitemap.xml'), 'utf8');
   const urls = Array.from(sitemap.matchAll(/<loc>([^<]*)<\/loc>/g),
     ([, url]) => decodeEntities(url.trim()));
@@ -215,7 +216,7 @@ async function checkSitemap() {
 
 async function checkArticleLinks() {
   const { ARTICLES, loadArticleBody } = await import('../data/articles.js');
-  const origin = 'https://cuupham.github.io';
+  const origin = SITE_ORIGIN;
   const { KARAOKE_GUIDE } = await import('../data/articles/archive-karaoke.js');
   assert.ok(!ARTICLES.some(({ id }) => id === KARAOKE_GUIDE.id), 'Archived article must stay out of the public feed');
   const readable = [...ARTICLES, KARAOKE_GUIDE];
@@ -249,7 +250,7 @@ async function checkStoryShareImages() {
     assert.ok(Number.isInteger(biaMeta?.width) && biaMeta.width > 0 &&
       Number.isInteger(biaMeta?.height) && biaMeta.height > 0,
     `${trangChiTiet}: story cover dimensions must be positive integers`);
-    assert.match(bia, /^https:\/\/tobirift-assets\.m-y-m-t\.workers\.dev\/assets\/images\//,
+    assert.ok(bia.startsWith(`${ASSET_ORIGIN}/assets/images/`),
       `${trangChiTiet}: cover must be served by the image worker: ${bia}`);
     const html = stripNonContent(readFileSync(join(root, trangChiTiet), 'utf8'));
     const { body: head } = findTag(html, (_, tag) => tag === 'head', `${trangChiTiet}: <head>`);
@@ -282,7 +283,7 @@ async function checkLegacyRedirects() {
   const { GAMES } = await import('../data/games.js');
   const { STORIES } = await import('../data/stories.js');
   const { ARTICLES } = await import('../data/articles.js');
-  const origin = 'https://cuupham.github.io';
+  const origin = SITE_ORIGIN;
   const expected = new Map([
     ...GAMES.map(({ href }) => [href.slice('/games/'.length), href]),
     ...STORIES.map(({ trangChiTiet }) => [trangChiTiet.replace('/', '-'), `/${trangChiTiet}`]),
@@ -337,7 +338,7 @@ async function checkLegacyRedirects() {
 
   function checkUrl(value, file) {
     const url = URL.parse(value, `${origin}/${file}`);
-    assert.ok(url?.hostname !== 'cuupham.github.io' || !stubPaths.has(url.pathname),
+    assert.ok(url?.origin !== SITE_ORIGIN || !stubPaths.has(url.pathname),
       `${file}: references legacy URL ${value}`);
   }
 

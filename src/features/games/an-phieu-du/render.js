@@ -1,10 +1,11 @@
 import { ENEMIES } from './enemies.js';
-import { SETS } from './engine.js?v=75849cb477e6';
+import { SETS } from './engine.js?v=29a2eded1714';
+import { assetUrl } from '../../shared/assets.js';
 
 const WIDTH = 960;
 const HEIGHT = 540;
 const GROUND = 440;
-const ASSETS = 'https://tobirift-assets.m-y-m-t.workers.dev/assets/images/games/an-phieu-du/';
+const ASSETS = assetUrl('assets/images/games/an-phieu-du/');
 
 const COLORS = {
   ink: '#263948', paper: '#fff8e9', gold: '#ffcb64', shadow: '#172c3450',
