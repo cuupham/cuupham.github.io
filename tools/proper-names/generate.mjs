@@ -2,7 +2,7 @@
 // Reader also consumes current info.js and infers new names per chapter automatically.
 import { readFile, writeFile } from 'node:fs/promises';
 import { STORIES } from '../../data/stories.js';
-import { layCacTap } from '../../src/features/novel/story-data.js';
+import { getStoryVolumes } from '../../src/features/novel/story-data.js';
 import { inferNames, namesFromInfo } from '../../src/features/novel/proper-names.js';
 // Seeds the generator must never emit again (L2-P2-20): common nouns that
 // chapter inference mistook for character names.
@@ -18,7 +18,7 @@ for (const { id, highlightProperNames } of STORIES) {
   const series = JSON.parse(await readFile(seriesPath, 'utf8').catch(() => '{}'));
   const bible = await readFile(biblePath, 'utf8').catch(() => '');
   const paragraphs = [];
-  for (const tap of layCacTap(STORY_INFO)) {
+  for (const tap of getStoryVolumes(STORY_INFO)) {
     for (const chapter of tap.cacChuong) {
       const { CHUONG } = await import(`../../data/${id}/${tap.id}/chuong-${chapter.soChuong}.js`);
       paragraphs.push(...CHUONG.noiDung);

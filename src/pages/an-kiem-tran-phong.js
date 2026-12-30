@@ -1,8 +1,9 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { recordGamePlay } from '../features/shared/game-common.js';
+import { readStorageText, recordGamePlay, removeStorageItem, writeStorageText } from '../features/shared/game-common.js';
 import { ARTS, CHAPTERS, SAVE_KEY, sanitizeSave, createRun, begin, pause, resume, retry, choose, tick } from '../features/an-kiem/engine.js?v=01a22f6ca736';
-import { draw } from '../features/an-kiem/renderer.js?v=386957325dec';
+import { draw } from '../features/an-kiem/renderer.js?v=52d9e268f363';
+import { getAudioContextConstructor } from '../features/shared/audio.js';
 
 initThemeToggle();
 initReveal();
@@ -28,9 +29,9 @@ const oneShot = new Set(['jump', 'dash', 'skill']);
 const held = new Map(), pointers = new Map(), pending = new Map();
 const soundKey = SAVE_KEY + ':sound';
 const step = 1 / 120;
-const read = key => { try { return localStorage.getItem(key); } catch { return null; } };
-const write = (key, value) => { try { localStorage.setItem(key, value); } catch {} };
-const forget = () => { try { localStorage.removeItem(SAVE_KEY); } catch {} };
+const read = key => { try { return readStorageText(key); } catch { return null; } };
+const write = (key, value) => { try { writeStorageText(key, value); } catch {} };
+const forget = () => { try { removeStorageItem(SAVE_KEY); } catch {} };
 const readSave = () => { try { return sanitizeSave(JSON.parse(read(SAVE_KEY))); } catch { return null; } };
 let saved = readSave(), state = createRun(saved), screen = 'menu', sound = read(soundKey) !== 'off';
 let audio, frame = 0, previous = 0, lag = 0, effectSeen = null;
@@ -43,7 +44,7 @@ function clearInput() {
 }
 function audioStart() {
   if (!sound) return;
-  const Context = window.AudioContext ?? window.webkitAudioContext;
+  const Context = getAudioContextConstructor();
   if (!Context) return;
   try { audio ??= new Context(); if (audio.state !== 'running') void audio.resume().catch(() => {}); } catch {}
 }

@@ -180,6 +180,13 @@ function effects(g, s, reduced) {
 export function draw(canvas, s, reduced = false) {
   const g = canvas.getContext('2d');
   if (!g) return;
+  const dpr = Math.min(2, Math.max(1, globalThis.devicePixelRatio || 1));
+  const pixelWidth = Math.round(W * dpr);
+  const pixelHeight = Math.round(H * dpr);
+  if (canvas.width !== pixelWidth || canvas.height !== pixelHeight) {
+    canvas.width = pixelWidth;
+    canvas.height = pixelHeight;
+  }
   g.setTransform(canvas.width / W, 0, 0, canvas.height / H, 0, 0);
   scenery(g, s, reduced);
   const actors = [...s.enemies.filter(a => a.hp).map(a => [a, false]), [s.p, true]];

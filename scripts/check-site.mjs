@@ -32,7 +32,7 @@ async function checkRegistry() {
 
   const infos = new Map();
   const { STORY_CHAPTERS } = await import('../data/story-meta.js');
-  const { layCacTap } = await import('../src/features/novel/story-data.js');
+  const { getStoryVolumes } = await import('../src/features/novel/story-data.js');
   for (const story of STORIES) {
     const { STORY_INFO } = await import(`../data/${story.id}/info.js`);
     const taps = Object.keys(STORY_INFO).filter(key => key.startsWith('tap'))
@@ -42,7 +42,7 @@ async function checkRegistry() {
     infos.set(story.id, STORY_INFO);
     // L1-P1-4: the generated story meta must match the live chapter lists,
     // so the homepage/library counts read from it cannot drift from info.js.
-    const liveCount = layCacTap(STORY_INFO)
+    const liveCount = getStoryVolumes(STORY_INFO)
       .reduce((total, tap) => total + tap.cacChuong.length, 0);
     assert.equal(STORY_CHAPTERS[story.id], liveCount,
       `${story.id}: STORY_CHAPTERS ${STORY_CHAPTERS[story.id]} != info.js ${liveCount} (npm run build:catalog)`);

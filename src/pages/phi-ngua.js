@@ -1,5 +1,8 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
+import { setupHiDpiCanvas } from '../features/shared/canvas-dpr.js';
+import { getAudioContextConstructor } from '../features/shared/audio.js';
+import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
 initReveal();
@@ -28,8 +31,7 @@ const toolbarRestart = game.querySelector('[data-game-restart]');
 const hud = game.querySelector('.phi-ngua-hud');
 const playArea = document.querySelector('#play-area');
 const canvas = document.querySelector('#track');
-const context = canvas.getContext('2d');
-const { width, height } = canvas;
+const { ctx: context, width, height } = setupHiDpiCanvas(canvas);
 const overlay = document.querySelector('#game-overlay');
 const gameStatus = document.querySelector('#game-status');
 const gameSummary = document.querySelector('#game-summary');
@@ -52,7 +54,7 @@ let audio;
 
 function loadBest() {
   try {
-    const saved = Number(localStorage.getItem(STORAGE_KEY));
+    const saved = Number(readStorageText(STORAGE_KEY));
     if (Number.isSafeInteger(saved) && saved >= 0) return saved;
   } catch {}
   return 0;
@@ -63,12 +65,12 @@ function saveBest() {
   best = Math.max(best, saved);
   if (best <= saved) return;
   try {
-    localStorage.setItem(STORAGE_KEY, String(best));
+    writeStorageText(STORAGE_KEY, String(best));
   } catch {}
 }
 
 function unlockAudio() {
-  const AudioContext = window.AudioContext ?? window.webkitAudioContext;
+  const AudioContext = getAudioContextConstructor();
   if (!AudioContext) return;
   try {
     audio ??= new AudioContext();

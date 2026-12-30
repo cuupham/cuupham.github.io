@@ -1,6 +1,7 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { readGameScore, writeGameRecord } from '../features/shared/game-common.js';
+import { getAudioContextConstructor } from '../features/shared/audio.js';
 
 initThemeToggle();
 initReveal();
@@ -98,7 +99,7 @@ function saveBest() {
 }
 
 function unlockAudio() {
-  const AudioContext = window.AudioContext ?? window.webkitAudioContext;
+  const AudioContext = getAudioContextConstructor();
   if (!AudioContext) return;
   try {
     audio ??= new AudioContext();

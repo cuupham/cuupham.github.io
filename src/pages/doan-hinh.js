@@ -1,5 +1,8 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
+import { setupHiDpiCanvas } from '../features/shared/canvas-dpr.js';
+import { getAudioContextConstructor } from '../features/shared/audio.js';
+import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
 initReveal();
@@ -99,7 +102,7 @@ const deck = game.querySelector('.doan-hinh-deck');
 const siteHeader = document.querySelector('.site-header');
 const board = document.querySelector('#board');
 const canvas = document.querySelector('#picture');
-const ctx = canvas.getContext('2d');
+const { ctx, width: PICTURE_WIDTH, height: PICTURE_HEIGHT } = setupHiDpiCanvas(canvas);
 const scoreOutput = document.querySelector('#score');
 const questionOutput = document.querySelector('#question');
 const correctOutput = document.querySelector('#correct');
@@ -143,7 +146,7 @@ function shuffle(items) {
 
 function loadBest() {
   try {
-    const saved = Number(localStorage.getItem(STORAGE_KEY));
+    const saved = Number(readStorageText(STORAGE_KEY));
     if (Number.isSafeInteger(saved) && saved >= 0) return saved;
   } catch {}
   return 0;
@@ -154,7 +157,7 @@ function saveBest() {
   if (score <= best) return;
   best = score;
   try {
-    localStorage.setItem(STORAGE_KEY, String(best));
+    writeStorageText(STORAGE_KEY, String(best));
   } catch {}
 }
 
@@ -167,7 +170,7 @@ function updateHud() {
 }
 
 function openAudio() {
-  const AudioContext = window.AudioContext ?? window.webkitAudioContext;
+  const AudioContext = getAudioContextConstructor();
   if (!AudioContext) return;
   try {
     audio ??= new AudioContext();
@@ -194,7 +197,7 @@ function beep(from, to) {
 function drawPicture(revealed) {
   visibleTiles = revealed;
   ctx.fillStyle = '#132e36';
-  ctx.fillRect(0, 0, canvas.width, canvas.height);
+  ctx.fillRect(0, 0, PICTURE_WIDTH, PICTURE_HEIGHT);
 
   const paths = currentQuestion?.[1] ?? [];
   for (const [color, path] of paths) {

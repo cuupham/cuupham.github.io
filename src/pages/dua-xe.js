@@ -2,13 +2,15 @@ import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { bestKey, readGameScore, writeGameRecord } from '../features/shared/game-common.js';
 import { bindLaneControls } from '../features/shared/lane-controls.js';
+import { setupHiDpiCanvas } from '../features/shared/canvas-dpr.js';
+import { getAudioContextConstructor } from '../features/shared/audio.js';
 
 initThemeToggle();
 initReveal();
 
 const game = document.querySelector('.dua-xe');
 const board = game.querySelector('#board');
-const context = board.getContext('2d');
+const { ctx: context, width, height } = setupHiDpiCanvas(board);
 const overlay = game.querySelector('#game-overlay');
 const status = game.querySelector('#game-status');
 const start = game.querySelector('#start');
@@ -18,7 +20,6 @@ const scoreOutput = game.querySelector('#score');
 const coinsOutput = game.querySelector('#coins');
 const bestOutput = game.querySelector('#best-score');
 
-const { width, height } = board;
 const lanes = 3;
 const laneWidth = 96;
 const roadLeft = (width - lanes * laneWidth) / 2;
@@ -58,7 +59,7 @@ function laneCenter(index) {
 
 function unlockAudio() {
   try {
-    const AudioContext = window.AudioContext ?? window.webkitAudioContext;
+    const AudioContext = getAudioContextConstructor();
     if (!AudioContext) return;
     audio ??= new AudioContext();
     if (audio.state === 'suspended') audio.resume().catch(() => {});

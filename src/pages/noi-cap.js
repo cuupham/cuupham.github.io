@@ -130,11 +130,19 @@ function displayRecords(layoutId) {
       ? 'Dữ liệu cũ không đọc được. Ván mới vẫn lưu bình thường.'
       : 'Chỉ lưu trên thiết bị này, riêng theo cỡ bàn.');
 }
+const SOUND_PROFILES = {
+  select: 0.35,
+  link: 0.45,
+  miss: 0.4,
+  clear: 0.5,
+};
+
 function playSound(name) {
-  if (!soundOn || !NOI_CAP_SOUNDS[name]) return;
+  const src = NOI_CAP_SOUNDS[name];
+  if (!soundOn || !src) return;
   try {
-    const audio = new Audio(NOI_CAP_SOUNDS[name]);
-    audio.volume = 0.45;
+    const audio = new Audio(src);
+    audio.volume = SOUND_PROFILES[name] ?? 0.45;
     void audio.play().catch(() => {});
   } catch {}
 }
@@ -362,8 +370,8 @@ function drawRoute() {
   line.removeAttribute('hidden');
 }
 
-function viewFor() {
-  if (menu === 'records') {
+const MENU_VIEWS = {
+  records: () => {
     const id = state.phase === 'ready' ? chosenLayout() : state.layoutId;
     const { cols, rows } = LAYOUTS[id];
     return {
@@ -373,61 +381,65 @@ function viewFor() {
       first: 'Đóng',
       onFirst: closeMenu,
     };
-  }
-  if (menu === 'help') return {
+  },
+  help: () => ({
     title: 'Cách chơi',
     detail: 'Chọn hai ô cùng hình. Đường nối tối đa hai góc, kể cả vòng mép. Mũi tên trái/phải đi qua hàng kế tiếp. Enter hoặc Space để chọn. ' +
       `Có ${INITIAL_HINTS} gợi ý và ${INITIAL_SHUFFLES} lượt đổi khi bắt đầu. ` +
       'Nếu còn ô mà không nối được, đồng hồ dừng. Đổi ô rồi bấm Tiếp tục.',
     first: 'Đóng',
     onFirst: closeMenu,
-  };
-  if (menu === 'confirm') return {
+  }),
+  confirm: () => ({
     title: 'Chơi lại từ đầu?',
     detail: 'Ván hiện tại sẽ kết thúc. Thành tích đã lưu vẫn được giữ.',
     first: 'Chơi lại',
     onFirst: restart,
     other: 'Đóng',
     onOther: closeMenu,
-  };
-  switch (state.phase) {
-    case 'ready': return {
-      title: 'Mở đường cho linh thú',
-      detail: 'Nối hai linh thú giống nhau qua tối đa hai góc. Vượt đủ chín bàn.',
+  }),
+};
+
+const PHASE_VIEWS = {
+  ready: () => ({
+    title: 'Mở đường cho linh thú',
+    detail: 'Nối hai linh thú giống nhau qua tối đa hai góc. Vượt đủ chín bàn.',
+  }),
+  paused: () => ({
+    title: 'Tạm dừng',
+    detail: state.pauseReason === 'shuffle'
+      ? 'Đã đổi vị trí. Sẵn sàng thì bấm Tiếp tục.'
+      : 'Đồng hồ đang dừng. Ván chơi vẫn ở đây.',
+    first: 'Tiếp tục',
+    onFirst: () => command({ type: 'RESUME' }, 'board'),
+  }),
+  stuck: () => ({
+    title: state.shuffleRequest ? 'Đang đổi vị trí…' : 'Hết cặp để nối',
+    detail: state.shuffleRequest ? 'Đang tìm cách sắp lại những quân còn trên bàn.'
+      : 'Đồng hồ đang dừng. Đổi ô để tiếp tục; nếu dừng ván, kết quả sẽ không được lưu.',
+    first: state.shuffleRequest ? null : 'Đổi ô',
+    onFirst: requestShuffle,
+    other: state.shuffleRequest ? 'Hủy đổi' : 'Dừng ván',
+    onOther: state.shuffleRequest ? cancelShuffle : () => command({ type: 'END_RUN' }, 'panel'),
+  }),
+  'stage-clear': () => {
+    const nextRule = STAGES[state.stageIndex]?.gravityId;
+    return {
+      title: 'Qua bàn ' + state.stageIndex + '!',
+      detail: 'Thưởng +' + scoreFormatter.format(state.stageBonus) + ' điểm · Bàn tiếp: ' + (GRAVITY_TEXT[nextRule] ?? 'Dồn quân') + '.',
+      first: 'Bàn tiếp theo',
+      onFirst: () => command({ type: 'NEXT_STAGE' }, 'board'),
     };
-    case 'paused': return {
-      title: 'Tạm dừng',
-      detail: state.pauseReason === 'shuffle'
-        ? 'Đã đổi vị trí. Sẵn sàng thì bấm Tiếp tục.'
-        : 'Đồng hồ đang dừng. Ván chơi vẫn ở đây.',
-      first: 'Tiếp tục',
-      onFirst: () => command({ type: 'RESUME' }, 'board'),
-    };
-    case 'stuck': return {
-      title: state.shuffleRequest ? 'Đang đổi vị trí…' : 'Hết cặp để nối',
-      detail: state.shuffleRequest ? 'Đang tìm cách sắp lại những quân còn trên bàn.'
-        : 'Đồng hồ đang dừng. Đổi ô để tiếp tục; nếu dừng ván, kết quả sẽ không được lưu.',
-      first: state.shuffleRequest ? null : 'Đổi ô',
-      onFirst: requestShuffle,
-      other: state.shuffleRequest ? 'Hủy đổi' : 'Dừng ván',
-      onOther: state.shuffleRequest ? cancelShuffle : () => command({ type: 'END_RUN' }, 'panel'),
-    };
-    case 'stage-clear': {
-      const nextRule = STAGES[state.stageIndex]?.gravityId;
-      return {
-        title: 'Qua bàn ' + state.stageIndex + '!',
-        detail: 'Thưởng +' + scoreFormatter.format(state.stageBonus) + ' điểm · Bàn tiếp: ' + (GRAVITY_TEXT[nextRule] ?? 'Dồn quân') + '.',
-        first: 'Bàn tiếp theo',
-        onFirst: () => command({ type: 'NEXT_STAGE' }, 'board'),
-      };
-    }
-    case 'campaign-complete': return resultView('Hoàn thành 9 bàn!');
-    case 'lost-timeout': return resultView('Hết giờ');
-    case 'lost-stuck': return state.notice === 'abandoned'
-      ? resultView('Đã dừng ván', 'Kết quả này không được lưu.')
-      : resultView('Hết lượt đổi', 'Không còn cặp để nối.');
-    default: return null;
-  }
+  },
+  'campaign-complete': () => resultView('Hoàn thành 9 bàn!'),
+  'lost-timeout': () => resultView('Hết giờ'),
+  'lost-stuck': () => state.notice === 'abandoned'
+    ? resultView('Đã dừng ván', 'Kết quả này không được lưu.')
+    : resultView('Hết lượt đổi', 'Không còn cặp để nối.'),
+};
+
+function viewFor() {
+  return (MENU_VIEWS[menu] ?? PHASE_VIEWS[state.phase])?.() ?? null;
 }
 
 function resultView(title, reason = '') {

@@ -1,6 +1,6 @@
 import { TRANG_THAI_LABEL } from '../../../data/stories.js';
-import { taoBiaTruyen } from '../cover/cover.js';
-import { urlTruyen } from '../novel/story-data.js';
+import { createStoryCover } from '../cover/cover.js';
+import { storyUrl } from '../novel/story-data.js';
 
 import { releaseTime } from './dates.js';
 import { genreToneClass } from './genre-tone.js';
@@ -10,7 +10,7 @@ export function storyCard(truyen) {
 
   const cover = document.createElement('div');
   cover.className = 'story-card-cover';
-  cover.append(taoBiaTruyen(truyen));
+  cover.append(createStoryCover(truyen));
 
   const body = document.createElement('div');
   body.className = 'story-card-body';
@@ -22,7 +22,7 @@ export function storyCard(truyen) {
   const title = document.createElement('h2');
   const link = document.createElement('a');
   link.className = 'story-card-link';
-  link.href = urlTruyen(truyen.id);
+  link.href = storyUrl(truyen.id);
   link.textContent = truyen.tieuDe;
   title.append(link);
 

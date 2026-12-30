@@ -1,7 +1,7 @@
 import { STORIES } from '../../data/stories.js';
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { loadStoryInfo, urlTruyen, urlNhanVat, storySearchParams } from '../features/novel/story-data.js';
+import { loadStoryInfo, storyUrl, charactersUrl, storySearchParams } from '../features/novel/story-data.js';
 import { parseRelation } from '../features/novel/relations.js';
 
 initThemeToggle();
@@ -47,7 +47,7 @@ if (!story) {
   for (const item of STORIES) {
     const li = document.createElement('li');
     const link = document.createElement('a');
-    link.href = urlNhanVat(item.id);
+    link.href = charactersUrl(item.id);
     const title = document.createElement('span');
     title.className = 'chapter-title';
     title.textContent = item.tieuDe;
@@ -62,7 +62,7 @@ if (!story) {
   document.title = `Nhân vật — ${story.tieuDe} — Tobirift`;
   storyTitleEl.textContent = story.tieuDe;
   genreEl.textContent = story.theLoai;
-  backLink.href = urlTruyen(story.id);
+  backLink.href = storyUrl(story.id);
 
   const thongTinTruyen = await loadStoryInfo(storyId);
 
@@ -120,14 +120,14 @@ if (!story) {
       }
 
       // Giữ nguyên các mốc và sự kiện trong dữ liệu.
-      for (const diemMoc of timeline) {
+      for (const milestone of timeline) {
         const li = document.createElement('li');
         const mocEl = document.createElement('span');
         mocEl.className = 'moc';
-        mocEl.textContent = diemMoc.moc;
+        mocEl.textContent = milestone.moc;
         const suKien = document.createElement('span');
         suKien.className = 'su-kien';
-        suKien.textContent = diemMoc.suKien;
+        suKien.textContent = milestone.suKien;
         li.append(mocEl, suKien);
         timelineEl.append(li);
       }

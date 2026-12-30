@@ -1,5 +1,8 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
+import { setupHiDpiCanvas } from '../features/shared/canvas-dpr.js';
+import { getAudioContextConstructor } from '../features/shared/audio.js';
+import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
 initReveal();
@@ -38,7 +41,7 @@ let audio;
 
 function loadBest() {
   try {
-    const value = Number(localStorage.getItem(STORAGE_KEY));
+    const value = Number(readStorageText(STORAGE_KEY));
     if (Number.isSafeInteger(value) && value > 0) return value;
   } catch {}
   return Infinity;
@@ -46,8 +49,7 @@ function loadBest() {
 
 function drawPicture() {
   const picture = document.createElement('canvas');
-  picture.width = picture.height = SIZE * TILE_SIZE;
-  const context = picture.getContext('2d');
+  const { ctx: context, dpr } = setupHiDpiCanvas(picture, SIZE * TILE_SIZE, SIZE * TILE_SIZE);
 
   function shape(color, points) {
     context.fillStyle = color;
@@ -135,7 +137,8 @@ function drawPicture() {
     const canvas = tile.querySelector('canvas');
     const x = (index % SIZE) * TILE_SIZE;
     const y = Math.floor(index / SIZE) * TILE_SIZE;
-    canvas.getContext('2d').drawImage(picture, x, y, TILE_SIZE, TILE_SIZE, 0, 0, TILE_SIZE, TILE_SIZE);
+    const { ctx: tileContext } = setupHiDpiCanvas(canvas, TILE_SIZE, TILE_SIZE, dpr);
+    tileContext.drawImage(picture, x * dpr, y * dpr, TILE_SIZE * dpr, TILE_SIZE * dpr, 0, 0, TILE_SIZE, TILE_SIZE);
   });
 }
 
@@ -156,7 +159,7 @@ function focusTile(index) {
 }
 
 function unlockAudio() {
-  const AudioContext = window.AudioContext ?? window.webkitAudioContext;
+  const AudioContext = getAudioContextConstructor();
   if (!AudioContext) return;
   try {
     audio ??= new AudioContext();
@@ -237,7 +240,7 @@ function finishGame() {
   best = Math.min(best, loadBest(), moves);
   showBest();
   try {
-    localStorage.setItem(STORAGE_KEY, String(best));
+    writeStorageText(STORAGE_KEY, String(best));
   } catch {}
 
   beep(523, 659, .12, .1);

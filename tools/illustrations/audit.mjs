@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict';
 import {readdir,readFile,stat,writeFile} from 'node:fs/promises';
 import {STORIES} from '../../data/stories.js';
-import {layCacTap} from '../../src/features/novel/story-data.js';
+import {getStoryVolumes} from '../../src/features/novel/story-data.js';
 const ids=['nguoi-vay-trong-luong','hoc-vien-muoi-den','doi-tuan-hanh-so-khong'];
 const missingCovers=[];
 const paths=new Set(),rows=[];
@@ -14,7 +14,7 @@ for(const s of STORIES){
  if(s.bia){row.bytes+=await image({path:s.bia,...s.biaMeta});row.files+=1+(s.biaMeta?.variants?.length||0);}else{row.cover=0;missingCovers.push(s.id);}
  if(s.anhDauTrang){assert(s.anhDauTrang.alt);row.bytes+=await image(s.anhDauTrang);row.files+=1+s.anhDauTrang.variants.length;row.header++;}
  const {STORY_INFO:info}=await import(`../../data/${s.id}/info.js`);
- for(const tap of layCacTap(info))for(const meta of tap.cacChuong){
+ for(const tap of getStoryVolumes(info))for(const meta of tap.cacChuong){
   const {CHUONG:c}=await import(`../../data/${s.id}/${tap.id}/${meta.id}.js`);
   if(c.minhHoa){const a=c.minhHoa;assert(a.alt&&a.sauDoan>=0&&a.sauDoan<=c.noiDung.length);assert.equal(a.width,1280);assert.equal(a.height,720);assert.equal(a.variants[0].width,640);assert((await stat(a.path)).size<=250000);row.bytes+=await image(a);row.files+=1+a.variants.length;row.chapters++;}
  }

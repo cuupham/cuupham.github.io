@@ -1,6 +1,7 @@
-import { readGameScore, writeGameRecord } from '../features/shared/game-common.js';
+import { readGameScore, readStorageText, writeGameRecord } from '../features/shared/game-common.js';
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
+import { getAudioContextConstructor } from '../features/shared/audio.js';
 
 initThemeToggle();
 initReveal();
@@ -34,7 +35,7 @@ let audioContext;
 const flashTimers = [];
 
 try {
-  const savedRound = Number(localStorage.getItem(BEST_ROUND_KEY));
+  const savedRound = Number(readStorageText(BEST_ROUND_KEY));
   if (Number.isSafeInteger(savedRound) && savedRound > 0) bestRound = savedRound;
 } catch {
   // Vẫn lưu kỷ lục trong phiên chơi nếu bộ nhớ cục bộ bị chặn.
@@ -44,7 +45,7 @@ bestOutput.value = bestRound;
 const wait = milliseconds => new Promise(resolve => setTimeout(resolve, milliseconds));
 
 function enableAudio() {
-  const AudioContext = window.AudioContext || window.webkitAudioContext;
+  const AudioContext = getAudioContextConstructor();
   if (!AudioContext) return;
   try {
     audioContext ??= new AudioContext();

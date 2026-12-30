@@ -1,6 +1,8 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { readGameScore, writeGameRecord } from '../features/shared/game-common.js';
+import { setupHiDpiCanvas } from '../features/shared/canvas-dpr.js';
+import { getAudioContextConstructor } from '../features/shared/audio.js';
 
 initThemeToggle();
 initReveal();
@@ -285,8 +287,8 @@ const scenes = [
 const board = document.querySelector('.tim-diem-khac-board');
 const deck = document.querySelector('.tim-diem-khac-deck');
 const picture = document.querySelector('#changed-picture');
-const originalContext = document.querySelector('#original-picture').getContext('2d');
-const changedContext = picture.getContext('2d');
+const originalContext = setupHiDpiCanvas(document.querySelector('#original-picture'), WIDTH, HEIGHT).ctx;
+const changedContext = setupHiDpiCanvas(picture, WIDTH, HEIGHT).ctx;
 const scoreOutput = document.querySelector('#score');
 const countOutput = document.querySelector('#found-count');
 const timeOutput = document.querySelector('#time-left');
@@ -325,7 +327,7 @@ let hintTimer;
 let cursor;
 
 function openAudio() {
-  const AudioContext = window.AudioContext ?? window.webkitAudioContext;
+  const AudioContext = getAudioContextConstructor();
   if (!AudioContext) return;
   try {
     audio ??= new AudioContext();

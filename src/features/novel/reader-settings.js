@@ -28,7 +28,7 @@ export const FONT_FAMILY_LABELS = { sans: 'Sans', serif: 'Serif' };
 export const READER_THEME_LABELS = { trang: 'Trắng', sepia: 'Sepia', den: 'Đen' };
 
 /** @returns {{ fontSize: number, lineHeight: number, fontFamily: string, theme: string }} */
-function macDinhTheoManHinh() {
+function defaultForViewport() {
   // Màn hẹp mặc định 20px cho đỡ vỡ dòng; desktop 24px như trang mẫu.
   const hep = typeof matchMedia === 'function' && matchMedia('(max-width: 48rem)').matches;
   return { ...DEFAULT_SETTINGS, fontSize: hep ? 20 : DEFAULT_SETTINGS.fontSize };
@@ -37,7 +37,7 @@ function macDinhTheoManHinh() {
 export function loadSettings(fallback) {
   try {
     const raw = localStorage.getItem(SETTINGS_KEY);
-    if (!raw) return fallback ?? macDinhTheoManHinh();
+    if (!raw) return fallback ?? defaultForViewport();
     const saved = JSON.parse(raw);
     const settings = {};
     for (const [key, spec] of Object.entries(SETTING_SPECS)) {
@@ -45,7 +45,7 @@ export function loadSettings(fallback) {
     }
     return settings;
   } catch {
-    return fallback ?? macDinhTheoManHinh();
+    return fallback ?? defaultForViewport();
   }
 }
 

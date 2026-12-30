@@ -1,6 +1,8 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { bestKey } from '../features/shared/game-common.js';
+import { bestKey, readStorageText, writeStorageText } from '../features/shared/game-common.js';
+import { setupHiDpiCanvas } from '../features/shared/canvas-dpr.js';
+import { getAudioContextConstructor } from '../features/shared/audio.js';
 
 initThemeToggle();
 initReveal();
@@ -9,14 +11,13 @@ const game = document.querySelector('.nhay-vuot');
 const deck = game.querySelector('.hurdle-deck');
 const siteHeader = document.querySelector('.site-header');
 const board = game.querySelector('#board');
-const context = board.getContext('2d');
+const { ctx: context, width, height } = setupHiDpiCanvas(board);
 const overlay = game.querySelector('#game-overlay');
 const status = game.querySelector('#game-status');
 const start = game.querySelector('#start');
 const scoreOutput = game.querySelector('#score');
 const bestOutput = game.querySelector('#best-score');
 const streakOutput = game.querySelector('#streak');
-const { width, height } = board;
 
 const groundY = height - 62;
 const runnerX = 102;
@@ -57,7 +58,7 @@ let audio;
 
 function readBest() {
   try {
-    const value = Number(localStorage.getItem(storageKey));
+    const value = Number(readStorageText(storageKey));
     if (Number.isSafeInteger(value) && value > 0) return value;
   } catch {}
   return 0;
@@ -65,7 +66,7 @@ function readBest() {
 
 function unlockAudio() {
   try {
-    const AudioContext = window.AudioContext ?? window.webkitAudioContext;
+    const AudioContext = getAudioContextConstructor();
     if (!AudioContext) return;
     audio ??= new AudioContext();
     if (audio.state === 'suspended') audio.resume().catch(() => {});
@@ -192,7 +193,7 @@ function finish() {
   if (score > best) {
     best = score;
     try {
-      localStorage.setItem(storageKey, String(best));
+      writeStorageText(storageKey, String(best));
     } catch {}
   }
   bestOutput.value = `${best} m`;

@@ -1,4 +1,4 @@
-import { mountCollection, normalize } from './engine.js?v=a11a8bee11a8';
+import { mountCollection, normalize } from './engine.js?v=962a8a1454c9';
 import { CATEGORY_PARAM } from './category-url.js';
 // Category/search/sort controls use collection metadata and share the same lifecycle.
 

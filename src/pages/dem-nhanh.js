@@ -2,6 +2,8 @@ import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { shuffle } from '../features/shared/shuffle.js';
 import { createGameObjectImage, GAME_OBJECTS } from '../features/shared/game-object-art.js?v=5becb861fd74';
+import { getAudioContextConstructor } from '../features/shared/audio.js';
+import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
 initReveal();
@@ -53,14 +55,14 @@ void prepareObjectArt(OBJECTS[0]);
 
 function loadBest() {
   try {
-    const saved = Number(localStorage.getItem(STORAGE_KEY));
+    const saved = Number(readStorageText(STORAGE_KEY));
     if (Number.isSafeInteger(saved) && saved >= 0) return saved;
   } catch {}
   return 0;
 }
 
 function unlockAudio() {
-  const AudioContext = window.AudioContext ?? window.webkitAudioContext;
+  const AudioContext = getAudioContextConstructor();
   if (!AudioContext) return;
   try {
     audio ??= new AudioContext();
@@ -205,7 +207,7 @@ function finishRound() {
   best = Math.max(saved, best, round.score);
   if (best > saved) {
     try {
-      localStorage.setItem(STORAGE_KEY, String(best));
+      writeStorageText(STORAGE_KEY, String(best));
     } catch {}
   }
   updateHud();

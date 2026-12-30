@@ -2,7 +2,7 @@ import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { buildDeck, PAIR_COUNT, SYMBOL_META } from '../features/memory/memory-game.js';
 import { bestKey, readGameRecord, recordGamePlay, writeGameRecord } from '../features/shared/game-common.js';
-import { taoGameOverlay } from '../features/overlay/game-overlay.js';
+import { createGameOverlay } from '../features/overlay/game-overlay.js';
 
 initThemeToggle();
 initReveal();
@@ -59,7 +59,7 @@ function renderHud(seconds = 0) {
   timeEl.textContent = formatTime(seconds);
 }
 
-const gameOverlay = taoGameOverlay({ overlay, title: overlayTitle, sub: overlaySub, action: overlayButton });
+const gameOverlay = createGameOverlay({ overlay, title: overlayTitle, sub: overlaySub, action: overlayButton });
 
 function stopTimer() {
   if (timerId !== null) {

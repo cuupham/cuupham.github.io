@@ -1,6 +1,8 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { taoGameOverlay } from '../features/overlay/game-overlay.js';
+import { createGameOverlay } from '../features/overlay/game-overlay.js';
+import { getAudioContextConstructor } from '../features/shared/audio.js';
+import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 const QUESTION_MS = 10_000;
 const MAX_LIVES = 3;
@@ -24,7 +26,7 @@ const timerBar = document.querySelector('#timer-bar');
 const timerPanel = timer.parentElement;
 const feedback = document.querySelector('#feedback');
 const restart = document.querySelector('#restart');
-const overlay = taoGameOverlay({
+const overlay = createGameOverlay({
   overlay: document.querySelector('#game-overlay'),
   title: document.querySelector('#game-status'),
   sub: document.querySelector('#game-summary'),
@@ -37,7 +39,7 @@ let timerId;
 let audio;
 let best = 0;
 try {
-  const saved = Number(localStorage.getItem(BEST_KEY));
+  const saved = Number(readStorageText(BEST_KEY));
   if (Number.isSafeInteger(saved) && saved >= 0) best = saved;
 } catch {
   // Kỷ lục vẫn được giữ trong phiên chơi.
@@ -70,7 +72,7 @@ function makeQuestion(correct, index) {
 }
 
 async function enableAudio() {
-  const AudioContext = window.AudioContext ?? window.webkitAudioContext;
+  const AudioContext = getAudioContextConstructor();
   if (!AudioContext) return;
 
   try {
@@ -169,7 +171,7 @@ function settleAnswer(selected, remaining, restoreFocus = board.contains(documen
     if (round.score > best) {
       best = round.score;
       try {
-        localStorage.setItem(BEST_KEY, String(best));
+        writeStorageText(BEST_KEY, String(best));
       } catch {}
     }
   } else {

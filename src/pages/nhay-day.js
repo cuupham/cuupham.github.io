@@ -1,5 +1,8 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
+import { setupHiDpiCanvas } from '../features/shared/canvas-dpr.js';
+import { getAudioContextConstructor } from '../features/shared/audio.js';
+import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
 initReveal();
@@ -23,7 +26,7 @@ const deck = document.querySelector('#rope-deck');
 const siteHeader = document.querySelector('.site-header');
 const board = document.querySelector('#board');
 const court = document.querySelector('#court');
-const ctx = court.getContext('2d');
+const { ctx, width: COURT_WIDTH, height: COURT_HEIGHT } = setupHiDpiCanvas(court);
 const scoreOutput = document.querySelector('#score');
 const jumpsOutput = document.querySelector('#jumps');
 const tripsOutput = document.querySelector('#trips');
@@ -57,7 +60,7 @@ sky.addColorStop(1, '#28596b');
 
 function loadBest() {
   try {
-    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY));
+    const saved = JSON.parse(readStorageText(STORAGE_KEY));
     if (Number.isSafeInteger(saved?.jumps) && saved.jumps >= 0 &&
         Number.isSafeInteger(saved.score) && saved.score >= 0) return saved;
   } catch {}
@@ -70,7 +73,7 @@ function saveBest() {
   const saved = loadBest();
   best = { jumps: Math.max(best.jumps, saved.jumps, jumps), score: Math.max(best.score, saved.score, score) };
   try {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(best));
+    writeStorageText(STORAGE_KEY, JSON.stringify(best));
   } catch {}
 }
 
@@ -82,7 +85,7 @@ function updateHud() {
 }
 
 function openAudio() {
-  const AudioContext = window.AudioContext ?? window.webkitAudioContext;
+  const AudioContext = getAudioContextConstructor();
   if (!AudioContext) return;
   try {
     audio ??= new AudioContext();
@@ -234,11 +237,11 @@ function draw(now) {
   const inWindow = !turnResolved && untilContact <= EARLY_WINDOW && untilContact >= -LATE_WINDOW;
 
   ctx.fillStyle = sky;
-  ctx.fillRect(0, 0, court.width, GROUND);
+  ctx.fillRect(0, 0, COURT_WIDTH, GROUND);
   ctx.fillStyle = '#153644';
-  ctx.fillRect(0, GROUND, court.width, court.height - GROUND);
+  ctx.fillRect(0, GROUND, COURT_WIDTH, COURT_HEIGHT - GROUND);
   ctx.fillStyle = '#407589';
-  ctx.fillRect(0, GROUND, court.width, 2);
+  ctx.fillRect(0, GROUND, COURT_WIDTH, 2);
 
   ctx.fillStyle = '#102837';
   ctx.beginPath();

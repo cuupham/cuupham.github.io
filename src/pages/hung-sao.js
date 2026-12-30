@@ -1,5 +1,8 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
+import { setupHiDpiCanvas } from '../features/shared/canvas-dpr.js';
+import { getAudioContextConstructor } from '../features/shared/audio.js';
+import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
 initReveal();
@@ -15,7 +18,7 @@ const deck = document.querySelector('#star-deck');
 const siteHeader = document.querySelector('.site-header');
 const playArea = document.querySelector('#play-area');
 const sky = document.querySelector('#sky');
-const context = sky.getContext('2d');
+const { ctx: context, width: SKY_WIDTH, height: SKY_HEIGHT } = setupHiDpiCanvas(sky);
 const overlay = document.querySelector('#game-overlay');
 const gameStatus = document.querySelector('#game-status');
 const summary = document.querySelector('#game-summary');
@@ -26,7 +29,7 @@ const timerOutput = document.querySelector('#timer');
 const livesOutput = document.querySelector('#lives');
 const bestOutput = document.querySelector('#best');
 const status = document.querySelector('#round-status');
-const basketY = sky.height - 44;
+const basketY = SKY_HEIGHT - 44;
 const keys = new Set();
 
 let round;
@@ -37,7 +40,7 @@ const basketSprite = createBasketSprite();
 
 function loadBest() {
   try {
-    const saved = Number(localStorage.getItem(STORAGE_KEY));
+    const saved = Number(readStorageText(STORAGE_KEY));
     if (Number.isSafeInteger(saved) && saved >= 0) return saved;
   } catch {}
   return 0;
@@ -50,13 +53,13 @@ function updateBest() {
   bestOutput.value = best;
   if (best > saved) {
     try {
-      localStorage.setItem(STORAGE_KEY, String(best));
+      writeStorageText(STORAGE_KEY, String(best));
     } catch {}
   }
 }
 
 function unlockAudio() {
-  const AudioContext = window.AudioContext ?? window.webkitAudioContext;
+  const AudioContext = getAudioContextConstructor();
   if (!AudioContext) return;
   try {
     audio ??= new AudioContext();
@@ -171,12 +174,12 @@ function createBasketSprite() {
 
 function drawBasket(x) {
   context.fillStyle = '#455176';
-  context.fillRect(0, basketY + 29, sky.width, 2);
+  context.fillRect(0, basketY + 29, SKY_WIDTH, 2);
   context.drawImage(basketSprite, x - BASKET_WIDTH / 2, basketY);
 }
 
 function draw() {
-  context.clearRect(0, 0, sky.width, sky.height);
+  context.clearRect(0, 0, SKY_WIDTH, SKY_HEIGHT);
   for (const item of round?.items ?? []) {
     context.save();
     context.translate(item.x, item.y);
@@ -185,12 +188,12 @@ function draw() {
     else drawStar(item.radius);
     context.restore();
   }
-  drawBasket(round?.basketX ?? sky.width / 2);
+  drawBasket(round?.basketX ?? SKY_WIDTH / 2);
 }
 
 function moveBasket(x) {
   const half = BASKET_WIDTH / 2;
-  round.basketX = Math.max(half, Math.min(sky.width - half, x));
+  round.basketX = Math.max(half, Math.min(SKY_WIDTH - half, x));
 }
 
 function spawnItem(progress) {
@@ -199,7 +202,7 @@ function spawnItem(progress) {
   round.items.push({
     isRock,
     radius,
-    x: radius + Math.random() * (sky.width - 2 * radius),
+    x: radius + Math.random() * (SKY_WIDTH - 2 * radius),
     y: -radius,
     speed: (90 + 45 * Math.random()) * (1 + 1.15 * progress),
     angle: Math.random() * Math.PI * 2,
@@ -235,7 +238,7 @@ function updateItems(seconds) {
       round.items.splice(index, 1);
       catchItem(item);
       if (round.lives === 0) return;
-    } else if (item.y - item.radius > sky.height) {
+    } else if (item.y - item.radius > SKY_HEIGHT) {
       round.items.splice(index, 1);
     }
   }
@@ -271,7 +274,7 @@ function startRound() {
     deadline: now + ROUND_MS,
     lastFrame: now,
     nextSpawn: now + 350,
-    basketX: sky.width / 2,
+    basketX: SKY_WIDTH / 2,
     items: [],
     score: 0,
     lives: STARTING_LIVES,
@@ -337,7 +340,7 @@ function tick(now) {
 
 function moveToPointer(event) {
   const bounds = sky.getBoundingClientRect();
-  moveBasket((event.clientX - bounds.left) * sky.width / bounds.width);
+  moveBasket((event.clientX - bounds.left) * SKY_WIDTH / bounds.width);
 }
 
 sky.addEventListener('keydown', event => {

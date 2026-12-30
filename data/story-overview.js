@@ -1,7 +1,7 @@
 import { STORIES, TRANG_THAI, TRANG_THAI_LABEL } from './stories.js';
 import { STORY_CHAPTERS } from './story-meta.js';
 import { LISTED_GAMES } from './games.js?v=d34c7233d086';
-import { urlTruyen } from '../src/features/novel/story-data.js';
+import { storyUrl } from '../src/features/novel/story-data.js';
 
 // The 9-truyen ID and slug are frozen for existing links.
 // Deliberately kept (L4-P2-02): the title now reads "13 truyện" but
@@ -63,7 +63,7 @@ const storyList = STORIES.map(({ id, tieuDe, theLoai }) => ({
   id,
   title: tieuDe,
   genre: theLoai,
-  href: urlTruyen(id),
+  href: storyUrl(id),
   volumes: volumesByStory[id],
   chapters: chaptersByStory[id],
 }));
@@ -128,7 +128,7 @@ export const STORY_OVERVIEW = {
     "<h2>Chọn truyện hợp gu</h2>",
     `<p>${storyCount} truyện thuộc ${genreCount} thể loại.</p>`,
     `<ul>${STORIES.map(({ id, tieuDe, theLoai, tomTat }) =>
-      `<li><strong><a href="${escapeHtml(urlTruyen(id))}">${escapeHtml(tieuDe)}</a> — ${escapeHtml(theLoai)}.</strong> ${escapeHtml(tomTat)}</li>`).join('')}</ul>`,
+      `<li><strong><a href="${escapeHtml(storyUrl(id))}">${escapeHtml(tieuDe)}</a> — ${escapeHtml(theLoai)}.</strong> ${escapeHtml(tomTat)}</li>`).join('')}</ul>`,
     "<h2>Bắt đầu đọc ở đâu</h2>",
     `<p>Bạn có thể đọc truyện ngay trên trình duyệt. Mở <a href="/truyen/">Kho truyện</a> để chọn truyện bắt đầu đọc; cách chỉnh trang đọc có trong bài <a href="/bai-viet/bai-viet.html?bai=huong-dan-doc-truyen">Đọc truyện trên Tobirift như thế nào?</a>${readingByLength}</p>`
   ]

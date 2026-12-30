@@ -5,6 +5,8 @@ import {
   PLAYER, COMPUTER, ROWS, ROYAL_PITS, PIT_COUNT, ROYAL_POINTS, MAX_POINTS,
   initialGame, pitSize, capturePoints, scores, planMove, resolveMove,
 } from '../features/o-an-quan/rules.js';
+import { getAudioContextConstructor } from '../features/shared/audio.js';
+import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
 initReveal();
@@ -43,7 +45,7 @@ let audio;
 
 function loadBest() {
   try {
-    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY));
+    const saved = JSON.parse(readStorageText(STORAGE_KEY));
     if (Number.isSafeInteger(saved?.wins) && saved.wins >= 0 &&
         Number.isInteger(saved.margin) && Math.abs(saved.margin) <= MAX_POINTS) {
       return saved;
@@ -58,7 +60,7 @@ function renderBest() {
 }
 
 function openAudio() {
-  const AudioContext = window.AudioContext ?? window.webkitAudioContext;
+  const AudioContext = getAudioContextConstructor();
   if (!AudioContext) return;
   try {
     audio ??= new AudioContext();
@@ -266,7 +268,7 @@ function finishGame() {
     margin: Math.max(margin, best.margin ?? -Infinity, saved.margin ?? -Infinity),
   };
   try {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(best));
+    writeStorageText(STORAGE_KEY, JSON.stringify(best));
   } catch {}
   renderBest();
 

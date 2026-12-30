@@ -1,5 +1,8 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
+import { setupHiDpiCanvas } from '../features/shared/canvas-dpr.js';
+import { getAudioContextConstructor } from '../features/shared/audio.js';
+import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
 initReveal();
@@ -9,7 +12,7 @@ const board = game.querySelector('#board');
 const deck = game.querySelector('#catch-deck');
 const siteHeader = document.querySelector('.site-header');
 const feedback = game.querySelector('#catch-feedback');
-const context = board.getContext('2d');
+const { ctx: context, width, height } = setupHiDpiCanvas(board);
 const overlay = game.querySelector('#game-overlay');
 const status = game.querySelector('#game-status');
 const start = game.querySelector('#start');
@@ -17,7 +20,6 @@ const scoreOutput = game.querySelector('#score');
 const bestOutput = game.querySelector('#best-score');
 const livesOutput = game.querySelector('#lives');
 const levelOutput = game.querySelector('#level');
-const { width, height } = board;
 
 const storageKey = 'tobirift:bat-bong:best';
 const basketY = height - 51;
@@ -103,7 +105,7 @@ let audio;
 
 function readBest() {
   try {
-    const value = Number(localStorage.getItem(storageKey));
+    const value = Number(readStorageText(storageKey));
     if (Number.isSafeInteger(value) && value > 0) return value;
   } catch {}
   return 0;
@@ -115,7 +117,7 @@ function updateBest() {
   if (score > best) {
     best = score;
     try {
-      localStorage.setItem(storageKey, String(best));
+      writeStorageText(storageKey, String(best));
     } catch {}
   }
   bestOutput.value = best;
@@ -123,7 +125,7 @@ function updateBest() {
 
 function unlockAudio() {
   try {
-    const AudioContext = window.AudioContext ?? window.webkitAudioContext;
+    const AudioContext = getAudioContextConstructor();
     if (!AudioContext) return;
     audio ??= new AudioContext();
     if (audio.state !== 'running') audio.resume().catch(() => {});

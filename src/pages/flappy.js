@@ -1,6 +1,8 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { recordGamePlay } from '../features/shared/game-common.js';
+import { readStorageText, recordGamePlay, writeStorageText } from '../features/shared/game-common.js';
+import { setupHiDpiCanvas } from '../features/shared/canvas-dpr.js';
+import { getAudioContextConstructor } from '../features/shared/audio.js';
 
 initThemeToggle();
 initReveal();
@@ -9,7 +11,7 @@ const game = document.querySelector('.flappy');
 const deck = game.querySelector('#flappy-deck');
 const siteHeader = document.querySelector('.site-header');
 const board = game.querySelector('#board');
-const context = board.getContext('2d');
+const { ctx: context, width, height } = setupHiDpiCanvas(board);
 const overlay = game.querySelector('#game-overlay');
 const status = game.querySelector('#game-status');
 const start = game.querySelector('#start');
@@ -17,7 +19,6 @@ const scoreOutput = game.querySelector('#score');
 const bestOutput = game.querySelector('#best-score');
 const soundToggle = game.querySelector('#sound-toggle');
 
-const { width, height } = board;
 const ground = height - 36;
 const birdX = 100;
 const birdRadius = 13;
@@ -45,7 +46,7 @@ let audio;
 
 function readBest() {
   try {
-    const saved = Number(localStorage.getItem(bestKey));
+    const saved = Number(readStorageText(bestKey));
     if (Number.isSafeInteger(saved) && saved > 0) return saved;
   } catch {}
   return 0;
@@ -58,7 +59,7 @@ function recordPoint() {
     best = Math.max(score, readBest());
     bestOutput.value = best;
     try {
-      localStorage.setItem(bestKey, String(best));
+      writeStorageText(bestKey, String(best));
     } catch {}
   }
   beep(760, 0.1);
@@ -67,7 +68,7 @@ function recordPoint() {
 function beep(frequency, duration = 0.08) {
   if (!soundEnabled) return;
   try {
-    const AudioContext = window.AudioContext ?? window.webkitAudioContext;
+    const AudioContext = getAudioContextConstructor();
     if (!AudioContext) return;
     audio ??= new AudioContext();
     if (audio.state === 'suspended') audio.resume().catch(() => {});

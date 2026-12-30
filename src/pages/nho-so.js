@@ -1,6 +1,7 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { readGameScore, writeGameRecord } from '../features/shared/game-common.js';
+import { getAudioContextConstructor } from '../features/shared/audio.js';
 
 initThemeToggle();
 initReveal();
@@ -36,7 +37,7 @@ let audioReady;
 bestOutput.value = best;
 
 async function enableAudio() {
-  const AudioContext = window.AudioContext || window.webkitAudioContext;
+  const AudioContext = getAudioContextConstructor();
   if (!AudioContext) return;
   try {
     audioContext ??= new AudioContext();

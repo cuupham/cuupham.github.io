@@ -1,6 +1,7 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { readGameScore, recordGamePlay } from '../features/shared/game-common.js';
+import { readGameScore, recordGamePlay, writeStorageText } from '../features/shared/game-common.js';
+import { getAudioContextConstructor } from '../features/shared/audio.js';
 
 initThemeToggle();
 initReveal();
@@ -59,7 +60,7 @@ function readBest() {
 }
 
 function unlockAudio() {
-  const AudioContext = window.AudioContext ?? window.webkitAudioContext;
+  const AudioContext = getAudioContextConstructor();
   if (!AudioContext) return;
 
   try {
@@ -225,7 +226,7 @@ function finishRound() {
   if (!paced && playerWins === WINS_NEEDED) {
     best = Math.max(best, readBest()) + 1;
     try {
-      localStorage.setItem(STORAGE_KEY, String(best));
+      writeStorageText(STORAGE_KEY, String(best));
     } catch {}
     bestOutput.value = `${best} trận`;
   }

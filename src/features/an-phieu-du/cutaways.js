@@ -1,3 +1,5 @@
+import { setupHiDpiCanvas } from '../shared/canvas-dpr.js';
+
 const WIDTH = 560;
 const HEIGHT = 300;
 const clamp = n => Math.max(0, Math.min(1, n));
@@ -151,7 +153,7 @@ const scenes = {
 };
 
 export function createCutaway(layer, reducedMotion) {
-  const ctx = layer.getContext('2d');
+  const { ctx } = setupHiDpiCanvas(layer, WIDTH, HEIGHT);
   let frame;
   let current;
   let drawFinal;

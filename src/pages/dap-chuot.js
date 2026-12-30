@@ -1,5 +1,7 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
+import { getAudioContextConstructor } from '../features/shared/audio.js';
+import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
 initReveal();
@@ -32,7 +34,7 @@ let audio = null;
 
 function loadScores() {
   try {
-    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY));
+    const saved = JSON.parse(readStorageText(STORAGE_KEY));
     if (Number.isSafeInteger(saved?.score) && saved.score >= 0 &&
         Number.isSafeInteger(saved.best) && saved.best >= 0) return saved;
   } catch {}
@@ -43,12 +45,12 @@ function saveScores() {
   best = Math.max(best, loadScores()?.best ?? 0);
   bestOutput.value = best;
   try {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify({ score, best }));
+    writeStorageText(STORAGE_KEY, JSON.stringify({ score, best }));
   } catch {}
 }
 
 function beep(frequency, duration = 0.09) {
-  const AudioContext = window.AudioContext ?? window.webkitAudioContext;
+  const AudioContext = getAudioContextConstructor();
   if (!AudioContext) return;
   try {
     audio ??= new AudioContext();

@@ -2,7 +2,7 @@ import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { newGame as createBoard, slide, spawnTile, hasTileAtLeast, canMove, SIZE } from '../features/game-2048/game-2048.js';
 import { SWIPE_MIN_PX, bestKey, readGameScore, writeGameRecord } from '../features/shared/game-common.js';
-import { taoGameOverlay } from '../features/overlay/game-overlay.js';
+import { createGameOverlay } from '../features/overlay/game-overlay.js';
 
 initThemeToggle();
 initReveal();
@@ -45,7 +45,7 @@ function saveBest() {
   renderBest();
 }
 
-const gameOverlay = taoGameOverlay({ overlay, title: overlayTitle, sub: overlaySub, action: overlayButton, secondary: overlaySecondary });
+const gameOverlay = createGameOverlay({ overlay, title: overlayTitle, sub: overlaySub, action: overlayButton, secondary: overlaySecondary });
 
 /** Vẽ lại các ô: mỗi ô giữ nguyên phần tử DOM theo id để trượt mượt. */
 function render(newIds = new Set(), mergedIds = new Set()) {

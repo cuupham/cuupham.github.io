@@ -1,6 +1,7 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { recordGamePlay } from '../features/shared/game-common.js';
+import { readStorageText, recordGamePlay, writeStorageText } from '../features/shared/game-common.js';
+import { getAudioContextConstructor } from '../features/shared/audio.js';
 
 initThemeToggle();
 initReveal();
@@ -91,7 +92,7 @@ let pausedRun = null;
 
 function loadBest() {
   try {
-    const saved = Number(localStorage.getItem(STORAGE_KEY));
+    const saved = Number(readStorageText(STORAGE_KEY));
     if (Number.isSafeInteger(saved) && saved >= 0) return saved;
   } catch {
     // Game remains available when local storage is blocked.
@@ -101,7 +102,7 @@ function loadBest() {
 
 function unlockAudio() {
   if (!soundEnabled) return;
-  const AudioContext = window.AudioContext ?? window.webkitAudioContext;
+  const AudioContext = getAudioContextConstructor();
   if (!AudioContext) return;
   try {
     audio ??= new AudioContext();
@@ -192,7 +193,7 @@ function finishGame() {
     best = Math.max(best, loadBest(), score);
     bestOutput.value = best;
     try {
-      localStorage.setItem(STORAGE_KEY, String(best));
+      writeStorageText(STORAGE_KEY, String(best));
     } catch {
       // Keep the current session's record visible even if it cannot be saved.
     }

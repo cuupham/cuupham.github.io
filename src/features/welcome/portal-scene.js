@@ -1,5 +1,34 @@
 import {paintPivotFace, paintPivotPose, pivotPoint, pivotRegistration} from './portal-pivot.js?v=3d1a1491cb2c';
 import {createLeadRig, leadPose, leadProgress, leadEnd, leadSteps} from './portal-lead.js?v=e6a75beff5bb';
+import {createCameraRig} from './portal-camera.js?v=a0d597022a99';
+import {amberLight as drawAmberLight, renderEntranceLight} from './portal-lighting.js?v=0bcaab9fb0bc';
+
+const clamp = value => Math.max(0, Math.min(1, value));
+const lerp = (a, b, w) => a + (b - a) * w;
+const ease = x => { const t = clamp(x); return t * t * (3 - 2 * t); };
+const point = (a, b, t) => [lerp(a[0], b[0], t), lerp(a[1], b[1], t)];
+const bearing = (a, b) => Math.atan2(b[1] - a[1], b[0] - a[0]);
+const distance = (a, b) => Math.hypot(b[0] - a[0], b[1] - a[1]);
+
+function rotate([x, y], [cx, cy], a) {
+  const dx = x - cx;
+  const dy = y - cy;
+  return [cx + dx * Math.cos(a) - dy * Math.sin(a), cy + dx * Math.sin(a) + dy * Math.cos(a)];
+}
+
+function smile(t, start, open) {
+  return ease((t - start) / .17) * (1 - ease((t - open) / .24));
+}
+
+function jointPoint(source, pivot, at, angle) {
+  const [x, y] = rotate(source, pivot, angle);
+  return [x + at[0] - pivot[0], y + at[1] - pivot[1]];
+}
+
+function projectedJoint(source, pivot, at, roll, yaw) {
+  const x = source[0] - pivot[0];
+  return jointPoint([pivot[0] + x * Math.cos(yaw), source[1] - .07 * x * Math.sin(yaw)], pivot, at, roll);
+}
 
 export function createPortalScene(welcome) {
   const scene = welcome.querySelector('.portal-scene');
@@ -40,10 +69,6 @@ export function createPortalScene(welcome) {
   let loading;
   let loadingCrossing;
   let crossingReady = false;
-  const clamp = value => Math.max(0, Math.min(1, value));
-  const lerp = (a, b, w) => a + (b - a) * w;
-  const ease = x => { const t = clamp(x); return t * t * (3 - 2 * t); };
-  const point = (a, b, t) => [lerp(a[0], b[0], t), lerp(a[1], b[1], t)];
   const origin = [836, 822];
   const doorway = [1055, 464];
   const lampHook = [1084,190];
@@ -104,6 +129,7 @@ export function createPortalScene(welcome) {
   const farHand = new Path2D();
   farHand.rect(600,737,160,117);
   let layout;
+  let cameraRig;
   let ready = false;
   let frame = 0;
   let state = 'stopped';
@@ -116,12 +142,6 @@ export function createPortalScene(welcome) {
     695 + ((i * 211) % 827), 243 + ((i * 179) % 530), .9 + (i % 4) * .36,
   ]);
 
-  function rotate([x, y], [cx, cy], a) {
-    const dx = x - cx;
-    const dy = y - cy;
-    return [cx + dx * Math.cos(a) - dy * Math.sin(a), cy + dx * Math.sin(a) + dy * Math.cos(a)];
-  }
-
   function drawLayer(name, pivot, at, angle = 0) {
     const [x, y] = info[name];
     ctx.save();
@@ -130,13 +150,6 @@ export function createPortalScene(welcome) {
     ctx.drawImage(art[name], x - pivot[0], y - pivot[1]);
     ctx.restore();
   }
-
-  function smile(t, start, open) {
-    return ease((t - start) / .17) * (1 - ease((t - open) / .24));
-  }
-
-  const bearing = (a,b) => Math.atan2(b[1]-a[1], b[0]-a[0]);
-  const distance = (a,b) => Math.hypot(b[0]-a[0], b[1]-a[1]);
 
   function bone(name, from, to, at, end) {
     const [x, y] = info[name];
@@ -237,16 +250,6 @@ export function createPortalScene(welcome) {
     armPart(shoulder,at,angle,armClips.upper);
     const hand = rotate(palm,wrist,wristAngle);
     return [hand[0]+wristAt[0]-wrist[0],hand[1]+wristAt[1]-wrist[1]];
-  }
-
-  function jointPoint(source, pivot, at, angle) {
-    const [x,y] = rotate(source,pivot,angle);
-    return [x+at[0]-pivot[0],y+at[1]-pivot[1]];
-  }
-
-  function projectedJoint(source, pivot, at, roll, yaw) {
-    const x = source[0]-pivot[0];
-    return jointPoint([pivot[0]+x*Math.cos(yaw),source[1]-.07*x*Math.sin(yaw)],pivot,at,roll);
   }
 
   function invitationPose(elapsed, wait) {
@@ -477,185 +480,13 @@ export function createPortalScene(welcome) {
     return point(frames[0].palm,frames.at(-1).palm,ease(progress));
   }
 
-  function headBounds(pose) {
-    const xs = pose.headArea.map(([x])=>x);
-    const ys = pose.headArea.map(([,y])=>y);
-    return {left:Math.min(...xs),right:Math.max(...xs),top:Math.min(...ys),bottom:Math.max(...ys)};
-  }
-
-  function mobileCamera(elapsed, pose) {
-    const head = headBounds(pose);
-    const left = Math.min(head.left,pose.base[0]-230*pose.scale,
-      ...pose.feet.map(({contact})=>contact[0]-105*pose.scale));
-    const right = Math.max(head.right,pose.base[0]+210*pose.scale,
-      ...pose.feet.map(({contact})=>contact[0]+105*pose.scale));
-    const bottom = Math.max(...pose.feet.map(({contact,lift})=>contact[1]-lift))+34*pose.scale;
-    const follow = ease(leadProgress(elapsed));
-    const push = ease((elapsed-turnTo)/(closeAt-turnTo));
-    const scale = Math.min(layout.scale*(1+.44*push),layout.width*.93/(right-left),
-      layout.height*.9/(bottom-head.top));
-    const position = [lerp(layout.view[0]+(pose.base[0]-origin[0])*.57,pose.base[0]+15,follow),
-      lerp(layout.view[1],(head.top+bottom)/2,follow)];
-    const walk = projectCamera(keepInFrame(position,scale,{left,right,top:head.top,bottom},.03),scale);
-    // Short landscape viewports can also change scale at the handover.
-    if (elapsed < turnTo+.25) {
-      const start = projectCamera(layout.view,layout.scale);
-      const blend = ease((elapsed-turnTo)/.25);
-      return {x:lerp(start.x,walk.x,blend), y:lerp(start.y,walk.y,blend), scale:lerp(start.scale,walk.scale,blend)};
-    }
-    if (elapsed <= thresholdAt) return walk;
-
-    // Keep the last footfall visible, then move towards the smile. Blending
-    // screen transforms keeps the head inside both framing limits throughout.
-    const close = ease((elapsed-thresholdAt)/(closeAt-thresholdAt));
-    const zoom = Math.max(scale,Math.min(
-      scale*2.08,
-      layout.width*.88/(head.right-head.left),
-      layout.height*.36/(head.bottom-head.top),
-    ));
-    const center = [lerp(head.left,head.right,.62),pose.face[1]+layout.height*.12/zoom];
-    const smile = projectCamera(keepInFrame(center,zoom,head),zoom);
-    return {
-      x: lerp(walk.x,smile.x,close),
-      y: lerp(walk.y,smile.y,close),
-      scale: lerp(walk.scale,smile.scale,close),
-    };
-  }
-
-  function keepInFrame([x,y], scale, bounds, padding = .045) {
-    const halfWidth = layout.width / (2 * scale);
-    const halfHeight = layout.height / (2 * scale);
-    const pad = Math.min(layout.width,layout.height) * padding / scale;
-    return [Math.max(bounds.right - halfWidth + pad, Math.min(bounds.left + halfWidth - pad, x)),
-      Math.max(bounds.bottom - halfHeight + pad, Math.min(bounds.top + halfHeight - pad, y))];
-  }
-
-  function projectCamera([x,y], scale) {
-    const halfWidth = layout.width / (2 * scale);
-    const halfHeight = layout.height / (2 * scale);
-    const centerX = Math.max(halfWidth, Math.min(1672 - halfWidth, x));
-    const centerY = Math.max(halfHeight, Math.min(941 - halfHeight, y));
-    return { x: layout.width / 2 - centerX * scale, y: layout.height / 2 - centerY * scale, scale };
-  }
-
-  function cameraAt(elapsed, currentPose) {
-    if (!currentPose) return projectCamera(layout.view,layout.scale);
-    // Frame the last landing, letting Lisa nod inside the shot without
-    // making the lens zoom back out in response to the moving hairline.
-    const pose = elapsed > thresholdAt ? layout.landing : currentPose;
-    if (portrait.matches || shortTouch.matches) return mobileCamera(elapsed,pose);
-
-    const t = leadProgress(elapsed);
-    const approach = ease(t);
-    const follow = ease((t - .43) / .57);
-    const [x,y] = pose.base;
-    const target = point([doorway[0],doorway[1]+28],[x+13,y-805*pose.scale],follow);
-    const position = point(layout.view,target,approach);
-    position[1] += 10 * Math.sin(Math.PI * t) ** 2;
-    const walkScale = layout.scale * (1 + .31 * approach + .37 * follow);
-    const close = ease((elapsed - closeStart) / (closeAt - closeStart));
-    const bounds = headBounds(pose);
-
-    let scale = walkScale;
-    if (close > 0) {
-      // Keep space for the shoulders and the arch as the crossing light
-      // carries through to the library. Limit the push on every aspect ratio.
-      const portraitScale = Math.min(
-        walkScale * 1.78,
-        layout.width * .59 / (bounds.right - bounds.left),
-        layout.height * .32 / (bounds.bottom - bounds.top),
-      );
-      const face = pose.face;
-      const headX = (bounds.left + bounds.right) / 2;
-      // Interpolate the smile's screen position separately from focal
-      // length, so it doesn't arc up the frame as the camera approaches.
-      const before = [(face[0]-position[0])*walkScale,(face[1]-position[1])*walkScale];
-      const after = [(face[0]-headX)*.75*portraitScale,-layout.height*.04];
-      const screenFace = point(before,after,close);
-      scale = walkScale * (portraitScale / walkScale) ** close;
-      position[0] = face[0] - screenFace[0] / scale;
-      position[1] = face[1] - screenFace[1] / scale;
-    }
-    return projectCamera(bounds ? keepInFrame(position, scale, bounds) : position, scale);
-  }
-
-  function amberLight(x,y,radius,opacity) {
-    const glow = ctx.createRadialGradient(x,y,0,x,y,radius);
-    glow.addColorStop(0,'rgba(255,214,138,' + opacity + ')');
-    glow.addColorStop(.44,'rgba(255,174,87,' + opacity * .37 + ')');
-    glow.addColorStop(1,'rgba(255,174,87,0)');
-    ctx.fillStyle = glow;
-    ctx.fillRect(x-radius,y-radius,radius*2,radius*2);
-  }
-
-  function stepLight(elapsed, landing, [x,y]) {
-    const age = (elapsed - landing) / .67;
-    if (age < 0 || age >= 1) return;
-    const spread = ease(age);
-    const alpha = (1 - age) ** 1.6;
-    ctx.save();
-    ctx.translate(x,y);
-    ctx.scale(1,.39);
-    amberLight(0,0,lerp(13,46,spread),.5*alpha);
-    ctx.strokeStyle = 'rgba(255,224,158,' + .66 * alpha + ')';
-    ctx.lineWidth = 1.6;
-    ctx.beginPath();
-    ctx.ellipse(0,0,lerp(7,39,spread),lerp(5,30,spread),0,0,2*Math.PI);
-    ctx.stroke();
-    ctx.restore();
-
-    for (let i=0;i<10;i++) {
-      const dx = ((i*31)%73)-36;
-      const lift = 8 + (i%5)*6;
-      ctx.fillStyle = 'rgba(255,235,179,' + alpha * (.46 + (i%3)*.15) + ')';
-      ctx.beginPath();
-      ctx.arc(x+dx*spread,y-lift*spread,1+(i%3)*.3,0,2*Math.PI);
-      ctx.fill();
-    }
-  }
-
-  function entranceLight(elapsed, pose) {
-    const entrance = ease(elapsed/.52);
-    const walk = leadProgress(elapsed);
-    const close = ease((elapsed-closeStart)/(closeAt-closeStart));
-    const dissolve = ease((elapsed-dissolveAt)/(finish-dissolveAt));
-    ctx.save();
-    ctx.globalCompositeOperation = 'screen';
-    amberLight(doorway[0],doorway[1]+49,244,
-      entrance*(.12 + .13*walk) + .23*dissolve);
-    for (const step of leadSteps) stepLight(elapsed,leadEnd-leadSteps.at(-1).end+step.end,step.point);
-
-    // The close-up halo is behind the painted head and eyes.
-    if (pose && close > 0) {
-      const [x,y] = pose.face;
-      amberLight(x+37,y-13,112,.39*close);
-    }
-
-    for (let i=0;i<22;i++) {
-      const time = (elapsed * (.33 + (i%4)*.055) + i*.383) % 1;
-      const x = doorway[0] + ((i*89)%277 - 138) + Math.sin(time*6.28+i)*13;
-      const y = 735 - time * (253 + (i%5)*32);
-      const flicker = Math.sin(Math.PI*time)**2;
-      const opacity = entrance * flicker * (.24 + .37*walk);
-      ctx.fillStyle = 'rgba(255,226,161,' + opacity + ')';
-      ctx.beginPath();
-      ctx.arc(x,y,.9+(i%5)*.37,0,Math.PI*2);
-      ctx.fill();
-    }
-    ctx.restore();
-  }
-
-  function depthCamera(cam, response) {
-    const {width,height} = layout;
-    const scale = lerp(layout.scale,cam.scale,response);
-    const target = [(width/2-cam.x)/cam.scale,(height/2-cam.y)/cam.scale];
-    const [x,y] = point(layout.view,target,response);
-    const halfWidth = width/(2*scale);
-    const halfHeight = height/(2*scale);
-    const centerX = Math.max(halfWidth,Math.min(1672-halfWidth,x));
-    const centerY = Math.max(halfHeight,Math.min(941-halfHeight,y));
-    return {x:width/2-centerX*scale,y:height/2-centerY*scale,scale};
-  }
+  const amberLight = (x, y, radius, opacity) => drawAmberLight(ctx, x, y, radius, opacity);
+  const entranceLight = (elapsed, pose) => renderEntranceLight(ctx, elapsed, pose, {
+    doorway, leadSteps, leadEnd, closeStart, closeAt, dissolveAt, finish,
+    ease, lerp, leadProgress,
+  });
+  const cameraAt = (elapsed, currentPose) => cameraRig.cameraAt(elapsed, currentPose);
+  const depthCamera = (cam, response) => cameraRig.depthCamera(cam, response);
 
   function useCamera(camera) {
     ctx.translate(camera.x,camera.y);
@@ -749,6 +580,11 @@ export function createPortalScene(welcome) {
     const dpr = Math.min(devicePixelRatio, 2, maxDpr);
     layout = { width,height,scale,figureScale,view:[origin[0],viewY],dpr,
       landing:leadPose(thresholdAt,figureScale,thresholdAt) };
+    cameraRig = createCameraRig({
+      layout, origin, doorway, portrait, shortTouch,
+      turnTo, thresholdAt, closeStart, closeAt,
+      ease, lerp, point, leadProgress,
+    });
     turn = undefined;
     canvas.width = Math.round(width*dpr);
     canvas.height = Math.round(height*dpr);

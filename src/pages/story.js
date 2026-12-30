@@ -1,12 +1,12 @@
 import { restoreLibraryReturn } from '../features/catalog/return-link.js';
-import { STORY_HEADER_SIZES, taoMinhHoa } from '../features/novel/artwork.js';
+import { STORY_HEADER_SIZES, createStoryArtwork } from '../features/novel/artwork.js';
 import { STORIES, TRANG_THAI_LABEL } from '../../data/stories.js';
 import { initThemeToggle } from '../features/theme/theme-toggle.js?v=20261209-story-theme-restore';
 import { initReveal } from '../features/reveal/reveal.js';
-import { taoBiaTruyen } from '../features/cover/cover.js';
+import { createStoryCover } from '../features/cover/cover.js';
 import { genreToneClass } from '../features/catalog/genre-tone.js';
 import { getResume, clearProgress, getReadChapters, maChuong } from '../features/novel/progress.js';
-import { loadStoryInfo, layCacTap, timTap, urlTruyen, urlNhanVat, urlDocChuong, storySearchParams, nhanTap, nhanChuong } from '../features/novel/story-data.js';
+import { loadStoryInfo, getStoryVolumes, findVolume, storyUrl, charactersUrl, chapterUrl, storySearchParams, formatVolumeLabel, formatChapterLabel } from '../features/novel/story-data.js';
 
 initThemeToggle({ restoreOnHistory: true });
 initReveal();
@@ -33,10 +33,10 @@ if (!story) {
 } else {
   restoreLibraryReturn(contentEl.querySelector('.back-link[href="/truyen/"]'));
   if (story.anhDauTrang) {
-    const header = taoMinhHoa(story.anhDauTrang, { visible: true, lcp: true, sizes: STORY_HEADER_SIZES });
+    const header = createStoryArtwork(story.anhDauTrang, { visible: true, lcp: true, sizes: STORY_HEADER_SIZES });
     document.querySelector('#story-content').prepend(header);
   }
-  document.querySelector('#story-hero').prepend(taoBiaTruyen(story, { chiTiet: true }));
+  document.querySelector('#story-hero').prepend(createStoryCover(story, { chiTiet: true }));
   const genreEl = document.querySelector('#story-genre');
   genreEl.textContent = story.theLoai;
   genreEl.classList.add(genreToneClass(story.theLoai));
@@ -48,7 +48,7 @@ if (!story) {
     const ogURL = document.querySelector('meta[property="og:url"]');
     const canonical = document.createElement('link');
     canonical.rel = 'canonical';
-    canonical.href = new URL(urlTruyen(story.id), ogURL.content).href;
+    canonical.href = new URL(storyUrl(story.id), ogURL.content).href;
     document.head.append(canonical);
 
     const metadata = {
@@ -84,7 +84,7 @@ if (!story) {
   tomTat.textContent = story.tomTat;
   introEl.append(tomTat);
 
-  charactersLink.href = urlNhanVat(story.id);
+  charactersLink.href = charactersUrl(story.id);
 
   // Danh sách tập từ info.js (chỉ tập có thật trong data).
   const thongTinTruyen = await loadStoryInfo(story.id);
@@ -102,24 +102,24 @@ if (!story) {
     item.append(message, retry);
     tapListEl.append(item);
   } else {
-    const cacTap = layCacTap(thongTinTruyen);
+    const cacTap = getStoryVolumes(thongTinTruyen);
     const readChapters = new Set(getReadChapters(story.id));
     const tapDau = cacTap.find((tap) => tap.cacChuong.length > 0);
     const docDau = document.querySelector('#link-doc-dau');
     if (tapDau) {
-      docDau.href = urlDocChuong(story.id, tapDau.id, tapDau.cacChuong[0].id);
+      docDau.href = chapterUrl(story.id, tapDau.id, tapDau.cacChuong[0].id);
       docDau.hidden = false;
     }
 
     // Banner "Đọc tiếp" nếu chương đã lưu vẫn còn trong truyện.
     const resume = getResume(story.id);
-    if (resume && timTap(thongTinTruyen, resume.tap)?.cacChuong.some(chuong => chuong.id === resume.chuong)) {
-      const tapLabel = nhanTap(resume.tap);
-      const chuongLabel = nhanChuong(resume.chuong);
+    if (resume && findVolume(thongTinTruyen, resume.tap)?.cacChuong.some(chuong => chuong.id === resume.chuong)) {
+      const tapLabel = formatVolumeLabel(resume.tap);
+      const chuongLabel = formatChapterLabel(resume.chuong);
       resumeEl.querySelector('#resume-text').textContent =
         `Bạn đang đọc dở ${tapLabel} — ${chuongLabel}.`;
       const tiepLink = resumeEl.querySelector('#resume-tiep');
-      tiepLink.href = urlDocChuong(story.id, resume.tap, resume.chuong);
+      tiepLink.href = chapterUrl(story.id, resume.tap, resume.chuong);
       tiepLink.textContent = `Đọc tiếp ${tapLabel} — ${chuongLabel}`;
       resumeEl.querySelector('#resume-dau').addEventListener('click', () => {
         clearProgress(story.id);
@@ -172,7 +172,7 @@ if (!story) {
       for (const chuong of tap.cacChuong) {
         const chuongLi = document.createElement('li');
         const link = document.createElement('a');
-        link.href = urlDocChuong(story.id, tap.id, chuong.id);
+        link.href = chapterUrl(story.id, tap.id, chuong.id);
         const number = document.createElement('span');
         number.className = 'chapter-number';
         number.textContent = `Chương ${chuong.soChuong}`;

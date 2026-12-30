@@ -1,5 +1,7 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
+import { getAudioContextConstructor } from '../features/shared/audio.js';
+import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
 initReveal();
@@ -49,14 +51,14 @@ let countdownTick;
 
 function loadBest() {
   try {
-    const value = Number(localStorage.getItem(STORAGE_KEY));
+    const value = Number(readStorageText(STORAGE_KEY));
     if (Number.isSafeInteger(value) && value >= 0) return value;
   } catch {}
   return 0;
 }
 
 function unlockAudio() {
-  const AudioContext = window.AudioContext ?? window.webkitAudioContext;
+  const AudioContext = getAudioContextConstructor();
   if (!AudioContext) return;
   try {
     audio ??= new AudioContext();
@@ -175,7 +177,7 @@ function finishGame() {
   best = Math.max(best, loadBest(), score);
   bestOutput.value = best;
   try {
-    localStorage.setItem(STORAGE_KEY, String(best));
+    writeStorageText(STORAGE_KEY, String(best));
   } catch {}
   gameStatus.textContent = 'Hết 10 vòng!';
   summary.textContent = `${score} điểm · Đúng ${correctRounds}/${ROUND_COUNT} vòng`;

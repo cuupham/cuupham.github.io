@@ -54,7 +54,7 @@ Mục tiêu là giúp người chơi chọn đúng hành động trong lúc đá
 | Chuyển động | An có chu kỳ chạy theo quãng đường. Trùm có hai khung bước và khung lấy đà, ra đòn cùng nội suy độ nghiêng, nhưng vẫn đổi hàng sprite tức thời. | Hiện tượng đổi dáng có thể đo bằng vị trí bàn chân tiếp đất, không đánh giá chỉ dựa vào FPS hoặc xem ảnh tĩnh. |
 | Cảm ứng và lưu trữ | Mã có theo dõi riêng từng pointer, pointer capture và hủy đầu vào khi đổi tab hoặc mở tạm dừng. Lượt cửa sổ hẹp đã kiểm chạy, móc và chuyển màn bằng chuột. | Chưa biết độ chính xác khi giữ hai ngón, bị hệ điều hành ngắt cử chỉ, xoay máy hoặc chạm gần mép màn hình trên máy thật. |
 
-Bằng chứng mã nguồn nằm ở [bộ điều khiển và HUD](../../src/pages/an-phieu-du.js), [renderer](../../src/features/games/an-phieu-du/render.js), [cấu hình địch](../../src/features/games/an-phieu-du/enemies.js), [máy mô phỏng](../../src/features/games/an-phieu-du/engine.js) và [bộ kiểm tra game](../../scripts/test-an-phieu-du.mjs).
+Bằng chứng mã nguồn nằm ở [bộ điều khiển và HUD](../../src/pages/an-phieu-du.js), [renderer](../../src/features/an-phieu-du/render.js), [cấu hình địch](../../src/features/an-phieu-du/enemies.js), [máy mô phỏng](../../src/features/an-phieu-du/engine.js) và [bộ kiểm tra game](../../scripts/test-an-phieu-du.mjs).
 
 ## 4. Thứ tự triển khai đề xuất
 

@@ -1,13 +1,15 @@
-import { bestKey } from '../features/shared/game-common.js';
+import { bestKey, readStorageText, writeStorageText } from '../features/shared/game-common.js';
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
+import { setupHiDpiCanvas } from '../features/shared/canvas-dpr.js';
+import { getAudioContextConstructor } from '../features/shared/audio.js';
 
 initThemeToggle();
 initReveal();
 
 const game = document.querySelector('.ban-gach');
 const board = game.querySelector('#board');
-const context = board.getContext('2d');
+const { ctx: context, width, height } = setupHiDpiCanvas(board);
 const overlay = game.querySelector('#game-overlay');
 const status = game.querySelector('#game-status');
 const startButton = game.querySelector('#start');
@@ -19,7 +21,6 @@ const bestOutput = game.querySelector('#best-score');
 const livesOutput = game.querySelector('#lives');
 const levelOutput = game.querySelector('#level');
 
-const { width, height } = board;
 const paddleWidth = 108;
 const paddleY = height - 28;
 const paddleSpeed = 580;
@@ -53,7 +54,7 @@ function clamp(value, min, max) {
 
 function readBest() {
   try {
-    const value = Number(localStorage.getItem(storageKey));
+    const value = Number(readStorageText(storageKey));
     if (Number.isSafeInteger(value) && value > 0) return value;
   } catch {}
   return 0;
@@ -66,7 +67,7 @@ function recordBrick() {
     best = Math.max(score, readBest());
     bestOutput.value = best;
     try {
-      localStorage.setItem(storageKey, String(best));
+      writeStorageText(storageKey, String(best));
     } catch {}
   }
 }
@@ -74,7 +75,7 @@ function recordBrick() {
 function unlockAudio() {
   if (!soundEnabled) return;
   try {
-    const AudioContext = window.AudioContext ?? window.webkitAudioContext;
+    const AudioContext = getAudioContextConstructor();
     if (!AudioContext) return;
     audio ??= new AudioContext();
     if (audio.state === 'suspended') audio.resume().catch(() => {});

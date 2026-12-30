@@ -2,6 +2,9 @@ import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import '../features/shared/game-common.js';
 import { restoreLibraryReturn } from '../features/catalog/return-link.js';
+import { setupHiDpiCanvas } from '../features/shared/canvas-dpr.js';
+import { getAudioContextConstructor } from '../features/shared/audio.js';
+import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
 initReveal();
@@ -24,8 +27,7 @@ const WING_SHADES = { '#ff9db8': '#b85983', '#aa98ff': '#685aae', '#7ae3cd': '#3
 const IMPACT_MS = 125;
 
 const board = document.querySelector('#board');
-const ctx = board.getContext('2d');
-const { width, height } = board;
+const { ctx, width, height } = setupHiDpiCanvas(board);
 const game = document.querySelector('.bat-buom-game');
 const deck = document.querySelector('#butterfly-deck');
 const siteHeader = document.querySelector('.site-header');
@@ -59,7 +61,7 @@ let impact;
 
 function loadBest() {
   try {
-    const saved = Number(localStorage.getItem(STORAGE_KEY));
+    const saved = Number(readStorageText(STORAGE_KEY));
     if (Number.isSafeInteger(saved) && saved >= 0) return saved;
   } catch {}
   return 0;
@@ -70,13 +72,13 @@ function updateBest() {
   best = Math.max(best, saved, score);
   if (best > saved) {
     try {
-      localStorage.setItem(STORAGE_KEY, String(best));
+      writeStorageText(STORAGE_KEY, String(best));
     } catch {}
   }
 }
 
 function openAudio() {
-  const AudioContext = window.AudioContext ?? window.webkitAudioContext;
+  const AudioContext = getAudioContextConstructor();
   if (!AudioContext) return;
   try {
     audio ??= new AudioContext();

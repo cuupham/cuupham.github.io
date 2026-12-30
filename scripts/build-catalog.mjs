@@ -4,7 +4,7 @@ import { PILOT_IDS, readingHref, readingLinks, readingPage } from './article-sta
 import { gzipSync } from 'node:zlib';
 import { createHash } from 'node:crypto';
 import { STORIES, TRANG_THAI, TRANG_THAI_LABEL } from '../data/stories.js';
-import { layCacTap } from '../src/features/novel/story-data.js';
+import { getStoryVolumes } from '../src/features/novel/story-data.js';
 
 // Story-meta regeneration (L1-P1-4) must run BEFORE anything that imports
 // data/story-overview.js: the overview reads chapter counts from the
@@ -16,7 +16,7 @@ const metaPath = new URL('../data/story-meta.js', import.meta.url);
 const chapters = {};
 for (const { id } of STORIES) {
   const { STORY_INFO } = await import(`../data/${id}/info.js`);
-  chapters[id] = layCacTap(STORY_INFO).reduce((total, tap) => total + tap.cacChuong.length, 0);
+  chapters[id] = getStoryVolumes(STORY_INFO).reduce((total, tap) => total + tap.cacChuong.length, 0);
 }
 const meta = `// GENERATED — do not edit by hand. Regenerate with: npm run build:catalog
 // Lightweight per-story chapter counts (no chapter lists). The homepage and

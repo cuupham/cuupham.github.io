@@ -1,5 +1,7 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
+import { getAudioContextConstructor } from '../features/shared/audio.js';
+import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
 initReveal();
@@ -76,7 +78,7 @@ let audio;
 
 function loadBest() {
   try {
-    const saved = localStorage.getItem(STORAGE_KEY);
+    const saved = readStorageText(STORAGE_KEY);
     if (saved !== null && Number.isSafeInteger(Number(saved))) return Number(saved);
   } catch {}
   return null;
@@ -95,7 +97,7 @@ function updateHud() {
 }
 
 function openAudio() {
-  const AudioContext = window.AudioContext ?? window.webkitAudioContext;
+  const AudioContext = getAudioContextConstructor();
   if (!AudioContext) return;
   try {
     audio ??= new AudioContext();
@@ -151,7 +153,7 @@ function finish(message) {
   clearInterval(timer);
   best = Math.max(best ?? -Infinity, loadBest() ?? -Infinity, score);
   try {
-    localStorage.setItem(STORAGE_KEY, best);
+    writeStorageText(STORAGE_KEY, best);
   } catch {}
   board.dataset.phase = 'ended';
   updateHud();

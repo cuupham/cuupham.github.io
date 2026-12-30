@@ -1,5 +1,7 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
+import { getAudioContextConstructor } from '../features/shared/audio.js';
+import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 const WORD_LENGTH = 5;
 const MAX_ATTEMPTS = 6;
@@ -85,7 +87,7 @@ const keyboard = document.querySelector('#keyboard');
 const attempts = document.querySelector('#attempts');
 const best = document.querySelector('#best');
 const streak = document.querySelector('#streak');
-const AudioContext = window.AudioContext || window.webkitAudioContext;
+const AudioContext = getAudioContextConstructor();
 
 const wordList = Object.keys(WORDS);
 const submittedGuesses = new Map();
@@ -131,7 +133,7 @@ for (const letters of KEY_ROWS) {
 
 function readRecord() {
   try {
-    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY));
+    const saved = JSON.parse(readStorageText(STORAGE_KEY));
     return {
       best: Number.isInteger(saved?.best) && saved.best >= 1 && saved.best <= MAX_ATTEMPTS ? saved.best : null,
       streak: Number.isSafeInteger(saved?.streak) && saved.streak >= 0 ? saved.streak : 0,
@@ -238,7 +240,7 @@ function finishRound(won) {
   if (won) record.best = Math.min(record.best ?? used, used);
   record.streak = won ? record.streak + 1 : 0;
   try {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(record));
+    writeStorageText(STORAGE_KEY, JSON.stringify(record));
   } catch {}
   renderHud();
 

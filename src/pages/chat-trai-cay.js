@@ -1,5 +1,8 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
+import { setupHiDpiCanvas } from '../features/shared/canvas-dpr.js';
+import { getAudioContextConstructor } from '../features/shared/audio.js';
+import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
 initReveal();
@@ -17,8 +20,7 @@ const BOMB = { light: '#78858c', color: '#363d4c', shade: '#151a26', shape: 1 };
 const DIRECTIONS = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] };
 
 const canvas = document.querySelector('#game-canvas');
-const context = canvas.getContext('2d');
-const { width, height } = canvas;
+const { ctx: context, width, height } = setupHiDpiCanvas(canvas);
 const board = document.querySelector('.chat-trai-cay-board');
 const scoreOutput = document.querySelector('#score');
 const timeOutput = document.querySelector('#time-left');
@@ -61,7 +63,7 @@ let lastFruitAt = -Infinity;
 
 function loadBest() {
   try {
-    const saved = Number(localStorage.getItem(STORAGE_KEY));
+    const saved = Number(readStorageText(STORAGE_KEY));
     if (Number.isSafeInteger(saved) && saved >= 0) return saved;
   } catch {}
   return 0;
@@ -71,7 +73,7 @@ function updateScore() {
   if (score > best) {
     best = Math.max(score, loadBest());
     try {
-      localStorage.setItem(STORAGE_KEY, best);
+      writeStorageText(STORAGE_KEY, best);
     } catch {}
   }
   scoreOutput.value = score;
@@ -79,7 +81,7 @@ function updateScore() {
 }
 
 function openAudio() {
-  const AudioContext = window.AudioContext ?? window.webkitAudioContext;
+  const AudioContext = getAudioContextConstructor();
   if (!AudioContext) return;
   try {
     audio ??= new AudioContext();

@@ -1,6 +1,7 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { recordGamePlay } from '../features/shared/game-common.js';
+import { readStorageText, recordGamePlay, writeStorageText } from '../features/shared/game-common.js';
+import { getAudioContextConstructor } from '../features/shared/audio.js';
 
 initThemeToggle();
 initReveal();
@@ -55,7 +56,7 @@ const scoreOutputs = {
 function loadStats(fallback) {
   const defaults = { wins: 0, losses: 0, draws: 0, streak: 0, bestStreak: 0 };
   try {
-    const saved = JSON.parse(localStorage.getItem(STATS_KEY));
+    const saved = JSON.parse(readStorageText(STATS_KEY));
     for (const key of Object.keys(defaults)) {
       const value = saved?.[key];
       if (Number.isSafeInteger(value) && value >= 0) defaults[key] = value;
@@ -74,13 +75,13 @@ function saveStats(update) {
   stats = update(loadStats(stats));
   renderStats();
   try {
-    localStorage.setItem(STATS_KEY, JSON.stringify(stats));
+    writeStorageText(STATS_KEY, JSON.stringify(stats));
   } catch {}
 }
 
 function beep(frequency, duration = 0.08) {
   if (!soundEnabled) return;
-  const AudioContext = window.AudioContext ?? window.webkitAudioContext;
+  const AudioContext = getAudioContextConstructor();
   if (!AudioContext) return;
   try {
     audio ??= new AudioContext();

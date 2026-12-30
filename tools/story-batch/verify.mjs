@@ -4,7 +4,7 @@ import { readdir, readFile, access } from 'node:fs/promises';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import path from 'node:path';
 import { STORIES, TRANG_THAI } from '../../data/stories.js';
-import { layCacTap, urlTruyen, urlNhanVat, urlDocChuong } from '../../src/features/novel/story-data.js';
+import { getStoryVolumes, storyUrl, charactersUrl, chapterUrl } from '../../src/features/novel/story-data.js';
 const root = fileURLToPath(new URL('../../', import.meta.url));
 const newIds = ['nguoi-vay-trong-luong','hoc-vien-muoi-den','doi-tuan-hanh-so-khong'];
 const seen = new Set(), paragraphs = new Set(), rows = [], links = [];
@@ -15,9 +15,9 @@ for (const story of STORIES) {
   await access(path.join(root, story.bia));
   const { STORY_INFO: info } = await import(pathToFileURL(path.join(root, 'data', story.id, 'info.js')));
   assert.equal(info.id, story.id); assert.equal(info.tieuDe, story.tieuDe);
-  const episodes = layCacTap(info);
+  const episodes = getStoryVolumes(info);
   assert.deepEqual(episodes.map(t=>t.id), story.cacTap);
-  links.push(urlTruyen(story.id), urlNhanVat(story.id));
+  links.push(storyUrl(story.id), charactersUrl(story.id));
   let words = 0, count = 0, smallest = Infinity, largest = 0;
   for (const episode of episodes) {
     for (const [index, meta] of episode.cacChuong.entries()) {
@@ -25,7 +25,7 @@ for (const story of STORIES) {
       for (const key of ['id','soChuong','tieuDe']) assert.equal(c[key], meta[key]);
       assert.equal(c.soChuong, index + 1);
       assert(c.noiDung.length > 0 && c.noiDung.every(p=>typeof p==='string' && p.trim()));
-      links.push(urlDocChuong(story.id, episode.id, meta.id));
+      links.push(chapterUrl(story.id, episode.id, meta.id));
       const wc = c.noiDung.join(' ').trim().split(/\s+/u).length;
       words += wc; count++; smallest=Math.min(smallest,wc);largest=Math.max(largest,wc);
       if(newIds.includes(story.id)) {

@@ -1,6 +1,8 @@
 import { restoreLibraryReturn } from '../features/catalog/return-link.js';
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
+import { getAudioContextConstructor } from '../features/shared/audio.js';
+import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
 initReveal();
@@ -70,7 +72,7 @@ let audio;
 
 function readBest() {
   try {
-    const stored = localStorage.getItem(STORAGE_KEY);
+    const stored = readStorageText(STORAGE_KEY);
     const value = Number(stored);
     if (stored !== null && Number.isInteger(value) && value >= 0 &&
         value <= TOTAL_ROUNDS * POINTS_PER_CORRECT && value % POINTS_PER_CORRECT === 0) {
@@ -81,7 +83,7 @@ function readBest() {
 }
 
 function unlockAudio() {
-  const AudioContext = window.AudioContext ?? window.webkitAudioContext;
+  const AudioContext = getAudioContextConstructor();
   if (!AudioContext) return;
   try {
     audio ??= new AudioContext();
@@ -175,7 +177,7 @@ function finishGame() {
   const score = correct * POINTS_PER_CORRECT;
   best = Math.max(score, best ?? 0, readBest() ?? 0);
   try {
-    localStorage.setItem(STORAGE_KEY, String(best));
+    writeStorageText(STORAGE_KEY, String(best));
   } catch {}
   updateHud();
   delete playArea.dataset.verdict;

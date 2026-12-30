@@ -6,7 +6,7 @@ import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import path from 'node:path';
 import { STORIES } from '../../data/stories.js';
-import { layCacTap } from '../../src/features/novel/story-data.js';
+import { getStoryVolumes } from '../../src/features/novel/story-data.js';
 const output=process.argv[2]; assert(output,'external artifact directory required');
 const sha=s=>createHash('sha256').update(s).digest('hex');
 const ids=['nguoi-vay-trong-luong','hoc-vien-muoi-den','doi-tuan-hanh-so-khong'];
@@ -16,7 +16,7 @@ for(const id of ids){
  const {STORY_INFO:info}=await import(`../../data/${id}/info.js`);
  await access(`data/${id}/BIBLE.md`);
  const chapters=[];
- for(const tap of layCacTap(info))for(const meta of tap.cacChuong){
+ for(const tap of getStoryVolumes(info))for(const meta of tap.cacChuong){
   const {CHUONG:c}=await import(`../../data/${id}/${tap.id}/${meta.id}.js`);
   assert.equal(c.id,meta.id);assert.equal(c.soChuong,meta.soChuong);assert.equal(c.tieuDe,meta.tieuDe);
   assert(c.noiDung.length>=5&&c.noiDung.every(p=>typeof p==='string'&&p.trim()));

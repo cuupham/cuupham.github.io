@@ -1,9 +1,9 @@
-import { LEVELS, GEAR, ENDING } from '../features/games/an-phieu-du/levels.js';
-import { createGame } from '../features/games/an-phieu-du/engine.js?v=29a2eded1714';
-import { createRenderer } from '../features/games/an-phieu-du/render.js?v=488618671d77';
-import { createCutaway } from '../features/games/an-phieu-du/cutaways.js';
-import { createAudio } from '../features/games/an-phieu-du/audio.js';
-import { SLOT_KEY, startRun, decodeSave, mergeSave, getStory, advanceStory, finishObjective, stageStatus, resumeMode } from '../features/games/an-phieu-du/progress.js?v=5f3fd1970461';
+import { LEVELS, GEAR, ENDING } from '../features/an-phieu-du/levels.js';
+import { createGame } from '../features/an-phieu-du/engine.js?v=29a2eded1714';
+import { createRenderer } from '../features/an-phieu-du/render.js?v=451634c5253a';
+import { createCutaway } from '../features/an-phieu-du/cutaways.js';
+import { createAudio } from '../features/an-phieu-du/audio.js';
+import { SLOT_KEY, startRun, decodeSave, mergeSave, getStory, advanceStory, finishObjective, stageStatus, resumeMode } from '../features/an-phieu-du/progress.js?v=5f3fd1970461';
 import { assetUrl } from '../features/shared/assets.js';
 
 const get = id => document.getElementById('apd-' + id);

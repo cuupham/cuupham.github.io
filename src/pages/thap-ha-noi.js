@@ -1,5 +1,7 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
+import { getAudioContextConstructor } from '../features/shared/audio.js';
+import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
 initReveal();
@@ -50,7 +52,7 @@ function scoreFor(moves) {
 
 function loadBest() {
   try {
-    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY));
+    const saved = JSON.parse(readStorageText(STORAGE_KEY));
     if (Number.isSafeInteger(saved?.moves) && saved.moves >= MIN_MOVES
       && Number.isSafeInteger(saved.score) && saved.score >= 0 && saved.score <= START_SCORE) {
       return saved;
@@ -70,13 +72,13 @@ function saveBest() {
     score: Math.max(scoreFor(history.length), best?.score ?? 0, saved?.score ?? 0),
   };
   try {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(best));
+    writeStorageText(STORAGE_KEY, JSON.stringify(best));
   } catch {}
   bestOutput.value = bestText();
 }
 
 function openAudio() {
-  const AudioContext = window.AudioContext ?? window.webkitAudioContext;
+  const AudioContext = getAudioContextConstructor();
   if (!AudioContext) return;
   try {
     audio ??= new AudioContext();

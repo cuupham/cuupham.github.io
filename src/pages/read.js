@@ -1,4 +1,4 @@
-import { taoMinhHoa } from '../features/novel/artwork.js';
+import { createStoryArtwork } from '../features/novel/artwork.js';
 import { createChapterHighlighter, namesFromInfo, appendHighlightedText } from '../features/novel/proper-names.js?v=20261204-techniques-1';
 import { PROPER_NAME_SEEDS } from '../features/novel/proper-name-seeds.js?v=20261204-techniques-1';
 import { STORIES } from '../../data/stories.js';
@@ -21,7 +21,7 @@ import {
   getReadChapters,
   maChuong,
 } from '../features/novel/progress.js';
-import { loadStoryInfo, layCacTap, timTap, urlTruyen, urlDocChuong, storySearchParams, nhanTap, soChuongTuId } from '../features/novel/story-data.js';
+import { loadStoryInfo, getStoryVolumes, findVolume, storyUrl, chapterUrl, storySearchParams, formatVolumeLabel, chapterNumberFromId } from '../features/novel/story-data.js';
 import { initThemeToggle } from '../features/theme/theme-toggle.js?v=20261209-reader-theme-sync';
 
 const setSiteTheme = initThemeToggle();
@@ -90,7 +90,7 @@ if (story) {
 }
 
 if (thongTinTruyen) {
-  tap = timTap(thongTinTruyen, tapId);
+  tap = findVolume(thongTinTruyen, tapId);
   chuongMeta = tap ? tap.cacChuong.find((c) => c.id === chuongId) : null;
   if (chuongMeta && hopLe(storyId) && hopLe(tapId) && hopLe(chuongId)) {
     try {
@@ -103,14 +103,14 @@ if (thongTinTruyen) {
   }
 }
 
-const tapLabel = tap ? tap.tenTap : tapId ? nhanTap(tapId) : '';
-const chuongSo = chuongMeta ? chuongMeta.soChuong : chuongId ? soChuongTuId(chuongId) : '';
+const tapLabel = tap ? tap.tenTap : tapId ? formatVolumeLabel(tapId) : '';
+const chuongSo = chuongMeta ? chuongMeta.soChuong : chuongId ? chapterNumberFromId(chuongId) : '';
 
 // ---------- Tiêu đề ----------
 eyebrowEl.hidden = !story;
 if (story) {
   const storyLink = document.createElement('a');
-  storyLink.href = urlTruyen(story.id);
+  storyLink.href = storyUrl(story.id);
   storyLink.textContent = story.tieuDe;
   eyebrowEl.append(storyLink);
   if (tapLabel) eyebrowEl.append(` · ${tapLabel}`);
@@ -120,7 +120,7 @@ if (story) {
       ? `${story.tieuDe} — ${tapLabel} — Tobirift`
       : `${story.tieuDe} — Đọc truyện — Tobirift`;
   barTitleEl.textContent = story.tieuDe;
-  document.querySelector('#ve-muc-luc').href = urlTruyen(story.id);
+  document.querySelector('#ve-muc-luc').href = storyUrl(story.id);
 } else {
   document.title = 'Đọc truyện — Tobirift';
   barTitleEl.textContent = 'Đọc truyện';
@@ -161,7 +161,7 @@ function hienKhungTrong() {
   if (story) {
     const back = document.createElement('a');
     back.className = 'button';
-    back.href = urlTruyen(story.id);
+    back.href = storyUrl(story.id);
     back.textContent = 'Về mục lục truyện';
     empty.append(back);
   }
@@ -177,7 +177,7 @@ if (hasChapterContent) {
     info: thongTinTruyen, chapter: chuongMeta.soChuong, namesEnabled: story.highlightProperNames === true, knownNames: [
     ...namesFromInfo(thongTinTruyen), ...(PROPER_NAME_SEEDS[storyId] ?? []),
   ] });
-  if (art && art.sauDoan === 0) bodyEl.append(taoMinhHoa(art));
+  if (art && art.sauDoan === 0) bodyEl.append(createStoryArtwork(art));
   for (const [index, doan] of chuongData.noiDung.entries()) {
     // Đoạn mở đầu bằng "## " là tiêu đề phụ trong chương (tên mục/địa danh),
     // hiển thị in đậm đứng riêng như trang đọc light novel mẫu.
@@ -187,7 +187,7 @@ if (hasChapterContent) {
     if (highlight) appendHighlightedText(p, noiDungDoan, highlight(noiDungDoan));
     else p.textContent = noiDungDoan;
     bodyEl.append(p);
-    if (art && art.sauDoan === index + 1) bodyEl.append(taoMinhHoa(art));
+    if (art && art.sauDoan === index + 1) bodyEl.append(createStoryArtwork(art));
   }
 } else {
   hienKhungTrong();
@@ -209,14 +209,14 @@ const daDoc = story ? new Set(getReadChapters(story.id)) : new Set();
 function flattenChapters() {
   if (!thongTinTruyen) return [];
   const list = [];
-  for (const tapMuc of layCacTap(thongTinTruyen)) {
+  for (const tapMuc of getStoryVolumes(thongTinTruyen)) {
     for (const chuongMuc of tapMuc.cacChuong) list.push({ tap: tapMuc, chuong: chuongMuc });
   }
   return list;
 }
 
 if (thongTinTruyen) {
-  const cacTap = layCacTap(thongTinTruyen);
+  const cacTap = getStoryVolumes(thongTinTruyen);
   if (cacTap.length === 0) {
     const p = document.createElement('p');
     p.className = 'toc-empty';
@@ -240,7 +240,7 @@ if (thongTinTruyen) {
     for (const chuongMuc of tapMuc.cacChuong) {
       const li = document.createElement('li');
       const a = document.createElement('a');
-      a.href = urlDocChuong(story.id, tapMuc.id, chuongMuc.id);
+      a.href = chapterUrl(story.id, tapMuc.id, chuongMuc.id);
       a.textContent = `Chương ${chuongMuc.soChuong}: ${chuongMuc.tieuDe}`;
       if (tapMuc.id === tapId && chuongMuc.id === chuongId) a.setAttribute('aria-current', 'true');
       li.append(a);
@@ -299,7 +299,7 @@ const sau = viTri >= 0 && viTri < flat.length - 1 ? flat[viTri + 1] : null;
 function taoNutChuong(chuongKe, nhan) {
   const a = document.createElement('a');
   a.className = 'button';
-  a.href = urlDocChuong(story.id, chuongKe.tap.id, chuongKe.chuong.id);
+  a.href = chapterUrl(story.id, chuongKe.tap.id, chuongKe.chuong.id);
   a.textContent = `${nhan} Chương ${chuongKe.chuong.soChuong}`;
   return a;
 }

@@ -15,25 +15,25 @@ export async function loadStoryInfo(storyId) {
 
 // Danh sách tập có thật trong STORY_INFO: các giá trị có `cacChuong`.
 // (Key chứa tập là `tap1`, `tap2`, ... — chỉ hàm này cần biết quy ước đó.)
-export function layCacTap(thongTinTruyen) {
+export function getStoryVolumes(thongTinTruyen) {
   if (!thongTinTruyen) return [];
   return Object.values(thongTinTruyen).filter((v) => v && Array.isArray(v.cacChuong));
 }
 
-export function timTap(thongTinTruyen, tapId) {
-  return layCacTap(thongTinTruyen).find((tap) => tap.id === tapId) || null;
+export function findVolume(thongTinTruyen, tapId) {
+  return getStoryVolumes(thongTinTruyen).find((tap) => tap.id === tapId) || null;
 }
 
-export function urlTruyen(storyId) {
+export function storyUrl(storyId) {
   const detail = STORIES.find(story => story.id === storyId)?.trangChiTiet;
   return detail ? `/${detail}` : `/truyen/story.html?id=${encodeURIComponent(storyId)}`;
 }
 
-export function urlNhanVat(storyId) {
+export function charactersUrl(storyId) {
   return `/truyen/characters.html?story=${encodeURIComponent(storyId)}`;
 }
 
-export function urlDocChuong(storyId, tapId, chuongId) {
+export function chapterUrl(storyId, tapId, chuongId) {
   return `/truyen/read.html?story=${encodeURIComponent(storyId)}&tap=${encodeURIComponent(tapId)}&chuong=${encodeURIComponent(chuongId)}`;
 }
 
@@ -54,14 +54,14 @@ export function storySearchParams(legacyPath) {
 // Nhãn hiển thị suy từ id — chỉ hai hàm này biết quy ước `tap-N`/`chuong-N`.
 // Khi có metadata (tenTap/soChuong) thì ưu tiên dùng metadata, chỉ dùng
 // hàm này làm fallback khi chưa có metadata.
-export function nhanTap(tapId) {
+export function formatVolumeLabel(tapId) {
   return tapId.replace('tap-', 'Tập ');
 }
 
-export function nhanChuong(chuongId) {
+export function formatChapterLabel(chuongId) {
   return chuongId.replace('chuong-', 'Chương ');
 }
 
-export function soChuongTuId(chuongId) {
+export function chapterNumberFromId(chuongId) {
   return chuongId.replace('chuong-', '');
 }

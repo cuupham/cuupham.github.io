@@ -1,6 +1,7 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { recordGamePlay } from '../features/shared/game-common.js';
+import { readStorageText, recordGamePlay, writeStorageText } from '../features/shared/game-common.js';
+import { getAudioContextConstructor } from '../features/shared/audio.js';
 
 const SIZE = 9;
 const BOX_SIZE = 3;
@@ -140,7 +141,7 @@ const timer = document.querySelector('#timer');
 const bestTime = document.querySelector('#best-time');
 const mistakes = document.querySelector('#mistakes');
 const soundToggle = document.querySelector('#sound-toggle');
-const AudioContext = window.AudioContext || window.webkitAudioContext;
+const AudioContext = getAudioContextConstructor();
 let audioContext;
 let soundEnabled = Boolean(AudioContext);
 let round;
@@ -169,7 +170,7 @@ function storageKey(difficulty) {
 
 function readBest(difficulty) {
   try {
-    const saved = localStorage.getItem(storageKey(difficulty));
+    const saved = readStorageText(storageKey(difficulty));
     if (saved !== null && /^\d+$/.test(saved)) return Number(saved);
   } catch {}
   return null;
@@ -343,7 +344,7 @@ function finishRound(won) {
   const record = readBest(round.difficulty);
   if (won && (record === null || seconds < record)) {
     try {
-      localStorage.setItem(storageKey(round.difficulty), String(seconds));
+      writeStorageText(storageKey(round.difficulty), String(seconds));
     } catch {}
     bestTime.textContent = time;
     resultTime.textContent += ' · Kỷ lục mới!';

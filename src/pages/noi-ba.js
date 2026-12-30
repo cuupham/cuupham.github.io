@@ -1,7 +1,8 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { taoGameOverlay } from '../features/overlay/game-overlay.js';
+import { createGameOverlay } from '../features/overlay/game-overlay.js';
 import { SWIPE_MIN_PX, readGameScore, writeGameRecord } from '../features/shared/game-common.js';
+import { getAudioContextConstructor } from '../features/shared/audio.js';
 
 initThemeToggle();
 initReveal();
@@ -23,7 +24,7 @@ const timeEl = document.getElementById('remaining');
 const bestEl = document.getElementById('best');
 const statusEl = document.getElementById('game-status');
 const startButton = document.getElementById('overlay-action');
-const overlay = taoGameOverlay({
+const overlay = createGameOverlay({
   overlay: document.getElementById('game-overlay'),
   title: document.getElementById('overlay-title'),
   sub: document.getElementById('overlay-sub'),
@@ -176,7 +177,7 @@ function updateClock() {
 }
 
 async function enableAudio() {
-  const AudioContext = window.AudioContext || window.webkitAudioContext;
+  const AudioContext = getAudioContextConstructor();
   if (!AudioContext) return;
   try {
     audio ??= new AudioContext();

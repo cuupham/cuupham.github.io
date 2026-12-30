@@ -3,6 +3,8 @@ import { initReveal } from '../features/reveal/reveal.js';
 import { THEMES } from '../features/tim-chu/word-bank.js';
 import { makePuzzle, SIZE, STAGES } from '../features/tim-chu/puzzle.js';
 import { BEST_TIM_CHU_KEY, LEGACY_TIM_CHU_KEY } from '../features/tim-chu/records.js';
+import { getAudioContextConstructor } from '../features/shared/audio.js';
+import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
 initReveal();
@@ -64,7 +66,7 @@ legacyRecord.textContent = `Kỷ lục bản một màn: ${legacyBest} điểm (
 
 function loadBest(key = BEST_TIM_CHU_KEY) {
   try {
-    const saved = Number(localStorage.getItem(key));
+    const saved = Number(readStorageText(key));
     if (Number.isSafeInteger(saved) && saved >= 0) return saved;
   } catch {}
   return 0;
@@ -75,7 +77,7 @@ function updateBest() {
   if (score > best) {
     best = score;
     try {
-      localStorage.setItem(BEST_TIM_CHU_KEY, String(best));
+      writeStorageText(BEST_TIM_CHU_KEY, String(best));
     } catch {}
   }
   bestOutput.value = best;
@@ -127,7 +129,7 @@ function renderWords() {
 }
 
 function openAudio() {
-  const AudioContext = window.AudioContext ?? window.webkitAudioContext;
+  const AudioContext = getAudioContextConstructor();
   if (!AudioContext) return;
   try {
     audio ??= new AudioContext();

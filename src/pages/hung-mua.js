@@ -1,5 +1,7 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
+import { getAudioContextConstructor } from '../features/shared/audio.js';
+import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
 initReveal();
@@ -39,14 +41,14 @@ let impactTimer;
 
 function readBest() {
   try {
-    const saved = localStorage.getItem(STORAGE_KEY);
+    const saved = readStorageText(STORAGE_KEY);
     if (saved !== null && Number.isSafeInteger(Number(saved))) return Number(saved);
   } catch {}
   return null;
 }
 
 function unlockAudio() {
-  const AudioContext = window.AudioContext ?? window.webkitAudioContext;
+  const AudioContext = getAudioContextConstructor();
   if (!AudioContext) return;
 
   try {
@@ -127,7 +129,7 @@ function finishGame() {
   best = Math.max(score, best ?? score, saved ?? score);
   if (best !== saved) {
     try {
-      localStorage.setItem(STORAGE_KEY, String(best));
+      writeStorageText(STORAGE_KEY, String(best));
     } catch {}
   }
   bestOutput.value = best;

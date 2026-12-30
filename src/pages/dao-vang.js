@@ -4,6 +4,7 @@ import { beginRound, buy, closeRound, createClock, createRun, discard, drop, ope
 import { ROUND_TICKS, SHOP_ITEMS, TICKS, targetFor } from '../features/gold-miner/levels.js?v=mine3';
 import { createRenderer } from '../features/gold-miner/renderer.js?v=mine3';
 import { BEST_CASH_KEY, BEST_LEVEL_KEY, LEGACY_CASH_KEY, SOUND_KEY, readScore, storeScore } from '../features/gold-miner/records.js?v=mine2';
+import { getAudioContextConstructor } from '../features/shared/audio.js';
 
 initThemeToggle();
 initReveal();
@@ -44,7 +45,7 @@ const text = (id, value) => setText(elements[id], String(value));
 
 function enableAudio() {
   if (muted) return;
-  const Audio = window.AudioContext ?? window.webkitAudioContext;
+  const Audio = getAudioContextConstructor();
   if (!Audio) return;
   try {
     sound ??= new Audio();

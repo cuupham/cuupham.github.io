@@ -2,7 +2,7 @@
 // Hợp đồng DOM: #game-overlay, #overlay-title, #overlay-sub, #overlay-action
 // và #overlay-secondary (tùy chọn, chỉ 2048 có nút phụ "Chơi tiếp").
 
-export function taoGameOverlay({ overlay, title, sub, action, secondary = null }) {
+export function createGameOverlay({ overlay, title, sub, action, secondary = null }) {
   return {
     show(tieuDe, phuDe, nhanNut, nhanPhu = null, { focus = true } = {}) {
       title.textContent = tieuDe;

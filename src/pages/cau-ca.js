@@ -1,6 +1,8 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import '../features/shared/game-common.js';
+import { getAudioContextConstructor } from '../features/shared/audio.js';
+import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
 initReveal();
@@ -37,7 +39,7 @@ let audio;
 
 function loadBest() {
   try {
-    const saved = localStorage.getItem(STORAGE_KEY);
+    const saved = readStorageText(STORAGE_KEY);
     if (saved !== null && /^\d+$/.test(saved)) {
       const value = Number(saved);
       if (value <= TURN_COUNT * FISH_TYPES.at(-1).points) return value;
@@ -49,13 +51,13 @@ function loadBest() {
 function saveBest() {
   best = Math.max(score, best ?? 0, loadBest() ?? 0);
   try {
-    localStorage.setItem(STORAGE_KEY, String(best));
+    writeStorageText(STORAGE_KEY, String(best));
   } catch {}
   bestOutput.value = best;
 }
 
 function openAudio() {
-  const AudioContext = window.AudioContext ?? window.webkitAudioContext;
+  const AudioContext = getAudioContextConstructor();
   if (!AudioContext) return;
   try {
     audio ??= new AudioContext();

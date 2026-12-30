@@ -1,8 +1,8 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { createGame, GROUND } from '../src/features/games/an-phieu-du/engine.js';
-import { ENDING, GEAR, INTRO, LEVELS } from '../src/features/games/an-phieu-du/levels.js';
-import { advanceStory, decodeSave, finishObjective, getStory, mergeSave, resumeMode, stageStatus, startRun } from '../src/features/games/an-phieu-du/progress.js';
+import { createGame, GROUND } from '../src/features/an-phieu-du/engine.js';
+import { ENDING, GEAR, INTRO, LEVELS } from '../src/features/an-phieu-du/levels.js';
+import { advanceStory, decodeSave, finishObjective, getStory, mergeSave, resumeMode, stageStatus, startRun } from '../src/features/an-phieu-du/progress.js';
 
 const TICK = 1 / 60;
 const MODES = ['assist', 'standard'];

@@ -1,7 +1,8 @@
 import { ButtonDirections, KeyboardDirections, SwipeDirections } from '../features/snake/direction-inputs.js';
-import { bestKey } from '../features/shared/game-common.js';
+import { bestKey, readStorageText, writeStorageText } from '../features/shared/game-common.js';
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
+import { getAudioContextConstructor } from '../features/shared/audio.js';
 
 initThemeToggle();
 initReveal();
@@ -44,7 +45,7 @@ const records = new Map();
 for (const button of sizeButtons) {
   const size = Number(button.dataset.size);
   try {
-    const saved = Number(localStorage.getItem(recordKey(size)));
+    const saved = Number(readStorageText(recordKey(size)));
     if (Number.isFinite(saved) && saved > 0) records.set(size, saved);
   } catch {
     // Kỷ lục vẫn được giữ trong phiên chơi.
@@ -284,7 +285,7 @@ function resetMaze(nextSize) {
 
 function unlockAudio() {
   try {
-    const AudioContext = window.AudioContext ?? window.webkitAudioContext;
+    const AudioContext = getAudioContextConstructor();
     if (!AudioContext) return;
     audio ??= new AudioContext();
     if (audio.state === 'suspended') audio.resume().catch(() => {});
@@ -328,7 +329,7 @@ function finish(now) {
   // Đọc lại kỷ lục đã lưu trước khi so sánh: một tab cũ không được ghi đè
   // kỷ lục tốt hơn mà tab khác đã lưu sau khi tab này tải (L2-P1-12).
   try {
-    const saved = Number(localStorage.getItem(recordKey(size)));
+    const saved = Number(readStorageText(recordKey(size)));
     if (Number.isFinite(saved) && saved > 0) records.set(size, saved);
   } catch {
     // Kỷ lục vẫn được giữ trong phiên chơi.
@@ -336,7 +337,7 @@ function finish(now) {
   if (!records.has(size) || elapsed < records.get(size)) {
     records.set(size, elapsed);
     try {
-      localStorage.setItem(recordKey(size), String(elapsed));
+      writeStorageText(recordKey(size), String(elapsed));
     } catch {
       // Kỷ lục vẫn được giữ trong phiên chơi.
     }

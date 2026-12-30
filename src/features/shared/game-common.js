@@ -13,9 +13,36 @@ export const SWIPE_MIN_PX = 24;
 export const bestKey = (gameId) => `tobirift-${gameId}-best`;
 export const lastPlayedKey = (gameId) => `tobirift-${gameId}-last-played`;
 
+export function readStorageText(key) {
+  try {
+    return localStorage.getItem(key);
+  } catch {
+    return null;
+  }
+}
+
+export function writeStorageText(key, value) {
+  try {
+    localStorage.setItem(key, String(value));
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+export function removeStorageItem(key) {
+  try {
+    localStorage.removeItem(key);
+    return true;
+  } catch {
+    return false;
+  }
+}
+
 export function readGameRecord(key, parse = JSON.parse) {
   try {
-    return parse(localStorage.getItem(key));
+    const raw = readStorageText(key);
+    return raw == null && parse === JSON.parse ? null : parse(raw);
   } catch {
     return null;
   }
@@ -27,14 +54,9 @@ export function readGameScore(key, validate = Number.isSafeInteger) {
 }
 
 export function writeGameRecord(key, record, validateScore = Number.isSafeInteger) {
-  try {
-    if (typeof record === 'number' &&
-        (!validateScore(record) || record <= readGameScore(key, validateScore))) return false;
-    localStorage.setItem(key, JSON.stringify(record));
-    return true;
-  } catch {
-    return false;
-  }
+  if (typeof record === 'number' &&
+      (!validateScore(record) || record <= readGameScore(key, validateScore))) return false;
+  return writeStorageText(key, JSON.stringify(record));
 }
 
 // Some game controllers still import this legacy hook. Do not record visits.

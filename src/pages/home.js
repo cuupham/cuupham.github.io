@@ -1,10 +1,10 @@
-import { STORY_OVERVIEW } from '../../data/story-overview.js?v=01981ece9761';
+import { STORY_OVERVIEW } from '../../data/story-overview.js?v=dc2adfa26179';
 import { ARTICLE_META } from '../../data/article-meta.js';
 import { LISTED_GAMES } from '../../data/games.js?v=d34c7233d086';
 import { getProgress } from '../features/novel/progress.js';
-import { loadStoryInfo, nhanChuong, nhanTap, timTap, urlDocChuong } from '../features/novel/story-data.js';
+import { loadStoryInfo, formatChapterLabel, formatVolumeLabel, findVolume, chapterUrl } from '../features/novel/story-data.js';
 import { WelcomeGate } from '../features/welcome/welcome-gate.js?v=d1b325753991';
-import { createPortalScene } from '../features/welcome/portal-scene.js?v=f40ad0ef4392';
+import { createPortalScene } from '../features/welcome/portal-scene.js?v=9de5e1638a5c';
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 
@@ -80,11 +80,11 @@ async function showResume() {
     for (const candidate of candidates) {
       const info = await loadStoryInfo(candidate.story.id);
       if (refresh !== resumeRefresh) return;
-      if (!info || !timTap(info, candidate.tap)?.cacChuong.some(chuong => chuong.id === candidate.chuong)) continue;
-      const tapLabel = nhanTap(candidate.tap);
-      const chuongLabel = nhanChuong(candidate.chuong);
+      if (!info || !findVolume(info, candidate.tap)?.cacChuong.some(chuong => chuong.id === candidate.chuong)) continue;
+      const tapLabel = formatVolumeLabel(candidate.tap);
+      const chuongLabel = formatChapterLabel(candidate.chuong);
       resumeText.textContent = `Bạn đang đọc dở “${candidate.story.title}” — ${tapLabel} · ${chuongLabel}.`;
-      resumeLink.href = urlDocChuong(candidate.story.id, candidate.tap, candidate.chuong);
+      resumeLink.href = chapterUrl(candidate.story.id, candidate.tap, candidate.chuong);
       resumeLink.textContent = `Đọc tiếp ${tapLabel} · ${chuongLabel}`;
       resumeSection.hidden = false;
       return;

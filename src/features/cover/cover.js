@@ -2,7 +2,7 @@
 // và trang chi tiết (story.js). Một chỗ duy nhất render bìa:
 // div.story-cover (gradient + chữ cái fallback) bọc <img> bìa thật;
 // ảnh lỗi thì gỡ <img> để lộ fallback, không bao giờ hiện ảnh vỡ.
-export function taoBiaTruyen(truyen, { chiTiet = false } = {}) {
+export function createStoryCover(truyen, { chiTiet = false } = {}) {
   const cover = document.createElement('div');
   cover.className = 'story-cover';
   cover.classList.add(`story-cover--${truyen.id}`);

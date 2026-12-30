@@ -1,6 +1,7 @@
-import { bestKey } from '../features/shared/game-common.js';
+import { bestKey, readStorageText, writeStorageText } from '../features/shared/game-common.js';
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
+import { getAudioContextConstructor } from '../features/shared/audio.js';
 
 initThemeToggle();
 initReveal();
@@ -42,7 +43,7 @@ let audio;
 let best = 0;
 
 try {
-  best = Math.max(0, parseInt(localStorage.getItem(BEST_KEY), 10) || 0);
+  best = Math.max(0, parseInt(readStorageText(BEST_KEY), 10) || 0);
 } catch {
   // Kỷ lục vẫn được giữ trong phiên chơi.
 }
@@ -55,7 +56,7 @@ context.setTransform(board.width / WIDTH, 0, 0, board.height / HEIGHT, 0, 0);
 
 function unlockAudio() {
   try {
-    const AudioContext = window.AudioContext ?? window.webkitAudioContext;
+    const AudioContext = getAudioContextConstructor();
     if (!AudioContext) return;
     audio ??= new AudioContext();
     if (audio.state === 'suspended') audio.resume().catch(() => {});
@@ -149,7 +150,7 @@ function land(now) {
     best = height;
     bestScore.value = best;
     try {
-      localStorage.setItem(BEST_KEY, String(best));
+      writeStorageText(BEST_KEY, String(best));
     } catch {
       // Kỷ lục vẫn được giữ trong phiên chơi.
     }

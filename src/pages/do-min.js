@@ -1,5 +1,7 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
+import { getAudioContextConstructor } from '../features/shared/audio.js';
+import { readStorageText, writeStorageText } from '../features/shared/game-common.js';
 
 initThemeToggle();
 initReveal();
@@ -101,7 +103,7 @@ boardResize.observe(board);
 function beep(frequency, duration = 0.08) {
   if (!soundEnabled) return;
   try {
-    const AudioContext = window.AudioContext ?? window.webkitAudioContext;
+    const AudioContext = getAudioContextConstructor();
     if (!AudioContext) return;
     audio ??= new AudioContext();
     if (audio.state === 'suspended') audio.resume().catch(() => {});
@@ -128,7 +130,7 @@ function readBest() {
   if (!records.has(level)) {
     let best = null;
     try {
-      const saved = localStorage.getItem(recordKey());
+      const saved = readStorageText(recordKey());
       const seconds = Number(saved);
       if (saved !== null && Number.isSafeInteger(seconds) && seconds > 0) best = seconds;
     } catch {}
@@ -322,7 +324,7 @@ function finish(won) {
     if (best === null || time < best) {
       records.set(level, time);
       try {
-        localStorage.setItem(recordKey(), String(time));
+        writeStorageText(recordKey(), String(time));
       } catch {}
       updateBest();
     }

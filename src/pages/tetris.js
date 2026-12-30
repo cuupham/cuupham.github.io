@@ -5,7 +5,8 @@ import {
   dropInterval, COLS, ROWS,
 } from '../features/tetris/tetris-game.js';
 import { SWIPE_MIN_PX, bestKey, readGameScore, writeGameRecord } from '../features/shared/game-common.js';
-import { taoGameOverlay } from '../features/overlay/game-overlay.js';
+import { createGameOverlay } from '../features/overlay/game-overlay.js';
+import { setupHiDpiCanvas } from '../features/shared/canvas-dpr.js';
 
 initThemeToggle();
 initReveal();
@@ -36,7 +37,9 @@ const GRID_LINE = '#294462';
 const GHOST = 'rgba(232, 238, 247, 0.65)';
 
 const canvas = document.getElementById('board-tetris');
-const ctx = canvas.getContext('2d');
+const BOARD_WIDTH = COLS * CELL_PX;
+const BOARD_HEIGHT = ROWS * CELL_PX;
+const { ctx } = setupHiDpiCanvas(canvas, BOARD_WIDTH, BOARD_HEIGHT);
 const statusEl = document.getElementById('game-status');
 const overlay = document.getElementById('game-overlay');
 const overlayTitle = document.getElementById('overlay-title');
@@ -51,9 +54,6 @@ const hardDropButton = document.getElementById('hard-drop');
 const pad = document.getElementById('direction-pad');
 const modeSelect = document.getElementById('tetris-mode');
 const pauseButton = document.getElementById('tetris-pause');
-
-canvas.width = COLS * CELL_PX;
-canvas.height = ROWS * CELL_PX;
 
 let gameState = createGame();
 let best = readGameScore(BEST_KEY, Number.isFinite);
@@ -100,17 +100,17 @@ function drawCell(x, y, color, ghost = false) {
 /** Vẽ bàn chơi: nền navy, lưới mờ, khối đã cố định, bóng khối đang rơi, khối đang rơi. */
 function render() {
   ctx.fillStyle = BOARD_BG;
-  ctx.fillRect(0, 0, canvas.width, canvas.height);
+  ctx.fillRect(0, 0, BOARD_WIDTH, BOARD_HEIGHT);
   ctx.strokeStyle = GRID_LINE;
   ctx.lineWidth = 1;
   ctx.beginPath();
   for (let c = 1; c < COLS; c++) {
     ctx.moveTo(c * CELL_PX + 0.5, 0);
-    ctx.lineTo(c * CELL_PX + 0.5, canvas.height);
+    ctx.lineTo(c * CELL_PX + 0.5, BOARD_HEIGHT);
   }
   for (let r = 1; r < ROWS; r++) {
     ctx.moveTo(0, r * CELL_PX + 0.5);
-    ctx.lineTo(canvas.width, r * CELL_PX + 0.5);
+    ctx.lineTo(BOARD_WIDTH, r * CELL_PX + 0.5);
   }
   ctx.stroke();
 
@@ -133,7 +133,7 @@ function render() {
   }
 }
 
-const gameOverlay = taoGameOverlay({ overlay, title: overlayTitle, sub: overlaySub, action: overlayButton });
+const gameOverlay = createGameOverlay({ overlay, title: overlayTitle, sub: overlaySub, action: overlayButton });
 
 function stopSoftDrop() {
   if (downTimer !== null) {
